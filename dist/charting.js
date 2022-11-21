@@ -70,7 +70,7 @@ return /******/ (function(modules) { // webpackBootstrap
 /******/ 	__webpack_require__.p = "";
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 234);
+/******/ 	return __webpack_require__(__webpack_require__.s = 235);
 /******/ })
 /************************************************************************/
 /******/ ([
@@ -2178,7 +2178,7 @@ return /******/ (function(modules) { // webpackBootstrap
             try {
                 oldLocale = globalLocale._abbr;
                 aliasedRequire = require;
-                __webpack_require__(256)("./" + name);
+                __webpack_require__(257)("./" + name);
                 getSetGlobalLocale(oldLocale);
             } catch (e) {
                 // mark as not found to avoid repeating expensive file require call causing high CPU
@@ -6670,7 +6670,7 @@ exports.xDomain = xDomain;
 exports.xScale = xScale;
 exports.xAxisTickFormat = xAxisTickFormat;
 
-var _dataLayer = __webpack_require__(237);
+var _dataLayer = __webpack_require__(238);
 
 var _formattingHelpers = __webpack_require__(10);
 
@@ -7875,7 +7875,7 @@ var _asyncMixin = __webpack_require__(192);
 
 var _asyncMixin2 = _interopRequireDefault(_asyncMixin);
 
-var _legendMixin = __webpack_require__(258);
+var _legendMixin = __webpack_require__(259);
 
 var _legendMixin2 = _interopRequireDefault(_legendMixin);
 
@@ -7889,11 +7889,11 @@ var _errors = __webpack_require__(39);
 
 var errors = _interopRequireWildcard(_errors);
 
-var _filterMixin = __webpack_require__(259);
+var _filterMixin = __webpack_require__(260);
 
 var _filterMixin2 = _interopRequireDefault(_filterMixin);
 
-var _labelMixin = __webpack_require__(260);
+var _labelMixin = __webpack_require__(261);
 
 var _labelMixin2 = _interopRequireDefault(_labelMixin);
 
@@ -10080,21 +10080,21 @@ module.exports = {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return CstParser; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "f", function() { return EmbeddedActionsParser; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_follow__ = __webpack_require__(340);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_follow__ = __webpack_require__(341);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_tokens_public__ = __webpack_require__(18);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__cst_cst__ = __webpack_require__(50);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__errors_public__ = __webpack_require__(33);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_resolver_public__ = __webpack_require__(231);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__traits_recoverable__ = __webpack_require__(232);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__traits_looksahead__ = __webpack_require__(343);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__traits_tree_builder__ = __webpack_require__(344);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__traits_lexer_adapter__ = __webpack_require__(346);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__traits_recognizer_api__ = __webpack_require__(347);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__traits_recognizer_engine__ = __webpack_require__(348);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__traits_error_handler__ = __webpack_require__(349);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__traits_context_assist__ = __webpack_require__(350);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__traits_gast_recorder__ = __webpack_require__(351);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_15__traits_perf_tracer__ = __webpack_require__(352);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__traits_looksahead__ = __webpack_require__(344);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__traits_tree_builder__ = __webpack_require__(345);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__traits_lexer_adapter__ = __webpack_require__(347);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__traits_recognizer_api__ = __webpack_require__(348);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__traits_recognizer_engine__ = __webpack_require__(349);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__traits_error_handler__ = __webpack_require__(350);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__traits_context_assist__ = __webpack_require__(351);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__traits_gast_recorder__ = __webpack_require__(352);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_15__traits_perf_tracer__ = __webpack_require__(353);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -10548,11 +10548,11 @@ function formatCache(_axis) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createParser;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(238);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(239);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(240);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(239);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(240);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(241);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_source__ = __webpack_require__(53);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(252);
 
 
 
@@ -10890,7 +10890,7 @@ var _d2 = __webpack_require__(1);
 
 var _d3 = _interopRequireDefault(_d2);
 
-var _wellknown = __webpack_require__(283);
+var _wellknown = __webpack_require__(284);
 
 var _wellknown2 = _interopRequireDefault(_wellknown);
 
@@ -11615,7 +11615,7 @@ var _baseMixin = __webpack_require__(7);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _binningMixin = __webpack_require__(264);
+var _binningMixin = __webpack_require__(265);
 
 var _binningMixin2 = _interopRequireDefault(_binningMixin);
 
@@ -37435,7 +37435,7 @@ function validateId(id) {
 "use strict";
 /* WEBPACK VAR INJECTION */(function(global) {
 
-var objectAssign = __webpack_require__(284);
+var objectAssign = __webpack_require__(285);
 
 // compare and isBuffer taken from https://github.com/feross/buffer/blob/680e9e5e488f22aac27599a57dc844a6315928dd/index.js
 // original notice:
@@ -37505,7 +37505,7 @@ function isBuffer(b) {
 // ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 // WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-var util = __webpack_require__(285);
+var util = __webpack_require__(286);
 var hasOwn = Object.prototype.hasOwnProperty;
 var pSlice = Array.prototype.slice;
 var functionsHaveNames = (function () {
@@ -55835,7 +55835,7 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _dcConstants = __webpack_require__(261);
+var _dcConstants = __webpack_require__(262);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -55960,7 +55960,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = elasticDimensionMixin;
 
-var _ramda = __webpack_require__(263);
+var _ramda = __webpack_require__(264);
 
 var _d = __webpack_require__(1);
 
@@ -57069,7 +57069,7 @@ var _utilsLatlon = __webpack_require__(24);
 
 var LatLonUtils = _interopRequireWildcard(_utilsLatlon);
 
-var _lassoToolUi = __webpack_require__(271);
+var _lassoToolUi = __webpack_require__(272);
 
 var _lassoToolUi2 = _interopRequireDefault(_lassoToolUi);
 
@@ -59388,7 +59388,7 @@ process.umask = function() { return 0; };
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__ = __webpack_require__(288);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__ = __webpack_require__(289);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatDefaultLocale", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "format", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatPrefix", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["c"]; });
@@ -59397,11 +59397,11 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__ = __webpack_require__(206);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "FormatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__ = __webpack_require__(295);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__ = __webpack_require__(296);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "precisionFixed", function() { return __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__precisionPrefix_js__ = __webpack_require__(296);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__precisionPrefix_js__ = __webpack_require__(297);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "precisionPrefix", function() { return __WEBPACK_IMPORTED_MODULE_4__precisionPrefix_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__precisionRound_js__ = __webpack_require__(297);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__precisionRound_js__ = __webpack_require__(298);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "precisionRound", function() { return __WEBPACK_IMPORTED_MODULE_5__precisionRound_js__["a"]; });
 
 
@@ -59417,13 +59417,13 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(30);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatGroup_js__ = __webpack_require__(289);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatNumerals_js__ = __webpack_require__(290);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatGroup_js__ = __webpack_require__(290);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatNumerals_js__ = __webpack_require__(291);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__formatSpecifier_js__ = __webpack_require__(206);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__formatTrim_js__ = __webpack_require__(291);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__formatTypes_js__ = __webpack_require__(292);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__formatTrim_js__ = __webpack_require__(292);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__formatTypes_js__ = __webpack_require__(293);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__formatPrefixAuto_js__ = __webpack_require__(207);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__identity_js__ = __webpack_require__(294);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__identity_js__ = __webpack_require__(295);
 
 
 
@@ -59676,7 +59676,7 @@ var _baseMixin = __webpack_require__(7);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _coordinateGridRasterMixinUi = __webpack_require__(298);
+var _coordinateGridRasterMixinUi = __webpack_require__(299);
 
 var _coordinateGridRasterMixinUi2 = _interopRequireDefault(_coordinateGridRasterMixinUi);
 
@@ -59692,7 +59692,7 @@ var _marginMixin = __webpack_require__(19);
 
 var _marginMixin2 = _interopRequireDefault(_marginMixin);
 
-var _axios = __webpack_require__(301);
+var _axios = __webpack_require__(302);
 
 var _axios2 = _interopRequireDefault(_axios);
 
@@ -61189,7 +61189,7 @@ module.exports = function isCancel(value) {
 /* WEBPACK VAR INJECTION */(function(process) {
 
 var utils = __webpack_require__(8);
-var normalizeHeaderName = __webpack_require__(307);
+var normalizeHeaderName = __webpack_require__(308);
 
 var DEFAULT_CONTENT_TYPE = {
   'Content-Type': 'application/x-www-form-urlencoded'
@@ -61294,11 +61294,11 @@ module.exports = defaults;
 
 
 var utils = __webpack_require__(8);
-var settle = __webpack_require__(308);
+var settle = __webpack_require__(309);
 var buildURL = __webpack_require__(210);
-var buildFullPath = __webpack_require__(310);
-var parseHeaders = __webpack_require__(313);
-var isURLSameOrigin = __webpack_require__(314);
+var buildFullPath = __webpack_require__(311);
+var parseHeaders = __webpack_require__(314);
+var isURLSameOrigin = __webpack_require__(315);
 var createError = __webpack_require__(214);
 
 module.exports = function xhrAdapter(config) {
@@ -61396,7 +61396,7 @@ module.exports = function xhrAdapter(config) {
     // This is only done if running in a standard browser environment.
     // Specifically not if we're in a web worker, or react-native.
     if (utils.isStandardBrowserEnv()) {
-      var cookies = __webpack_require__(315);
+      var cookies = __webpack_require__(316);
 
       // Add xsrf header
       var xsrfValue = (config.withCredentials || isURLSameOrigin(fullPath)) && config.xsrfCookieName ?
@@ -61480,7 +61480,7 @@ module.exports = function xhrAdapter(config) {
 "use strict";
 
 
-var enhanceError = __webpack_require__(309);
+var enhanceError = __webpack_require__(310);
 
 /**
  * Create an Error with the specified message, config, error code, request and response.
@@ -66044,12 +66044,15 @@ var _customSqlParser = __webpack_require__(224);
 
 var _customSqlParser2 = _interopRequireDefault(_customSqlParser);
 
+var _utilsContour = __webpack_require__(234);
+
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
 function _toConsumableArray(arr) { if (Array.isArray(arr)) { for (var i = 0, arr2 = Array(arr.length); i < arr.length; i++) { arr2[i] = arr[i]; } return arr2; } else { return Array.from(arr); } }
 
 var polyDefaultScaleColor = "#d6d7d6";
 var polyNullScaleColor = "#d6d7d6";
+var polyDefaultScaleOpacity = 0.65;
 
 var vegaLineJoinOptions = ["miter", "round", "bevel"];
 var polyTableGeomColumns = {
@@ -66061,7 +66064,7 @@ var polyTableGeomColumns = {
   polydrawinfo_LEGACY: "heavyai_geo_polydrawinfo"
 };
 
-function validateLineJoin(newLineJoin, currLineJoin) {
+function validateLineJoin(newLineJoin) {
   if (typeof newLineJoin !== "string") {
     throw new Error("Line join must be a string and must be one of " + vegaLineJoinOptions.join(", "));
   }
@@ -66072,7 +66075,10 @@ function validateLineJoin(newLineJoin, currLineJoin) {
   return lowCase;
 }
 
-function validateMiterLimit(newMiterLimit, currMiterLimit) {
+var getStatsLayerName = function getStatsLayerName(layerName) {
+  return layerName + "_stats";
+};
+function validateMiterLimit(newMiterLimit) {
   if (typeof newMiterLimit !== "number") {
     throw new Error("Miter limit must be a number.");
   } else if (newMiterLimit < 0) {
@@ -66098,7 +66104,6 @@ function rasterLayerPolyMixin(_layer) {
 
   var state = null;
   var _vega = null;
-  var _cf = null;
 
   var _scaledPopups = {};
 
@@ -66396,7 +66401,76 @@ function rasterLayerPolyMixin(_layer) {
   }
 
   function usesAutoColors() {
-    return state.encoding.color.domain === "auto";
+    return state.encoding.color && state.encoding.color.domain === "auto";
+  }
+
+  function getPolygonScale(_ref2) {
+    var state = _ref2.state,
+        layerFilter = _ref2.layerFilter,
+        layerName = _ref2.layerName,
+        autocolors = _ref2.autocolors;
+
+    var useColorScale = !(state.encoding.color.type === "solid");
+    var scale = void 0;
+    var fillColor = void 0;
+    if (layerFilter.length && !useColorScale) {
+      var colorScaleName = getColorScaleName(layerName);
+      var hasShowOther = state.encoding.color.hasOwnProperty("showOther") && state.encoding.color.showOther === false;
+      scale = {
+        name: colorScaleName,
+        type: "ordinal",
+        domain: [1],
+        range: [(0, _utilsVega.adjustOpacity)(state.encoding.color.value, state.encoding.color.opacity)],
+        nullValue: (0, _utilsVega.adjustOpacity)(polyNullScaleColor, state.encoding.color.opacity || polyDefaultScaleOpacity),
+        default: (0, _utilsVega.adjustOpacity)(polyDefaultScaleColor, hasShowOther ? 0 : state.encoding.color.opacity || polyDefaultScaleOpacity)
+      };
+      fillColor = {
+        scale: colorScaleName,
+        field: "color"
+      };
+    } else if (useColorScale) {
+      var colorRange = state.encoding.color.range.map(function (c) {
+        return (0, _utilsVega.adjustOpacity)(c, state.encoding.color.opacity);
+      });
+      var _colorScaleName = getColorScaleName(layerName);
+      if (state.encoding.color.type === "quantitative") {
+        scale = {
+          name: _colorScaleName,
+          type: "quantize",
+          domain: autocolors ? {
+            data: getStatsLayerName(layerName),
+            fields: ["mincolor", "maxcolor"]
+          } : state.encoding.color.domain,
+          range: colorRange,
+          nullValue: (0, _utilsVega.adjustOpacity)(polyNullScaleColor, state.encoding.color.opacity || polyDefaultScaleOpacity),
+          default: (0, _utilsVega.adjustOpacity)(polyDefaultScaleColor, state.encoding.color.opacity || polyDefaultScaleOpacity)
+        };
+      } else {
+        var _hasShowOther = state.encoding.color.hasOwnProperty("showOther") && state.encoding.color.showOther === false;
+        scale = {
+          name: _colorScaleName,
+          type: "ordinal",
+          domain: state.encoding.color.domain,
+          range: colorRange,
+          nullValue: (0, _utilsVega.adjustOpacity)(polyNullScaleColor, state.encoding.color.opacity || polyDefaultScaleOpacity),
+          default: (0, _utilsVega.adjustOpacity)(state.encoding.color.defaultOtherRange || state.encoding.color.default, _hasShowOther ? 0 // When Other is toggled OFF, we make the Other category transparent
+          : state.encoding.color.opacity || polyDefaultScaleOpacity)
+        };
+      }
+      fillColor = {
+        scale: _colorScaleName,
+        field: "color"
+      };
+    } else {
+      fillColor = {
+        value: (0, _utilsVega.adjustOpacity)(state.encoding.color.value, state.encoding.color.opacity)
+      };
+    }
+
+    return {
+      scale: scale,
+      fillColor: fillColor
+    };
   }
 
   _layer._updateFromMetadata = function (metadata) {
@@ -66433,44 +66507,69 @@ function rasterLayerPolyMixin(_layer) {
     }
   };
 
-  _layer.__genVega = function (_ref2) {
-    var bboxFilter = _ref2.bboxFilter,
-        filter = _ref2.filter,
-        globalFilter = _ref2.globalFilter,
-        _ref2$layerFilter = _ref2.layerFilter,
-        layerFilter = _ref2$layerFilter === undefined ? [] : _ref2$layerFilter,
-        lastFilteredSize = _ref2.lastFilteredSize,
-        filtersInverse = _ref2.filtersInverse,
-        layerName = _ref2.layerName,
-        useProjection = _ref2.useProjection;
+  _layer.__genVega = function (_ref3) {
+    var chart = _ref3.chart,
+        bboxFilter = _ref3.bboxFilter,
+        filter = _ref3.filter,
+        globalFilter = _ref3.globalFilter,
+        _ref3$layerFilter = _ref3.layerFilter,
+        layerFilter = _ref3$layerFilter === undefined ? [] : _ref3$layerFilter,
+        lastFilteredSize = _ref3.lastFilteredSize,
+        filtersInverse = _ref3.filtersInverse,
+        layerName = _ref3.layerName,
+        useProjection = _ref3.useProjection;
 
     var autocolors = usesAutoColors();
-    var getStatsLayerName = function getStatsLayerName() {
-      return layerName + "_stats";
-    };
+    var state = _layer.getState();
 
-    var data = [{
-      name: layerName,
-      format: "polys",
-      sql: _utils.parser.writeSQL({
-        type: "root",
-        source: doJoin() ? state.data[1].table + ", " + withAlias : "" + state.data[0].table,
-        transform: _layer.getTransforms({
-          bboxFilter: bboxFilter,
-          filter: filter,
-          globalFilter: globalFilter,
-          layerFilter: layerFilter,
-          filtersInverse: filtersInverse,
-          state: state,
-          lastFilteredSize: lastFilteredSize
-        })
-      }),
-      enableHitTesting: true // poly enableHitTesting will be always true to support 1. Hittesting 2. poly selection filter
-    }];
+    var data = void 0;
+    if ((0, _utilsContour.isContourType)(state)) {
+      var filterTransforms = _layer.getTransforms({
+        bboxFilter: bboxFilter,
+        filter: filter,
+        globalFilter: globalFilter,
+        layerFilter: layerFilter,
+        filtersInverse: filtersInverse,
+        state: state,
+        lastFilteredSize: lastFilteredSize
+      }).filter(function (f) {
+        return f.type === "filter";
+      });
+      var sql = (0, _utilsContour.buildContourSQL)({
+        state: state,
+        filterTransforms: filterTransforms,
+        isPolygons: true
+      });
+      data = [{
+        name: layerName,
+        format: "polys",
+        sql: sql,
+        enableHitTesting: false
+      }];
+    } else {
+      data = [{
+        name: layerName,
+        format: "polys",
+        sql: _utils.parser.writeSQL({
+          type: "root",
+          source: doJoin() ? state.data[1].table + ", " + withAlias : "" + state.data[0].table,
+          transform: _layer.getTransforms({
+            bboxFilter: bboxFilter,
+            filter: filter,
+            globalFilter: globalFilter,
+            layerFilter: layerFilter,
+            filtersInverse: filtersInverse,
+            state: state,
+            lastFilteredSize: lastFilteredSize
+          })
+        }),
+        enableHitTesting: true // poly enableHitTesting will be always true to support 1. Hittesting 2. poly selection filter
+      }];
+    }
 
     if (autocolors) {
       data.push({
-        name: getStatsLayerName(),
+        name: getStatsLayerName(layerName),
         source: layerName,
         transform: [{
           type: "aggregate",
@@ -66490,90 +66589,89 @@ function rasterLayerPolyMixin(_layer) {
     }
 
     var scales = [];
-    var fillColor = {};
-
-    var useColorScale = !(state.encoding.color.type === "solid");
-    if (layerFilter.length && !useColorScale) {
-      var colorScaleName = getColorScaleName(layerName);
+    var fillColor = "#AAAAAA";
+    if ((0, _utilsContour.isContourType)(state)) {
       scales.push({
-        name: colorScaleName,
-        type: "ordinal",
-        domain: [1],
-        range: [(0, _utilsVega.adjustOpacity)(state.encoding.color.value, state.encoding.color.opacity)],
-        nullValue: (0, _utilsVega.adjustOpacity)(polyNullScaleColor, state.encoding.color.opacity || 0.65),
-        default: (0, _utilsVega.adjustOpacity)(polyDefaultScaleColor, state.encoding.color.hasOwnProperty("showOther") && state.encoding.color.showOther === false ? 0 : state.encoding.color.opacity ? state.encoding.color.opacity : 0.65)
+        name: "contour_fill",
+        type: state.encoding.color.type,
+        domain: state.encoding.color.domain,
+        range: state.encoding.color.range.map(function (c) {
+          return (0, _utilsVega.adjustOpacity)(c, state.encoding.color.opacity);
+        })
       });
-      fillColor = {
-        scale: colorScaleName,
-        field: "color"
-      };
-    } else if (useColorScale) {
-      var colorRange = state.encoding.color.range.map(function (c) {
-        return (0, _utilsVega.adjustOpacity)(c, state.encoding.color.opacity);
-      });
-      var _colorScaleName = getColorScaleName(layerName);
-      if (state.encoding.color.type === "quantitative") {
-        scales.push({
-          name: _colorScaleName,
-          type: "quantize",
-          domain: autocolors ? { data: getStatsLayerName(), fields: ["mincolor", "maxcolor"] } : state.encoding.color.domain,
-          range: colorRange,
-          nullValue: (0, _utilsVega.adjustOpacity)(polyNullScaleColor, state.encoding.color.opacity || 0.65),
-          default: (0, _utilsVega.adjustOpacity)(polyDefaultScaleColor, state.encoding.color.opacity || 0.65)
-        });
-      } else {
-        scales.push({
-          name: _colorScaleName,
-          type: "ordinal",
-          domain: state.encoding.color.domain,
-          range: colorRange,
-          nullValue: (0, _utilsVega.adjustOpacity)(polyNullScaleColor, state.encoding.color.opacity || 0.65),
-          default: (0, _utilsVega.adjustOpacity)(state.encoding.color.defaultOtherRange || state.encoding.color.default, state.encoding.color.hasOwnProperty("showOther") && state.encoding.color.showOther === false ? 0 // When Other is toggled OFF, we make the Other category transparent
-          : state.encoding.color.opacity ? state.encoding.color.opacity : 0.65)
-        });
-      }
-
-      fillColor = {
-        scale: _colorScaleName,
-        field: "color"
-      };
     } else {
-      fillColor = {
-        value: (0, _utilsVega.adjustOpacity)(state.encoding.color.value, state.encoding.color.opacity)
-      };
+      var _getPolygonScale = getPolygonScale({
+        state: state,
+        layerFilter: layerFilter,
+        layerName: layerName,
+        autocolors: autocolors
+      }),
+          scale = _getPolygonScale.scale,
+          polyFillColor = _getPolygonScale.fillColor;
+
+      scales.push(scale);
+      fillColor = polyFillColor;
     }
 
-    var defaultMarkOptions = {
-      strokeColor: "white",
-      lineJoin: "miter",
-      miterLimit: 10,
-      strokeWidth: 0
-    };
-    var mark = _typeof(state.mark) === "object" ? state.mark : defaultMarkOptions;
+    var marks = [];
+    if ((0, _utilsContour.isContourType)(state)) {
+      marks.push({
+        type: "polys",
+        from: {
+          data: layerName
+        },
+        properties: {
+          x: {
+            field: "x"
+          },
+          y: {
+            field: "y"
+          },
+          fillColor: {
+            field: "contour_values",
+            scale: "contour_fill"
+          },
+          strokeColor: "white",
+          strokeWidth: 0,
+          lineJoin: "bevel"
+        },
+        transform: {
+          projection: "mercator_map_projection"
+        }
+      });
+    } else {
+      var defaultMarkOptions = {
+        strokeColor: "white",
+        lineJoin: "miter",
+        miterLimit: 10,
+        strokeWidth: 0
+      };
+      var mark = _typeof(state.mark) === "object" ? state.mark : defaultMarkOptions;
 
-    var marks = [{
-      type: "polys",
-      from: {
-        data: layerName
-      },
-      properties: {
-        x: {
-          field: "x"
+      marks.push({
+        type: "polys",
+        from: {
+          data: layerName
         },
-        y: {
-          field: "y"
-        },
-        fillColor: fillColor,
-        /*
-          "fillColor" is a special keyword to set strokeColor the same as fillColor
-          otherwise it will be strokeColor or white
-        */
-        strokeColor: mark.strokeColor === "fillColor" ? fillColor : mark.strokeColor,
-        strokeWidth: mark.strokeWidth,
-        lineJoin: mark.lineJoin,
-        miterLimit: mark.miterLimit
-      }
-    }];
+        properties: {
+          x: {
+            field: "x"
+          },
+          y: {
+            field: "y"
+          },
+          fillColor: fillColor,
+          /*
+            "fillColor" is a special keyword to set strokeColor the same as fillColor
+            otherwise it will be strokeColor or white
+          */
+          strokeColor: mark.strokeColor === "fillColor" ? fillColor : mark.strokeColor,
+          strokeWidth: mark.strokeWidth,
+          lineJoin: mark.lineJoin,
+          miterLimit: mark.miterLimit
+        }
+      });
+    }
 
     if (useProjection) {
       marks[0].transform = {
@@ -66598,30 +66696,35 @@ function rasterLayerPolyMixin(_layer) {
 
   _layer.viewBoxDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
 
-  _layer._genVega = function (chart, layerName, group) {
-    var mapBounds = chart.map().getBounds();
-
-    var columnExpr = _layer.getState().encoding.geoTable + "." + _layer.getState().encoding.geocol;
-
-    var bboxFilter = "ST_XMax(" + columnExpr + ") >= " + mapBounds._sw.lng + " AND ST_XMin(" + columnExpr + ") <= " + mapBounds._ne.lng + " AND ST_YMax(" + columnExpr + ") >= " + mapBounds._sw.lat + " AND ST_YMin(" + columnExpr + ") <= " + mapBounds._ne.lat;
-
-    var allFilters = _layer.crossfilter().getFilter(layerName);
-    var otherChartFilters = allFilters.filter(function (f, i) {
-      return i !== _layer.dimension().getDimensionIndex() && f !== "" && f != null;
-    });
-
+  _layer._genVega = function (chart, layerName) {
     var polyFilterString = "";
-    var firstElem = true;
+    var bboxFilter = "";
+    if (!(0, _utilsContour.isContourType)(_layer.getState())) {
+      var mapBounds = chart.map().getBounds();
 
-    otherChartFilters.forEach(function (value) {
-      if (!firstElem) {
-        polyFilterString += " AND ";
-      }
-      firstElem = false;
-      polyFilterString += value;
-    });
+      var _state = _layer.getState();
+      var columnExpr = _state.encoding.geoTable + "." + _state.encoding.geocol;
+
+      bboxFilter = "ST_XMax(" + columnExpr + ") >= " + mapBounds._sw.lng + " AND ST_XMin(" + columnExpr + ") <= " + mapBounds._ne.lng + " AND ST_YMax(" + columnExpr + ") >= " + mapBounds._sw.lat + " AND ST_YMin(" + columnExpr + ") <= " + mapBounds._ne.lat;
+
+      var allFilters = _layer.crossfilter().getFilter(layerName);
+      var otherChartFilters = allFilters.filter(function (f, i) {
+        return i !== _layer.dimension().getDimensionIndex() && f !== "" && f !== null;
+      });
+
+      var firstElem = true;
+
+      otherChartFilters.forEach(function (value) {
+        if (!firstElem) {
+          polyFilterString += " AND ";
+        }
+        firstElem = false;
+        polyFilterString += value;
+      });
+    }
 
     _vega = _layer.__genVega({
+      chart: chart,
       layerName: layerName,
       bboxFilter: bboxFilter,
       filter: polyFilterString,
@@ -66663,7 +66766,6 @@ function rasterLayerPolyMixin(_layer) {
   };
 
   var _filtersArray = [];
-  var _isInverseFilter = false;
   var polyLayerEvents = ["filtered"];
   var _listeners = _d2.default.dispatch.apply(_d2.default, polyLayerEvents);
 
@@ -66692,7 +66794,11 @@ function rasterLayerPolyMixin(_layer) {
       _layer.viewBoxDim(null);
     }
 
-    _filtersArray.length && filterCol ? _layer.dimension().filterMulti(_filtersArray, undefined, isInverseFilter) : _layer.filterAll(chart);
+    if (_filtersArray.length && filterCol) {
+      _layer.dimension().filterMulti(_filtersArray, undefined, isInverseFilter);
+    } else {
+      _layer.filterAll(chart);
+    }
   };
 
   _layer.filters = function () {
@@ -66773,7 +66879,6 @@ function rasterLayerPolyMixin(_layer) {
         mapPoly.classed("removePoly", true);
       } else {
         mapPoly.classed("fadeOutPoly", true);
-        // mapPoly.attr('transform', 'scale(0, 0)');
       }
 
       if (hideCallback) {
@@ -66786,7 +66891,7 @@ function rasterLayerPolyMixin(_layer) {
     }
   };
 
-  _layer._destroyLayer = function (chart) {
+  _layer._destroyLayer = function () {
     _layer.on("filtered", null);
     var viewBoxDim = _layer.viewBoxDim();
     var dim = _layer.dimension();
@@ -66796,7 +66901,6 @@ function rasterLayerPolyMixin(_layer) {
     if (dim) {
       dim.dispose();
     }
-    // deleteCanvas(chart)
   };
 
   return _layer;
@@ -68073,9 +68177,9 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "assignOccurrenceIndices", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "resolveGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "validateGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__diagrams_render_public__ = __webpack_require__(353);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__diagrams_render_public__ = __webpack_require__(354);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createSyntaxDiagramsCode", function() { return __WEBPACK_IMPORTED_MODULE_10__diagrams_render_public__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__ = __webpack_require__(354);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__ = __webpack_require__(355);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "generateParserFactory", function() { return __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "generateParserModule", function() { return __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__["b"]; });
 // semantic version
@@ -68153,7 +68257,7 @@ var VERSION = "6.5.0";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lexer_public__ = __webpack_require__(32);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__reg_exp__ = __webpack_require__(341);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__reg_exp__ = __webpack_require__(342);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__reg_exp_parser__ = __webpack_require__(49);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
@@ -69146,7 +69250,7 @@ var IN = "_~IN~_";
 /* harmony export (immutable) */ __webpack_exports__["c"] = validateGrammar;
 /* harmony export (immutable) */ __webpack_exports__["a"] = assignOccurrenceIndices;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__resolver__ = __webpack_require__(342);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__resolver__ = __webpack_require__(343);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__checks__ = __webpack_require__(34);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__errors_public__ = __webpack_require__(33);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast__ = __webpack_require__(26);
@@ -69560,17 +69664,198 @@ function defineNameProp(obj, nameValue) {
 "use strict";
 
 
-__webpack_require__(235);
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.validateContourState = exports.getContourScales = exports.getContourMarks = exports.buildContourSQL = exports.isContourType = exports.CONTOUR_STROKE_WIDTH_SCALE = exports.CONTOUR_COLOR_SCALE = exports.CONTOUR_TYPE = undefined;
+
+var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
+
+var _utilsVega = __webpack_require__(14);
+
+var CONTOUR_TYPE = exports.CONTOUR_TYPE = "contour";
+var CONTOUR_COLOR_SCALE = exports.CONTOUR_COLOR_SCALE = "contour_color";
+var CONTOUR_STROKE_WIDTH_SCALE = exports.CONTOUR_STROKE_WIDTH_SCALE = "contour_width";
+
+var isContourType = exports.isContourType = function isContourType() {
+  var state = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+  return state.data && state.data[0] && state.data[0].type === CONTOUR_TYPE;
+};
+
+var buildParamsSQL = function buildParamsSQL() {
+  var params = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+  return Object.entries(params).reduce(function (prev, _ref) {
+    var _ref2 = _slicedToArray(_ref, 2),
+        key = _ref2[0],
+        val = _ref2[1];
+
+    var floatParams = ["contour_interval", "contour_offset", "bin_dim_meters"];
+    var stringParams = ["agg_type", "fill_agg_type"];
+    var parsedVal = val;
+    if (floatParams.includes(key)) {
+      parsedVal = val.toFixed(1);
+    } else if (stringParams.includes(key)) {
+      parsedVal = "'" + val + "'";
+    } else if (typeof val === "boolean") {
+      parsedVal = ("" + val).toUpperCase();
+    }
+    prev.push(key + " => " + parsedVal);
+    return prev;
+  }, []).join(", ");
+};
+
+var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3) {
+  var state = _ref3.state,
+      _ref3$filterTransform = _ref3.filterTransforms,
+      filterTransforms = _ref3$filterTransform === undefined ? [] : _ref3$filterTransform,
+      _ref3$isPolygons = _ref3.isPolygons,
+      isPolygons = _ref3$isPolygons === undefined ? false : _ref3$isPolygons;
+
+  if (!isContourType(state)) {
+    throw new Error("Error generating SQL, attempting to generate contour layer sql for a non contour layer");
+  }
+  var data = state.data[0];
+  var table = data.table,
+      _data$agg_type = data.agg_type,
+      agg_type = _data$agg_type === undefined ? "AVG" : _data$agg_type,
+      _data$fill_agg_type = data.fill_agg_type,
+      fill_agg_type = _data$fill_agg_type === undefined ? "AVG" : _data$fill_agg_type,
+      _data$bin_dim_meters = data.bin_dim_meters,
+      bin_dim_meters = _data$bin_dim_meters === undefined ? 180 : _data$bin_dim_meters,
+      _data$contour_offset = data.contour_offset,
+      contour_offset = _data$contour_offset === undefined ? 0.0 : _data$contour_offset,
+      _data$neighborhood_fi = data.neighborhood_fill_radius,
+      neighborhood_fill_radius = _data$neighborhood_fi === undefined ? 0.0 : _data$neighborhood_fi,
+      _data$fill_only_nulls = data.fill_only_nulls,
+      fill_only_nulls = _data$fill_only_nulls === undefined ? false : _data$fill_only_nulls,
+      _data$flip_latitude = data.flip_latitude,
+      flip_latitude = _data$flip_latitude === undefined ? false : _data$flip_latitude,
+      _data$contour_value_f = data.contour_value_field,
+      contour_value_field = _data$contour_value_f === undefined ? "z" : _data$contour_value_f,
+      _data$lat_field = data.lat_field,
+      lat_field = _data$lat_field === undefined ? "raster_lat" : _data$lat_field,
+      _data$lon_field = data.lon_field,
+      lon_field = _data$lon_field === undefined ? "raster_lon" : _data$lon_field,
+      intervals = data.intervals;
+  var _intervals$isMajorFie = intervals.isMajorFieldName,
+      isMajorFieldName = _intervals$isMajorFie === undefined ? "is_major" : _intervals$isMajorFie,
+      minorInterval = intervals.minor,
+      majorInterval = intervals.major;
+
+
+  var contourParams = {
+    contour_interval: minorInterval,
+    agg_type: agg_type,
+    fill_agg_type: fill_agg_type,
+    bin_dim_meters: bin_dim_meters,
+    contour_offset: contour_offset,
+    neighborhood_fill_radius: neighborhood_fill_radius,
+    fill_only_nulls: fill_only_nulls,
+    flip_latitude: flip_latitude
+  };
+
+  var rasterSelectFilter = filterTransforms.length ? "where " + filterTransforms.map(function (ft) {
+    return ft.expr;
+  }).join("AND") : "";
+  var rasterSelect = "select " + lon_field + ", " + lat_field + ",  " + contour_value_field + " from " + table + " " + rasterSelectFilter;
+
+  // Transform params object into 'param_name' => 'param_value', ... for sql query
+  var contourParamsSQL = buildParamsSQL(contourParams);
+
+  // TODO: Use geocol here
+  var geometryColumn = isPolygons ? "contour_polygons" : "contour_lines";
+  var contourLineCase = "CASE mod(cast(contour_values as int), " + majorInterval + ") WHEN 0 THEN 1 ELSE 0 END as " + isMajorFieldName + " ";
+  var contourTableFunction = isPolygons ? "tf_raster_contour_polygons" : "tf_raster_contour_lines";
+  var sql = "select \n    " + geometryColumn + ", \n    contour_values" + (isPolygons ? "" : ",") + "\n    " + (isPolygons ? "" : contourLineCase) + "\n  from table(\n    " + contourTableFunction + "(\n      raster => cursor(" + rasterSelect + "), " + contourParamsSQL + "\n    )\n  )";
+  return sql;
+};
+
+var getContourMarks = exports.getContourMarks = function getContourMarks(layerName, state) {
+  return [{
+    type: "lines",
+    from: {
+      data: layerName
+    },
+    properties: {
+      x: {
+        field: "x"
+      },
+      y: {
+        field: "y"
+      },
+      strokeColor: {
+        scale: CONTOUR_COLOR_SCALE,
+        field: state.encoding.color.field
+      },
+      strokeWidth: {
+        scale: CONTOUR_STROKE_WIDTH_SCALE,
+        field: state.encoding.strokeWidth.field
+      },
+      lineJoin: state.mark.lineJoin
+    }
+  }];
+};
+
+var getContourScales = exports.getContourScales = function getContourScales(_ref4) {
+  var strokeWidth = _ref4.strokeWidth,
+      opacity = _ref4.opacity,
+      color = _ref4.color;
+
+  var _opacity$scale$range = _slicedToArray(opacity.scale.range, 2),
+      minorOpacity = _opacity$scale$range[0],
+      majorOpacity = _opacity$scale$range[1];
+
+  var _color$scale$range = _slicedToArray(color.scale.range, 2),
+      minorColor = _color$scale$range[0],
+      majorColor = _color$scale$range[1];
+
+  return [{
+    name: CONTOUR_STROKE_WIDTH_SCALE,
+    type: "ordinal",
+    domain: strokeWidth.scale.domain,
+    range: strokeWidth.scale.range
+  }, {
+    name: CONTOUR_COLOR_SCALE,
+    type: "ordinal",
+    domain: color.scale.domain,
+    range: [(0, _utilsVega.adjustOpacity)(minorColor, minorOpacity), (0, _utilsVega.adjustOpacity)(majorColor, majorOpacity)]
+  }];
+};
+
+var validateContourState = exports.validateContourState = function validateContourState(state) {
+  if (!state.data || !state.data.length) {
+    throw new Error("Contour layer requires exactly 1 item in the data list");
+  }
+
+  var data = state.data[0];
+  var intervals = data.intervals;
+
+  if (!intervals) {
+    throw new Error("'intervals' is a required property of the data block");
+  }
+  if (intervals.major % intervals.minor !== 0) {
+    throw new Error("Minor interval must be a proper divisor of the major interval");
+  }
+};
 
 /***/ }),
 /* 235 */
 /***/ (function(module, exports, __webpack_require__) {
 
-/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(236);
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(37)))
+"use strict";
+
+
+__webpack_require__(236);
 
 /***/ }),
 /* 236 */
+/***/ (function(module, exports, __webpack_require__) {
+
+/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(237);
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(37)))
+
+/***/ }),
+/* 237 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69653,7 +69938,7 @@ Object.keys(_logger).forEach(function (key) {
   });
 });
 
-var _bubbleOverlay = __webpack_require__(257);
+var _bubbleOverlay = __webpack_require__(258);
 
 Object.defineProperty(exports, "bubbleOverlay", {
   enumerable: true,
@@ -69662,7 +69947,7 @@ Object.defineProperty(exports, "bubbleOverlay", {
   }
 });
 
-var _barChart = __webpack_require__(262);
+var _barChart = __webpack_require__(263);
 
 Object.defineProperty(exports, "barChart", {
   enumerable: true,
@@ -69671,7 +69956,7 @@ Object.defineProperty(exports, "barChart", {
   }
 });
 
-var _bubbleChart = __webpack_require__(265);
+var _bubbleChart = __webpack_require__(266);
 
 Object.defineProperty(exports, "bubbleChart", {
   enumerable: true,
@@ -69680,7 +69965,7 @@ Object.defineProperty(exports, "bubbleChart", {
   }
 });
 
-var _cloudChart = __webpack_require__(266);
+var _cloudChart = __webpack_require__(267);
 
 Object.defineProperty(exports, "cloudChart", {
   enumerable: true,
@@ -69689,7 +69974,7 @@ Object.defineProperty(exports, "cloudChart", {
   }
 });
 
-var _compositeChart = __webpack_require__(267);
+var _compositeChart = __webpack_require__(268);
 
 Object.defineProperty(exports, "compositeChart", {
   enumerable: true,
@@ -69698,7 +69983,7 @@ Object.defineProperty(exports, "compositeChart", {
   }
 });
 
-var _dataCount = __webpack_require__(268);
+var _dataCount = __webpack_require__(269);
 
 Object.defineProperty(exports, "dataCount", {
   enumerable: true,
@@ -69707,7 +69992,7 @@ Object.defineProperty(exports, "dataCount", {
   }
 });
 
-var _dataGrid = __webpack_require__(269);
+var _dataGrid = __webpack_require__(270);
 
 Object.defineProperty(exports, "dataGrid", {
   enumerable: true,
@@ -69716,7 +70001,7 @@ Object.defineProperty(exports, "dataGrid", {
   }
 });
 
-var _geoChoroplethChart = __webpack_require__(270);
+var _geoChoroplethChart = __webpack_require__(271);
 
 Object.defineProperty(exports, "geoChoroplethChart", {
   enumerable: true,
@@ -69734,7 +70019,7 @@ Object.defineProperty(exports, "heatMap", {
   }
 });
 
-var _pieChart = __webpack_require__(278);
+var _pieChart = __webpack_require__(279);
 
 Object.defineProperty(exports, "pieChart", {
   enumerable: true,
@@ -69743,7 +70028,7 @@ Object.defineProperty(exports, "pieChart", {
   }
 });
 
-var _lineChart = __webpack_require__(279);
+var _lineChart = __webpack_require__(280);
 
 Object.defineProperty(exports, "lineChart", {
   enumerable: true,
@@ -69752,7 +70037,7 @@ Object.defineProperty(exports, "lineChart", {
   }
 });
 
-var _numberChart = __webpack_require__(280);
+var _numberChart = __webpack_require__(281);
 
 Object.defineProperty(exports, "numberChart", {
   enumerable: true,
@@ -69761,7 +70046,7 @@ Object.defineProperty(exports, "numberChart", {
   }
 });
 
-var _rasterChart = __webpack_require__(281);
+var _rasterChart = __webpack_require__(282);
 
 Object.defineProperty(exports, "rasterChart", {
   enumerable: true,
@@ -69770,7 +70055,7 @@ Object.defineProperty(exports, "rasterChart", {
   }
 });
 
-var _rowChart = __webpack_require__(335);
+var _rowChart = __webpack_require__(336);
 
 Object.defineProperty(exports, "rowChart", {
   enumerable: true,
@@ -69779,7 +70064,7 @@ Object.defineProperty(exports, "rowChart", {
   }
 });
 
-var _scatterPlot = __webpack_require__(336);
+var _scatterPlot = __webpack_require__(337);
 
 Object.defineProperty(exports, "scatterPlot", {
   enumerable: true,
@@ -69788,7 +70073,7 @@ Object.defineProperty(exports, "scatterPlot", {
   }
 });
 
-var _heavyaiTable = __webpack_require__(337);
+var _heavyaiTable = __webpack_require__(338);
 
 Object.defineProperty(exports, "heavyaiTable", {
   enumerable: true,
@@ -69797,7 +70082,7 @@ Object.defineProperty(exports, "heavyaiTable", {
   }
 });
 
-var _boxPlot = __webpack_require__(338);
+var _boxPlot = __webpack_require__(339);
 
 Object.defineProperty(exports, "boxPlot", {
   enumerable: true,
@@ -69806,7 +70091,7 @@ Object.defineProperty(exports, "boxPlot", {
   }
 });
 
-var _countWidget = __webpack_require__(339);
+var _countWidget = __webpack_require__(340);
 
 Object.defineProperty(exports, "countWidget", {
   enumerable: true,
@@ -69941,7 +70226,7 @@ Object.defineProperty(exports, "rasterLayerPolyMixin", {
   }
 });
 
-var _rasterLayer = __webpack_require__(356);
+var _rasterLayer = __webpack_require__(357);
 
 Object.defineProperty(exports, "rasterLayer", {
   enumerable: true,
@@ -70042,18 +70327,18 @@ var errors = exports.errors = {
 };
 
 /***/ }),
-/* 237 */
+/* 238 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__ = __webpack_require__(12);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createParser", function() { return __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(252);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(253);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createDataGraph", function() { return __WEBPACK_IMPORTED_MODULE_1__create_data_graph__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(254);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(255);
 /* harmony reexport (module object) */ __webpack_require__.d(__webpack_exports__, "expr", function() { return __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(255);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(256);
 /* harmony reexport (module object) */ __webpack_require__.d(__webpack_exports__, "rel", function() { return __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__; });
 /**
  * The exported `mapd-data-layer` module. Consists of a graph constructor and
@@ -70070,7 +70355,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 
 /***/ }),
-/* 238 */
+/* 239 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70171,7 +70456,7 @@ function parseExpression(expression) {
 }
 
 /***/ }),
-/* 239 */
+/* 240 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70209,23 +70494,23 @@ function parseDataState(state, parser) {
 }
 
 /***/ }),
-/* 240 */
+/* 241 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseTransform;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(241);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(242);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(243);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(244);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(245);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(242);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(243);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(244);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(245);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(246);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parse_filter__ = __webpack_require__(52);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(246);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(247);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(248);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(249);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(247);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(248);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(249);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(250);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__parse_source__ = __webpack_require__(53);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(250);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(251);
 
 
 
@@ -70270,7 +70555,7 @@ function parseTransform(sql, t, parser) {
 }
 
 /***/ }),
-/* 241 */
+/* 242 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70335,7 +70620,7 @@ function parseGroupBy(sql, groupby, parser) {
 }
 
 /***/ }),
-/* 242 */
+/* 243 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70365,7 +70650,7 @@ function parseBin(sql, _ref) {
 }
 
 /***/ }),
-/* 243 */
+/* 244 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70402,7 +70687,7 @@ function parseCrossfilter(sql, transform) {
 }
 
 /***/ }),
-/* 244 */
+/* 245 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70423,7 +70708,7 @@ function parseSort(sql, transform) {
 }
 
 /***/ }),
-/* 245 */
+/* 246 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70437,7 +70722,7 @@ function parseLimit(sql, transform) {
 }
 
 /***/ }),
-/* 246 */
+/* 247 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70485,7 +70770,7 @@ function parsePostFilter(sql, transform) {
 }
 
 /***/ }),
-/* 247 */
+/* 248 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70502,7 +70787,7 @@ function parseProject(sql, transform) {
 }
 
 /***/ }),
-/* 248 */
+/* 249 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70525,7 +70810,7 @@ function parseResolvefilter(sql, transform) {
 }
 
 /***/ }),
-/* 249 */
+/* 250 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70555,7 +70840,7 @@ function sample(sql, transform) {
 }
 
 /***/ }),
-/* 250 */
+/* 251 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70575,7 +70860,7 @@ function parseWith(sql, transform) {
 }
 
 /***/ }),
-/* 251 */
+/* 252 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70630,12 +70915,12 @@ function writeWith(With) {
 }
 
 /***/ }),
-/* 252 */
+/* 253 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createDataGraph;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(253);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(254);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser_create_parser__ = __webpack_require__(12);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant__ = __webpack_require__(54);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_invariant__);
@@ -70709,7 +70994,7 @@ function createDataGraph(connector) {
 }
 
 /***/ }),
-/* 253 */
+/* 254 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70802,7 +71087,7 @@ function createDataNode(context) {
 }
 
 /***/ }),
-/* 254 */
+/* 255 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71010,7 +71295,7 @@ function between(field, range) {
 }
 
 /***/ }),
-/* 255 */
+/* 256 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71238,7 +71523,7 @@ function bottom(field, limit, offset) {
 }
 
 /***/ }),
-/* 256 */
+/* 257 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var map = {
@@ -71527,10 +71812,10 @@ webpackContext.keys = function webpackContextKeys() {
 };
 webpackContext.resolve = webpackContextResolve;
 module.exports = webpackContext;
-webpackContext.id = 256;
+webpackContext.id = 257;
 
 /***/ }),
-/* 257 */
+/* 258 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71953,7 +72238,7 @@ function bubbleOverlay(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 258 */
+/* 259 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72074,7 +72359,7 @@ function legendMixin(chart) {
 }
 
 /***/ }),
-/* 259 */
+/* 260 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72326,7 +72611,7 @@ function filterMixin(_chart) {
 }
 
 /***/ }),
-/* 260 */
+/* 261 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72470,7 +72755,7 @@ function labelMixin(chart) {
 }
 
 /***/ }),
-/* 261 */
+/* 262 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72482,7 +72767,7 @@ Object.defineProperty(exports, "__esModule", {
 var SPINNER_DELAY = exports.SPINNER_DELAY = 1000;
 
 /***/ }),
-/* 262 */
+/* 263 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73033,7 +73318,7 @@ var EXTRACT_UNIT_NUM_BUCKETS = {
 }
 
 /***/ }),
-/* 263 */
+/* 264 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //  Ramda v0.21.0
@@ -81823,7 +82108,7 @@ var EXTRACT_UNIT_NUM_BUCKETS = {
 
 
 /***/ }),
-/* 264 */
+/* 265 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82024,7 +82309,7 @@ function binningMixin(chart) {
 }
 
 /***/ }),
-/* 265 */
+/* 266 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82496,7 +82781,7 @@ function bubbleChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 266 */
+/* 267 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82646,7 +82931,7 @@ function cloudChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 267 */
+/* 268 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83214,7 +83499,7 @@ function compositeChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 268 */
+/* 269 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83383,7 +83668,7 @@ function dataCount(parent, chartGroup) {
 }
 
 /***/ }),
-/* 269 */
+/* 270 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83638,7 +83923,7 @@ function dataGrid(parent, chartGroup) {
 }
 
 /***/ }),
-/* 270 */
+/* 271 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83672,11 +83957,11 @@ var _core = __webpack_require__(3);
 
 var _utils = __webpack_require__(4);
 
-var _bbox = __webpack_require__(273);
+var _bbox = __webpack_require__(274);
 
 var _bbox2 = _interopRequireDefault(_bbox);
 
-var _bboxClip = __webpack_require__(275);
+var _bboxClip = __webpack_require__(276);
 
 var _bboxClip2 = _interopRequireDefault(_bboxClip);
 
@@ -84102,7 +84387,7 @@ function geoChoroplethChart(parent, useMap, chartGroup, mapbox) {
 }
 
 /***/ }),
-/* 271 */
+/* 272 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -84122,7 +84407,7 @@ var _mapdDraw = __webpack_require__(11);
 
 var Draw = _interopRequireWildcard(_mapdDraw);
 
-var _simplifyJs = __webpack_require__(272);
+var _simplifyJs = __webpack_require__(273);
 
 var _simplifyJs2 = _interopRequireDefault(_simplifyJs);
 
@@ -85112,7 +85397,7 @@ var LassoButtonGroupController = function () {
 exports.default = LassoButtonGroupController;
 
 /***/ }),
-/* 272 */
+/* 273 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_RESULT__;/*
@@ -85242,12 +85527,12 @@ else window.simplify = simplify;
 
 
 /***/ }),
-/* 273 */
+/* 274 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_meta__ = __webpack_require__(274);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_meta__ = __webpack_require__(275);
 
 /**
  * Takes a set of features, calculates the bbox of all input features, and returns a bounding box.
@@ -85286,7 +85571,7 @@ bbox["default"] = bbox;
 
 
 /***/ }),
-/* 274 */
+/* 275 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -86712,15 +86997,15 @@ function findPoint(geojson, options) {
 
 
 /***/ }),
-/* 275 */
+/* 276 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["default"] = bboxClip;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(44);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__turf_invariant__ = __webpack_require__(276);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__lib_lineclip_js__ = __webpack_require__(277);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__turf_invariant__ = __webpack_require__(277);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__lib_lineclip_js__ = __webpack_require__(278);
 
 
 
@@ -86792,7 +87077,7 @@ function clipPolygon(rings, bbox) {
 
 
 /***/ }),
-/* 276 */
+/* 277 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -87031,7 +87316,7 @@ function getType(geojson, _name) {
 
 
 /***/ }),
-/* 277 */
+/* 278 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -87147,7 +87432,7 @@ function bitCode(p, bbox) {
 
 
 /***/ }),
-/* 278 */
+/* 279 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -88157,7 +88442,7 @@ function pieChart(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 279 */
+/* 280 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -88780,7 +89065,7 @@ function lineChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 280 */
+/* 281 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -88864,7 +89149,7 @@ function numberChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 281 */
+/* 282 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -88882,7 +89167,7 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _stackedLegend = __webpack_require__(282);
+var _stackedLegend = __webpack_require__(283);
 
 var _coordinateGridRasterMixin = __webpack_require__(208);
 
@@ -88902,13 +89187,13 @@ var _scatterMixin2 = _interopRequireDefault(_scatterMixin);
 
 var _coreAsync = __webpack_require__(5);
 
-var _legendables = __webpack_require__(318);
+var _legendables = __webpack_require__(319);
 
 var _lodash = __webpack_require__(23);
 
 var _ = _interopRequireWildcard(_lodash);
 
-var _paused = __webpack_require__(334);
+var _paused = __webpack_require__(335);
 
 var _utilsVega = __webpack_require__(14);
 
@@ -89231,9 +89516,17 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
     var mapBounds = chart.map().getBounds();
     var geoTable = _layer.getState().encoding.geoTable;
     var geoCol = _layer.getState().encoding.geocol;
+    var data = _layer.getState().data;
 
-    var preflightQuery = "SELECT COUNT(*) AS n FROM " + geoTable + " WHERE ST_XMax(" + geoTable + "." + geoCol + ") >= " + mapBounds._sw.lng + " AND ST_XMin(" + geoTable + "." + geoCol + ") <= " + mapBounds._ne.lng + " AND ST_YMax(" + geoTable + "." + geoCol + ") >= " + mapBounds._sw.lat + " AND ST_YMin(" + geoTable + "." + geoCol + ") <= " + mapBounds._ne.lat;
-
+    var preflightQuery = void 0;
+    if (geoTable && geoCol) {
+      preflightQuery = "SELECT COUNT(*) AS n FROM " + geoTable + " WHERE ST_XMax(" + geoTable + "." + geoCol + ") >= " + mapBounds._sw.lng + " AND ST_XMin(" + geoTable + "." + geoCol + ") <= " + mapBounds._ne.lng + " AND ST_YMax(" + geoTable + "." + geoCol + ") >= " + mapBounds._sw.lat + " AND ST_YMin(" + geoTable + "." + geoCol + ") <= " + mapBounds._ne.lat;
+    } else if (data && data[0] && data[0].table) {
+      preflightQuery = "SELECT COUNT(*) AS n FROM " + data[0].table;
+    }
+    if (!preflightQuery) {
+      return Promise.reject("Error generating preflight query, 'data' is empty and `geoTable` and `geoCol` are not specified.");
+    }
     return chart.con().queryAsync(preflightQuery, {});
   }
 
@@ -89680,7 +89973,7 @@ function genLayeredVega(chart) {
 }
 
 /***/ }),
-/* 282 */
+/* 283 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -90220,7 +90513,7 @@ function isNullLegend(domain) {
 }
 
 /***/ }),
-/* 283 */
+/* 284 */
 /***/ (function(module, exports) {
 
 /*eslint-disable no-cond-assign */
@@ -90496,7 +90789,7 @@ function stringify (gj) {
 
 
 /***/ }),
-/* 284 */
+/* 285 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -90593,7 +90886,7 @@ module.exports = shouldUseNative() ? Object.assign : function (target, source) {
 
 
 /***/ }),
-/* 285 */
+/* 286 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(process) {// Copyright Joyent, Inc. and other Node contributors.
@@ -91131,7 +91424,7 @@ function isPrimitive(arg) {
 }
 exports.isPrimitive = isPrimitive;
 
-exports.isBuffer = __webpack_require__(286);
+exports.isBuffer = __webpack_require__(287);
 
 function objectToString(o) {
   return Object.prototype.toString.call(o);
@@ -91175,7 +91468,7 @@ exports.log = function() {
  *     prototype.
  * @param {function} superCtor Constructor function to inherit prototype from.
  */
-exports.inherits = __webpack_require__(287);
+exports.inherits = __webpack_require__(288);
 
 exports._extend = function(origin, add) {
   // Don't do anything if add isn't an object
@@ -91303,7 +91596,7 @@ exports.callbackify = callbackify;
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(203)))
 
 /***/ }),
-/* 286 */
+/* 287 */
 /***/ (function(module, exports) {
 
 module.exports = function isBuffer(arg) {
@@ -91314,7 +91607,7 @@ module.exports = function isBuffer(arg) {
 }
 
 /***/ }),
-/* 287 */
+/* 288 */
 /***/ (function(module, exports) {
 
 if (typeof Object.create === 'function') {
@@ -91343,7 +91636,7 @@ if (typeof Object.create === 'function') {
 
 
 /***/ }),
-/* 288 */
+/* 289 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91374,7 +91667,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 289 */
+/* 290 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91399,7 +91692,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 290 */
+/* 291 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91413,7 +91706,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 291 */
+/* 292 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91431,13 +91724,13 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 292 */
+/* 293 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(31);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatPrefixAuto_js__ = __webpack_require__(207);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatRounded_js__ = __webpack_require__(293);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatRounded_js__ = __webpack_require__(294);
 
 
 
@@ -91460,7 +91753,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 293 */
+/* 294 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91479,7 +91772,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 294 */
+/* 295 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91489,7 +91782,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 295 */
+/* 296 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91502,7 +91795,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 296 */
+/* 297 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91515,7 +91808,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 297 */
+/* 298 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -91529,7 +91822,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 298 */
+/* 299 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -91545,7 +91838,7 @@ exports.default = bindEventHandlers;
 
 var _coreAsync = __webpack_require__(5);
 
-var _mapboxPortedFunctions = __webpack_require__(299);
+var _mapboxPortedFunctions = __webpack_require__(300);
 
 function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
 
@@ -92632,7 +92925,7 @@ function bindEventHandlers(chart, container, dataBounds, dataScale, dataOffset, 
 }
 
 /***/ }),
-/* 299 */
+/* 300 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92644,7 +92937,7 @@ Object.defineProperty(exports, "__esModule", {
 exports.timed = undefined;
 exports.bezier = bezier;
 
-var _unitbezier = __webpack_require__(300);
+var _unitbezier = __webpack_require__(301);
 
 var _unitbezier2 = _interopRequireDefault(_unitbezier);
 
@@ -92721,7 +93014,7 @@ var timed = exports.timed = function timed(fn, dur, ctx) {
 };
 
 /***/ }),
-/* 300 */
+/* 301 */
 /***/ (function(module, exports) {
 
 /*
@@ -92832,13 +93125,13 @@ UnitBezier.prototype.solve = function(x, epsilon) {
 
 
 /***/ }),
-/* 301 */
+/* 302 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(302);
+module.exports = __webpack_require__(303);
 
 /***/ }),
-/* 302 */
+/* 303 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92846,7 +93139,7 @@ module.exports = __webpack_require__(302);
 
 var utils = __webpack_require__(8);
 var bind = __webpack_require__(209);
-var Axios = __webpack_require__(303);
+var Axios = __webpack_require__(304);
 var mergeConfig = __webpack_require__(215);
 var defaults = __webpack_require__(212);
 
@@ -92882,14 +93175,14 @@ axios.create = function create(instanceConfig) {
 
 // Expose Cancel & CancelToken
 axios.Cancel = __webpack_require__(216);
-axios.CancelToken = __webpack_require__(316);
+axios.CancelToken = __webpack_require__(317);
 axios.isCancel = __webpack_require__(211);
 
 // Expose all/spread
 axios.all = function all(promises) {
   return Promise.all(promises);
 };
-axios.spread = __webpack_require__(317);
+axios.spread = __webpack_require__(318);
 
 module.exports = axios;
 
@@ -92898,7 +93191,7 @@ module.exports.default = axios;
 
 
 /***/ }),
-/* 303 */
+/* 304 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92906,8 +93199,8 @@ module.exports.default = axios;
 
 var utils = __webpack_require__(8);
 var buildURL = __webpack_require__(210);
-var InterceptorManager = __webpack_require__(304);
-var dispatchRequest = __webpack_require__(305);
+var InterceptorManager = __webpack_require__(305);
+var dispatchRequest = __webpack_require__(306);
 var mergeConfig = __webpack_require__(215);
 
 /**
@@ -92999,7 +93292,7 @@ module.exports = Axios;
 
 
 /***/ }),
-/* 304 */
+/* 305 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93058,14 +93351,14 @@ module.exports = InterceptorManager;
 
 
 /***/ }),
-/* 305 */
+/* 306 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(8);
-var transformData = __webpack_require__(306);
+var transformData = __webpack_require__(307);
 var isCancel = __webpack_require__(211);
 var defaults = __webpack_require__(212);
 
@@ -93144,7 +93437,7 @@ module.exports = function dispatchRequest(config) {
 
 
 /***/ }),
-/* 306 */
+/* 307 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93171,7 +93464,7 @@ module.exports = function transformData(data, headers, fns) {
 
 
 /***/ }),
-/* 307 */
+/* 308 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93190,7 +93483,7 @@ module.exports = function normalizeHeaderName(headers, normalizedName) {
 
 
 /***/ }),
-/* 308 */
+/* 309 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93222,7 +93515,7 @@ module.exports = function settle(resolve, reject, response) {
 
 
 /***/ }),
-/* 309 */
+/* 310 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93271,14 +93564,14 @@ module.exports = function enhanceError(error, config, code, request, response) {
 
 
 /***/ }),
-/* 310 */
+/* 311 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var isAbsoluteURL = __webpack_require__(311);
-var combineURLs = __webpack_require__(312);
+var isAbsoluteURL = __webpack_require__(312);
+var combineURLs = __webpack_require__(313);
 
 /**
  * Creates a new URL by combining the baseURL with the requestedURL,
@@ -93298,7 +93591,7 @@ module.exports = function buildFullPath(baseURL, requestedURL) {
 
 
 /***/ }),
-/* 311 */
+/* 312 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93319,7 +93612,7 @@ module.exports = function isAbsoluteURL(url) {
 
 
 /***/ }),
-/* 312 */
+/* 313 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93340,7 +93633,7 @@ module.exports = function combineURLs(baseURL, relativeURL) {
 
 
 /***/ }),
-/* 313 */
+/* 314 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93400,7 +93693,7 @@ module.exports = function parseHeaders(headers) {
 
 
 /***/ }),
-/* 314 */
+/* 315 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93475,7 +93768,7 @@ module.exports = (
 
 
 /***/ }),
-/* 315 */
+/* 316 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93535,7 +93828,7 @@ module.exports = (
 
 
 /***/ }),
-/* 316 */
+/* 317 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93599,7 +93892,7 @@ module.exports = CancelToken;
 
 
 /***/ }),
-/* 317 */
+/* 318 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93633,18 +93926,18 @@ module.exports = function spread(callback) {
 
 
 /***/ }),
-/* 318 */
+/* 319 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-var legend_1 = __webpack_require__(319);
+var legend_1 = __webpack_require__(320);
 exports.Legend = legend_1.default;
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 319 */
+/* 320 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93658,9 +93951,9 @@ var __assign = (this && this.__assign) || Object.assign || function(t) {
     return t;
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-var h_1 = __webpack_require__(320);
-var vdom_1 = __webpack_require__(323);
-var d3_dispatch_1 = __webpack_require__(332);
+var h_1 = __webpack_require__(321);
+var vdom_1 = __webpack_require__(324);
+var d3_dispatch_1 = __webpack_require__(333);
 var d3_format_1 = __webpack_require__(204);
 var commafy = function (d) { return typeof d === "number" ? d3_format_1.format(",")(parseFloat(d.toFixed(2))) : d; };
 var formatNumber = function (d) {
@@ -93853,14 +94146,14 @@ exports.default = Legend;
 //# sourceMappingURL=legend.js.map
 
 /***/ }),
-/* 320 */
+/* 321 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-var vnode_1 = __webpack_require__(321);
-var is = __webpack_require__(322);
+var vnode_1 = __webpack_require__(322);
+var is = __webpack_require__(323);
 function addNS(data, children, sel) {
     data.ns = 'http://www.w3.org/2000/svg';
     if (sel !== 'foreignObject' && children !== undefined) {
@@ -93918,7 +94211,7 @@ exports.default = h;
 //# sourceMappingURL=h.js.map
 
 /***/ }),
-/* 321 */
+/* 322 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93934,7 +94227,7 @@ exports.default = vnode;
 //# sourceMappingURL=vnode.js.map
 
 /***/ }),
-/* 322 */
+/* 323 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93948,18 +94241,18 @@ exports.primitive = primitive;
 //# sourceMappingURL=is.js.map
 
 /***/ }),
-/* 323 */
+/* 324 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-var snabbdom_1 = __webpack_require__(324);
-var attributes_1 = __webpack_require__(327);
-var class_1 = __webpack_require__(328);
-var props_1 = __webpack_require__(329);
-var style_1 = __webpack_require__(330);
-var eventlisteners_1 = __webpack_require__(331);
+var snabbdom_1 = __webpack_require__(325);
+var attributes_1 = __webpack_require__(328);
+var class_1 = __webpack_require__(329);
+var props_1 = __webpack_require__(330);
+var style_1 = __webpack_require__(331);
+var eventlisteners_1 = __webpack_require__(332);
 exports.patch = snabbdom_1.init([
     class_1.default,
     props_1.default,
@@ -93970,7 +94263,7 @@ exports.patch = snabbdom_1.init([
 //# sourceMappingURL=vdom.js.map
 
 /***/ }),
-/* 324 */
+/* 325 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -93978,10 +94271,10 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["init"] = init;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(218);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(219);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__htmldomapi__ = __webpack_require__(325);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__htmldomapi__ = __webpack_require__(326);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__h__ = __webpack_require__(220);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "h", function() { return __WEBPACK_IMPORTED_MODULE_3__h__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__thunk__ = __webpack_require__(326);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__thunk__ = __webpack_require__(327);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "thunk", function() { return __WEBPACK_IMPORTED_MODULE_4__thunk__["a"]; });
 
 
@@ -94289,7 +94582,7 @@ function init(modules, domApi) {
 //# sourceMappingURL=snabbdom.js.map
 
 /***/ }),
-/* 325 */
+/* 326 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -94360,7 +94653,7 @@ var htmlDomApi = {
 //# sourceMappingURL=htmldomapi.js.map
 
 /***/ }),
-/* 326 */
+/* 327 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -94413,7 +94706,7 @@ var thunk = function thunk(sel, key, fn, args) {
 //# sourceMappingURL=thunk.js.map
 
 /***/ }),
-/* 327 */
+/* 328 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94474,7 +94767,7 @@ exports.default = exports.attributesModule;
 //# sourceMappingURL=attributes.js.map
 
 /***/ }),
-/* 328 */
+/* 329 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94505,7 +94798,7 @@ exports.default = exports.classModule;
 //# sourceMappingURL=class.js.map
 
 /***/ }),
-/* 329 */
+/* 330 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94537,7 +94830,7 @@ exports.default = exports.propsModule;
 //# sourceMappingURL=props.js.map
 
 /***/ }),
-/* 330 */
+/* 331 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94638,7 +94931,7 @@ exports.default = exports.styleModule;
 //# sourceMappingURL=style.js.map
 
 /***/ }),
-/* 331 */
+/* 332 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94739,18 +95032,18 @@ exports.default = exports.eventListenersModule;
 //# sourceMappingURL=eventlisteners.js.map
 
 /***/ }),
-/* 332 */
+/* 333 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__dispatch_js__ = __webpack_require__(333);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__dispatch_js__ = __webpack_require__(334);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "dispatch", function() { return __WEBPACK_IMPORTED_MODULE_0__dispatch_js__["a"]; });
 
 
 
 /***/ }),
-/* 333 */
+/* 334 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -94841,7 +95134,7 @@ function set(type, name, callback) {
 
 
 /***/ }),
-/* 334 */
+/* 335 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94858,7 +95151,7 @@ function setPaused(status) {
 }
 
 /***/ }),
-/* 335 */
+/* 336 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -95527,7 +95820,7 @@ function rowChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 336 */
+/* 337 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -95829,7 +96122,7 @@ function scatterPlot(parent, chartGroup) {
 }
 
 /***/ }),
-/* 337 */
+/* 338 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96493,7 +96786,7 @@ function heavyaiTable(parent, chartGroup) {
 }
 
 /***/ }),
-/* 338 */
+/* 339 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96751,7 +97044,7 @@ function boxPlot(parent, chartGroup) {
 }
 
 /***/ }),
-/* 339 */
+/* 340 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96880,7 +97173,7 @@ function countWidget(parent, chartGroup) {
 }
 
 /***/ }),
-/* 340 */
+/* 341 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -96957,7 +97250,7 @@ function buildInProdFollowPrefix(terminal) {
 //# sourceMappingURL=follow.js.map
 
 /***/ }),
-/* 341 */
+/* 342 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -97232,7 +97525,7 @@ function canMatchCharCode(charCodes, pattern) {
 //# sourceMappingURL=reg_exp.js.map
 
 /***/ }),
-/* 342 */
+/* 343 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -97299,7 +97592,7 @@ var GastRefResolverVisitor = /** @class */ (function (_super) {
 //# sourceMappingURL=resolver.js.map
 
 /***/ }),
-/* 343 */
+/* 344 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -97417,14 +97710,14 @@ var LooksAhead = /** @class */ (function () {
 //# sourceMappingURL=looksahead.js.map
 
 /***/ }),
-/* 344 */
+/* 345 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return TreeBuilder; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__cst_cst__ = __webpack_require__(50);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__cst_cst_visitor__ = __webpack_require__(345);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__cst_cst_visitor__ = __webpack_require__(346);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_keys__ = __webpack_require__(27);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parser__ = __webpack_require__(9);
 
@@ -97717,7 +98010,7 @@ var TreeBuilder = /** @class */ (function () {
 //# sourceMappingURL=tree_builder.js.map
 
 /***/ }),
-/* 345 */
+/* 346 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -97854,7 +98147,7 @@ function validateRedundantMethods(visitorInstance, ruleNames) {
 //# sourceMappingURL=cst_visitor.js.map
 
 /***/ }),
-/* 346 */
+/* 347 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -97936,7 +98229,7 @@ var LexerAdapter = /** @class */ (function () {
 //# sourceMappingURL=lexer_adapter.js.map
 
 /***/ }),
-/* 347 */
+/* 348 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -98290,7 +98583,7 @@ var RecognizerApi = /** @class */ (function () {
 //# sourceMappingURL=recognizer_api.js.map
 
 /***/ }),
-/* 348 */
+/* 349 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -98950,7 +99243,7 @@ var RecognizerEngine = /** @class */ (function () {
 //# sourceMappingURL=recognizer_engine.js.map
 
 /***/ }),
-/* 349 */
+/* 350 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -99042,7 +99335,7 @@ var ErrorHandler = /** @class */ (function () {
 //# sourceMappingURL=error_handler.js.map
 
 /***/ }),
-/* 350 */
+/* 351 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -99077,7 +99370,7 @@ var ContentAssist = /** @class */ (function () {
 //# sourceMappingURL=context_assist.js.map
 
 /***/ }),
-/* 351 */
+/* 352 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -99407,7 +99700,7 @@ function assertMethodIdxIsValid(idx) {
 //# sourceMappingURL=gast_recorder.js.map
 
 /***/ }),
-/* 352 */
+/* 353 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -99467,7 +99760,7 @@ var PerformanceTracer = /** @class */ (function () {
 //# sourceMappingURL=perf_tracer.js.map
 
 /***/ }),
-/* 353 */
+/* 354 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -99487,13 +99780,13 @@ function createSyntaxDiagramsCode(grammar, _a) {
 //# sourceMappingURL=render_public.js.map
 
 /***/ }),
-/* 354 */
+/* 355 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = generateParserFactory;
 /* harmony export (immutable) */ __webpack_exports__["b"] = generateParserModule;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__generate__ = __webpack_require__(355);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__generate__ = __webpack_require__(356);
 
 function generateParserFactory(options) {
     var wrapperText = Object(__WEBPACK_IMPORTED_MODULE_0__generate__["b" /* genWrapperFunction */])({
@@ -99513,7 +99806,7 @@ function generateParserModule(options) {
 //# sourceMappingURL=generate_public.js.map
 
 /***/ }),
-/* 355 */
+/* 356 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -99661,7 +99954,7 @@ function indent(howMuch, text) {
 //# sourceMappingURL=generate.js.map
 
 /***/ }),
-/* 356 */
+/* 357 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -99693,7 +99986,7 @@ var _rasterLayerHeatmapMixin = __webpack_require__(221);
 
 var _rasterLayerHeatmapMixin2 = _interopRequireDefault(_rasterLayerHeatmapMixin);
 
-var _rasterLayerLineMixin = __webpack_require__(357);
+var _rasterLayerLineMixin = __webpack_require__(358);
 
 var _rasterLayerLineMixin2 = _interopRequireDefault(_rasterLayerLineMixin);
 
@@ -100298,7 +100591,7 @@ function rasterLayer(layerType) {
 }
 
 /***/ }),
-/* 357 */
+/* 358 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -100324,7 +100617,7 @@ var _d = __webpack_require__(1);
 
 var d3 = _interopRequireWildcard(_d);
 
-var _utilsContour = __webpack_require__(358);
+var _utilsContour = __webpack_require__(234);
 
 function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
 
@@ -100617,7 +100910,6 @@ function rasterLayerLineMixin(_layer) {
 
   _layer.__genVega = function (_ref) {
     var table = _ref.table,
-        mapBounds = _ref.mapBounds,
         filter = _ref.filter,
         lastFilteredSize = _ref.lastFilteredSize,
         globalFilter = _ref.globalFilter,
@@ -100629,12 +100921,20 @@ function rasterLayerLineMixin(_layer) {
     var getStatsLayerName = function getStatsLayerName() {
       return layerName + "_stats";
     };
+    var state = _layer.getState();
 
     var size = getSizing(state.encoding.size, state.transform && state.transform.limit, lastFilteredSize, pixelRatio, layerName);
 
     var sql = void 0;
     if ((0, _utilsContour.isContourType)(state)) {
-      sql = (0, _utilsContour.buildContourSQL)(state.data[0], mapBounds);
+      (0, _utilsContour.validateContourState)(state);
+      var filterTransforms = _layer.getTransforms(table, filter, globalFilter, state, lastFilteredSize).filter(function (f) {
+        return f.type === "filter";
+      });
+      sql = (0, _utilsContour.buildContourSQL)({
+        state: state,
+        filterTransforms: filterTransforms
+      });
     } else {
       sql = _utils.parser.writeSQL({
         type: "root",
@@ -100738,10 +101038,8 @@ function rasterLayerLineMixin(_layer) {
       });
     }
 
-    var mapBounds = chart.map().getBounds();
     _vega = _layer.__genVega({
       layerName: layerName,
-      mapBounds: mapBounds,
       table: _layer.crossfilter().getTable()[0],
       filter: _layer.crossfilter().getFilterString(layerName),
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
@@ -100757,7 +101055,7 @@ function rasterLayerLineMixin(_layer) {
     if (chart._useGeoTypes) {
       if (state.encoding.geocol && state.transform.groupby && state.transform.groupby.length) {
         popupColsSet.add("sampled_geo");
-      } else {
+      } else if (state.encoding.geocol) {
         popupColsSet.add(state.encoding.geocol);
       }
     }
@@ -100810,137 +101108,6 @@ function rasterLayerLineMixin(_layer) {
 
   return _layer;
 }
-
-/***/ }),
-/* 358 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.isContourType = exports.getContourScales = exports.getContourMarks = exports.buildContourSQL = exports.CONTOUR_TYPE = undefined;
-
-var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
-
-var _utilsVega = __webpack_require__(14);
-
-var CONTOUR_TYPE = exports.CONTOUR_TYPE = "contour";
-
-var buildParamsSQL = function buildParamsSQL() {
-  var params = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
-  return Object.entries(params).reduce(function (prev, _ref) {
-    var _ref2 = _slicedToArray(_ref, 2),
-        key = _ref2[0],
-        val = _ref2[1];
-
-    var floatParams = ["contour_interval", "contour_offset", "bin_dim_meters"];
-    var stringParams = ["agg_type", "fill_agg_type"];
-    var parsedVal = val;
-    if (floatParams.includes(key)) {
-      parsedVal = val.toFixed(1);
-    } else if (stringParams.includes(key)) {
-      parsedVal = "'" + val + "'";
-    } else if (typeof val === "boolean") {
-      parsedVal = ("" + val).toUpperCase();
-    }
-    prev.push(key + " => " + parsedVal);
-    return prev;
-  }, []).join(", ");
-};
-
-var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3, mapBounds) {
-  var table = _ref3.table,
-      minor_contour_interval = _ref3.minor_contour_interval,
-      major_contour_interval = _ref3.major_contour_interval,
-      _ref3$agg_type = _ref3.agg_type,
-      agg_type = _ref3$agg_type === undefined ? "AVG" : _ref3$agg_type,
-      _ref3$fill_agg_type = _ref3.fill_agg_type,
-      fill_agg_type = _ref3$fill_agg_type === undefined ? "AVG" : _ref3$fill_agg_type,
-      _ref3$bin_dim_meters = _ref3.bin_dim_meters,
-      bin_dim_meters = _ref3$bin_dim_meters === undefined ? 180 : _ref3$bin_dim_meters,
-      _ref3$contour_offset = _ref3.contour_offset,
-      contour_offset = _ref3$contour_offset === undefined ? 0.0 : _ref3$contour_offset,
-      _ref3$neighborhood_fi = _ref3.neighborhood_fill_radius,
-      neighborhood_fill_radius = _ref3$neighborhood_fi === undefined ? 0.0 : _ref3$neighborhood_fi,
-      _ref3$fill_only_nulls = _ref3.fill_only_nulls,
-      fill_only_nulls = _ref3$fill_only_nulls === undefined ? false : _ref3$fill_only_nulls,
-      _ref3$flip_latitude = _ref3.flip_latitude,
-      flip_latitude = _ref3$flip_latitude === undefined ? false : _ref3$flip_latitude,
-      _ref3$contour_value_f = _ref3.contour_value_field,
-      contour_value_field = _ref3$contour_value_f === undefined ? "z" : _ref3$contour_value_f,
-      _ref3$lat_field = _ref3.lat_field,
-      lat_field = _ref3$lat_field === undefined ? "raster_lat" : _ref3$lat_field,
-      _ref3$lon_field = _ref3.lon_field,
-      lon_field = _ref3$lon_field === undefined ? "raster_lon" : _ref3$lon_field;
-
-  var contourParams = {
-    contour_interval: minor_contour_interval,
-    agg_type: agg_type,
-    fill_agg_type: fill_agg_type,
-    bin_dim_meters: bin_dim_meters,
-    contour_offset: contour_offset,
-    neighborhood_fill_radius: neighborhood_fill_radius,
-    fill_only_nulls: fill_only_nulls,
-    flip_latitude: flip_latitude
-  };
-
-  var rasterSelectFilter = mapBounds ? "where " + lat_field + " >= " + mapBounds._sw.lat + " AND " + lat_field + " <= " + mapBounds._ne.lat + " AND " + lon_field + " >= " + mapBounds._sw.lng + " AND " + lon_field + " <= " + mapBounds._ne.lng : "";
-  var rasterSelect = "select " + lon_field + ", " + lat_field + ",  " + contour_value_field + " from " + table + " " + rasterSelectFilter;
-
-  // Transform params object into 'param_name' => 'param_value', ... for sql query
-  var contourParamsSQL = buildParamsSQL(contourParams);
-
-  return "select \n            contour_lines, \n            contour_values, \n            CASE mod(cast(contour_values as int), " + major_contour_interval + ") WHEN 0 THEN 1 ELSE 0 END as is_major \n          from table(\n            tf_raster_contour_lines(\n              raster => cursor(" + rasterSelect + "), \n              " + contourParamsSQL + "\n            )\n          )";
-};
-
-var getContourMarks = exports.getContourMarks = function getContourMarks(layerName, state) {
-  return [{
-    type: "lines",
-    from: {
-      data: layerName
-    },
-    properties: {
-      x: {
-        field: "x"
-      },
-      y: {
-        field: "y"
-      },
-      strokeColor: {
-        scale: "contour_color",
-        field: "is_major"
-      },
-      strokeWidth: {
-        scale: "contour_width",
-        field: "is_major"
-      },
-      lineJoin: state.mark.lineJoin
-    }
-  }];
-};
-
-var getContourScales = exports.getContourScales = function getContourScales(_ref4) {
-  var stroke = _ref4.stroke;
-  return [{
-    name: "contour_width",
-    type: "ordinal",
-    domain: [0, 1],
-    range: [stroke.minor.width, stroke.major.width] // [minor, major]
-  }, {
-    name: "contour_color",
-    type: "ordinal",
-    domain: [0, 1],
-    range: [(0, _utilsVega.adjustOpacity)(stroke.minor.color, stroke.minor.opacity), (0, _utilsVega.adjustOpacity)(stroke.major.color, stroke.major.opacity)] // 1 is major, 0 is minor
-  }];
-};
-
-var isContourType = exports.isContourType = function isContourType() {
-  var state = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
-  return state.data && state.data[0] && state.data[0].type === CONTOUR_TYPE;
-};
 
 /***/ }),
 /* 359 */

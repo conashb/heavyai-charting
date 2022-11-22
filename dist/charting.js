@@ -70,7 +70,7 @@ return /******/ (function(modules) { // webpackBootstrap
 /******/ 	__webpack_require__.p = "";
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 252);
+/******/ 	return __webpack_require__(__webpack_require__.s = 258);
 /******/ })
 /************************************************************************/
 /******/ ([
@@ -2178,7 +2178,7 @@ return /******/ (function(modules) { // webpackBootstrap
             try {
                 oldLocale = globalLocale._abbr;
                 aliasedRequire = require;
-                __webpack_require__(274)("./" + name);
+                __webpack_require__(280)("./" + name);
                 getSetGlobalLocale(oldLocale);
             } catch (e) {
                 // mark as not found to avoid repeating expensive file require call causing high CPU
@@ -5763,7 +5763,7 @@ return /******/ (function(modules) { // webpackBootstrap
 
 })));
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(66)(module)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(69)(module)))
 
 /***/ }),
 /* 1 */
@@ -6670,13 +6670,13 @@ exports.xDomain = xDomain;
 exports.xScale = xScale;
 exports.xAxisTickFormat = xAxisTickFormat;
 
-var _dataLayer = __webpack_require__(255);
+var _dataLayer = __webpack_require__(261);
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
-var _datesAndTimes = __webpack_require__(37);
+var _datesAndTimes = __webpack_require__(40);
 
-var _fastDeepEqual = __webpack_require__(202);
+var _fastDeepEqual = __webpack_require__(205);
 
 var _fastDeepEqual2 = _interopRequireDefault(_fastDeepEqual);
 
@@ -6776,7 +6776,7 @@ parser.registerParser({
 
 var dateFormat = exports.dateFormat = _d2.default.time.format.utc("%m/%d/%Y");
 
-var deepEquals = exports.deepEquals = __webpack_require__(202); // eslint-disable-line global-require
+var deepEquals = exports.deepEquals = __webpack_require__(205); // eslint-disable-line global-require
 
 var deepClone = exports.deepClone = function deepClone(obj) {
   return JSON.parse(JSON.stringify(obj));
@@ -7182,7 +7182,7 @@ utils.compareDates = function (sorting) {
 "use strict";
 /* WEBPACK VAR INJECTION */(function(global) {
 
-var objectAssign = __webpack_require__(302);
+var objectAssign = __webpack_require__(308);
 
 // compare and isBuffer taken from https://github.com/feross/buffer/blob/680e9e5e488f22aac27599a57dc844a6315928dd/index.js
 // original notice:
@@ -7252,7 +7252,7 @@ function isBuffer(b) {
 // ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 // WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-var util = __webpack_require__(303);
+var util = __webpack_require__(309);
 var hasOwn = Object.prototype.hasOwnProperty;
 var pSlice = Array.prototype.slice;
 var functionsHaveNames = (function () {
@@ -7687,7 +7687,7 @@ var objectKeys = Object.keys || function (obj) {
   return keys;
 };
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(45)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(49)))
 
 /***/ }),
 /* 6 */
@@ -8107,7 +8107,7 @@ function resetState() {
 /* harmony export (immutable) */ __webpack_exports__["l"] = serializeGrammar;
 /* harmony export (immutable) */ __webpack_exports__["m"] = serializeProduction;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__scan_tokens_public__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__scan_tokens_public__ = __webpack_require__(23);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -8385,11 +8385,11 @@ var _core = __webpack_require__(3);
 
 var _coreAsync = __webpack_require__(6);
 
-var _asyncMixin = __webpack_require__(203);
+var _asyncMixin = __webpack_require__(206);
 
 var _asyncMixin2 = _interopRequireDefault(_asyncMixin);
 
-var _legendMixin = __webpack_require__(276);
+var _legendMixin = __webpack_require__(282);
 
 var _legendMixin2 = _interopRequireDefault(_legendMixin);
 
@@ -8399,27 +8399,27 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _errors = __webpack_require__(47);
+var _errors = __webpack_require__(51);
 
 var errors = _interopRequireWildcard(_errors);
 
-var _filterMixin = __webpack_require__(277);
+var _filterMixin = __webpack_require__(283);
 
 var _filterMixin2 = _interopRequireDefault(_filterMixin);
 
-var _labelMixin = __webpack_require__(278);
+var _labelMixin = __webpack_require__(284);
 
 var _labelMixin2 = _interopRequireDefault(_labelMixin);
 
-var _logger = __webpack_require__(46);
+var _logger = __webpack_require__(50);
 
-var _multipleKeyAccessors = __webpack_require__(204);
+var _multipleKeyAccessors = __webpack_require__(207);
 
-var _multipleKeyLabelMixin = __webpack_require__(205);
+var _multipleKeyLabelMixin = __webpack_require__(208);
 
 var _multipleKeyLabelMixin2 = _interopRequireDefault(_multipleKeyLabelMixin);
 
-var _spinnerMixin = __webpack_require__(206);
+var _spinnerMixin = __webpack_require__(209);
 
 var _spinnerMixin2 = _interopRequireDefault(_spinnerMixin);
 
@@ -10236,7 +10236,7 @@ function baseMixin(_chart) {
 "use strict";
 
 
-var bind = __webpack_require__(220);
+var bind = __webpack_require__(223);
 
 /*global toString:true*/
 
@@ -10591,6 +10591,174 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
+var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+var _assert = __webpack_require__(5);
+
+var _assert2 = _interopRequireDefault(_assert);
+
+var _PropertyDefinition = __webpack_require__(369);
+
+var _PropertyDefinition2 = _interopRequireDefault(_PropertyDefinition);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+/**
+ * @typedef ParentInfo
+ * @property {PropertiesDefinitionInterface} parent
+ * @property {string} prop_name
+ */
+
+var PropertiesDefinitionInterface = function () {
+  /**
+   * @param {Object} definition_object
+   * @param {ParentInfo} [parent_info=null]
+   * @param {RasterLayerContext} [root_context = null]
+   */
+  function PropertiesDefinitionInterface(definition_object) {
+    var parent_info = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+    var root_context = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
+
+    _classCallCheck(this, PropertiesDefinitionInterface);
+
+    (0, _assert2.default)((typeof definition_object === "undefined" ? "undefined" : _typeof(definition_object)) === "object");
+    (0, _assert2.default)(parent_info === null || root_context === null);
+    this.parent_info_ = parent_info;
+    this.root_context_ = root_context;
+    this.definition_object_ = definition_object;
+    this.error_msg_ = "";
+  }
+
+  /**
+   * @type {string}
+   */
+
+
+  _createClass(PropertiesDefinitionInterface, [{
+    key: "hasError",
+
+
+    /**
+     * @returns {boolean}
+     */
+    value: function hasError() {
+      return this.error_message.length > 0;
+    }
+
+    /**
+     * @returns {PropertiesDefinitionInterface}
+     */
+
+  }, {
+    key: "hasProperty",
+
+
+    /**
+     *
+     * @param {string} prop_name
+     * @returns boolean
+     */
+    value: function hasProperty(prop_name) {
+      return Object.hasOwn(this.definition_object_, prop_name);
+    }
+
+    /**
+     * @returns {PropertyDefinition}
+     */
+
+  }, {
+    key: "getPropertyDefinition",
+    value: function getPropertyDefinition(prop_name) {
+      if (!this.hasProperty(prop_name)) {
+        return null;
+      }
+      return new _PropertyDefinition2.default(prop_name, this.definition_object_[prop_name]);
+    }
+
+    /**
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+    // eslint-disable-next-line no-unused-vars
+
+  }, {
+    key: "materialize",
+    value: function materialize(vega_property_output_state) {
+      (0, _assert2.default)(false, "Needs to be overwritten by a derived class");
+    }
+
+    /**
+     * @param {PropDescriptor} prop_descriptor
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+    // eslint-disable-next-line no-unused-vars
+
+  }, {
+    key: "materializeProperty",
+    value: function materializeProperty(prop_descriptor, vega_property_output_state) {
+      (0, _assert2.default)(false, "Needs to be overwritten by a derived class");
+    }
+
+    /**
+     * After all the vega properties/state have been materialized, there is one last pass/opportunity
+     * for definition objects to realign with the prebuilt state for whatever purpose. Note:
+     * realignment is done in a FIFO queue.
+     * @param {Map<string,PropDescriptor>} prop_descriptors
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+    // eslint-disable-next-line no-unused-vars
+
+  }, {
+    key: "realign",
+    value: function realign(prop_descriptors, vega_property_output_state) {}
+  }, {
+    key: "error_message",
+    get: function get() {
+      return this.error_msg_;
+    },
+    set: function set(error_msg) {
+      this.error_msg_ = error_msg;
+    }
+  }, {
+    key: "parent",
+    get: function get() {
+      return this.parent_info_ ? this.parent_info_.parent : null;
+    }
+
+    /**
+     * @type {RasterLayerContext}
+     */
+
+  }, {
+    key: "root_context",
+    get: function get() {
+      if (this.root_context_) {
+        return this.root_context_;
+      }
+      (0, _assert2.default)(this.parent_info_);
+      return this.parent_info_.parent.root_context;
+    }
+  }]);
+
+  return PropertiesDefinitionInterface;
+}();
+
+exports.default = PropertiesDefinitionInterface;
+
+/***/ }),
+/* 11 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
@@ -10657,7 +10825,7 @@ ScaleType.kInternalPassthru_ = new ScaleType("internal-passthru");
 exports.default = ScaleType;
 
 /***/ }),
-/* 11 */
+/* 12 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -10670,21 +10838,21 @@ exports.default = ScaleType;
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return CstParser; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "f", function() { return EmbeddedActionsParser; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_follow__ = __webpack_require__(387);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_tokens_public__ = __webpack_require__(22);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__cst_cst__ = __webpack_require__(61);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__errors_public__ = __webpack_require__(41);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_resolver_public__ = __webpack_require__(248);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__traits_recoverable__ = __webpack_require__(249);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__traits_looksahead__ = __webpack_require__(390);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__traits_tree_builder__ = __webpack_require__(391);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__traits_lexer_adapter__ = __webpack_require__(393);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__traits_recognizer_api__ = __webpack_require__(394);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__traits_recognizer_engine__ = __webpack_require__(395);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__traits_error_handler__ = __webpack_require__(396);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__traits_context_assist__ = __webpack_require__(397);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__traits_gast_recorder__ = __webpack_require__(398);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_15__traits_perf_tracer__ = __webpack_require__(399);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_follow__ = __webpack_require__(391);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_tokens_public__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__cst_cst__ = __webpack_require__(64);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__errors_public__ = __webpack_require__(45);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_resolver_public__ = __webpack_require__(254);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__traits_recoverable__ = __webpack_require__(255);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__traits_looksahead__ = __webpack_require__(394);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__traits_tree_builder__ = __webpack_require__(395);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__traits_lexer_adapter__ = __webpack_require__(397);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__traits_recognizer_api__ = __webpack_require__(398);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__traits_recognizer_engine__ = __webpack_require__(399);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__traits_error_handler__ = __webpack_require__(400);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__traits_context_assist__ = __webpack_require__(401);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__traits_gast_recorder__ = __webpack_require__(402);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_15__traits_perf_tracer__ = __webpack_require__(403);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -10919,162 +11087,13 @@ var EmbeddedActionsParser = /** @class */ (function (_super) {
 //# sourceMappingURL=parser.js.map
 
 /***/ }),
-/* 12 */
+/* 13 */
 /***/ (function(module, exports, __webpack_require__) {
 
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _assert = __webpack_require__(5);
-
-var _assert2 = _interopRequireDefault(_assert);
-
-var _PropertyDefinition = __webpack_require__(365);
-
-var _PropertyDefinition2 = _interopRequireDefault(_PropertyDefinition);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-/**
- * @typedef ParentInfo
- * @property {PropertiesDefinitionInterface} parent
- * @property {string} prop_name
- */
-
-var PropertiesDefinitionInterface = function () {
-  /**
-   * @param {Object} definition_object
-   * @param {ParentInfo} [parent_info=null]
-   * @param {RasterLayerContext} [root_context = null]
-   */
-  function PropertiesDefinitionInterface(definition_object) {
-    var parent_info = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
-    var root_context = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
-
-    _classCallCheck(this, PropertiesDefinitionInterface);
-
-    (0, _assert2.default)((typeof definition_object === "undefined" ? "undefined" : _typeof(definition_object)) === "object");
-    (0, _assert2.default)(parent_info === null || root_context === null);
-    this.parent_info_ = parent_info;
-    this.root_context_ = root_context;
-    this.definition_object_ = definition_object;
-    this.error_msg_ = "";
-  }
-
-  /**
-   * @type {string}
-   */
-
-
-  _createClass(PropertiesDefinitionInterface, [{
-    key: "hasError",
-
-
-    /**
-     * @returns {boolean}
-     */
-    value: function hasError() {
-      return this.error_message.length > 0;
-    }
-
-    /**
-     * @returns {PropertiesDefinitionInterface}
-     */
-
-  }, {
-    key: "hasProperty",
-
-
-    /**
-     *
-     * @param {string} prop_name
-     * @returns boolean
-     */
-    value: function hasProperty(prop_name) {
-      return Object.hasOwn(this.definition_object_, prop_name);
-    }
-
-    /**
-     * @returns {PropertyDefinition}
-     */
-
-  }, {
-    key: "getPropertyDefinition",
-    value: function getPropertyDefinition(prop_name) {
-      if (!this.hasProperty(prop_name)) {
-        return null;
-      }
-      return new _PropertyDefinition2.default(prop_name, this.definition_object_[prop_name]);
-    }
-
-    /**
-     * @param {VegaPropertyOutputState} vega_property_output_state
-     */
-    // eslint-disable-next-line no-unused-vars
-
-  }, {
-    key: "materialize",
-    value: function materialize(vega_property_output_state) {
-      (0, _assert2.default)(false, "Needs to be overwritten by a derived class");
-    }
-
-    /**
-     * @param {PropDescriptor} prop_descriptor
-     * @param {VegaPropertyOutputState} vega_property_output_state
-     */
-    // eslint-disable-next-line no-unused-vars
-
-  }, {
-    key: "materializeProperty",
-    value: function materializeProperty(prop_descriptor, vega_property_output_state) {
-      (0, _assert2.default)(false, "Needs to be overwritten by a derived class");
-    }
-  }, {
-    key: "error_message",
-    get: function get() {
-      return this.error_msg_;
-    },
-    set: function set(error_msg) {
-      this.error_msg_ = error_msg;
-    }
-  }, {
-    key: "parent",
-    get: function get() {
-      return this.parent_info_ ? this.parent_info_.parent : null;
-    }
-
-    /**
-     * @type {RasterLayerContext}
-     */
-
-  }, {
-    key: "root_context",
-    get: function get() {
-      if (this.root_context_) {
-        return this.root_context_;
-      }
-      (0, _assert2.default)(this.parent_info_);
-      return this.parent_info_.parent.root_context;
-    }
-  }]);
-
-  return PropertiesDefinitionInterface;
-}();
-
-exports.default = PropertiesDefinitionInterface;
+!function(t,e){ true?module.exports=e():"function"==typeof define&&define.amd?define([],e):"object"==typeof exports?exports.MapdDraw=e():t.MapdDraw=e()}("undefined"!=typeof self?self:this,function(){return function(t){function e(n){if(r[n])return r[n].exports;var i=r[n]={i:n,l:!1,exports:{}};return t[n].call(i.exports,i,i.exports,e),i.l=!0,i.exports}var r={};return e.m=t,e.c=r,e.d=function(t,r,n){e.o(t,r)||Object.defineProperty(t,r,{configurable:!1,enumerable:!0,get:n})},e.n=function(t){var r=t&&t.__esModule?function(){return t.default}:function(){return t};return e.d(r,"a",r),r},e.o=function(t,e){return Object.prototype.hasOwnProperty.call(t,e)},e.p="",e(e.s=25)}([function(t,e,r){"use strict";function n(t){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:0;return t[g]=e,t[w]=r,t}function i(){var t=arguments.length>0&&void 0!==arguments[0]?arguments[0]:0,e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:0;return n(new b.a.ARRAY_TYPE(2),t,e)}function o(t){var e=new b.a.ARRAY_TYPE(2);return e[g]=t[g],e[w]=t[w],e}function a(t,e){return t[g]=e[g],t[w]=e[w],t}function s(t,e){return i(t,e)}function c(t,e,r){return m.a.add(t,e,r)}function u(t,e,r){return m.a.sub(t,e,r)}function l(t,e,r){return m.a.transformMat2(t,e,r)}function f(t,e,r){return m.a.transformMat2d(t,e,r)}function h(t){return"point2d(".concat(t[0]," , ").concat(t[1],")")}function p(t,e){return m.a.distance(t,e)}function d(t,e){return m.a.squaredDistance(t,e)}function _(t,e,r,n){return m.a.lerp(t,e,r,n)}function v(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;return m.a.equals(t,e,r)}function y(t,e){return m.a.exactEquals(t,e)}Object.defineProperty(e,"__esModule",{value:!0}),e.set=n,e.create=i,e.clone=o,e.copy=a,e.initFromValues=s,e.addVec2=c,e.sub=u,e.transformMat2=l,e.transformMat2d=f,e.str=h,e.distance=p,r.d(e,"dist",function(){return x}),e.squaredDistance=d,r.d(e,"sqrDist",function(){return k}),e.lerp=_,e.equals=v,e.exactEquals=y;var b=r(6),m=r(3),g=0,w=1,x=p,k=d},function(t,e,r){"use strict";function n(t){s=t}function i(t){return t*u}function o(t,e){return Math.abs(t-e)<=a*Math.max(1,Math.abs(t),Math.abs(e))}Object.defineProperty(e,"__esModule",{value:!0}),r.d(e,"EPSILON",function(){return a}),r.d(e,"ARRAY_TYPE",function(){return s}),r.d(e,"RANDOM",function(){return c}),e.setMatrixArrayType=n,e.toRadian=i,e.equals=o;var a=1e-6,s="undefined"!=typeof Float32Array?Float32Array:Array,c=Math.random,u=Math.PI/180},function(t,e,r){"use strict";var n=r(6),i=r(5);n.c.equals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],o=t[1],a=t[2],s=t[3],c=t[4],u=t[5],l=e[0],f=e[1],h=e[2],p=e[3],d=e[4],_=e[5],v=null!==r?r:i.EPSILON;return Math.abs(n-l)<=v*Math.max(1,Math.abs(n),Math.abs(l))&&Math.abs(o-f)<=v*Math.max(1,Math.abs(o),Math.abs(f))&&Math.abs(a-h)<=v*Math.max(1,Math.abs(a),Math.abs(h))&&Math.abs(s-p)<=v*Math.max(1,Math.abs(s),Math.abs(p))&&Math.abs(c-d)<=v*Math.max(1,Math.abs(c),Math.abs(d))&&Math.abs(u-_)<=v*Math.max(1,Math.abs(u),Math.abs(_))},n.c.svd=function(t,e,r,n){if(t&&(t[0]=n[4],t[1]=n[5]),e||r){var i=(n[0]+n[3])/2,o=(n[0]-n[3])/2,a=(n[1]+n[2])/2,s=(n[1]-n[2])/2;if(e){var c=Math.sqrt(i*i+s*s),u=Math.sqrt(o*o+a*a);e[0]=c+u,e[1]=c-u}if(r){var l=Math.atan2(a,o),f=Math.atan2(s,i);r[0]=(f-l)/2,r[1]=(f+l)/2}}},e.a=n.c},function(t,e,r){"use strict";var n=r(6),i=r(5);n.d.equals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],o=t[1],a=e[0],s=e[1],c=null!==r?r:i.EPSILON;return Math.abs(n-a)<=c*Math.max(1,Math.abs(n),Math.abs(a))&&Math.abs(o-s)<=c*Math.max(1,Math.abs(o),Math.abs(s))},n.d.cross2d=function(t,e){return t[0]*e[1]-t[1]*e[0]},n.d.angleFast=function(t,e){return Math.acos(n.d.dot(t,e))},n.d.angle=function(t,e){var r=n.d.dot(t,e),i=n.d.cross2d(t,e);return Math.atan2(i,r)},n.d.anglePosX=function(t){var e=Math.atan2(t[1],t[0]);return e<0&&(e*=-1),e},e.a=n.d},function(t,e,r){"use strict";function n(t,e,r,n,i){return t[D]="number"==typeof e?e:1/0,t[F]="number"==typeof r?r:1/0,t[R]="number"==typeof n?n:-1/0,t[T]="number"==typeof i?i:-1/0,t}function i(t,e,r,i){return n(new j.a.ARRAY_TYPE(B.BOX_SIDES),t,e,r,i)}function o(t){var e=new j.a.ARRAY_TYPE(B.BOX_SIDES);return e[D]=t[D],e[F]=t[F],e[R]=t[R],e[T]=t[T],e}function a(t,e){return t[D]=e[D],t[F]=e[F],t[R]=e[R],t[T]=e[T],t}function s(t){return t[D]=1/0,t[F]=1/0,t[R]=-1/0,t[T]=-1/0,t}function c(t){return t[D]=-1/0,t[F]=-1/0,t[R]=1/0,t[T]=1/0,t}function u(t,e){return e[0]<0?(t[D]=-e[0],t[R]=0):(t[D]=0,t[R]=e[0]),e[1]<0?(t[F]=-e[1],t[T]=0):(t[F]=0,t[T]=e[1]),t}function l(t,e,r){for(var n=0;n<2;n+=1)r[n]<0?(t[n]=e[n]-r[n],t[n+2]=e[n]):(t[n]=e[n],t[n+2]=e[n]+r[n]);return t}function f(t,e,r){for(var n=0;n<2;n+=1)r[n]<0?(t[n]=e[n]+r[n],t[n+2]=e[n]-r[n]):(t[n]=e[n]-r[n],t[n+2]=e[n]+r[n]);return t}function h(t){return t[D]>t[R]||t[F]>t[T]}function p(t){return!(isFinite(t[D])&&isFinite(t[F])&&isFinite(t[R])&&isFinite(t[T]))}function d(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],i=t[1],o=t[2],a=t[3],s=e[0],c=e[1],u=e[2],l=e[3],f=null!==r?r:A.EPSILON;return Math.abs(n-s)<=f&&Math.abs(i-c)<=f&&Math.abs(o-u)<=f&&Math.abs(a-l)<=f}function _(t,e){return I.a.set(t,e[R]-e[D],e[T]-e[F])}function v(t,e){return _(t,e),I.a.scale(t,t,.5)}function y(t,e){return v(t,e),t[D]+=e[D],t[F]+=e[F],t}function b(t,e,r){t[D]=e[D]-r[0],t[R]=e[R]+r[0],t[F]=e[F]-r[1],t[T]=e[T]+r[1]}function m(t){return(t[R]-t[D])*(t[T]-t[F])}function g(t,e,r){return i(Math.min(e[D],r[D]),Math.min(e[F],r[F]),Math.max(e[R],r[R]),Math.max(e[T],r[T]))}function w(t,e,r){var n=t;t===e&&(n=i());for(var o=D,c=R;o<=F&&!(e[c]<r[o]||e[o]>r[c]);o+=1,c+=1)n[o]=Math.max(e[o],r[o]),n[c]=Math.min(e[c],r[c]);return o!==F+1&&s(n),t===e&&a(t,n),t}function x(t,e){return!(t[R]<=e[D]||t[D]>=e[R]||t[T]<=e[F]||t[F]>=e[T])}function k(t,e){return!(e[D]<t[D]||e[R]>t[R]||e[F]<t[F]||e[T]>t[T])}function S(t,e){return e[D]>=t[D]&&e[D]<=t[R]&&e[F]>=t[F]&&e[F]<=t[T]}function O(t,e,r){return t!==e&&a(t,e),h(e)?(t[D]=r[D],t[R]=r[D],t[F]=r[F],t[T]=r[F]):(r[D]<t[D]?t[D]=r[D]:r[D]>t[R]&&(t[R]=r[D]),r[F]<t[F]?t[F]=r[F]:r[F]>t[T]&&(t[T]=r[F])),t}function E(t,e,r){t[D]=e[D]+r[0],t[F]=e[F]+r[1],t[R]=e[R]+r[0],t[T]=e[T]+r[1]}function M(t,e,r,n){var o=t;t===e&&(o=i()),s(o);var c=I.a.set(I.a.create(),e[D],e[F]),u=I.a.create();return n(u,c,r),O(o,o,u),c[D]=e[R],n(u,c,r),O(o,o,u),c[F]=e[T],n(u,c,r),O(o,o,u),c[D]=e[D],n(u,c,r),O(o,o,u),t===e&&a(t,o),t}function C(t,e,r){return M(t,e,r,I.a.transformMat2)}function P(t,e,r){return M(t,e,r,I.a.transformMat2d)}Object.defineProperty(e,"__esModule",{value:!0}),r.d(e,"MINX",function(){return D}),r.d(e,"MINY",function(){return F}),r.d(e,"MAXX",function(){return R}),r.d(e,"MAXY",function(){return T}),e.set=n,e.create=i,e.clone=o,e.copy=a,e.initEmpty=s,e.initInfinity=c,e.initSizeFromOrigin=u,e.initSizeFromLocation=l,e.initCenterExtents=f,e.isEmpty=h,e.isInfinite=p,e.equals=d,e.getSize=_,e.getExtents=v,e.getCenter=y,e.expand=b,e.area=m,e.hull=g,e.intersection=w,e.overlaps=x,e.contains=k,e.containsPt=S,e.encapsulatePt=O,e.translate=E,e.transformMat2=C,e.transformMat2d=P;var j=r(6),A=r(5),I=r(3),D=0,F=1,R=2,T=3,B={BOX_SIDES:4}},function(t,e,r){"use strict";function n(t){return o.a.setMatrixArrayType(t)}function i(t){a=t}Object.defineProperty(e,"__esModule",{value:!0}),r.d(e,"EPSILON",function(){return a}),e.setMatrixArrayType=n,e.setEpsilon=i;var o=r(6),a=o.a.EPSILON},function(t,e,r){"use strict";var n=r(1),i=r(27),o=r(28),a=(r(14),r(15),r(16),r(29),r(30));r(17),r(18);r.d(e,"a",function(){return n}),r.d(e,"b",function(){return i}),r.d(e,"c",function(){return o}),r.d(e,"d",function(){return a})},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&a(t,e)}function a(t,e){return(a=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function s(t){var e=l();return function(){var r,n=f(t);if(e){var i=f(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return c(this,r)}}function c(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?u(t):e}function u(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function l(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function f(t){return(f=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}var h=function(t){for(var e=arguments.length,r=new Array(e>1?e-1:0),n=1;n<e;n++)r[n-1]=arguments[n];var a=t?function(t){function e(){for(var t,o=arguments.length,a=new Array(o),s=0;s<o;s++)a[s]=arguments[s];return i(this,e),t=n.call.apply(n,[this].concat(a)),r.forEach(function(e){if("function"==typeof e.prototype.initializer){var r;(r=e.prototype.initializer).call.apply(r,[u(t)].concat(a))}}),t}o(e,t);var n=s(e);return e}(t):function(){},c=function(e,r){Object.getOwnPropertyNames(r).concat(Object.getOwnPropertySymbols(r)).forEach(function(n){n.match(/^(?:constructor|prototype|arguments|caller|name|bind|call|apply|toString|length)$/)||t&&n.match(/^(?:initializer)$/)||Object.defineProperty(e,n,Object.getOwnPropertyDescriptor(r,n))})};return r.forEach(function(t){c(a.prototype,t.prototype),c(a,t)}),a};e.a=h},function(t,e,r){"use strict";function n(t,e,r){return t<e?e:t>r?r:t}function i(t){return t<0?0:t>1?1:t}function o(t,e,r){return t*(1-r)+e*r}var a=r(5);Math.QUATER_PI=.25*Math.PI,Math.HALF_PI=.5*Math.PI,Math.HALF_NPI=-.5*Math.PI,Math.TWO_PI=2*Math.PI,Math.NPI=-Math.PI,Math.NQUATER_PI=.25*Math.NPI,Math.NHALF_PI=.5*Math.NPI,Math.NTWO_PI=2*Math.NPI,Math.INV_PI=1/Math.PI,Math.RAD_TO_DEG=180/Math.PI,Math.DEG_TO_RAD=Math.PI/180,Math.clamp=n,Math.clamp01=i,Math.lerp=o,Math.floatingPtEquals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=null!==r?r:a.EPSILON;return Math.abs(t-e)<=n*Math.max(1,Math.abs(t),Math.abs(e))},e.a=Math},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return O});var d=r(4),_=r(0),v=r(3),y=r(2),b=r(19),m=r(21),g=r(11),w=r(7),x=r(10),k=r(12),S=function(t){function e(t){var n;return i(this,e),n=r.call(this,["changed:xform","changed:style","changed:order","changed:visibility","changed:geom"]),n._aabox=d.create(),n._zIndex=t&&t.zIndex?t.zIndex:0,n._visible=!0,n._geomDirty=!1,n._fullXform=y.a.create(),n}s(e,t);var r=u(e);return a(e,[{key:"zIndex",get:function(){return this._zIndex},set:function(t){if(!Number.isInteger(t))throw new Error("zIndex must be an integer");if(t!==this._zIndex){var e=this._zIndex;this._zIndex=t,this.fire("changed:order",{attr:"zIndex",prevVal:e,currVal:this._zIndex})}return this}},{key:"aabox",get:function(){return this._updateAABox(),this._aabox}},{key:"visible",get:function(){return this._visible},set:function(t){if("boolean"!=typeof t)throw new Error("visible must be a boolean");return t!==this._visible&&(this._visible=t,this.fire("changed:visibility",{attr:"visible",prevVal:!this._visible,currVal:this._visible})),this}}]),e}(k.a),O=function(t){function e(t){var n;i(this,e),n=r.call(this,t),n._stateStack=[];var o=t.debug;return n._doDebugDraw="boolean"==typeof o&&o&&"function"==typeof n._drawDebug,n}s(e,t);var r=u(e);return a(e,[{key:"save",value:function(){var t=new x.a;return x.a.copyBasicStyle(this,t),t.zIndex=this.zIndex,this._stateStack.push(t),this}},{key:"restore",value:function(){var t=this._stateStack.pop();return t&&(x.a.copyBasicStyle(t,this),this.zIndex=t.zIndex),this}},{key:"visible",get:function(){return this._visible&&(this.isFillVisible()||this.isStrokeVisible())}},{key:"getGlobalDimensions",value:function(){var t=v.a.create();return y.a.svd(null,t,null,this.globalXform),t[0]*=this.width,t[1]*=this.height,t}},{key:"containsPoint",value:function(t,e,r,n){var i=!1,o=this.aabox;return this.visible&&d.containsPt(o,e)&&(n.save(),n.setTransform(1,0,0,1,0,0),n.beginPath(),this._draw(n),n.strokeStyle="rgba(0,0,0,0)",n.lineWidth=this.strokeWidth+5,n.dashPattern=[],n.setTransform(1,0,0,1,0,0),n.stroke(),(this.isFillVisible()&&n.isPointInPath(t[0],t[1])||this.isStrokeVisible()&&n.isPointInStroke(t[0],t[1]))&&(i=!0),n.restore()),i}},{key:"renderBounds",value:function(t,e,r){t.save(),t.setTransform(1,0,0,1,0,0),r.setStrokeCtx(t);var n=_.create(),i=_.create(),o=_.create(),a=this.aabox;d.getCenter(i,a),d.getExtents(o,a),t.beginPath(),_.set(n,i[0]-o[0],i[1]-o[1]),_.transformMat2d(n,n,e),t.moveTo(n[0],n[1]),_.set(n,i[0]+o[0],i[1]-o[1]),_.transformMat2d(n,n,e),t.lineTo(n[0],n[1]),_.set(n,i[0]+o[0],i[1]+o[1]),_.transformMat2d(n,n,e),t.lineTo(n[0],n[1]),_.set(n,i[0]-o[0],i[1]+o[1]),_.transformMat2d(n,n,e),t.lineTo(n[0],n[1]),t.closePath(),t.setTransform(1,0,0,1,0,0),t.stroke(),t.restore()}},{key:"_localXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"_globalXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"render",value:function(t,e,r){var n=arguments.length>3&&void 0!==arguments[3]?arguments[3]:null,i=arguments.length>4&&void 0!==arguments[4]?arguments[4]:null;y.a.multiply(this._fullXform,e,this.globalXform),t.beginPath();var o=this._draw(t);(o||void 0===o)&&(this.isFillVisible()&&(null===n||Boolean(n))&&(r.setFillStyle(t,this),t.fill()),this.isStrokeVisible()&&(null===i||Boolean(i))&&(r.setStrokeStyle(t,this),t.setTransform(1,0,0,1,0,0),t.stroke()),this._doDebugDraw&&this._drawDebug(t))}},{key:"setStyle",value:function(t){return x.a.copyBasicStyle(t,this),this}},{key:"toJSON",value:function(){var t=this;return this._stateStack&&this._stateStack.length&&(t=this._stateStack[0]),Object.assign({visible:this.visible,zIndex:t.zIndex},x.a.toJSON(t),g.c.toJSON(this))}}],[{key:"shapeCompare",value:function(t,e){var r=t.zIndex,n=e.zIndex;if(r<n)return-1;if(r>n)return 1;var i=b.b.compareFillStyle(t,e);return i||(i=m.b.compareStrokeStyle(t,e)),i}}]),e}(Object(w.a)(S,Object(g.b)("changed:xform"),Object(b.a)("changed:style"),Object(m.a)("changed:style")))},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return y});var d=r(7),_=r(19),v=r(21),y=function(t){function e(){return i(this,e),r.apply(this,arguments)}s(e,t);var r=u(e);return a(e,null,[{key:"copyBasicStyle",value:function(t,e){_.b.copyFillStyle(t,e),v.b.copyStrokeStyle(t,e)}},{key:"toJSON",value:function(t){return Object.assign(_.b.toJSON(t),v.b.toJSON(t))}}]),e}(Object(d.a)(function t(){i(this,t)},_.b,v.b))},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t,e,r,n,i){return l.a.identity(t),l.a.translate(t,t,[n[0]+i[0],n[1]+i[1]]),l.a.rotate(t,t,p.a.DEG_TO_RAD*e),l.a.scale(t,t,r),l.a.translate(t,t,[-i[0],-i[1]]),t}function s(t){t.forEach(function(t){t._xformDirty=!0,s(t._children)})}function c(t){return Object(h.a)(null,d,function(){function e(){n(this,e)}return o(e,[{key:"pivot",get:function(){return u.clone(this._pivot)},set:function(e){if(!u.equals(e,this._pivot)){var r=[this._pivot[0],this._pivot[1]];u.copy(this._pivot,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"pivot",prevVal:r,currVal:e})}return this}},{key:"setPosition",value:function(e){if(!u.equals(e,this._pos)){var r=[this._pos[0],this._pos[1]];u.copy(this._pos,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"position",prevVal:r,currVal:e})}return this}},{key:"translate",value:function(e){if(e[0]||e[1]){var r=[this._pos[0],this._pos[1]];u.addVec2(this._pos,this._pos,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"position",prevVal:r,currVal:[this._pos[0],this._pos[1]]})}return this}},{key:"setScale",value:function(e){if(!f.a.equals(e,this._scale)){var r=[this._scale[0],this._scale[1]];f.a.copy(this._scale,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"size",prevVal:r,currVal:e})}return this}},{key:"scale",value:function(e){if(1!==e[0]||1!==e[1]){var r=[this._scale[0],this._scale[1]];f.a.multiply(this._scale,this._scale,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"size",prevVal:r,currVal:[this._scale[0],this._scale[1]]})}return this}},{key:"setRotation",value:function(e){var r=e%360;if(r!==this._rotDeg){var n=this._rotDeg;this._rotDeg=r,this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"orientation",prevVal:n,curral:this._rotDeg})}}},{key:"rotate",value:function(e){if(e){var r=this._rotDeg;this._rotDeg+=e,this._rotDeg%=360,this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"orientation",prevVal:r,curral:this._rotDeg})}return this}},{key:"setTransformations",value:function(e,r,n,i,o){var a=[],c=[],l=[];if(!(void 0===e||void 0===r||p.a.floatingPtEquals(e,this._pos[0])&&p.a.floatingPtEquals(r,this._pos[1]))){var h=u.clone(this._pos);this._pos[0]=e,this._pos[1]=r,a.push("position"),c.push(h),l.push(u.clone(this._pos))}if(!(void 0===n||void 0===i||p.a.floatingPtEquals(n,this._scale[0])&&p.a.floatingPtEquals(i,this._scale[1]))){var d=f.a.clone(this._scale);f.a.set(this._scale,n,i),a.push("size"),c.push(d),l.push(f.a.clone(this._scale))}if(void 0!==o){var _=o%360;if(!p.a.floatingPtEquals(_,this._rotDeg)){var v=this._rotDeg;this._rotDeg=_,a.push("orientation"),c.push(v),l.push(this._rotDeg)}}return a.length&&(this._lxformDirty=!0,s(this._children),this.fire(t,{attrs:a,prevVals:c,currVals:l})),this}}]),e}())}e.a=a,r.d(e,"c",function(){return d}),e.b=c;var u=r(0),l=r(2),f=r(3),h=r(7),p=r(8),d=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"_initTransformFromOptions",value:function(t){t&&(void 0!==t.position&&this.setPosition(t.position),void 0!==t.scale&&this.setScale(t.scale),void 0!==t.rotation&&this.setRotation(t.rotation),void 0!==t.pivot&&(this.pivot=t.pivot))}},{key:"initializer",value:function(t){this._localXform=l.a.create(),this._lxformDirty=!1,this._pivot=u.create(0,0),this._pos=u.create(0,0),this._scale=f.a.fromValues(1,1),this._rotDeg=0,this._globalXform=l.a.create(),this._xformDirty=!1,this._parent=null,this._children=new Set,this._initTransformFromOptions(t)}},{key:"addChildXform",value:function(t){this._children.has(t)||(this._children.add(t),t._parent&&t._parent.removeChild(t),t._parent=this,t._xformDirty=!0,s(t._children))}},{key:"removeChildXform",value:function(t){this._children.delete(t)}},{key:"unparentXform",value:function(){this._parent&&(this._parent.removeChild(this),this._parent=null,l.a.copy(this._globalXform,this.localXform))}},{key:"pivot",get:function(){return u.clone(this._pivot)},set:function(t){return u.copy(this._pivot,t),this._lxformDirty=!0,s(this._children),this}},{key:"pivotRef",get:function(){return this._pivot}},{key:"parent",get:function(){return this._parent}},{key:"getPosition",value:function(){return f.a.clone(this._pos)}},{key:"getPositionRef",value:function(){return this._pos}},{key:"getWorldPosition",value:function(){var t=this.globalXform;return u.create(t[4],t[5])}},{key:"setPosition",value:function(t){u.copy(this._pos,t),this._lxformDirty=!0,s(this._children)}},{key:"translate",value:function(t){return(t[0]||t[1])&&(u.addVec2(this._pos,this._pos,t),this._lxformDirty=!0,s(this._children)),this}},{key:"getScale",value:function(){return f.a.clone(this._scale)}},{key:"getScaleRef",value:function(){return this._scale}},{key:"setScale",value:function(t){return f.a.copy(this._scale,t),this._lxformDirty=!0,s(this._children),this}},{key:"scale",value:function(t){return 1===t[0]&&1===t[1]||(f.a.multiply(this._scale,this._scale,t),this._lxformDirty=!0,s(this._children)),this}},{key:"getRotation",value:function(){return this._rotDeg}},{key:"setRotation",value:function(t){return this._rotDeg=t,this._lxformDirty=!0,s(this._children),this}},{key:"rotate",value:function(t){return t&&(this._rotDeg+=t,this._lxformDirty=!0,s(this._children)),this}},{key:"_dirtyChildren",value:function(){s(this._children)}},{key:"_updatelocalxform",value:function(){this._lxformDirty&&(a(this._localXform,this._rotDeg,this._scale,this._pos,this._pivot),this._localXformUpdated&&this._localXformUpdated(),this._lxformDirty=!1)}},{key:"_updateglobalxform",value:function(){(this._lxformDirty||this._xformDirty)&&(this._updatelocalxform(),this._parent?l.a.multiply(this._globalXform,this._parent.globalXform,this._localXform):l.a.copy(this._globalXform,this._localXform),this._globalXformUpdated&&this._globalXformUpdated(),this._xformDirty=!1)}},{key:"localXform",get:function(){return this._updatelocalxform(),this._localXform}},{key:"globalXform",get:function(){return this._updateglobalxform(),this._globalXform}}],[{key:"toJSON",value:function(t){var e=t.getPositionRef(),r=t.getScaleRef(),n=t.pivotRef;return{position:[e[0],e[1]],scale:[r[0],r[1]],rotation:t.getRotation(),pivot:[n[0],n[1]]}}}]),t}()},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t,e,r,n){var i=this;if(r>=e.length)return 0;var o=0,s=null;return s=t.get(e[r]),s&&(o=a(s[0],e,r+1,n),s[1].forEach(function(t){return t.call(i,n)}),o+=s[1].length),o}function s(t,e){var r=-1,n=t[0],i=t[1];i.length&&e.forEach(function(t){(r=i.indexOf(t))>=0&&i.splice(r,1)}),n.forEach(function(t){s(t,e)})}function c(t){var e=t;if("string"==typeof t)e=[t];else if(!Array.isArray(t))throw new Error("Input must be an array of strings");return e}r.d(e,"a",function(){return u});var u=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"initializer",value:function(t){this._listeners=new Map,this.registerEvents(t)}},{key:"registerEvents",value:function(t){var e=this;if(t){var r=c(t);if("string"==typeof t)r=[t];else if(!Array.isArray(t))throw new Error("Events must be an array of strings");r.forEach(function(t){for(var r=t.split(":"),n=e._listeners,i=0;i<r.length;i+=1){var o=n.get(r[i]);o||(o=[new Map,[]],n.set(r[i],o)),n=o[0]}})}}},{key:"on",value:function(t,e){var r=this;return c(t).forEach(function(t){var n=t.split(":"),i=r._listeners,o=null;n.forEach(function(e){if(!(o=i.get(e))){var r=[];throw i.forEach(function(t,e){return r.push(e)}),new Error("".concat(t," is not a valid event type. The registered event types at this level are [").concat(r,"]"))}i=o[0]}),o[1].indexOf(e)<0&&o[1].push(e)}),this}},{key:"off",value:function(t,e){var r=this,n=c(t),i=e;return Array.isArray(i)||(i=[e]),n.forEach(function(t){var e=t.split(":"),n=r._listeners,o=null,a=0;for(a=0;a<e.length&&(o=n.get(e[a]));a+=1)n=o[0];o&&s(o,i)}),this}},{key:"once",value:function(t,e){var r=this,n=function n(i){r.off(t,n),e.call(r,i)};return this.on(t,n),this}},{key:"fire",value:function(t,e){var r=t.split(":"),n={type:t,target:this};return Object.assign(n,e),a(this._listeners,r,0,n),this._eventParent&&(n={},Object.getOwnPropertyNames(e).forEach(function(t){n[t]=e[t]}),this._eventParent.fire(t,n)),this}},{key:"listens",value:function(t){for(var e=t.split(":"),r=this._listeners,n=null,i=0;i<e.length&&(n=r.get(e[i]));i+=1)r=n[0];return n||this._eventParent&&this._eventParent.listens(t)}},{key:"setEventedParent",value:function(t,e){return this._eventParent=t,this._eventParentData=e,this}}]),t}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function v(t,e,r,n){m.isEmpty(t)?(t[0]=e[0],t[2]=e[0],n[0]=n[2]=r,t[1]=e[1],t[3]=e[1],n[1]=n[3]=r):(e[0]<t[0]?(t[0]=e[0],n[0]=r):e[0]>t[2]&&(t[2]=e[0],n[2]=r),e[1]<t[1]?(t[1]=e[1],n[1]=r):e[1]>t[3]&&(t[3]=e[1],n[3]=r))}function y(t,e,r){var n=e[0]*r[1]-r[0]*e[1];return t[0]+=(e[0]+r[0])*n,t[1]+=(e[1]+r[1])*n,n}function b(t){return Array.isArray(t)||ArrayBuffer&&ArrayBuffer.isView(t)}r.d(e,"a",function(){return E});var m=r(4),g=r(0),w=r(2),x=r(9),k=r(8),S=r(23),O=w.a.create(),E=function(t){function e(t){var n;i(this,e);var o=t.verts||[];if(n=r.call(this,t),!b(o)||0===o.length||b(o[0])&&o.length<1||!b(o[0])&&(o.length<2||o.length%2!=0))throw new Error("PolyLine shapes must be initialized with an array of 2d points and contain at least 1 points");n._extentIndices=[-1,-1,-1,-1],n._localaabox=m.create(),n._verts=[],n._centroid=g.create(),m.initEmpty(n._aabox);var a=0,s=0;if(b(o[0])){for(s=0;s<o.length-1;s+=1)n._verts.push(g.clone(o[s])),v(n._aabox,o[s],s,n._extentIndices),a+=y(n._centroid,o[s],o[s+1]);n._verts.push(g.clone(o[s])),v(n._aabox,o[s],s,n._extentIndices),a+=y(n._centroid,o[s],o[0])}else{n._verts.push(g.create(o[0],o[1])),v(n._aabox,n._verts[0],0,n._extentIndices);var c=1;for(s=2;s<o.length-2;s+=2,c+=1)n._verts.push(g.create(o[s],o[s+1])),v(n._aabox,n._verts[c],c,n._extentIndices),a+=y(n._centroid,n._verts[c-1],n._verts[c]);n._verts.push(g.create(o[s],o[s+1])),v(n._aabox,n._verts[c],c,n._extentIndices),a+=y(n._centroid,n._verts[c],n._verts[0])}a*=.5,n._centroid[0]/=6*a,n._centroid[1]/=6*a;var u=g.create();return m.getCenter(u,n._aabox),n.pivot=u,n._verts.length<3?n._convexHull=n._verts.map(function(t,e){return e}):n._convexHull=Object(S.a)(n._verts),n}u(e,t);var r=f(e);return a(e,[{key:"getDimensions",value:function(){return[this.width,this.height]}},{key:"width",get:function(){return this._updateAABox(),!this._verts.length||this._extentIndices[0]<0||this._extentIndices[2]<0?0:this._verts[this._extentIndices[2]][0]-this._verts[this._extentIndices[0]][0]}},{key:"height",get:function(){return this._updateAABox(),!this._verts.length||this._extentIndices[0]<0||this._extentIndices[2]<0?0:this._verts[this._extentIndices[3]][1]-this._verts[this._extentIndices[1]][1]}},{key:"vertsRef",get:function(){return this._verts}},{key:"numVerts",get:function(){return this._verts.length}},{key:"_collapseVerts",value:function(){var t=this;g.set(this._pivot,0,0);var e=this.localXform;if(w.a.equals(e,O))return!1;m.initEmpty(this._aabox);for(var r=0;r<this._verts.length;r+=1)g.transformMat2d(this._verts[r],this._verts[r],e);return this._verts.length<3?this._convexHull=this._verts.map(function(t,e){return e}):this._convexHull=Object(S.a)(this._verts),this._convexHull.forEach(function(e){v(t._aabox,t._verts[e],e,t._extentIndices)}),this.setTransformations(0,0,1,1,0),!0}},{key:"translateVert",value:function(t,e){if(t>=this._verts.length)throw new Error("Cannot translate vertex at index ".concat(t,". There are only ").concat(this._verts.length," vertices in the polygon."));if(e[0]||e[1]){var r=g.clone(this._verts[t]),n=g.clone(this._verts[t]);g.addVec2(n,n,e),this._collapseVerts(),this._resetAABox=!0,this._geomDirty=!0,g.copy(n),this.fire("changed:geom",{attr:"verts[".concat(t,"]"),prevVal:r,currVal:n})}return this}},{key:"setVertPosition",value:function(t,e){if(t>=this._verts.length)throw new Error("Cannot translate vertex at index ".concat(t,". There are only ").concat(this._verts.length," vertices in the polygon."));if(!g.equals(e,this._verts[t])){var r=g.clone(this._verts[t]);this._collapseVerts(),g.copy(this._verts[t],e),this._resetAABox=!0,this._geomDirty=!0,this.fire("changed:geom",{attr:"verts[".concat(t,"]"),prevVal:r,currVal:e})}}},{key:"insertVert",value:function(t,e){var r=k.a.min(k.a.max(t,0),this._verts.length);return this._collapseVerts(),t>=this._verts.length?(this._verts.push(g.clone(e)),r=this._verts.length-1):this._verts.splice(t,0,g.clone(e)),this._resetAABox=!0,this._geomDirty=!0,this.fire("changed:geom:addvert",{attr:"verts[".concat(r,"]"),currVal:e}),r}},{key:"appendVert",value:function(t){return this.insertVert(this._verts.length,t)}},{key:"removeVert",value:function(t){if(t>=this._verts.length||t<0)throw new Error("Cannot remove vertex ".concat(t,". Invalid index. There are only ").concat(this._verts.length," vertices in the shape."));var e=this._verts[t];return this._verts.splice(t,1),this._collapseVerts(),this._resetAABox=!0,this._geomDirty=!0,this.fire("changed:geom:removevert",{attr:"verts[".concat(t,"]"),currVal:e}),t}},{key:"_rebuildAABox",value:function(){var t=this;m.initEmpty(this._aabox),this._verts.length<3?this._convexHull=this._verts.map(function(t,e){return e}):this._convexHull=Object(S.a)(this._verts),this._convexHull.forEach(function(e){v(t._aabox,t._verts[e],e,t._extentIndices)});var e=g.create(0,0);m.getCenter(e,this._aabox),this.pivot=e}},{key:"_updateAABox",value:function(){var t=this;if(this._resetAABox&&(this._rebuildAABox(),this._resetAABox=!1),this._boundsOutOfDate||this._geomDirty){m.initEmpty(this._aabox);var e=g.create(),r=this.globalXform;if(this._convexHull.forEach(function(n){m.encapsulatePt(t._aabox,t._aabox,g.transformMat2d(e,t._verts[n],r))}),this._boundsOutOfDate=!1,this._geomDirty){var n=g.create();n[0]=this._verts[this._extentIndices[0]][0]+.5*(this._verts[this._extentIndices[2]][0]-this._verts[this._extentIndices[0]][0]),n[1]=this._verts[this._extentIndices[1]][1]+.5*(this._verts[this._extentIndices[3]][1]-this._verts[this._extentIndices[1]][1]),this.pivot=n,this._geomDirty=!1}}}},{key:"_draw",value:function(t){var e=!1;if(this._verts.length>=2){t.setTransform(1,0,0,1,0,0);var r=g.create();g.transformMat2d(r,this._verts[0],this._fullXform),t.moveTo(r[0],r[1]);for(var n=1;n<this._verts.length;n+=1)g.transformMat2d(r,this._verts[n],this._fullXform),t.lineTo(r[0],r[1]);e=!0}return e}},{key:"toJSON",value:function(){return Object.assign({type:"PolyLine",verts:this.vertsRef.map(function(t){return[t[0],t[1]]})},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(x.a);E.aaboxEncapsulatePt=v},function(t,e,r){"use strict";function n(){var t=new i.ARRAY_TYPE(9);return i.ARRAY_TYPE!=Float32Array&&(t[1]=0,t[2]=0,t[3]=0,t[5]=0,t[6]=0,t[7]=0),t[0]=1,t[4]=1,t[8]=1,t}e.a=n;var i=r(1)},function(t,e,r){"use strict";function n(t,e){return t[0]=e[12],t[1]=e[13],t[2]=e[14],t}function i(t,e){var r=e[0]+e[5]+e[10],n=0;return r>0?(n=2*Math.sqrt(r+1),t[3]=.25*n,t[0]=(e[6]-e[9])/n,t[1]=(e[8]-e[2])/n,t[2]=(e[1]-e[4])/n):e[0]>e[5]&&e[0]>e[10]?(n=2*Math.sqrt(1+e[0]-e[5]-e[10]),t[3]=(e[6]-e[9])/n,t[0]=.25*n,t[1]=(e[1]+e[4])/n,t[2]=(e[8]+e[2])/n):e[5]>e[10]?(n=2*Math.sqrt(1+e[5]-e[0]-e[10]),t[3]=(e[8]-e[2])/n,t[0]=(e[1]+e[4])/n,t[1]=.25*n,t[2]=(e[6]+e[9])/n):(n=2*Math.sqrt(1+e[10]-e[0]-e[5]),t[3]=(e[1]-e[4])/n,t[0]=(e[8]+e[2])/n,t[1]=(e[6]+e[9])/n,t[2]=.25*n),t}e.b=n,e.a=i;r(1)},function(t,e,r){"use strict";function n(){var t=new l.ARRAY_TYPE(4);return l.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0,t[2]=0),t[3]=1,t}function i(t,e,r){r*=.5;var n=Math.sin(r);return t[0]=n*e[0],t[1]=n*e[1],t[2]=n*e[2],t[3]=Math.cos(r),t}function o(t,e,r){r*=.5;var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c+a*s,t[1]=i*c+o*s,t[2]=o*c-i*s,t[3]=a*c-n*s,t}function a(t,e,r){r*=.5;var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c-o*s,t[1]=i*c+a*s,t[2]=o*c+n*s,t[3]=a*c-i*s,t}function s(t,e,r){r*=.5;var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c+i*s,t[1]=i*c-n*s,t[2]=o*c+a*s,t[3]=a*c-o*s,t}function c(t,e,r,n){var i=e[0],o=e[1],a=e[2],s=e[3],c=r[0],u=r[1],f=r[2],h=r[3],p=void 0,d=void 0,_=void 0,v=void 0,y=void 0;return d=i*c+o*u+a*f+s*h,d<0&&(d=-d,c=-c,u=-u,f=-f,h=-h),1-d>l.EPSILON?(p=Math.acos(d),_=Math.sin(p),v=Math.sin((1-n)*p)/_,y=Math.sin(n*p)/_):(v=1-n,y=n),t[0]=v*i+y*c,t[1]=v*o+y*u,t[2]=v*a+y*f,t[3]=v*s+y*h,t}function u(t,e){var r=e[0]+e[4]+e[8],n=void 0;if(r>0)n=Math.sqrt(r+1),t[3]=.5*n,n=.5/n,t[0]=(e[5]-e[7])*n,t[1]=(e[6]-e[2])*n,t[2]=(e[1]-e[3])*n;else{var i=0;e[4]>e[0]&&(i=1),e[8]>e[3*i+i]&&(i=2);var o=(i+1)%3,a=(i+2)%3;n=Math.sqrt(e[3*i+i]-e[3*o+o]-e[3*a+a]+1),t[i]=.5*n,n=.5/n,t[3]=(e[3*o+a]-e[3*a+o])*n,t[o]=(e[3*o+i]+e[3*i+o])*n,t[a]=(e[3*a+i]+e[3*i+a])*n}return t}e.b=n,e.e=o,e.f=a,e.g=s,r.d(e,"a",function(){return d}),r.d(e,"c",function(){return _}),r.d(e,"d",function(){return v}),r.d(e,"h",function(){return y});var l=r(1),f=r(14),h=r(17),p=r(18),d=(p.b,p.g,p.c),_=(p.l,p.a,p.k,p.d),v=(p.i,p.h),y=p.m,b=p.j;p.f,p.e,function(){var t=h.a(),e=h.d(1,0,0),r=h.d(0,1,0)}(),function(){var t=n(),e=n()}(),function(){var t=f.a()}()},function(t,e,r){"use strict";function n(){var t=new u.ARRAY_TYPE(3);return u.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0,t[2]=0),t}function i(t){var e=t[0],r=t[1],n=t[2];return Math.sqrt(e*e+r*r+n*n)}function o(t,e,r){var n=new u.ARRAY_TYPE(3);return n[0]=t,n[1]=e,n[2]=r,n}function a(t,e){var r=e[0],n=e[1],i=e[2],o=r*r+n*n+i*i;return o>0&&(o=1/Math.sqrt(o),t[0]=e[0]*o,t[1]=e[1]*o,t[2]=e[2]*o),t}function s(t,e){return t[0]*e[0]+t[1]*e[1]+t[2]*e[2]}function c(t,e,r){var n=e[0],i=e[1],o=e[2],a=r[0],s=r[1],c=r[2];return t[0]=i*c-o*s,t[1]=o*a-n*c,t[2]=n*s-i*a,t}e.a=n,e.d=o,e.f=a,e.c=s,e.b=c,r.d(e,"e",function(){return l});var u=r(1),l=i;!function(){var t=n()}()},function(t,e,r){"use strict";function n(){var t=new y.ARRAY_TYPE(4);return y.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0,t[2]=0,t[3]=0),t}function i(t){var e=new y.ARRAY_TYPE(4);return e[0]=t[0],e[1]=t[1],e[2]=t[2],e[3]=t[3],e}function o(t,e,r,n){var i=new y.ARRAY_TYPE(4);return i[0]=t,i[1]=e,i[2]=r,i[3]=n,i}function a(t,e){return t[0]=e[0],t[1]=e[1],t[2]=e[2],t[3]=e[3],t}function s(t,e,r,n,i){return t[0]=e,t[1]=r,t[2]=n,t[3]=i,t}function c(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t[2]=e[2]+r[2],t[3]=e[3]+r[3],t}function u(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t[2]=e[2]*r,t[3]=e[3]*r,t}function l(t){var e=t[0],r=t[1],n=t[2],i=t[3];return Math.sqrt(e*e+r*r+n*n+i*i)}function f(t){var e=t[0],r=t[1],n=t[2],i=t[3];return e*e+r*r+n*n+i*i}function h(t,e){var r=e[0],n=e[1],i=e[2],o=e[3],a=r*r+n*n+i*i+o*o;return a>0&&(a=1/Math.sqrt(a),t[0]=r*a,t[1]=n*a,t[2]=i*a,t[3]=o*a),t}function p(t,e){return t[0]*e[0]+t[1]*e[1]+t[2]*e[2]+t[3]*e[3]}function d(t,e,r,n){var i=e[0],o=e[1],a=e[2],s=e[3];return t[0]=i+n*(r[0]-i),t[1]=o+n*(r[1]-o),t[2]=a+n*(r[2]-a),t[3]=s+n*(r[3]-s),t}function _(t,e){return t[0]===e[0]&&t[1]===e[1]&&t[2]===e[2]&&t[3]===e[3]}function v(t,e){var r=t[0],n=t[1],i=t[2],o=t[3],a=e[0],s=e[1],c=e[2],u=e[3];return Math.abs(r-a)<=y.EPSILON*Math.max(1,Math.abs(r),Math.abs(a))&&Math.abs(n-s)<=y.EPSILON*Math.max(1,Math.abs(n),Math.abs(s))&&Math.abs(i-c)<=y.EPSILON*Math.max(1,Math.abs(i),Math.abs(c))&&Math.abs(o-u)<=y.EPSILON*Math.max(1,Math.abs(o),Math.abs(u))}e.b=i,e.g=o,e.c=a,e.l=s,e.a=c,e.k=u,e.h=l,e.m=f,e.j=h,e.d=p,e.i=d,e.f=_,e.e=v;var y=r(1);!function(){var t=n()}()},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t){var e=Object(s.a)(t,"fillColor");return Object(c.a)(null,u,function(){function t(){n(this,t)}return o(t,[{key:"initializer",value:function(t){this._fillColor=new e("red",this),this._initFillStyleFromOptions(t)}}]),t}())}r.d(e,"b",function(){return u}),e.a=a;var s=r(20),c=r(7),u=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"_initFillStyleFromOptions",value:function(t){t&&(void 0!==t.fillColor&&(this.fillColor=t.fillColor),void 0!==t.fillOpacity&&(this.fillOpacity=t.fillOpacity))}},{key:"initializer",value:function(t){this._fillColor=new s.b("black"),this._initFillStyleFromOptions(t)}},{key:"fillColor",get:function(){return this._fillColor.value},set:function(t){return this._fillColor.value=t,this}},{key:"fillOpacity",get:function(){return this._fillColor.opacity},set:function(t){return this._fillColor.opacity=t,this}},{key:"packedFillColor",get:function(){return this._fillColor.packedValue},set:function(t){return this._fillColor.packedValue=t,this}},{key:"isFillVisible",value:function(){return this._fillColor.opacity>0}},{key:"isTransparent",value:function(){return this._fillColor.isTransparent()}},{key:"setFillCtx",value:function(t){t.fillStyle=this.fillColor}}],[{key:"copyFillStyle",value:function(t,e){void 0===t.packedFillColor?(void 0!==t.fillColor&&(e.fillColor=t.fillColor),void 0!==t.fillOpacity&&(e.fillOpacity=t.fillOpacity)):e.packedFillColor=t.packedFillColor}},{key:"compareFillStyle",value:function(t,e){var r=t.isFillVisible(),n=e.isFillVisible();return r!==n?r-n:t.packedFillColor-e.packedFillColor}},{key:"toJSON",value:function(t){return{fillColor:t.fillColor}}}]),t}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e,r){return(i="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=o(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function o(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=h(t)););return t}function a(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&s(t,e)}function s(t,e){return(s=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function c(t){var e=f();return function(){var r,n=h(t);if(e){var i=h(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return u(this,r)}}function u(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?l(t):e}function l(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function f(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function h(t){return(h=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function p(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function d(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function _(t,e,r){return e&&d(t.prototype,e),r&&d(t,r),t}function v(t){return(255&t)/255}function y(t){return w.a.floor(255*w.a.clamp01(t))}function b(t){return"rgba(".concat(t>>>24,", ").concat((16711680&t)>>16,", ").concat((65280&t)>>8,", ").concat(v(t),")")}function m(t){if("string"!=typeof t)throw new Error("".concat(t," is not a valid color string"));var e=0,r=null;if(r=t.match(k))e=255,e|=w.a.clamp(Number.parseInt(r[3],10),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],10),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],10),0,255)<<24;else if(r=t.match(S))e=y(Number.parseFloat(r[4],10)),e|=w.a.clamp(Number.parseInt(r[3],10),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],10),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],10),0,255)<<24;else if(r=t.match(O))e=255,e|=w.a.clamp(Number.parseInt(r[3],16),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],16),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],16),0,255)<<24;else{if(!x.has(t))throw new Error("".concat(t," is not a valid color string"));r=x.get(t).match(O),e=255,e|=w.a.clamp(Number.parseInt(r[3],16),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],16),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],16),0,255)<<24}return e}function g(t,e){return function(r){function n(){return p(this,n),o.apply(this,arguments)}a(n,r);var o=c(n);return _(n,[{key:"initializer",value:function(t,e){this._eventHandler=e,i(h(n.prototype),"initializer",this).call(this,t)}},{key:"_checkPackedColorChanged",value:function(r){if(r!==this._color){var n=this._color,i=v(n),o=v(r);this._color=r,this._eventHandler.fire(t,{attr:e,prevVal:b(n),currVal:b(this._color)}),o!==i&&this._eventHandler.fire(t,{attr:"opacity",prevVal:i,currVal:o})}}},{key:"value",get:function(){return b(this._color)},set:function(t){var e=m(t);return this._checkPackedColorChanged(e),this}},{key:"packedValue",get:function(){return this._color},set:function(t){var e=0;return e|=t,this._checkPackedColorChanged(e),this}},{key:"opacity",get:function(){return v(this._color)},set:function(e){if("number"!=typeof e)throw new Error("Opacity must be a number between 0-1");var r=255&this._color,n=y(e);return n!==r&&(this._color&=4294967040,this._color|=n,this._eventHandler.fire(t,{attr:"opacity",prevVal:r/255,currVal:n/255})),this}}]),n}(E)}r.d(e,"b",function(){return E}),e.a=g;var w=r(8),x=new Map([["aliceblue","#F0F8FF"],["antiquewhite","#FAEBD7"],["aqua","#00FFFF"],["aquamarine","#7FFFD4"],["azure","#F0FFFF"],["beige","#F5F5DC"],["bisque","#FFE4C4"],["black","#000000"],["blanchedalmond","#FFEBCD"],["blue","#0000FF"],["blueviolet","#8A2BE2"],["brown","#A52A2A"],["burlywood","#DEB887"],["cadetblue","#5F9EA0"],["chartreuse","#7FFF00"],["chocolate","#D2691E"],["coral","#FF7F50"],["cornflowerblue","#6495ED"],["cornsilk","#FFF8DC"],["crimson","#DC143C"],["cyan","#00FFFF"],["darkblue","#00008B"],["darkcyan","#008B8B"],["darkgoldenrod","#B8860B"],["darkgray","#A9A9A9"],["darkgreen","#006400"],["darkkhaki","#BDB76B"],["darkmagenta","#8B008B"],["darkolivegreen","#556B2F"],["darkorange","#FF8C00"],["darkorchid","#9932CC"],["darkred","#8B0000"],["darksalmon","#E9967A"],["darkseagreen","#8FBC8F"],["darkslateblue","#483D8B"],["darkslategray","#2F4F4F"],["darkturquoise","#00CED1"],["darkviolet","#9400D3"],["deeppink","#FF1493"],["deepskyblue","#00BFFF"],["dimgray","#696969"],["dodgerblue","#1E90FF"],["firebrick","#B22222"],["floralwhite","#FFFAF0"],["forestgreen","#228B22"],["fuchsia","#FF00FF"],["gainsboro","#DCDCDC"],["ghostwhite","#F8F8FF"],["gold","#FFD700"],["goldenrod","#DAA520"],["gray","#808080"],["green","#008000"],["greenyellow","#ADFF2F"],["honeydew","#F0FFF0"],["hotpink","#FF69B4"],["indianred","#CD5C5C"],["indigo","#4B0082"],["ivory","#FFFFF0"],["khaki","#F0E68C"],["lavender","#E6E6FA"],["lavenderblush","#FFF0F5"],["lawngreen","#7CFC00"],["lemonchiffon","#FFFACD"],["lightblue","#ADD8E6"],["lightcoral","#F08080"],["lightcyan","#E0FFFF"],["lightgoldenrodyellow","#FAFAD2"],["lightgray","#D3D3D3"],["lightgreen","#90EE90"],["lightpink","#FFB6C1"],["lightsalmon","#FFA07A"],["lightseagreen","#20B2AA"],["lightskyblue","#87CEFA"],["lightslategray","#778899"],["lightsteelblue","#B0C4DE"],["lightyellow","#FFFFE0"],["lime","#00FF00"],["limegreen","#32CD32"],["linen","#FAF0E6"],["magenta","#FF00FF"],["maroon","#800000"],["mediumaquamarine","#66CDAA"],["mediumblue","#0000CD"],["mediumorchid","#BA55D3"],["mediumpurple","#9370DB"],["mediumseagreen","#3CB371"],["mediumslateblue","#7B68EE"],["mediumspringgreen","#00FA9A"],["mediumturquoise","#48D1CC"],["mediumvioletred","#C71585"],["midnightblue","#191970"],["mintcream","#F5FFFA"],["mistyrose","#FFE4E1"],["moccasin","#FFE4B5"],["navajowhite","#FFDEAD"],["navy","#000080"],["oldlace","#FDF5E6"],["olive","#808000"],["olivedrab","#6B8E23"],["orange","#FFA500"],["orangered","#FF4500"],["orchid","#DA70D6"],["palegoldenrod","#EEE8AA"],["palegreen","#98FB98"],["paleturquoise","#AFEEEE"],["palevioletred","#DB7093"],["papayawhip","#FFEFD5"],["peachpuff","#FFDAB9"],["peru","#CD853F"],["pink","#FFC0CB"],["plum","#DDA0DD"],["powderblue","#B0E0E6"],["purple","#800080"],["rebeccapurple","#663399"],["red","#FF0000"],["rosybrown","#BC8F8F"],["royalblue","#4169E1"],["saddlebrown","#8B4513"],["salmon","#FA8072"],["sandybrown","#F4A460"],["seagreen","#2E8B57"],["seashell","#FFF5EE"],["sienna","#A0522D"],["silver","#C0C0C0"],["skyblue","#87CEEB"],["slateblue","#6A5ACD"],["slategray","#708090"],["snow","#FFFAFA"],["springgreen","#00FF7F"],["steelblue","#4682B4"],["tan","#D2B48C"],["teal","#008080"],["thistle","#D8BFD8"],["tomato","#FF6347"],["turquoise","#40E0D0"],["violet","#EE82EE"],["wheat","#F5DEB3"],["white","#FFFFFF"],["whitesmoke","#F5F5F5"],["yellow","#FFFF00"],["yellowgreen","#9ACD32"]]),k=/^rgb\s*\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})\s*\)\s*$/i,S=/^rgba\s*\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*([0,1](?:\.\d*)?)\s*\)\s*$/i,O=/^#([0-9,a-f,A-F]{2})([0-9,a-f,A-F]{2})([0-9,a-f,A-F]{2})\s*$/i,E=function(){function t(e){p(this,t);for(var r=arguments.length,n=new Array(r>1?r-1:0),i=1;i<r;i++)n[i-1]=arguments[i];this.initializer.apply(this,[e].concat(n))}return _(t,[{key:"initializer",value:function(t){this._color=0,t&&(this.value=t)}},{key:"value",get:function(){return b(this._color)},set:function(t){return this._color=m(t),this}},{key:"packedValue",get:function(){return this._color},set:function(t){return this._color=0,this._color|=t,this}},{key:"opacity",get:function(){return v(this._color)},set:function(t){if("number"!=typeof t)throw new Error("Opacity must be a number between 0-1");var e=255&this._color,r=y(t);return r!==e&&(this._color&=4294967040,this._color|=r),this}},{key:"isTransparent",value:function(){return v(this._color)<1}}]),t}()},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t){if("number"!=typeof t)throw new Error("Stroke width must be a number")}function s(t){var e=-1;if("string"!=typeof t||(e=_.indexOf(t.toLowerCase()))<0)throw new Error("Line join must be a string and must be one of [".concat(_.join(", "),"]"));return e}function c(t){var e=-1;if("string"!=typeof t||(e=y.indexOf(t.toLowerCase()))<0)throw new Error("Line cap must be a string and must be one of [".concat(y.join(", "),"]"));return e}function u(t){if(!t||!Array.isArray(t)||t.length%2!=0)throw new Error("The dash pattern must be an array with an even number of numbers (or an empty array)")}function l(t){if("number"!=typeof t)throw new Error("The dash offset must be a number")}function f(t){var e=Object(h.a)(t,"strokeColor");return Object(p.a)(null,b,function(){function r(){n(this,r)}return o(r,[{key:"initializer",value:function(t){this._strokeColor=new e("black",this),this._strokeWidth=0,this._lineJoin=d.MITER,this._lineCap=v.BUTT,this._dashPattern=[],this._dashOffset=0,this._initStrokeStyleFromOptions(t)}},{key:"strokeWidth",get:function(){return this._strokeWidth},set:function(e){if(a(e),e!==this._strokeWidth){var r=this._strokeWidth;this._strokeWidth=e,this.fire(t,{attr:"strokeWidth",prevVal:r,curral:this._strokeWidth})}return this}},{key:"lineJoin",get:function(){return _[this._lineJoin]},set:function(e){var r=s(e);if(r!==this._lineJoin){var n=this._lineJoin;this._lineJoin=r,this.fire(t,{attr:"lineJoin",prevVal:n,curral:this._lineJoin})}return this}},{key:"lineCap",get:function(){return y[this._lineCap]},set:function(e){var r=c(e);if(r!==this._lineCap){var n=this._lineCap;this._lineCap=r,this.fire(t,{attr:"lineCap",prevVal:n,curral:this._lineCap})}return this}},{key:"dashPattern",get:function(){return this._dashPattern.slice()},set:function(e){u(e);var r=!1;if(e.length===this._dashPattern.length){for(var n=0;n<e.length;n+=1)if(e[n]!==this._dashPattern[n]){r=!0;break}}else r=!0;if(r){var i=this._dashPattern;this._dashPattern=e.slice(),this.fire(t,{attr:"dashPattern",prevVal:i,curral:this._dashPattern.slice()})}return this}},{key:"dashOffset",get:function(){return this._dashOffset},set:function(e){if(l(e),e!==this._dashOffset){var r=this._dashOffset;this._dashOffset=e,this._dashPattern.length&&this.fire(t,{attr:"dashOffset",prevVal:r,curral:this._dashOffset})}return this}}]),r}())}r.d(e,"b",function(){return b}),e.a=f;var h=r(20),p=r(7),d={MITER:0,BEVEL:1,ROUND:2},_=["miter","bevel","round"],v={BUTT:0,SQUARE:1,ROUND:2},y=["butt","square","round"],b=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"_initStrokeStyleFromOptions",value:function(t){t&&(void 0!==t.strokeColor&&(this.strokeColor=t.strokeColor),void 0!==t.strokeOpacity&&(this.strokeOpacity=t.strokeOpacity),void 0!==t.strokeWidth&&(this.strokeWidth=t.strokeWidth),void 0!==t.lineMiter&&(this.lineJoin=t.lineMiter),void 0!==t.lineCap&&(this.lineCap=t.lineCap),void 0!==t.dashPattern&&(this.dashPattern=t.dashPattern),void 0!==t.dashOffset&&(this.dashOffset=t.dashOffset))}},{key:"initializer",value:function(t){this._strokeColor=new h.b("black"),this._strokeWidth=0,this._lineJoin=d.MITER,this._lineCap=v.BUTT,this._dashPattern=[],this._dashOffset=0,this._initStrokeStyleFromOptions(t)}},{key:"strokeColor",get:function(){return this._strokeColor.value},set:function(t){return this._strokeColor.value=t,this}},{key:"strokeOpacity",get:function(){return this._strokeColor.opacity},set:function(t){this._strokeColor.opacity=t}},{key:"packedStrokeColor",get:function(){return this._strokeColor.packedValue},set:function(t){this._strokeColor.packedValue=t}},{key:"strokeWidth",get:function(){return this._strokeWidth},set:function(t){return a(t),this._strokeWidth=t,this}},{key:"lineJoin",get:function(){return _[this._lineJoin]},set:function(t){var e=s(t);return this._lineJoin=e,this}},{key:"lineCap",get:function(){return y[this._lineJoin]},set:function(t){var e=c(t);return this._lineCap=e,this}},{key:"dashPattern",get:function(){return this._dashPattern.slice()},set:function(t){return u(t),this._dashPattern=t.slice(),this}},{key:"dashOffset",get:function(){return this._dashOffset},set:function(t){return l(t),this._dashOffset=t,this}},{key:"isStrokeVisible",value:function(){return this._strokeColor.opacity>0&&this._strokeWidth>0}},{key:"isTransparent",value:function(){return this._strokeColor.isTransparent()}},{key:"setStrokeCtx",value:function(t){t.strokeStyle=this.strokeColor,t.lineWidth=this._strokeWidth,t.lineJoin=this._lineJoin,t.lineCap=this._lineCap,t.setLineDash(this._dashPattern),t.lineDashOffset=this._dashOffset}}],[{key:"copyStrokeStyle",value:function(t,e){void 0===t.packedStrokeColor?(void 0!==t.strokeColor&&(e.strokeColor=t.strokeColor),void 0!==t.strokeOpacity&&(e.strokeOpacity=t.strokeOpacity)):e.packedStrokeColor=t.packedStrokeColor,void 0!==t.strokeWidth&&(e.strokeWidth=t.strokeWidth),void 0!==t.lineJoin&&(e.lineJoin=t.lineJoin),void 0!==t.lineCap&&(e.lineCap=t.lineCap),void 0!==t.dashPattern&&(e.dashPattern=t.dashPattern),void 0!==t.dashOffset&&(e.dashOffset=t.dashOffset)}},{key:"compareStrokeStyle",value:function(t,e){var r=t.isStrokeVisible(),n=e.isStrokeVisible();if(r!==n)return r-n;if(r=t.packedStrokeColor,n=e.packedStrokeColor,r!==n)return r-n;if(r=t.strokeWidth,n=e.strokeWidth,r!==n)return r-n;if(r=t._lineJoin,n=e._lineJoin,r!==n)return r-n;if(r=t._lineCap,n=e._lineCap,r!==n)return r-n;if(r=t._dashPattern,n=e._dashPattern,r.length===n.length&&r.length>0){for(var i=0;i<r.length;i+=1)if(r[i]!==n[i])return r[i]-n[i];return t.dashOffset-e.dashOffset}return r.length-n.length}},{key:"toJSON",value:function(t){return{strokeColor:t.strokeColor,strokeWidth:t.strokeWidth,lineJoin:t.lineJoin,lineCap:t.lineCap,dashPattern:t.dashPattern,dashOffset:t.dashOffset}}}]),t}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function d(t,e){t&&" ".concat(t.className," ").indexOf(" ".concat(e," "))<0&&(t.className+=(t.className?" ":"")+e)}function _(t){var e=document.createElement("div");d(e,"mapd-draw-canvas-container");var r=document.createElement("canvas"),n=r.getContext("2d"),i=b.a(n);return d(r,"mapd-draw-canvas"),r.style.position="absolute",r.style.pointerEvents="none",e.appendChild(r),t.appendChild(e),{canvasContainer:e,canvas:r,canvasContext:n,ratio:i}}function v(t,e,r,n,i){t.forEach(function(t){e.set(t,{shapeObj:t,shapeId:r.shapeId,shapeIdx:-1}),t.on(["changed:order","changed:visibility","changed:style"],n),t.on(["changed:geom","changed:visibility","changed:xform"],i),r.shapeId+=1})}function y(t,e,r,n){var i=[];return t.forEach(function(t){var o=e.get(t);o&&i.push(o.shapeIdx),e.delete(t),t.off(["changed"],[r,n])}),i}r.d(e,"a",function(){return A});var b=r(33),m=r(0),g=r(9),w=r(10),x=r(34),k=r(35),S=r(12),O=r(36),E=r.n(O),M=["mousedown","mouseup","mousemove","click","dblclick","mouseover","mouseout"],C=["top","bottom","left","right"],P={MOUSEDOWN:"mousedown",MOUSEUP:"mouseup",MOUSEMOVE:"mousemove",CLICK:"click",DBLCLICK:"dblclick",MOUSEOVER:"mouseover",MOUSEOUT:"mouseout",SHAPE_ADD:"shape:add",SHAPE_DELETE:"shape:delete"},j=function(t){function e(){var t;i(this,e);for(var n=arguments.length,o=new Array(n),a=0;a<n;a++)o[a]=arguments[a];return t=r.call.apply(r,[this].concat(o)),t._defaults={packedFillColor:t.packedFillColor,packedStrokeColor:t.packedStrokeColor,strokeWidth:t.strokeWidth,lineJoin:t.lineJoin,lineCap:t.lineCap,dashPattern:t.dashPattern,dashOffset:t.dashOffset},t}s(e,t);var r=u(e);return a(e,[{key:"setFillStyle",value:function(t,e){e.packedFillColor!==this.packedFillColor&&(this.packedFillColor=e.packedFillColor,t.fillStyle=this.fillColor)}},{key:"setStrokeStyle",value:function(t,e){e.packedStrokeColor!==this.packedStrokeColor&&(this.packedStrokeColor=e.packedStrokeColor,t.strokeStyle=this.strokeColor),e.strokeWidth!==this._strokeWidth&&(this.strokeWidth=e.strokeWidth,t.lineWidth=this._strokeWidth),e.lineJoin!==this._lineJoin&&(this.lineJoin=e.lineJoin,t.lineJoin=this._lineJoin),e.lineCap!==this._lineCap&&(this.lineCap=e.lineCap,t.lineCap=this._lineCap);var r=e._dashPattern,n=!1;if(r.length===this._dashPattern.length){for(var i=0;i<r.length;i+=1)if(r[i]!==this._dashPattern[i]){n=!0;break}}else n=!0;n&&(this.dashPattern=r,t.setLineDash(this._dashPattern)),e.dashOffset!==this._dashOffset&&(this.dashOffset=e.dashOffset,t.lineDashOffset=this._dashOffset)}},{key:"applyDefaults",value:function(t){var e=this;Object.getOwnPropertyNames(this._defaults).forEach(function(t){e[t]=e._defaults[t]}),this.setFillCtx(t),this.setStrokeCtx(t)}}]),e}(w.a),A=function(t){function e(t,n){var o;return i(this,e),o=r.call(this),o._init(t,n),o}s(e,t);var r=u(e);return a(e,[{key:"destroy",value:function(){var t=this;this._destroyCanvas(),this._objects&&(this._objects.forEach(function(e,r){r.off("changed",[t._reorderCb,t._redrawCb])}),this._objects.clear(),this._sortedObjs=[],this._reorderedObjIdxs.clear())}},{key:"_resize",value:function(t){var e=0;this._parent.offsetWidth&&(e=Math.max(e,this._parent.offsetWidth-this._margins.left-this._margins.right));var r=0;if(this._parent.offsetHeight&&(r=Math.max(r,this._parent.offsetHeight-this._margins.top-this._margins.bottom)),this._drawCanvas.width=e*this._pixelRatio,this._drawCanvas.height=r*this._pixelRatio,this._drawCanvas.style.left="".concat(this._margins.left,"px"),this._drawCanvas.style.top="".concat(this._margins.top,"px"),this._drawCanvas.style.width="".concat(e,"px"),this._drawCanvas.style.height="".concat(r,"px"),this._camera);else{var n=t&&t.projectionDimensions?t.projectionDimensions:[e,r];this._camera=new k.a([0,0,e,r],n,!!t.flipY&&Boolean(t.flipY)),this._camera.setPosition(t&&t.cameraPosition?t.cameraPosition:[e/2,r/2]),this._camera.on("changed",this._rerenderCb)}this._rerenderCb()}},{key:"_mousedownCB",value:function(t){t.target===this._parent&&this.fire("mousedown",{originalEvent:t})}},{key:"_mouseupCB",value:function(t){t.target===this._parent&&this.fire("mouseup",{originalEvent:t})}},{key:"_mousemoveCB",value:function(t){t.target===this._parent&&this.fire("mousemove",{originalEvent:t})}},{key:"_clickCB",value:function(t){t.target===this._parent&&this.fire("click",{originalEvent:t})}},{key:"_dblclickCB",value:function(t){t.target===this._parent&&this.fire("dblclick",{originalEvent:t})}},{key:"_mouseoverCB",value:function(t){t.target===this._parent&&this.fire("mouseover",{originalEvent:t})}},{key:"_mouseoutCB",value:function(t){t.target===this._parent&&this.fire("mouseout",{originalEvent:t})}},{key:"_enableEvents",value:function(){this.registerEvents(M);for(var t=M.map(function(t){return"_".concat(t,"CB")}),e=0;e<M.length;e+=1)document.addEventListener(M[e],this[t[e]],!0)}},{key:"_disableEvents",value:function(){for(var t=M.map(function(t){return"_".concat(t,"CB")}),e=0;e<M.length;e+=1)document.removeEventListener(M[e],this[t[e]],!0)}},{key:"_initCanvas",value:function(t,e){var r=this,n=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;this._margins=e&&e.margins?Object.assign({},e.margins):{},C.forEach(function(t){"number"!=typeof r._margins[t]&&(r._margins[t]=0)});var i=_(t),o=i.canvasContainer,a=i.canvas,s=i.canvasContext,c=i.ratio;this._container=o,this._drawCanvas=a,this._drawCtx=s,this._pixelRatio=c,this._parent=t,Object(x.a)(["_resize"],this),this._resize(e),this._resizeSensor=new E.a(t,this._resize),(n||null===n&&e&&e.enableEvents)&&this._enableEvents()}},{key:"_destroyCanvas",value:function(){this._drawCanvas&&this._disableEvents(),this._parent&&(this._parent.removeChild(this._drawCanvas),this._resizeSensor&&this._resizeSensor.detach(this._parent,this._resize)),this._drawCanvas=null,this._drawCtx=null,this._parent=null}},{key:"_init",value:function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;this.registerEvents([P.SHAPE_ADD,P.SHAPE_DELETE]),Object(x.a)(["_reorderCb","_rerenderCb"],this),Object(x.a)(["_mousedownCB","_mouseupCB","_mousemoveCB","_clickCB","_dblclickCB","_mouseoverCB","_mouseoutCB"],this),this._renderFrameCb=this.renderAll.bind(this),this._renderRequestTime=0,this._ids={shapeId:1},this._objects=new Map,this._sortedObjs=[],this._reorderedObjIdxs=new Set,this._initCanvas(t,e,r),this._styleState=new j({fillColor:"red"})}},{key:"getContainer",value:function(){return this._parent}},{key:"getCanvasContainer",value:function(){return this._container}},{key:"getCanvas",value:function(){return this._drawCanvas}},{key:"sortedShapes",get:function(){return this._reorderedObjIdxs.size&&(console.assert(this._sortedObjs.length===this._objects.size,"Size mismatch when rendering objets. Something got out of sync - sorted objs length: ".concat(this._sortedObjs.length,", objects length: ").concat(this._objects.size)),this._sortedObjs.sort(g.a.shapeCompare),this._reorderedObjIdxs.clear()),this._sortedObjs}},{key:"margins",get:function(){var t=this,e={};return C.forEach(function(r){e[r]=t._margins[r]}),e},set:function(t){var e=this;C.forEach(function(r){"number"==typeof t[r]&&t[r]!==e._margins[r]&&(e._margins[r]=t.prop)}),this._resize()}},{key:"camera",get:function(){return this._camera}},{key:"viewport",get:function(){return this._camera.viewport},set:function(t){this._camera.viewport=t}},{key:"projectionDimensions",get:function(){return this._camera.projectionDimensions},set:function(t){return this._camera.projectionDimensions=t,this}},{key:"cameraPosition",get:function(){return this._camera.getPosition()},set:function(t){return this._camera.setPosition(t),this}},{key:"project",value:function(t,e){var r=this._camera.screenToWorldMatrix;return m.transformMat2d(t,e,r)}},{key:"unproject",value:function(t,e){var r=this._camera.worldToScreenMatrix;return m.transformMat2d(t,e,r)}},{key:"hasShape",value:function(t){return this._objects.has(t)}},{key:"addShape",value:function(t){var e=t;Array.isArray(e)||(e=[t]),v(e,this._objects,this._ids,this._reorderCb,this._rerenderCb),this.fire("shape:add",{shape:e});var r={target:e};return this._reorderCb(r),this}},{key:"deleteShape",value:function(t){var e=t;Array.isArray(e)||(e=[t]);for(var r=y(e,this._objects,this._reorderCb,this._rerenderCb),n=-1,i=0;i<e.length;i+=1)(n=this._sortedObjs.indexOf(e[i]))>=0&&this._sortedObjs.splice(n,1),this._reorderedObjIdxs.add(r[i]);return this._rerenderCb(),this.fire("shape:delete",{shape:e}),this}},{key:"deleteAllShapes",value:function(){return this.deleteShape(this.sortedShapes.slice()),this}},{key:"moveShapeToTop",value:function(t){if(this._objects.has(t)){var e=this.sortedShapes,r=e[e.length-1].zIndex;t.zIndex=r+1}}},{key:"moveShapeToBack",value:function(t){if(this._objects.has(t)){var e=this.sortedShapes,r=e[0].zIndex;t.zIndex=r}}},{key:"getShapesAsJSON",value:function(){return this.sortedShapes.map(function(t){return t.toJSON()})}},{key:"_rerenderCb",value:function(){window.requestAnimationFrame(this._renderFrameCb)}},{key:"_reorderCb",value:function(t){var e=this,r=t.target;Array.isArray(r)||(r=[t.target]),r.forEach(function(t){console.assert(t,"A changed event doesn't have an object");var r=e._objects.get(t);console.assert(r,"A changed event target isn't in the list of shapes ".concat(t)),r.shapeIdx<0&&(r.shapeIdx=e._sortedObjs.push(t)-1),e._reorderedObjIdxs.add(r.shapeIdx)}),this._rerenderCb()}},{key:"_renderShapes",value:function(t,e,r){var n=this,i=r.worldToScreenMatrix;e.forEach(function(e){e.visible&&e.render(t,i,n._styleState)})}},{key:"renderAll",value:function(t){if(t){if(t<=this._renderRequestTime)return;this._renderRequestTime=t}else this._renderRequestTime=performance.now();var e=this._drawCtx;if(e.clearRect(0,0,this._drawCanvas.offsetWidth,this._drawCanvas.offsetHeight),this._objects.size){e.save();var r=this.sortedShapes;this._styleState.applyDefaults(e),this._renderShapes(e,r,this._camera),e.restore()}}}]),e}(S.a);A.EventConstants=P},function(t,e,r){"use strict";function n(t,e,r){return(e[o]-t[o])*(r[a]-t[a])-(r[o]-t[o])*(e[a]-t[a])}function i(t){var e=[],r=t.length;if(r<3){for(var i=0;i<r;i+=1)e[i]=i;return e}var o=new Array(2*r+1);o.fill(-1);var a=r-2,s=a+3;o[a]=o[s]=2,n(t[0],t[1],t[2])>0?(o[a+1]=0,o[a+2]=1):(o[a+1]=1,o[a+2]=0);for(var c=3;c<r;c+=1)if(n(t[o[a]],t[o[a+1]],t[c])<=0||n(t[o[s-1]],t[o[s]],t[c])<=0){for(;o[a]>=0&&o[a+1]>=0&&n(t[o[a]],t[o[a+1]],t[c])<=0;)a+=1;for(a-=1,o[a]=c;o[s]>=0&&o[s+1]>=0&&n(t[o[s-1]],t[o[s]],t[c])<=0;)s-=1;s+=1,o[s]=c}var u=0;for(u=0;u<=s-a-1;u+=1)e[u]=o[a+u];return o[a+u]!==e[0]&&(e[u]=o[a+u]),e}e.a=i;var o=0,a=1},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return m});var v=r(4),y=r(9),b=r(0),m=function(t){function e(t){var n;return i(this,e),n=r.call(this,t),n._width=0,n._height=0,void 0!==t.width&&(n.width=t.width),void 0!==t.height&&(n.height=t.height),n}u(e,t);var r=f(e);return a(e,[{key:"getDimensions",value:function(){return[this._width,this._height]}},{key:"width",get:function(){return this._width},set:function(t){if("number"!=typeof t)throw new Error("Width must be a number");if(t!==this._width){var e=this._width;this._width=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"width",prevVal:e,currVal:this._width})}return this}},{key:"height",get:function(){return this._height},set:function(t){if("number"!=typeof t)throw new Error("Height must be a number");if(t!==this._height){var e=this._height;this._height=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"height",prevVal:e,currVal:this._height})}return this}},{key:"_updateAABox",value:function(){(this._geomDirty||this._boundsOutOfDate)&&(v.initCenterExtents(this._aabox,b.create(0,0),[this._width/2,this._height/2]),v.transformMat2d(this._aabox,this._aabox,this.globalXform),this._geomDirty=this._boundsOutOfDate=!1)}},{key:"_draw",value:function(t){t.setTransform(1,0,0,1,0,0);var e=this.width/2,r=this.height/2,n=b.create(-e,-r);b.transformMat2d(n,n,this._fullXform),t.moveTo(n[0],n[1]),b.set(n,e,-r),b.transformMat2d(n,n,this._fullXform),t.lineTo(n[0],n[1]),b.set(n,e,r),b.transformMat2d(n,n,this._fullXform),t.lineTo(n[0],n[1]),b.set(n,-e,r),b.transformMat2d(n,n,this._fullXform),t.lineTo(n[0],n[1]),t.closePath()}},{key:"toJSON",value:function(){return Object.assign({type:"Rect",width:this.width,height:this.height},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(y.a)},function(t,e,r){"use strict";Object.defineProperty(e,"__esModule",{value:!0});var n=r(26);r.n(n);r.o(n,"version")&&r.d(e,"version",function(){return n.version});var i=r(5);r.d(e,"Configure",function(){return i});var o=r(31);r.d(e,"ShapeBuilder",function(){return o.a});var a=r(22);r.d(e,"DrawEngine",function(){return a.a});var s=r(4);r.d(e,"AABox2d",function(){return s});var c=r(2);r.d(e,"Mat2d",function(){return c.a});var u=r(0);r.d(e,"Point2d",function(){return u});var l=r(39);r.d(e,"Mat2",function(){return l.a});var f=r(10);r.d(e,"BasicStyle",function(){return f.a});var h=r(3);r.d(e,"Vec2d",function(){return h.a});var p=r(40);r.d(e,"Circle",function(){return p.a});var d=r(24);r.d(e,"Rect",function(){return d.a});var _=r(41);r.d(e,"Poly",function(){return _.a});var v=r(13);r.d(e,"PolyLine",function(){return v.a});var y=r(42);r.d(e,"Point",function(){return y.a});var b=r(8);r.d(e,"Math",function(){return b.a});var m=r(23);r.d(e,"simpleHull_2D",function(){return m.a})},function(t,e){t.exports={name:"@mapd/mapd-draw",description:"A Utility Library for drawing and interacting with shapes using canvas",version:"1.1.0",homepage:"https://omnisci.com",bugs:"https://github.com/omnisci/mapd-draw/issues",main:"dist/mapd-draw.js",author:"MapD Technologies",license:"MIT",engines:{node:">=4.0.0"},repository:{type:"git",url:"git+https://github.com/omnisci/mapd-draw.git"},dependencies:{"css-element-queries":"^0.4.0","gl-matrix":"^2.3.2"},devDependencies:{"@babel/core":"^7.0.0","@babel/plugin-proposal-class-properties":"^7.0.0","@babel/plugin-proposal-decorators":"^7.0.0","@babel/plugin-proposal-do-expressions":"^7.0.0","@babel/plugin-proposal-export-default-from":"^7.0.0","@babel/plugin-proposal-export-namespace-from":"^7.0.0","@babel/plugin-proposal-function-bind":"^7.0.0","@babel/plugin-proposal-function-sent":"^7.0.0","@babel/plugin-proposal-json-strings":"^7.0.0","@babel/plugin-proposal-logical-assignment-operators":"^7.0.0","@babel/plugin-proposal-nullish-coalescing-operator":"^7.0.0","@babel/plugin-proposal-numeric-separator":"^7.0.0","@babel/plugin-proposal-optional-chaining":"^7.0.0","@babel/plugin-proposal-pipeline-operator":"^7.0.0","@babel/plugin-proposal-throw-expressions":"^7.0.0","@babel/plugin-syntax-dynamic-import":"^7.0.0","@babel/plugin-syntax-import-meta":"^7.0.0","@babel/preset-env":"^7.0.0","@babel/register":"^7.0.0","babel-eslint":"^10.0.1","babel-loader":"^8.0.0",chai:"^3.5.0",eslint:"^6.0.0","eslint-config-prettier":"^6.5.0","eslint-plugin-prettier":"^3.1.1","json-loader":"0.5.4",mocha:"^6.2.1","pre-commit":"^1.2.2",prettier:"1.18.2",webpack:"^3.12.0","webpack-dev-server":"^2.11.3"},scripts:{build:"npm run build:prod; npm run build:dev","build:prod":"npm run webpack","build:dev":"npm run webpack:dev",clean:"bash scripts/clean.sh","lint:fix":"eslint --rule 'prettier/prettier: 0' --fix $(find src -name \"*.js\" ! -name '*.spec.js'); prettier --write $(find src -name \"*.js\" ! -name '*.spec.js')",lint:"eslint $(find src -name \"*.js\" ! -name '*.spec.js')",start:"webpack-dev-server --config webpack.dev.config.js --content-base ./example --watch -d --open","watch:dev":"node node_modules/webpack/bin/webpack.js --progress --colors --watch --config webpack.dev.config.js",webpack:"node node_modules/webpack/bin/webpack.js","webpack:dev":"node node_modules/webpack/bin/webpack.js --config webpack.dev.config.js",test:"mocha --recursive --require @babel/register"},"pre-commit":["lint","test"]}},function(t,e,r){"use strict";function n(){var t=new M.ARRAY_TYPE(4);return M.ARRAY_TYPE!=Float32Array&&(t[1]=0,t[2]=0),t[0]=1,t[3]=1,t}function i(t){var e=new M.ARRAY_TYPE(4);return e[0]=t[0],e[1]=t[1],e[2]=t[2],e[3]=t[3],e}function o(t,e){return t[0]=e[0],t[1]=e[1],t[2]=e[2],t[3]=e[3],t}function a(t){return t[0]=1,t[1]=0,t[2]=0,t[3]=1,t}function s(t,e,r,n){var i=new M.ARRAY_TYPE(4);return i[0]=t,i[1]=e,i[2]=r,i[3]=n,i}function c(t,e,r,n,i){return t[0]=e,t[1]=r,t[2]=n,t[3]=i,t}function u(t,e){if(t===e){var r=e[1];t[1]=e[2],t[2]=r}else t[0]=e[0],t[1]=e[2],t[2]=e[1],t[3]=e[3];return t}function l(t,e){var r=e[0],n=e[1],i=e[2],o=e[3],a=r*o-i*n;return a?(a=1/a,t[0]=o*a,t[1]=-n*a,t[2]=-i*a,t[3]=r*a,t):null}function f(t,e){var r=e[0];return t[0]=e[3],t[1]=-e[1],t[2]=-e[2],t[3]=r,t}function h(t){return t[0]*t[3]-t[2]*t[1]}function p(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=r[0],c=r[1],u=r[2],l=r[3];return t[0]=n*s+o*c,t[1]=i*s+a*c,t[2]=n*u+o*l,t[3]=i*u+a*l,t}function d(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c+o*s,t[1]=i*c+a*s,t[2]=n*-s+o*c,t[3]=i*-s+a*c,t}function _(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=r[0],c=r[1];return t[0]=n*s,t[1]=i*s,t[2]=o*c,t[3]=a*c,t}function v(t,e){var r=Math.sin(e),n=Math.cos(e);return t[0]=n,t[1]=r,t[2]=-r,t[3]=n,t}function y(t,e){return t[0]=e[0],t[1]=0,t[2]=0,t[3]=e[1],t}function b(t){return"mat2("+t[0]+", "+t[1]+", "+t[2]+", "+t[3]+")"}function m(t){return Math.sqrt(Math.pow(t[0],2)+Math.pow(t[1],2)+Math.pow(t[2],2)+Math.pow(t[3],2))}function g(t,e,r,n){return t[2]=n[2]/n[0],r[0]=n[0],r[1]=n[1],r[3]=n[3]-t[2]*r[1],[t,e,r]}function w(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t[2]=e[2]+r[2],t[3]=e[3]+r[3],t}function x(t,e,r){return t[0]=e[0]-r[0],t[1]=e[1]-r[1],t[2]=e[2]-r[2],t[3]=e[3]-r[3],t}function k(t,e){return t[0]===e[0]&&t[1]===e[1]&&t[2]===e[2]&&t[3]===e[3]}function S(t,e){var r=t[0],n=t[1],i=t[2],o=t[3],a=e[0],s=e[1],c=e[2],u=e[3];return Math.abs(r-a)<=M.EPSILON*Math.max(1,Math.abs(r),Math.abs(a))&&Math.abs(n-s)<=M.EPSILON*Math.max(1,Math.abs(n),Math.abs(s))&&Math.abs(i-c)<=M.EPSILON*Math.max(1,Math.abs(i),Math.abs(c))&&Math.abs(o-u)<=M.EPSILON*Math.max(1,Math.abs(o),Math.abs(u))}function O(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t[2]=e[2]*r,t[3]=e[3]*r,t}function E(t,e,r,n){return t[0]=e[0]+r[0]*n,t[1]=e[1]+r[1]*n,t[2]=e[2]+r[2]*n,t[3]=e[3]+r[3]*n,t}Object.defineProperty(e,"__esModule",{value:!0}),e.create=n,e.clone=i,e.copy=o,e.identity=a,e.fromValues=s,e.set=c,e.transpose=u,e.invert=l,e.adjoint=f,e.determinant=h,e.multiply=p,e.rotate=d,e.scale=_,e.fromRotation=v,e.fromScaling=y,e.str=b,e.frob=m,e.LDU=g,e.add=w,e.subtract=x,e.exactEquals=k,e.equals=S,e.multiplyScalar=O,e.multiplyScalarAndAdd=E,r.d(e,"mul",function(){return C}),r.d(e,"sub",function(){return P});var M=r(1),C=p,P=x},function(t,e,r){"use strict";function n(){var t=new E.ARRAY_TYPE(6);return E.ARRAY_TYPE!=Float32Array&&(t[1]=0,t[2]=0,t[4]=0,t[5]=0),t[0]=1,t[3]=1,t}function i(t){var e=new E.ARRAY_TYPE(6);return e[0]=t[0],e[1]=t[1],e[2]=t[2],e[3]=t[3],e[4]=t[4],e[5]=t[5],e}function o(t,e){return t[0]=e[0],t[1]=e[1],t[2]=e[2],t[3]=e[3],t[4]=e[4],t[5]=e[5],t}function a(t){return t[0]=1,t[1]=0,t[2]=0,t[3]=1,t[4]=0,t[5]=0,t}function s(t,e,r,n,i,o){var a=new E.ARRAY_TYPE(6);return a[0]=t,a[1]=e,a[2]=r,a[3]=n,a[4]=i,a[5]=o,a}function c(t,e,r,n,i,o,a){return t[0]=e,t[1]=r,t[2]=n,t[3]=i,t[4]=o,t[5]=a,t}function u(t,e){var r=e[0],n=e[1],i=e[2],o=e[3],a=e[4],s=e[5],c=r*o-n*i;return c?(c=1/c,t[0]=o*c,t[1]=-n*c,t[2]=-i*c,t[3]=r*c,t[4]=(i*s-o*a)*c,t[5]=(n*a-r*s)*c,t):null}function l(t){return t[0]*t[3]-t[1]*t[2]}function f(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=r[0],l=r[1],f=r[2],h=r[3],p=r[4],d=r[5];return t[0]=n*u+o*l,t[1]=i*u+a*l,t[2]=n*f+o*h,t[3]=i*f+a*h,t[4]=n*p+o*d+s,t[5]=i*p+a*d+c,t}function h(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=Math.sin(r),l=Math.cos(r);return t[0]=n*l+o*u,t[1]=i*l+a*u,t[2]=n*-u+o*l,t[3]=i*-u+a*l,t[4]=s,t[5]=c,t}function p(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=r[0],l=r[1];return t[0]=n*u,t[1]=i*u,t[2]=o*l,t[3]=a*l,t[4]=s,t[5]=c,t}function d(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=r[0],l=r[1];return t[0]=n,t[1]=i,t[2]=o,t[3]=a,t[4]=n*u+o*l+s,t[5]=i*u+a*l+c,t}function _(t,e){var r=Math.sin(e),n=Math.cos(e);return t[0]=n,t[1]=r,t[2]=-r,t[3]=n,t[4]=0,t[5]=0,t}function v(t,e){return t[0]=e[0],t[1]=0,t[2]=0,t[3]=e[1],t[4]=0,t[5]=0,t}function y(t,e){return t[0]=1,t[1]=0,t[2]=0,t[3]=1,t[4]=e[0],t[5]=e[1],t}function b(t){return"mat2d("+t[0]+", "+t[1]+", "+t[2]+", "+t[3]+", "+t[4]+", "+t[5]+")"}function m(t){return Math.sqrt(Math.pow(t[0],2)+Math.pow(t[1],2)+Math.pow(t[2],2)+Math.pow(t[3],2)+Math.pow(t[4],2)+Math.pow(t[5],2)+1)}function g(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t[2]=e[2]+r[2],t[3]=e[3]+r[3],t[4]=e[4]+r[4],t[5]=e[5]+r[5],t}function w(t,e,r){return t[0]=e[0]-r[0],t[1]=e[1]-r[1],t[2]=e[2]-r[2],t[3]=e[3]-r[3],t[4]=e[4]-r[4],t[5]=e[5]-r[5],t}function x(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t[2]=e[2]*r,t[3]=e[3]*r,t[4]=e[4]*r,t[5]=e[5]*r,t}function k(t,e,r,n){return t[0]=e[0]+r[0]*n,t[1]=e[1]+r[1]*n,t[2]=e[2]+r[2]*n,t[3]=e[3]+r[3]*n,t[4]=e[4]+r[4]*n,t[5]=e[5]+r[5]*n,t}function S(t,e){return t[0]===e[0]&&t[1]===e[1]&&t[2]===e[2]&&t[3]===e[3]&&t[4]===e[4]&&t[5]===e[5]}function O(t,e){var r=t[0],n=t[1],i=t[2],o=t[3],a=t[4],s=t[5],c=e[0],u=e[1],l=e[2],f=e[3],h=e[4],p=e[5];return Math.abs(r-c)<=E.EPSILON*Math.max(1,Math.abs(r),Math.abs(c))&&Math.abs(n-u)<=E.EPSILON*Math.max(1,Math.abs(n),Math.abs(u))&&Math.abs(i-l)<=E.EPSILON*Math.max(1,Math.abs(i),Math.abs(l))&&Math.abs(o-f)<=E.EPSILON*Math.max(1,Math.abs(o),Math.abs(f))&&Math.abs(a-h)<=E.EPSILON*Math.max(1,Math.abs(a),Math.abs(h))&&Math.abs(s-p)<=E.EPSILON*Math.max(1,Math.abs(s),Math.abs(p))}Object.defineProperty(e,"__esModule",{value:!0}),e.create=n,e.clone=i,e.copy=o,e.identity=a,e.fromValues=s,e.set=c,e.invert=u,e.determinant=l,e.multiply=f,e.rotate=h,e.scale=p,e.translate=d,e.fromRotation=_,e.fromScaling=v,e.fromTranslation=y,e.str=b,e.frob=m,e.add=g,e.subtract=w,e.multiplyScalar=x,e.multiplyScalarAndAdd=k,e.exactEquals=S,e.equals=O,r.d(e,"mul",function(){return M}),r.d(e,"sub",function(){return C});var E=r(1),M=f,C=w},function(t,e,r){"use strict";var n=(r(1),r(16));r(15),n.a,n.a,n.c,n.d,n.h},function(t,e,r){"use strict";function n(){var t=new z.ARRAY_TYPE(2);return z.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0),t}function i(t){var e=new z.ARRAY_TYPE(2);return e[0]=t[0],e[1]=t[1],e}function o(t,e){var r=new z.ARRAY_TYPE(2);return r[0]=t,r[1]=e,r}function a(t,e){return t[0]=e[0],t[1]=e[1],t}function s(t,e,r){return t[0]=e,t[1]=r,t}function c(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t}function u(t,e,r){return t[0]=e[0]-r[0],t[1]=e[1]-r[1],t}function l(t,e,r){return t[0]=e[0]*r[0],t[1]=e[1]*r[1],t}function f(t,e,r){return t[0]=e[0]/r[0],t[1]=e[1]/r[1],t}function h(t,e){return t[0]=Math.ceil(e[0]),t[1]=Math.ceil(e[1]),t}function p(t,e){return t[0]=Math.floor(e[0]),t[1]=Math.floor(e[1]),t}function d(t,e,r){return t[0]=Math.min(e[0],r[0]),t[1]=Math.min(e[1],r[1]),t}function _(t,e,r){return t[0]=Math.max(e[0],r[0]),t[1]=Math.max(e[1],r[1]),t}function v(t,e){return t[0]=Math.round(e[0]),t[1]=Math.round(e[1]),t}function y(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t}function b(t,e,r,n){return t[0]=e[0]+r[0]*n,t[1]=e[1]+r[1]*n,t}function m(t,e){var r=e[0]-t[0],n=e[1]-t[1];return Math.sqrt(r*r+n*n)}function g(t,e){var r=e[0]-t[0],n=e[1]-t[1];return r*r+n*n}function w(t){var e=t[0],r=t[1];return Math.sqrt(e*e+r*r)}function x(t){var e=t[0],r=t[1];return e*e+r*r}function k(t,e){return t[0]=-e[0],t[1]=-e[1],t}function S(t,e){return t[0]=1/e[0],t[1]=1/e[1],t}function O(t,e){var r=e[0],n=e[1],i=r*r+n*n;return i>0&&(i=1/Math.sqrt(i),t[0]=e[0]*i,t[1]=e[1]*i),t}function E(t,e){return t[0]*e[0]+t[1]*e[1]}function M(t,e,r){var n=e[0]*r[1]-e[1]*r[0];return t[0]=t[1]=0,t[2]=n,t}function C(t,e,r,n){var i=e[0],o=e[1];return t[0]=i+n*(r[0]-i),t[1]=o+n*(r[1]-o),t}function P(t,e){e=e||1;var r=2*z.RANDOM()*Math.PI;return t[0]=Math.cos(r)*e,t[1]=Math.sin(r)*e,t}function j(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[2]*i,t[1]=r[1]*n+r[3]*i,t}function A(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[2]*i+r[4],t[1]=r[1]*n+r[3]*i+r[5],t}function I(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[3]*i+r[6],t[1]=r[1]*n+r[4]*i+r[7],t}function D(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[4]*i+r[12],t[1]=r[1]*n+r[5]*i+r[13],t}function F(t,e,r,n){var i=e[0]-r[0],o=e[1]-r[1],a=Math.sin(n),s=Math.cos(n);return t[0]=i*s-o*a+r[0],t[1]=i*a+o*s+r[1],t}function R(t,e){var r=t[0],n=t[1],i=e[0],o=e[1],a=r*r+n*n;a>0&&(a=1/Math.sqrt(a));var s=i*i+o*o;s>0&&(s=1/Math.sqrt(s));var c=(r*i+n*o)*a*s;return c>1?0:c<-1?Math.PI:Math.acos(c)}function T(t){return"vec2("+t[0]+", "+t[1]+")"}function B(t,e){return t[0]===e[0]&&t[1]===e[1]}function V(t,e){var r=t[0],n=t[1],i=e[0],o=e[1];return Math.abs(r-i)<=z.EPSILON*Math.max(1,Math.abs(r),Math.abs(i))&&Math.abs(n-o)<=z.EPSILON*Math.max(1,Math.abs(n),Math.abs(o))}Object.defineProperty(e,"__esModule",{value:!0}),e.create=n,e.clone=i,e.fromValues=o,e.copy=a,e.set=s,e.add=c,e.subtract=u,e.multiply=l,e.divide=f,e.ceil=h,e.floor=p,e.min=d,e.max=_,e.round=v,e.scale=y,e.scaleAndAdd=b,e.distance=m,e.squaredDistance=g,e.length=w,e.squaredLength=x,e.negate=k,e.inverse=S,e.normalize=O,e.dot=E,e.cross=M,e.lerp=C,e.random=P,e.transformMat2=j,e.transformMat2d=A,e.transformMat3=I,e.transformMat4=D,e.rotate=F,e.angle=R,e.str=T,e.exactEquals=B,e.equals=V,r.d(e,"len",function(){return N}),r.d(e,"sub",function(){return L}),r.d(e,"mul",function(){return X}),r.d(e,"div",function(){return W}),r.d(e,"dist",function(){return q}),r.d(e,"sqrDist",function(){return Y}),r.d(e,"sqrLen",function(){return H}),r.d(e,"forEach",function(){return J});var z=r(1),N=w,L=u,X=l,W=f,q=m,Y=g,H=x,J=function(){var t=n();return function(e,r,n,i,o,a){var s=void 0,c=void 0;for(r||(r=2),n||(n=0),c=i?Math.min(i*r+n,e.length):e.length,s=n;s<c;s+=r)t[0]=e[s],t[1]=e[s+1],o(t,t,a),e[s]=t[0],e[s+1]=t[1];return e}}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function v(t,e,r){var n=t.getBoundingClientRect(),i=0,o=0;return(i=e-n.left-t.clientLeft)>=0&&i<=t.clientWidth&&(o=r-n.top-t.clientTop)>=0&&o<=t.clientHeight}function y(t,e,r){var n=e.getBoundingClientRect();t[0]=r.clientX-n.left-e.clientLeft,t[1]=r.clientY-n.top-e.clientTop}function b(t,e,r,n,i,o){y(t,r,n),j.transformMat2d(e,t,o.screenToWorldMatrix);var a=i.shape;a instanceof T.a?P.a(a,i,t,e,o):a instanceof R.a?P.c(a,i,t,e,o):P.b(a,i,t,e,o)}function m(t,e){e.keys={altKey:t.altKey,ctrlKey:t.ctrlKey,shiftKey:t.shiftKey,metaKey:t.metaKey}}function g(t){var e=[];return t.forEach(function(t,r){e.push(r)}),e}function w(t,e,r,n,i,o){var a={unselectedShapes:g(r)};x(r),t.save();var s=e[e.length-1].zIndex;t.zIndex=s+1,A.a.copyBasicStyle(n,t),t.selected=!0;var c=null;return(o.scalable||o.rotatable)&&(c=new T.a(i||L,o),t.addChildXform(c)),r.set(t,c),a.selectedShapes=[t],a}function x(t){t.forEach(function(t,e){e.restore(),e.selected=!1,e.removeChildXform(t)}),t.clear()}function k(t,e){var r=[];return e.forEach(function(e){var n=t.get(e);e.restore(),e.selected=!1,e.removeChildXform(n),t.delete(e),r.push(e)}),r}function S(t,e){var r=document.querySelector("".concat("#".concat(e.id," canvas")));return{x:t.offsetX+r.offsetLeft,y:t.offsetY+r.offsetTop}}function O(t,e,r){var n=arguments.length>3&&void 0!==arguments[3]?arguments[3]:N.SVG_OFFSET,i=arguments.length>4&&void 0!==arguments[4]?arguments[4]:N.SVG_OFFSET,o=document.getElementById("cursor"),a=S(t,e);if(null===o){var s=document.createElement("span");s.setAttribute("id","cursor"),s.setAttribute("style","position: absolute; top: ".concat("".concat(a.y,"px"),"; left: ","".concat(a.x,"px"),"; width: 28px; height: 28px; background: ",r,"; cursor: none; z-index: 10; pointer-events: none; transform: translate(").concat(n,"px, ").concat(i,"px)")),e.appendChild(s)}else o.style.background===r?C(t,e):(o.style.background=r,C(t,e))}function E(){var t=document.getElementById("cursor");null!==t&&t.parentNode.removeChild(t)}function M(t,e,r){var n=arguments.length>3&&void 0!==arguments[3]&&arguments[3];t.style.cursor=e;for(var i=0;i<t.childNodes.length;i+=1)t.childNodes[i].style.cursor=e,null===r||!n&&"canvas"===t.childNodes[i].nodeName.toLowerCase()||(t.childNodes[i].style.pointerEvents=r)}function C(t,e){var r=document.getElementById("cursor"),n=S(t,e);null!==r&&(r.style.top="".concat("".concat(n.y,"px")),r.style.left="".concat("".concat(n.x,"px")))}r.d(e,"a",function(){return H});var P=r(32),j=r(0),A=r(10),I=r(22),D=r(2),F=r(13),R=r(37),T=r(38),B="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg transform='rotate(<degrees>,24,24)'%3E%3Cpolygon style='fill:%23ffffff;' points='16,20 16,12 4,24 16,36 16,28 32,28 32,36 44,24 32,12 32,20 '/%3E%3Cpolygon points='14,22 14,17 7,24 14,31 14,26 34,26 34,31 41,24 34,17 34,22 '/%3E%3C/g%3E%3C/svg%3E\") no-repeat",V="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg transform='rotate(<degrees>,24,24)'%3E%3Cpath style='fill:%23ffffff;' d='M25.9,4C16.6,4,8.8,11.2,7.4,20.8H6.7H3.3l1.6,2.9l3.8,7.1l1.8,3.3l1.8-3.3l3.8-7.1l1.6-2.9h-3.3h-0.1 c1.3-5.7,6.1-9.9,11.7-9.9c8,0,12.1,4.4,12.1,13.1c0,7.2-5.4,13.1-12.1,13.1h-2v2V42v2h2c10.4,0,18.8-9,18.8-20 C44.7,11.7,37.5,4,25.9,4L25.9,4z'/%3E%3Cpath d='M25.9,6c10.5,0,16.8,6.7,16.8,18c0,9.9-7.5,18-16.8,18v-2.9c7.8,0,14.1-6.8,14.1-15.1c0-5.6-1.8-15.1-14.1-15.1 c-7.4,0-13.4,6.1-14,13.9h2.4l-3.8,7.1l-3.8-7.1h2.5C9.7,13.4,17,6,25.9,6'/%3E%3C/g%3E%3C/svg%3E\") no-repeat",z={SELECTION_CHANGED:"draw:selectionChanged",DRAG_BEGIN:"draw:drag:begin",DRAG_END:"draw:drag:end"},N={SVG_OFFSET:-14,QUICK_CLICK_TIME:500,RIGHT_ANGLE:90,STRAIGHT_ANGLE:180,FORTY_FIVE_ANGLE:45},L={fillColor:"white",strokeColor:"black",strokeWidth:2},X=function(){var t=document.getElementById("cursor");null!==t&&(t.style.display="none")},W=function(){var t=document.getElementById("cursor");null!==t&&(t.style.display="block")},q=function(t){t.target.parentNode.style.cursor="default",X()},Y=function(t){t.target.parentNode.style.cursor="none",W()},H=function(t){function e(t,n){var o;return i(this,e),o=r.call(this,t,n),o._tmp_pt1=j.create(),o._tmp_pt2=j.create(),o}u(e,t);var r=f(e);return a(e,[{key:"_mousedownCB",value:function(t){if(v(this._drawCanvas,t.clientX,t.clientY)){this.timer=performance.now(),j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);var e=this._camera.worldToScreenMatrix,r=this.sortedShapes,n=-1,i=null,o=null;for(n=r.length-1;n>=0;n-=1){var a=this._objects.get(r[n]);if(r[n].selected){i=this._selectedShapes.get(r[n]),o=a;var s=null;if(i&&(s=i.containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)).hit){if(i instanceof R.a&&t.altKey&&s.controlIndex<r[n].numVerts)r[n].removeVert(s.controlIndex),i=null;else{var c=i.parent.localXform,u=D.a.clone(c);D.a.invert(u,u);var l=j.clone(this._tmp_pt2);j.transformMat2d(l,l,u),this._dragInfo=Object.assign({rotate:Boolean(s.rotate),controlIndex:s.controlIndex,startObjectPos:l,worldToObjectMatrix:u,startLocalPos:i.parent.getPosition(),startLocalScale:i.parent.getScale(),startLocalRot:i.parent.getRotation(),shapeWidth:i.parent.width,shapeHeight:i.parent.height},o)}break}if(r[n].containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)){i=r[n];break}}}if(n<0&&this._selectedShapes.size)this._selectedShapes.size&&this.fire(z.SELECTION_CHANGED,{unselectedShapes:g(this._selectedShapes),selectedShapes:[]}),this._dragInfo=null,x(this._selectedShapes);else if(i&&o&&(o.movable||o.rotatable||o.scalable)){var f=document.querySelector("".concat("#".concat(this._parent.id," > canvas")));null===f?(this._parent.addEventListener("mouseout",X),this._parent.addEventListener("mouseover",W)):(f.addEventListener("mouseout",q),f.addEventListener("mouseover",Y)),!this._dragInfo&&o.movable&&(this._dragInfo={startLocalPos:i.getPosition()}),this._dragInfo&&(this._dragInfo.shape=i,this._dragInfo.startPos=j.clone(this._tmp_pt1),this._dragInfo.startWorldPos=j.clone(this._tmp_pt2),this._dragInfo.objectToWorldMatrix=D.a.clone(i.globalXform),m(t,this._dragInfo),t.stopImmediatePropagation(),this.fire(z.DRAG_BEGIN,{shapes:g(this._selectedShapes)})),t.preventDefault()}}}},{key:"_mouseupCB",value:function(t){if(this._dragInfo&&this._dragInfo.shape){t.stopImmediatePropagation(),t.preventDefault();var e=document.querySelector("".concat("#".concat(this._parent.id," > canvas")));null===e?(this._parent.removeEventListener("mouseout",X),this._parent.removeEventListener("mouseover",W)):(e.removeEventListener("mouseout",q),e.removeEventListener("mouseover",Y)),this._dragInfo=null,this.fire(z.DRAG_END,{shapes:g(this._selectedShapes)})}else if(performance.now()-this.timer<N.QUICK_CLICK_TIME){j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);for(var r=this._camera.worldToScreenMatrix,n=this.sortedShapes,i=null,o=null,a=n.length-1;a>=0;a-=1)if(o=this._objects.get(n[a]),o.selectable&&n[a].containsPoint(this._tmp_pt1,this._tmp_pt2,r,this._drawCtx)){i=n[a];break}if(i&&!i.selected){var s=w(i,n,this._selectedShapes,this._selectStyle,this._xformStyle,o);this.fire(z.SELECTION_CHANGED,s)}}}},{key:"_mousemoveCB",value:function(t){if(v(this._drawCanvas,t.clientX,t.clientY)||this._dragInfo)if(this._dragInfo&&this._dragInfo.shape)C(t,this._parent),m(t,this._dragInfo),b(this._tmp_pt1,this._tmp_pt2,this._drawCanvas,t,this._dragInfo,this._camera),t.stopImmediatePropagation(),t.preventDefault();else if(!t.buttons&&this._selectedShapes.size){j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);var e=this._camera.worldToScreenMatrix,r=this.sortedShapes,n=0,i=this._camera.isYFlipped();for(n=r.length-1;n>=0;n-=1)if(r[n].selected){var o=this._objects.get(r[n]),a=this._selectedShapes.get(r[n]),s=null;if(M(this._parent,"none","none",!1),a&&(s=a.containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)).hit){if(a instanceof T.a)if(s.rotate){var c=r[n].getRotation();i?(c*=-1,1===s.controlIndex?c-=N.RIGHT_ANGLE:0===s.controlIndex?c+=N.STRAIGHT_ANGLE:2===s.controlIndex&&(c+=N.RIGHT_ANGLE)):0===s.controlIndex?c-=N.RIGHT_ANGLE:1===s.controlIndex?c+=N.STRAIGHT_ANGLE:3===s.controlIndex&&(c+=N.RIGHT_ANGLE),O(t,this._parent,"".concat(V.replace(/<degrees>/g,"".concat(c))))}else s.controlIndex<4?0===s.controlIndex||3===s.controlIndex?O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation()-N.FORTY_FIVE_ANGLE)))):1!==s.controlIndex&&2!==s.controlIndex||O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation()+N.FORTY_FIVE_ANGLE)))):s.controlIndex%2==0?O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation())))):O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation()+N.RIGHT_ANGLE))));else a instanceof R.a&&(M(this._parent,"none","none",!1),s.controlIndex>=r[n].numVerts?O(t,this._parent,"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpolygon style='fill:%23ffffff;' points='31.2,28 24.8,28 24.8,32.8 20,32.8 20,39.2 24.8,39.2 24.8,44 31.2,44 31.2,39.2 36,39.2 36,32.8 31.2,32.8 '/%3E %3Cpolygon style='fill:%23ffffff' points='12,32 12,4 32.3,24.3 20,24.3 19.7,24.6 '/%3E%3Cpolygon points='13.8,8.2 13.8,27.8 19,22.8 19.2,22.5 28,22.5 '/%3E%3Cpolyline points='29.6,29.6 29.6,34.4 34.4,34.4 34.4,37.6 29.6,37.6 29.6,42.4 26.4,42.4 26.4,37.6 21.6,37.6 21.6,34.4 26.4,34.4 26.4,29.6 29.6,29.6  '/%3E%3C/svg%3E\") no-repeat",-8,-6):t.altKey?O(t,this._parent,"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect style='fill:%23ffffff;' x='20' y='32.8' width='16' height='6.4'/%3E%3Cpolygon  style='fill:%23ffffff;' points='12,32 12,4 32.3,24.3 20,24.3 19.7,24.6 '/%3E%3Cpolygon points='13.8,8.2 13.8,27.8 19,22.8 19.2,22.5 28,22.5 '/%3E%3Cpolyline points='34.4,34.4 34.4,37.6 21.6,37.6 21.6,34.4 '/%3E%3C/svg%3E\") no-repeat",-8,-6):O(t,this._parent,"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath style='fill:%23ffffff;' d='M24,17.5c-3.6,0-6.5,2.9-6.5,6.5s2.9,6.5,6.5,6.5s6.5-2.9,6.5-6.5S27.6,17.5,24,17.5L24,17.5z'/%3E%3Cpath style='fill:%23ffffff;' d='M24,4L4,24l20,20l20-20L24,4z M31.5,31.5h-15v-15h15V31.5z'/%3E%3Cpolygon points='17,34 24,40.5 31,34  '/%3E%3Cpolygon points='31,14 24,7.5 17,14     '/%3E%3Cpolygon points='14,17 7.5,24 14,31   '/%3E%3Cpolygon points='34,31 40.5,24 34,17    '/%3E%3Cpath d='M24,20c2.2,0,4,1.8,4,4s-1.8,4-4,4s-4-1.8-4-4S21.8,20,24,20'/%3E%3C/svg%3E\") no-repeat",N.SVG_OFFSET,N.SVG_OFFSET));t.stopImmediatePropagation(),t.preventDefault();break}if(r[n].containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)){if(o&&o.movable){var u=document.getElementById("cursor");null!==u&&u.parentNode.removeChild(u),M(this._parent,"move",null),t.stopImmediatePropagation(),t.preventDefault()}break}}n<0&&(E(),M(this._parent,"default","auto",!1))}}},{key:"_clickCB",value:function(){}},{key:"_dblclickCB",value:function(t){if(v(this._drawCanvas,t.clientX,t.clientY)){j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);var e=this._camera.worldToScreenMatrix,r=this.sortedShapes,n=-1;for(n=r.length-1;n>=0;n-=1){var i=this._objects.get(r[n]);if(i.selectable&&r[n].containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)){if(i.editable&&r[n]instanceof F.a){var o=r[n],a=!1;if(r[n].selected){var s=this._selectedShapes.get(r[n]);s&&(o.restore(),o.removeChildXform(s),a=!(s instanceof T.a))}o.selected=!0,o.save();var c=r[r.length-1].zIndex;o.zIndex=c+1,A.a.copyBasicStyle(this._selectStyle,o);var u=null;a?(i.rotatable||i.scalable)&&(u=new T.a(this._xformStyle||L,i),o.addChildXform(u)):(u=new R.a(o,this._xformStyle),o.addChildXform(u)),this._selectedShapes.set(o,u)}else if(!r[n].selected){var l=w(r[n],r,this._selectedShapes,this._selectStyle,this._xformStyle,i);this.fire(z.SELECTION_CHANGED,l)}break}}n<0&&this._selectedShapes.size?(this._selectedShapes.size&&this.fire(z.SELECTION_CHANGED,{unselectedShapes:g(this._selectedShapes),selectedShapes:[]}),this._dragInfo=null,x(this._selectedShapes),E(),M(this._parent,"default","auto",!1)):t.stopImmediatePropagation(),t.preventDefault()}}},{key:"_mouseoverCB",value:function(){}},{key:"_mouseoutCB",value:function(){}},{key:"_init",value:function(t,r){this._activated=r&&r.enableInteractions,s(_(e.prototype),"_init",this).call(this,t,r,this._activated);var n=Object.getOwnPropertyNames(z).map(function(t){return z[t]});this.registerEvents(n),this._dragInfo=null,this._selectedShapes=new Map,this._selectStyle=new A.a(r&&r.selectStyle?r.selectStyle:{fillColor:"orange"}),this._xformStyle=new A.a(r&&r.xformStyle?r.xformStyle:{fillColor:"white",strokeColor:"black",strokeWidth:2}),this.timer=0}},{key:"_renderShapes",value:function(t,e,r){var n=this,i=r.worldToScreenMatrix;e.forEach(function(e){if(e.visible&&(e.render(t,i,n._styleState),e.selected)){var r=n._selectedShapes.get(e);r&&r.render(t,i,n._styleState)}})}},{key:"selectStyle",get:function(){return this._selectStyle},set:function(t){A.a.copyBasicStyle(t,this._selectStyle)}},{key:"selectedShapes",get:function(){return g(this._selectedShapes)}},{key:"selectShape",value:function(t){var e=this._objects.get(t);if(e&&e.selectable){var r=w(t,this.sortedShapes,this._selectedShapes,this._selectStyle,this._xformStyle,e);this.fire(z.SELECTION_CHANGED,r)}}},{key:"clearSelection",value:function(){if(this._selectedShapes.size){var t=g(this._selectedShapes);x(this._selectedShapes),this.fire(z.SELECTION_CHANGED,{unselectedShapes:t,selectedShapes:[]}),this._rerenderCb()}}},{key:"addShape",value:function(t){var r=this,n=arguments.length>1&&void 0!==arguments[1]?arguments[1]:null,i=arguments.length>2&&void 0!==arguments[2]&&arguments[2],o=t;if(Array.isArray(o)||(o=[t]),s(_(e.prototype),"addShape",this).call(this,o),o.forEach(function(t){var e=r._objects.get(t);e&&(e.selectable=!n||void 0===n.selectable||Boolean(n.selectable),e.movable=!n||void 0===n.movable||Boolean(n.movable),e.rotatable=!n||void 0===n.rotatable||Boolean(n.rotatable),e.scalable=!n||void 0===n.scalable||Boolean(n.scalable),e.uniformScaleOnly=!(!n||void 0===n.uniformScaleOnly)&&Boolean(n.uniformScaleOnly),e.centerScaleOnly=!(!n||void 0===n.centerScaleOnly)&&Boolean(n.centerScaleOnly),e.editable=!n||void 0===n.editable||Boolean(n.editable))}),i){var a={unselectedShapes:g(this._selectedShapes)},c=[];o.forEach(function(t){var e=r._objects.get(t);e.selectable&&(w(t,r.sortedShapes,r._selectedShapes,r._selectStyle,r._xformStyle,e),c.push(t))}),c.length&&(a.selectedShapes=c,this.fire(z.SELECTION_CHANGED,a))}return this}},{key:"deleteShape",value:function(t){var r=t;Array.isArray(r)||(r=[t]);var n=k(this._selectedShapes,r);return this.fire(z.SELECTION_CHANGED,{unselectedShapes:n,selectedShapes:g(this._selectedShapes)}),E(),M(this._parent,"default","auto",!0),s(_(e.prototype),"deleteShape",this).call(this,r)}},{key:"deleteSelectedShapes",value:function(){var t=g(this._selectedShapes);return x(this._selectedShapes),this.fire(z.SELECTION_CHANGED,{unselectedShapes:t,selectedShapes:[]}),E(),M(this._parent,"default","auto",!0),s(_(e.prototype),"deleteShape",this).call(this,t)}},{key:"interactionsEnabled",get:function(){return this._activated}},{key:"enableInteractions",value:function(){return this._enableEvents(),this._activated=!0,this}},{key:"disableInteractions",value:function(){return(!(arguments.length>0&&void 0!==arguments[0])||arguments[0])&&this.clearSelection(),this._disableEvents(),this._activated=!1,this}}]),e}(I.a);Object.assign(z,I.a.EventConstants),H.EventConstants=z},function(t,e,r){"use strict";function n(t,e,r,n,i){var o=s.create(),a=u.a.create();c.a.svd(o,a,null,r.objectToWorldMatrix);var l=u.a.create();s.sub(l,r.startWorldPos,o),u.a.normalize(l,l);var f=o;s.sub(f,i,o),u.a.normalize(f,f);var h=u.a.angle(l,f);r.keys.shiftKey&&(h=Math.round(h/Math.QUATER_PI)*Math.QUATER_PI),e.setRotation(r.startLocalRot+Math.RAD_TO_DEG*h)}function i(t,e,r,i,o){var a=t.parent,l=s.create(),f=s.create(),h=s.create();if(e.rotate)return void n(t,a,e,r,i,o);var p=e.keys.shiftKey||e.uniformScaleOnly,d=e.keys.altKey||e.centerScaleOnly,_=s.create();if(c.a.svd(_,null,null,e.objectToWorldMatrix),u.a.sub(f,i,e.startWorldPos),p&&e.controlIndex<4){var v=[e.objectToWorldMatrix[0],e.objectToWorldMatrix[1]],y=[e.objectToWorldMatrix[2],e.objectToWorldMatrix[3]],b=u.a.create();e.controlIndex<2&&u.a.negate(v,v),e.controlIndex%2==0&&u.a.negate(y,y),u.a.normalize(v,v),u.a.normalize(y,y),u.a.add(b,v,y),u.a.normalize(b,b);var m=u.a.cross2d(f,b),g=null;0===e.controlIndex||3===e.controlIndex?(g=y,m<0&&(g=v)):(g=v,m<0&&(g=y));var w=u.a.dot(f,g);w=Math.sign(w)*Math.sqrt(2*w*w),u.a.scale(f,b,w),s.addVec2(i,e.startWorldPos,f)}s.copy(l,i),s.transformMat2d(l,l,e.worldToObjectMatrix),u.a.sub(h,l,e.startObjectPos),s.copy(_,e.startLocalPos);var x=0,k=0;if(e.controlIndex<4)x=e.controlIndex<2?-1:1,k=e.controlIndex%2==0?-1:1,d||s.addVec2(_,_,u.a.scale(f,f,.5)),a.setPosition(_);else{var S=e.controlIndex-4,O=u.a.create();S%2==0?(u.a.set(O,e.objectToWorldMatrix[0],e.objectToWorldMatrix[1]),k=0,x=S<2?-1:1,p&&(k=x,h[1]=h[0])):(u.a.set(O,e.objectToWorldMatrix[2],e.objectToWorldMatrix[3]),x=0,k=S<2?-1:1,p&&(x=k,h[0]=h[1])),d||(u.a.normalize(O,O),u.a.scale(O,O,u.a.dot(f,O)),s.addVec2(_,_,u.a.scale(O,O,.5))),a.setPosition(_)}d&&(x*=2,k*=2),a.setScale([e.startLocalScale[0]*(1+x*h[0]/e.shapeWidth),e.startLocalScale[1]*(1+k*h[1]/e.shapeHeight)])}function o(t,e,r,n,i){var o=u.a.create(),a=s.create();if(c.a.svd(a,null,null,e.objectToWorldMatrix),e.keys.shiftKey){s.sub(o,r,e.startPos);var l=Math.atan2(o[1],o[0]);l=Math.round(l/Math.QUATER_PI)*Math.QUATER_PI;var f=[Math.cos(l),Math.sin(l)];u.a.scale(o,f,u.a.dot(o,f)),u.a.transformMat2(o,o,i.screenToWorldMatrix)}else u.a.sub(o,n,e.startWorldPos);s.addVec2(a,e.startLocalPos,o),t.setPosition(a)}function a(t,e,r,n){var i=t.parent,o=i.numVerts;if(e.controlIndex>=o){var a=Math.min(e.controlIndex-o,o-1),c=a===o-1?0:a+1,l=s.create(),f=s.create(),h=s.create(),p=u.a.create(),d=i.vertsRef,_=i.globalXform;s.transformMat2d(f,d[a],_),s.transformMat2d(h,d[c],_),s.sub(p,h,f),u.a.scale(p,p,.5),s.addVec2(l,f,p),e.controlIndex=i.insertVert(a+1,l)}else i.setVertPosition(e.controlIndex,n)}e.a=i,e.b=o,e.c=a;var s=r(0),c=r(2),u=r(3)},function(t,e,r){"use strict";function n(t){var e=t.backingStorePixelRatio||t.webkitBackingStorePixelRatio||t.mozBackingStorePixelRatio||t.msBackingStorePixelRatio||t.oBackingStorePixelRatio||t.backingStorePixelRatio||1;return(window.devicePixelRatio||1)/e}function i(t){var e=n(t);if(1===e)return 1;["fillRect","clearRect","strokeRect","isPointInPath","isPointInStroke"].forEach(function(r){t[r]=function(t){return function(){for(var r=arguments.length,n=new Array(r),i=0;i<r;i++)n[i]=arguments[i];return n=n.map(function(t){return t*e}),t.apply(this,n)}}(t[r])});var r=[e,0,0,e,0,0];return t.setTransform=function(t){return function(){t.apply(this,r),this.transform.apply(this,arguments)}}(t.setTransform),e}e.a=i},function(t,e,r){"use strict";function n(t,e){t.forEach(function(t){e[t]&&(e[t]=e[t].bind(e))})}e.a=n},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return x});var d=r(4),_=r(0),v=r(3),y=r(2),b=r(7),m=r(11),g=r(12),w=function(t){function e(t,n){var o,a=arguments.length>2&&void 0!==arguments[2]&&arguments[2];return i(this,e),o=r.call(this,["changed","changed:xform"]),o._viewport=d.clone(t),o._projectionDimensions=v.a.clone(n),o._yflip=a,o._screenMatrix=y.a.create(),o._screenDirty=!0,o}s(e,t);var r=u(e);return a(e,[{key:"isYFlipped",value:function(){return this._yflip}},{key:"viewport",get:function(){return d.clone(this._viewport)},set:function(t){if(!d.equals(t,this._viewport)){var e=d.clone(this._viewport);d.copy(this._viewport,t),this._screenDirty=!0,this._worldToScreenOutdated=!0,this.fire("changed",{attr:"viewport",prevVal:e,currVal:t})}return this}},{key:"viewportRef",get:function(){return this._viewport}},{key:"screenMatrix",get:function(){if(this._screenDirty){var t=_.create(),e=v.a.create();d.getCenter(t,this._viewport),d.getExtents(e,this._viewport),y.a.set(this._screenMatrix,e[0],0,0,e[1],t[0],t[1]),this._worldToScreenOutdated=!0,this._screenDirty=!1}return this._screenMatrix}}]),e}(g.a),x=function(t){function e(t,n,o){var a;return i(this,e),a=r.call(this,t,n,o),a._viewMatrix=y.a.create(),a._viewDirty=!0,a._projMatrix=y.a.create(),a._projDirty=!0,a}s(e,t);var r=u(e);return a(e,[{key:"projectionDimensions",get:function(){return v.a.clone(this._projectionDimensions)},set:function(t){if(!v.a.equals(t,this._projectionDimensions)){var e=v.a.clone(this._projectionDimensions);d.copy(this._projectionDimensions,t),this._viewDirty=!0,this._projDirty=!0,this.fire("changed",{attr:"projectionDimensions",prevVal:e,currVal:t})}return this}},{key:"projectionDimensionsRef",get:function(){return this._projectionDimensions}},{key:"_localXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"_globalXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"viewMatrix",get:function(){if(this._viewDirty||this._boundsOutOfDate||this._xformDirty||this._lxformDirty){var t=_.create(),e=v.a.create(),r=v.a.create(),n=this.globalXform;y.a.svd(t,e,r,n),y.a.fromTranslation(this._viewMatrix,v.a.negate(t,t)),y.a.rotate(this._viewMatrix,this._viewMatrix,-r[0]),y.a.scale(this._viewMatrix,this._viewMatrix,e),y.a.rotate(this._viewMatrix,this._viewMatrix,-r[1]),this._worldToScreenOutdated=!0,this._viewDirty=!1}return this._viewMatrix}},{key:"projMatrix",get:function(){if(this._projDirty){var t=this._yflip?-1:1;y.a.set(this._projMatrix,2/this._projectionDimensions[0],0,0,2*t/this._projectionDimensions[1],0,0),this._worldToScreenOutdated=!0,this._projDirty=!1}return this._projMatrix}},{key:"_matricesDirty",value:function(){return this._boundsOutOfDate||this._lxformDirty||this._xformDirty||this._viewDirty||this._projDirty||this._screenDirty}},{key:"worldToScreenMatrix",get:function(){return(!this._worldToScreenMatrix||this._worldToScreenOutdated||this._matricesDirty())&&(this._worldToScreenMatrix||(this._worldToScreenMatrix=y.a.create()),y.a.copy(this._worldToScreenMatrix,this.viewMatrix),y.a.multiply(this._worldToScreenMatrix,this.projMatrix,this._worldToScreenMatrix),y.a.multiply(this._worldToScreenMatrix,this.screenMatrix,this._worldToScreenMatrix),this._worldToScreenOutdated=!1,this._screenToWorldOutdated=!0),this._worldToScreenMatrix}},{key:"screenToWorldMatrix",get:function(){return(!this._screenToWorld||this._screenToWorldOutdated||this._matricesDirty())&&(this._screenToWorld||(this._screenToWorld=y.a.create()),y.a.copy(this._screenToWorld,this.worldToScreenMatrix),y.a.invert(this._screenToWorld,this._screenToWorld),this._screenToWorldOutdated=!1),this._screenToWorld}},{key:"worldViewBounds",get:function(){var t=this.viewport;return d.transformMat2d(t,t,this.screenToWorldMatrix),t}}]),e}(Object(b.a)(w,Object(m.b)("changed:xform")))},function(t,e,r){var n,i;!function(o,a){n=a,void 0!==(i="function"==typeof n?n.call(e,r,e,t):n)&&(t.exports=i)}(0,function(){function t(t,e){var r=Object.prototype.toString.call(t),n="[object Array]"===r||"[object NodeList]"===r||"[object HTMLCollection]"===r||"[object Object]"===r||"undefined"!=typeof jQuery&&t instanceof jQuery||"undefined"!=typeof Elements&&t instanceof Elements,i=0,o=t.length;if(n)for(;i<o;i++)e(t[i]);else e(t)}if("undefined"==typeof window)return null;var e=window.requestAnimationFrame||window.mozRequestAnimationFrame||window.webkitRequestAnimationFrame||function(t){return window.setTimeout(t,20)},r=function(n,i){function o(){var t=[];this.add=function(e){t.push(e)};var e,r;this.call=function(){for(e=0,r=t.length;e<r;e++)t[e].call()},this.remove=function(n){var i=[];for(e=0,r=t.length;e<r;e++)t[e]!==n&&i.push(t[e]);t=i},this.length=function(){return t.length}}function a(t,e){return t.currentStyle?t.currentStyle[e]:window.getComputedStyle?window.getComputedStyle(t,null).getPropertyValue(e):t.style[e]}function s(t,r){if(t.resizedAttached){if(t.resizedAttached)return void t.resizedAttached.add(r)}else t.resizedAttached=new o,t.resizedAttached.add(r);t.resizeSensor=document.createElement("div"),t.resizeSensor.className="resize-sensor";var n="position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; z-index: -1; visibility: hidden;",i="position: absolute; left: 0; top: 0; transition: 0s;";t.resizeSensor.style.cssText=n,t.resizeSensor.innerHTML='<div class="resize-sensor-expand" style="'+n+'"><div style="'+i+'"></div></div><div class="resize-sensor-shrink" style="'+n+'"><div style="'+i+' width: 200%; height: 200%"></div></div>',t.appendChild(t.resizeSensor),"static"==a(t,"position")&&(t.style.position="relative");var s,c,u,l,f=t.resizeSensor.childNodes[0],h=f.childNodes[0],p=t.resizeSensor.childNodes[1],d=t.offsetWidth,_=t.offsetHeight,v=function(){h.style.width="100000px",h.style.height="100000px",f.scrollLeft=1e5,f.scrollTop=1e5,p.scrollLeft=1e5,p.scrollTop=1e5};v();var y=function(){c=0,s&&(d=u,_=l,t.resizedAttached&&t.resizedAttached.call())},b=function(){u=t.offsetWidth,l=t.offsetHeight,s=u!=d||l!=_,s&&!c&&(c=e(y)),v()},m=function(t,e,r){t.attachEvent?t.attachEvent("on"+e,r):t.addEventListener(e,r)};m(f,"scroll",b),m(p,"scroll",b)}t(n,function(t){s(t,i)}),this.detach=function(t){r.detach(n,t)}};return r.detach=function(e,r){t(e,function(t){t.resizedAttached&&"function"==typeof r&&(t.resizedAttached.remove(r),t.resizedAttached.length())||t.resizeSensor&&(t.contains(t.resizeSensor)&&t.removeChild(t.resizeSensor),delete t.resizeSensor,delete t.resizedAttached)})},r})},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return m});var d=r(4),_=r(0),v=r(2),y=r(3),b=r(9),m=function(t){function e(t,n){var o;return i(this,e),o=r.call(this,n),o._baseVertShape=t,o._vertRadius=4,o._transformedVerts=[],o._baseaabox=d.create(),o._worldToScreenMatrix=v.a.create(),o}s(e,t);var r=u(e);return a(e,[{key:"_updateAABox",value:function(t){var e=this._baseVertShape.aabox;if(!d.equals(e,this._baseaabox)||!v.a.equals(t,this._worldToScreenMatrix)){d.copy(this._baseaabox,e),v.a.copy(this._worldToScreenMatrix,t),d.transformMat2d(this._aabox,this._baseaabox,this._worldToScreenMatrix);var r=this._vertRadius+this.strokeWidth;d.expand(this._aabox,this._aabox,[r,r])}}},{key:"containsPoint",value:function(t,e,r,n){var i={hit:!1,controlIndex:-1};if(this._updateAABox(r),this.visible&&d.containsPt(this._aabox,t)){var o=d.create(),a=this._vertRadius+this.strokeWidth/2,s=[a,a],c=0;for(c=0;c<this._transformedVerts.length;c+=1)if(d.initCenterExtents(o,this._transformedVerts[c],s),d.containsPt(o,t)){i.hit=!0,i.controlIndex=c;break}if(!i.hit){var u=_.create(),l=y.a.create(),f=1.5*n.lineWidth;for(y.a.set(s,f,f),c=0;c<this._transformedVerts.length-1;c+=1)if(_.sub(l,this._transformedVerts[c+1],this._transformedVerts[c]),y.a.scale(l,l,.5),_.addVec2(u,this._transformedVerts[c],l),d.initCenterExtents(o,u,s),d.containsPt(o,t)){i.hit=!0,i.controlIndex=this._transformedVerts.length+c;break}c>0&&c===this._transformedVerts.length-1&&(_.sub(l,this._transformedVerts[0],this._transformedVerts[c]),y.a.scale(l,l,.5),_.addVec2(u,this._transformedVerts[c],l),d.initCenterExtents(o,u,s),d.containsPt(o,t)&&(i.hit=!0,i.controlIndex=this._transformedVerts.length+c))}}return i}},{key:"renderBounds",value:function(t,e,r){this._updateAABox(e),t.save(),t.setTransform(1,0,0,1,0,0),r.setStrokeCtx(t);var n=_.create(),i=y.a.create();d.getCenter(n,this._aabox),d.getExtents(i,this._aabox),t.beginPath(),t.rect(n[0]-i[0],n[1]-i[1],2*i[0],2*i[1]),t.stroke(),t.restore()}},{key:"render",value:function(t){var e=this;t.save(),t.setTransform(1,0,0,1,0,0);var r=this._baseVertShape._fullXform,n=this._baseVertShape.vertsRef;this._transformedVerts=new Array(n.length);var i=_.create(),o=y.a.create();t.beginPath();var a=0;this._transformedVerts[a]=_.create(),_.transformMat2d(this._transformedVerts[a],n[a],r);var s=Math.max(1.5*t.lineWidth,2.5);for(a=0;a<n.length-1;a+=1)this._transformedVerts[a+1]=_.create(),_.transformMat2d(this._transformedVerts[a+1],n[a+1],r),_.sub(o,this._transformedVerts[a+1],this._transformedVerts[a]),y.a.scale(o,o,.5),_.addVec2(i,this._transformedVerts[a],o),t.moveTo(i[0]+s,i[1]),t.arc(i[0],i[1],s,0,Math.TWO_PI);a>0&&(_.sub(o,this._transformedVerts[0],this._transformedVerts[a]),y.a.scale(o,o,.5),_.addVec2(i,this._transformedVerts[a],o),t.moveTo(i[0]+s,i[1]),t.arc(i[0],i[1],s,0,Math.TWO_PI),t.fillStyle=t.strokeStyle,t.fill()),t.beginPath(),this._transformedVerts.forEach(function(r){t.moveTo(r[0]+e._vertRadius,r[1]),t.arc(r[0],r[1],e._vertRadius,0,Math.TWO_PI)}),this.isFillVisible()&&(this.setFillCtx(t),t.fill()),this.isStrokeVisible()&&(this.setStrokeCtx(t),t.stroke()),t.restore()}}]),e}(b.a)},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function v(t,e,r,n,i,o,a){m.transformMat2d(e,e,r),t.setTransform(1,0,0,1,0,0),t.translate(e[0],e[1]),t.rotate(o[1]),t.scale(a[0],a[1]),t.rotate(o[0]),t.translate(-e[0],-e[1]),t.rect(e[0]-i,e[1]-i,n,n)}function y(t,e,r,n,i,o,a,s,c,u){var l=!1,f=!1;if(m.transformMat2d(e,e,r),m.distance(e,t)<=s){k.a.negate(e,e),n[4]=n[0]*e[0]+n[2]*e[1],n[5]=n[1]*e[0]+n[3]*e[1];var h=0,p=0;m.transformMat2d(e,t,n),(Math.abs(e[0])<=i&&Math.abs(e[1])<=i||Boolean(c)&&Boolean(u)&&(f=(h=c*e[0])>-i&&h<=a&&(p=u*e[1])>-i&&p<=a))&&(l=!0)}return{hit:l,rotate:f}}r.d(e,"a",function(){return O});var b=r(4),m=r(0),g=r(11),w=r(2),x=r(24),k=r(3),S={SIDES:4},O=function(t){function e(t){var n,o=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{scalable:!0,rotatable:!0};return i(this,e),n=r.call(this,t),n._interactiveBoxSize=8,n._interactiveBoxPadding=10,t&&void 0!==t.vertexSize&&(n._interactiveBoxSize=t.vertexSize),n._scalable=!0,n._rotatable=!0,o&&(void 0!==o.scalable&&(n._scalable=Boolean(o.scalable)),void 0!==o.rotatable&&(n._rotatable=Boolean(o.rotatable))),n}u(e,t);var r=f(e);return a(e,[{key:"containsPoint",value:function(t){var e={hit:!1,rotate:!1,controlIndex:-1},r=this.aabox;if((this._rotatable||this._scalable)&&this.visible&&b.containsPt(r,t)){var n=k.a.create(),i=k.a.create();w.a.svd(null,n,i,this._fullXform);var o=w.a.create();n[0]=n[0]<0?-1:1,n[1]=n[1]<0?-1:1,n[0]*n[1]>0&&k.a.negate(i,i),w.a.rotate(o,o,i[1]),w.a.scale(o,o,n),w.a.rotate(o,o,i[0]);for(var a=this._rotatable?this._interactiveBoxPadding:0,s=this._interactiveBoxSize/2,c=this.width/2,u=this.height/2,l=m.create(),f=s+a,h=Math.sqrt(2*f*f),p=0,d=0,_=0;_<S.SIDES;_+=1)if(p=_<2?-1:1,d=_%2==0?-1:1,m.set(l,p*c,d*u),e=y(t,l,this._fullXform,o,s,this._interactiveBoxSize,f,h,p,d),e.hit){e.controlIndex=_;break}if(!e.hit&&this._scalable)for(var v=0;v<S.SIDES;v+=1)if(p=v%2==0?v<2?-1:1:0,d=v%2==0?0:v<2?-1:1,m.set(l,p*c,d*u),e=y(t,l,this._fullXform,o,s,this._interactiveBoxSize,f,h,p,d),e.hit){e.controlIndex=v+S.SIDES;break}e.rotate&&!this._rotatable?e.rotate=!1:e.rotate||this._scalable||(e.rotate=!0)}return e}},{key:"_updatelocalxform",value:function(t){if(this._lxformDirty||t){var e=m.clone(this._pos);m.addVec2(e,e,this._parent.pivotRef),Object(g.a)(this._localXform,this._rotDeg,this._scale,e,this._pivot),this._localXformUpdated&&this._localXformUpdated(),this._lxformDirty=!1}}},{key:"_updateglobalxform",value:function(){(this._lxformDirty||this._xformDirty)&&(this._updatelocalxform(!0),this._parent?w.a.multiply(this._globalXform,this._parent.globalXform,this._localXform):w.a.copy(this._globalXform,this._localXform),this._globalXformUpdated&&this._globalXformUpdated(),this._xformDirty=!1)}},{key:"_updateAABox",value:function(){if(arguments.length>0&&void 0!==arguments[0]&&arguments[0]||this._geomDirty||this._boundsOutOfDate){var t=this._rotatable?this._interactiveBoxPadding:0,e=t+this._interactiveBoxSize/2;b.initCenterExtents(this._aabox,m.create(0,0),[this.width/2,this.height/2]),b.transformMat2d(this._aabox,this._aabox,this._fullXform),b.expand(this._aabox,this._aabox,[e,e]),this._aaboxUpdated=!0,this._geomDirty=this._boundsOutOfDate=!1}}},{key:"width",get:function(){return this.parent&&"undefined"!==this.parent.width?this.parent.width:0}},{key:"height",get:function(){return this.parent&&"undefined"!==this.parent.height?this.parent.height:0}},{key:"renderBounds",value:function(t,e,r){var n=this.aabox;t.save(),t.setTransform(1,0,0,1,0,0),r.setStrokeCtx(t);var i=m.create(),o=k.a.create();b.getCenter(i,n),b.getExtents(o,n),t.beginPath(),t.rect(i[0]-o[0],i[1]-o[1],2*o[0],2*o[1]),t.stroke(),t.restore()}},{key:"render",value:function(t,r,n){if(this.parent&&void 0!==this.parent.width&&"undefined"!==this.parent.height){this._aaboxUpdated=!1,s(_(e.prototype),"render",this).call(this,t,r,n,!1),this._aaboxUpdated||this._updateAABox(!0);var i=k.a.create(),o=k.a.create();w.a.svd(null,i,o,this._fullXform),i[0]=i[0]<0?-1:1,i[1]=i[1]<0?-1:1;var a=this._interactiveBoxSize/2,c=this.width/2,u=this.height/2,l=[c,u];t.save(),t.beginPath(),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,c,-u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,-c,-u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,-c,u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),this._scalable&&(m.set(l,0,u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,0,-u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,c,0),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,-c,0),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i)),this.isFillVisible()&&(n.setFillStyle(t,this),t.fill()),this.isStrokeVisible()&&(n.setStrokeStyle(t,this),t.setTransform(1,0,0,1,0,0),t.stroke()),t.restore()}}}]),e}(x.a)},function(t,e,r){"use strict";var n=r(6),i=r(5);n.b.equals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],o=t[1],a=t[2],s=t[3],c=e[0],u=e[1],l=e[2],f=e[3],h=null!==r?r:i.EPSILON;return Math.abs(n-c)<=h*Math.max(1,Math.abs(n),Math.abs(c))&&Math.abs(o-u)<=h*Math.max(1,Math.abs(o),Math.abs(u))&&Math.abs(a-l)<=h*Math.max(1,Math.abs(a),Math.abs(l))&&Math.abs(s-f)<=h*Math.max(1,Math.abs(s),Math.abs(f))},e.a=n.b},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return g});var v=r(4),y=r(0),b=r(9),m=r(8),g=function(t){function e(t){var n;return i(this,e),n=r.call(this,t),n._radius=10,void 0!==t.radius&&(n.radius=t.radius),v.initCenterExtents(n._aabox,y.create(0,0),[n._radius,n._radius]),n}u(e,t);var r=f(e);return a(e,[{key:"radius",get:function(){return this._radius},set:function(t){if("number"!=typeof t)throw new Error("Radius must be a number");if(t!==this._radius){var e=this._radius;this._radius=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"radius",prevVal:e,currVal:this._radius})}return this}},{key:"getDimensions",value:function(){var t=2*this.radius;return[t,t]}},{key:"width",get:function(){return 2*this.radius}},{key:"height",get:function(){return 2*this.radius}},{key:"_updateAABox",value:function(){if(this._geomDirty||this._boundsOutOfDate){var t=this._pos,e=this._scale,r=m.a.DEG_TO_RAD*this._rotDeg,n=m.a.pow(m.a.cos(r),2),i=m.a.pow(m.a.sin(r),2),o=m.a.pow(e[0]*this._radius,2),a=m.a.pow(e[1]*this._radius,2),s=m.a.sqrt(a*i+o*n),c=m.a.sqrt(o*i+a*n);v.initCenterExtents(this._aabox,t,[s,c]),this._geomDirty=!1,this._boundsOutOfDate=!1}}},{key:"_draw",value:function(t){t.setTransform(this._fullXform[0],this._fullXform[1],this._fullXform[2],this._fullXform[3],this._fullXform[4],this._fullXform[5]),t.arc(0,0,this._radius,0,m.a.TWO_PI,!1)}},{key:"toJSON",value:function(){return Object.assign({type:"Circle",radius:this.radius},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(b.a)},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return m});var v=r(13),y=r(0),b={MINIMUM_POINTS:3},m=function(t){function e(t){var n;if(i(this,e),n=r.call(this,t),n._verts.length<b.MINIMUM_POINTS)throw new Error("Poly shapes must be initialized with an array of 2d points and contain at least 3 points");return n}u(e,t);var r=f(e);return a(e,[{key:"removeVert",value:function(t){if(this._verts.length<b.MINIMUM_POINTS)throw new Error("Cannot remove vertex ".concat(t,". It would result in a poly with < 3 points. A poly must contain at least 3 points."));s(_(e.prototype),"removeVert",this).call(this,t)}},{key:"_draw",value:function(t){var e=!1;if(this._verts.length>=b.MINIMUM_POINTS){t.setTransform(1,0,0,1,0,0);var r=y.create();y.transformMat2d(r,this._verts[0],this._fullXform),t.moveTo(r[0],r[1]);for(var n=1;n<this._verts.length;n+=1)y.transformMat2d(r,this._verts[n],this._fullXform),t.lineTo(r[0],r[1]);t.closePath(),e=!0}return e}},{key:"toJSON",value:function(){return Object.assign(s(_(e.prototype),"toJSON",this).call(this),{type:"Poly"})}}]),e}(v.a)},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return w});var v=r(4),y=r(9),b=r(2),m=r(8),g=r(0),w=function(t){function e(t){var n;return i(this,e),n=r.call(this,t),n._size=5,void 0!==t.size&&(n.size=t.size),v.initCenterExtents(n._aabox,g.create(0,0),[n._radius,n._radius]),n.translate(t.x||0,t.y||0),n}u(e,t);var r=f(e);return a(e,[{key:"size",get:function(){return this._size},set:function(t){if("number"!=typeof t)throw new Error("Radius must be a number");if(t!==this._size){var e=this._size;this._size=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"size",prevVal:e,currVal:this._size})}}},{key:"_updateAABox",value:function(){if(this._geomDirty||this._boundsOutOfDate){var t=this._pos,e=this._scale,r=m.a.DEG_TO_RAD*this._rotDeg,n=m.a.pow(m.a.cos(r),2),i=m.a.pow(m.a.sin(r),2),o=m.a.pow(e[0]*this._size,2),a=m.a.pow(e[1]*this._size,2),s=m.a.sqrt(a*i+o*n),c=m.a.sqrt(o*i+a*n);v.initCenterExtents(this._aabox,t,[s,c]),this._geomDirty=!1,this._boundsOutOfDate=!1}}},{key:"_draw",value:function(t){t.setTransform(1,0,0,1,0,0);var e=g.create();b.a.svd(e,null,null,this._fullXform),t.arc(e[0],e[1],this._size,0,m.a.TWO_PI,!1)}},{key:"toJSON",value:function(){return Object.assign({type:"Point",size:this.size},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(y.a)}])});
 
 /***/ }),
-/* 13 */
+/* 14 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -11097,7 +11116,7 @@ exports.formatExtractValue = formatExtractValue;
 exports.normalizeFiltersArray = normalizeFiltersArray;
 exports.formatCache = formatCache;
 
-var _datesAndTimes = __webpack_require__(37);
+var _datesAndTimes = __webpack_require__(40);
 
 var _d = __webpack_require__(1);
 
@@ -11282,324 +11301,7 @@ function formatCache(_axis) {
 }
 
 /***/ }),
-/* 14 */
-/***/ (function(module, exports, __webpack_require__) {
-
-!function(t,e){ true?module.exports=e():"function"==typeof define&&define.amd?define([],e):"object"==typeof exports?exports.MapdDraw=e():t.MapdDraw=e()}("undefined"!=typeof self?self:this,function(){return function(t){function e(n){if(r[n])return r[n].exports;var i=r[n]={i:n,l:!1,exports:{}};return t[n].call(i.exports,i,i.exports,e),i.l=!0,i.exports}var r={};return e.m=t,e.c=r,e.d=function(t,r,n){e.o(t,r)||Object.defineProperty(t,r,{configurable:!1,enumerable:!0,get:n})},e.n=function(t){var r=t&&t.__esModule?function(){return t.default}:function(){return t};return e.d(r,"a",r),r},e.o=function(t,e){return Object.prototype.hasOwnProperty.call(t,e)},e.p="",e(e.s=25)}([function(t,e,r){"use strict";function n(t){var e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:0;return t[g]=e,t[w]=r,t}function i(){var t=arguments.length>0&&void 0!==arguments[0]?arguments[0]:0,e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:0;return n(new b.a.ARRAY_TYPE(2),t,e)}function o(t){var e=new b.a.ARRAY_TYPE(2);return e[g]=t[g],e[w]=t[w],e}function a(t,e){return t[g]=e[g],t[w]=e[w],t}function s(t,e){return i(t,e)}function c(t,e,r){return m.a.add(t,e,r)}function u(t,e,r){return m.a.sub(t,e,r)}function l(t,e,r){return m.a.transformMat2(t,e,r)}function f(t,e,r){return m.a.transformMat2d(t,e,r)}function h(t){return"point2d(".concat(t[0]," , ").concat(t[1],")")}function p(t,e){return m.a.distance(t,e)}function d(t,e){return m.a.squaredDistance(t,e)}function _(t,e,r,n){return m.a.lerp(t,e,r,n)}function v(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;return m.a.equals(t,e,r)}function y(t,e){return m.a.exactEquals(t,e)}Object.defineProperty(e,"__esModule",{value:!0}),e.set=n,e.create=i,e.clone=o,e.copy=a,e.initFromValues=s,e.addVec2=c,e.sub=u,e.transformMat2=l,e.transformMat2d=f,e.str=h,e.distance=p,r.d(e,"dist",function(){return x}),e.squaredDistance=d,r.d(e,"sqrDist",function(){return k}),e.lerp=_,e.equals=v,e.exactEquals=y;var b=r(6),m=r(3),g=0,w=1,x=p,k=d},function(t,e,r){"use strict";function n(t){s=t}function i(t){return t*u}function o(t,e){return Math.abs(t-e)<=a*Math.max(1,Math.abs(t),Math.abs(e))}Object.defineProperty(e,"__esModule",{value:!0}),r.d(e,"EPSILON",function(){return a}),r.d(e,"ARRAY_TYPE",function(){return s}),r.d(e,"RANDOM",function(){return c}),e.setMatrixArrayType=n,e.toRadian=i,e.equals=o;var a=1e-6,s="undefined"!=typeof Float32Array?Float32Array:Array,c=Math.random,u=Math.PI/180},function(t,e,r){"use strict";var n=r(6),i=r(5);n.c.equals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],o=t[1],a=t[2],s=t[3],c=t[4],u=t[5],l=e[0],f=e[1],h=e[2],p=e[3],d=e[4],_=e[5],v=null!==r?r:i.EPSILON;return Math.abs(n-l)<=v*Math.max(1,Math.abs(n),Math.abs(l))&&Math.abs(o-f)<=v*Math.max(1,Math.abs(o),Math.abs(f))&&Math.abs(a-h)<=v*Math.max(1,Math.abs(a),Math.abs(h))&&Math.abs(s-p)<=v*Math.max(1,Math.abs(s),Math.abs(p))&&Math.abs(c-d)<=v*Math.max(1,Math.abs(c),Math.abs(d))&&Math.abs(u-_)<=v*Math.max(1,Math.abs(u),Math.abs(_))},n.c.svd=function(t,e,r,n){if(t&&(t[0]=n[4],t[1]=n[5]),e||r){var i=(n[0]+n[3])/2,o=(n[0]-n[3])/2,a=(n[1]+n[2])/2,s=(n[1]-n[2])/2;if(e){var c=Math.sqrt(i*i+s*s),u=Math.sqrt(o*o+a*a);e[0]=c+u,e[1]=c-u}if(r){var l=Math.atan2(a,o),f=Math.atan2(s,i);r[0]=(f-l)/2,r[1]=(f+l)/2}}},e.a=n.c},function(t,e,r){"use strict";var n=r(6),i=r(5);n.d.equals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],o=t[1],a=e[0],s=e[1],c=null!==r?r:i.EPSILON;return Math.abs(n-a)<=c*Math.max(1,Math.abs(n),Math.abs(a))&&Math.abs(o-s)<=c*Math.max(1,Math.abs(o),Math.abs(s))},n.d.cross2d=function(t,e){return t[0]*e[1]-t[1]*e[0]},n.d.angleFast=function(t,e){return Math.acos(n.d.dot(t,e))},n.d.angle=function(t,e){var r=n.d.dot(t,e),i=n.d.cross2d(t,e);return Math.atan2(i,r)},n.d.anglePosX=function(t){var e=Math.atan2(t[1],t[0]);return e<0&&(e*=-1),e},e.a=n.d},function(t,e,r){"use strict";function n(t,e,r,n,i){return t[D]="number"==typeof e?e:1/0,t[F]="number"==typeof r?r:1/0,t[R]="number"==typeof n?n:-1/0,t[T]="number"==typeof i?i:-1/0,t}function i(t,e,r,i){return n(new j.a.ARRAY_TYPE(B.BOX_SIDES),t,e,r,i)}function o(t){var e=new j.a.ARRAY_TYPE(B.BOX_SIDES);return e[D]=t[D],e[F]=t[F],e[R]=t[R],e[T]=t[T],e}function a(t,e){return t[D]=e[D],t[F]=e[F],t[R]=e[R],t[T]=e[T],t}function s(t){return t[D]=1/0,t[F]=1/0,t[R]=-1/0,t[T]=-1/0,t}function c(t){return t[D]=-1/0,t[F]=-1/0,t[R]=1/0,t[T]=1/0,t}function u(t,e){return e[0]<0?(t[D]=-e[0],t[R]=0):(t[D]=0,t[R]=e[0]),e[1]<0?(t[F]=-e[1],t[T]=0):(t[F]=0,t[T]=e[1]),t}function l(t,e,r){for(var n=0;n<2;n+=1)r[n]<0?(t[n]=e[n]-r[n],t[n+2]=e[n]):(t[n]=e[n],t[n+2]=e[n]+r[n]);return t}function f(t,e,r){for(var n=0;n<2;n+=1)r[n]<0?(t[n]=e[n]+r[n],t[n+2]=e[n]-r[n]):(t[n]=e[n]-r[n],t[n+2]=e[n]+r[n]);return t}function h(t){return t[D]>t[R]||t[F]>t[T]}function p(t){return!(isFinite(t[D])&&isFinite(t[F])&&isFinite(t[R])&&isFinite(t[T]))}function d(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],i=t[1],o=t[2],a=t[3],s=e[0],c=e[1],u=e[2],l=e[3],f=null!==r?r:A.EPSILON;return Math.abs(n-s)<=f&&Math.abs(i-c)<=f&&Math.abs(o-u)<=f&&Math.abs(a-l)<=f}function _(t,e){return I.a.set(t,e[R]-e[D],e[T]-e[F])}function v(t,e){return _(t,e),I.a.scale(t,t,.5)}function y(t,e){return v(t,e),t[D]+=e[D],t[F]+=e[F],t}function b(t,e,r){t[D]=e[D]-r[0],t[R]=e[R]+r[0],t[F]=e[F]-r[1],t[T]=e[T]+r[1]}function m(t){return(t[R]-t[D])*(t[T]-t[F])}function g(t,e,r){return i(Math.min(e[D],r[D]),Math.min(e[F],r[F]),Math.max(e[R],r[R]),Math.max(e[T],r[T]))}function w(t,e,r){var n=t;t===e&&(n=i());for(var o=D,c=R;o<=F&&!(e[c]<r[o]||e[o]>r[c]);o+=1,c+=1)n[o]=Math.max(e[o],r[o]),n[c]=Math.min(e[c],r[c]);return o!==F+1&&s(n),t===e&&a(t,n),t}function x(t,e){return!(t[R]<=e[D]||t[D]>=e[R]||t[T]<=e[F]||t[F]>=e[T])}function k(t,e){return!(e[D]<t[D]||e[R]>t[R]||e[F]<t[F]||e[T]>t[T])}function S(t,e){return e[D]>=t[D]&&e[D]<=t[R]&&e[F]>=t[F]&&e[F]<=t[T]}function O(t,e,r){return t!==e&&a(t,e),h(e)?(t[D]=r[D],t[R]=r[D],t[F]=r[F],t[T]=r[F]):(r[D]<t[D]?t[D]=r[D]:r[D]>t[R]&&(t[R]=r[D]),r[F]<t[F]?t[F]=r[F]:r[F]>t[T]&&(t[T]=r[F])),t}function E(t,e,r){t[D]=e[D]+r[0],t[F]=e[F]+r[1],t[R]=e[R]+r[0],t[T]=e[T]+r[1]}function M(t,e,r,n){var o=t;t===e&&(o=i()),s(o);var c=I.a.set(I.a.create(),e[D],e[F]),u=I.a.create();return n(u,c,r),O(o,o,u),c[D]=e[R],n(u,c,r),O(o,o,u),c[F]=e[T],n(u,c,r),O(o,o,u),c[D]=e[D],n(u,c,r),O(o,o,u),t===e&&a(t,o),t}function C(t,e,r){return M(t,e,r,I.a.transformMat2)}function P(t,e,r){return M(t,e,r,I.a.transformMat2d)}Object.defineProperty(e,"__esModule",{value:!0}),r.d(e,"MINX",function(){return D}),r.d(e,"MINY",function(){return F}),r.d(e,"MAXX",function(){return R}),r.d(e,"MAXY",function(){return T}),e.set=n,e.create=i,e.clone=o,e.copy=a,e.initEmpty=s,e.initInfinity=c,e.initSizeFromOrigin=u,e.initSizeFromLocation=l,e.initCenterExtents=f,e.isEmpty=h,e.isInfinite=p,e.equals=d,e.getSize=_,e.getExtents=v,e.getCenter=y,e.expand=b,e.area=m,e.hull=g,e.intersection=w,e.overlaps=x,e.contains=k,e.containsPt=S,e.encapsulatePt=O,e.translate=E,e.transformMat2=C,e.transformMat2d=P;var j=r(6),A=r(5),I=r(3),D=0,F=1,R=2,T=3,B={BOX_SIDES:4}},function(t,e,r){"use strict";function n(t){return o.a.setMatrixArrayType(t)}function i(t){a=t}Object.defineProperty(e,"__esModule",{value:!0}),r.d(e,"EPSILON",function(){return a}),e.setMatrixArrayType=n,e.setEpsilon=i;var o=r(6),a=o.a.EPSILON},function(t,e,r){"use strict";var n=r(1),i=r(27),o=r(28),a=(r(14),r(15),r(16),r(29),r(30));r(17),r(18);r.d(e,"a",function(){return n}),r.d(e,"b",function(){return i}),r.d(e,"c",function(){return o}),r.d(e,"d",function(){return a})},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&a(t,e)}function a(t,e){return(a=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function s(t){var e=l();return function(){var r,n=f(t);if(e){var i=f(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return c(this,r)}}function c(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?u(t):e}function u(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function l(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function f(t){return(f=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}var h=function(t){for(var e=arguments.length,r=new Array(e>1?e-1:0),n=1;n<e;n++)r[n-1]=arguments[n];var a=t?function(t){function e(){for(var t,o=arguments.length,a=new Array(o),s=0;s<o;s++)a[s]=arguments[s];return i(this,e),t=n.call.apply(n,[this].concat(a)),r.forEach(function(e){if("function"==typeof e.prototype.initializer){var r;(r=e.prototype.initializer).call.apply(r,[u(t)].concat(a))}}),t}o(e,t);var n=s(e);return e}(t):function(){},c=function(e,r){Object.getOwnPropertyNames(r).concat(Object.getOwnPropertySymbols(r)).forEach(function(n){n.match(/^(?:constructor|prototype|arguments|caller|name|bind|call|apply|toString|length)$/)||t&&n.match(/^(?:initializer)$/)||Object.defineProperty(e,n,Object.getOwnPropertyDescriptor(r,n))})};return r.forEach(function(t){c(a.prototype,t.prototype),c(a,t)}),a};e.a=h},function(t,e,r){"use strict";function n(t,e,r){return t<e?e:t>r?r:t}function i(t){return t<0?0:t>1?1:t}function o(t,e,r){return t*(1-r)+e*r}var a=r(5);Math.QUATER_PI=.25*Math.PI,Math.HALF_PI=.5*Math.PI,Math.HALF_NPI=-.5*Math.PI,Math.TWO_PI=2*Math.PI,Math.NPI=-Math.PI,Math.NQUATER_PI=.25*Math.NPI,Math.NHALF_PI=.5*Math.NPI,Math.NTWO_PI=2*Math.NPI,Math.INV_PI=1/Math.PI,Math.RAD_TO_DEG=180/Math.PI,Math.DEG_TO_RAD=Math.PI/180,Math.clamp=n,Math.clamp01=i,Math.lerp=o,Math.floatingPtEquals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=null!==r?r:a.EPSILON;return Math.abs(t-e)<=n*Math.max(1,Math.abs(t),Math.abs(e))},e.a=Math},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return O});var d=r(4),_=r(0),v=r(3),y=r(2),b=r(19),m=r(21),g=r(11),w=r(7),x=r(10),k=r(12),S=function(t){function e(t){var n;return i(this,e),n=r.call(this,["changed:xform","changed:style","changed:order","changed:visibility","changed:geom"]),n._aabox=d.create(),n._zIndex=t&&t.zIndex?t.zIndex:0,n._visible=!0,n._geomDirty=!1,n._fullXform=y.a.create(),n}s(e,t);var r=u(e);return a(e,[{key:"zIndex",get:function(){return this._zIndex},set:function(t){if(!Number.isInteger(t))throw new Error("zIndex must be an integer");if(t!==this._zIndex){var e=this._zIndex;this._zIndex=t,this.fire("changed:order",{attr:"zIndex",prevVal:e,currVal:this._zIndex})}return this}},{key:"aabox",get:function(){return this._updateAABox(),this._aabox}},{key:"visible",get:function(){return this._visible},set:function(t){if("boolean"!=typeof t)throw new Error("visible must be a boolean");return t!==this._visible&&(this._visible=t,this.fire("changed:visibility",{attr:"visible",prevVal:!this._visible,currVal:this._visible})),this}}]),e}(k.a),O=function(t){function e(t){var n;i(this,e),n=r.call(this,t),n._stateStack=[];var o=t.debug;return n._doDebugDraw="boolean"==typeof o&&o&&"function"==typeof n._drawDebug,n}s(e,t);var r=u(e);return a(e,[{key:"save",value:function(){var t=new x.a;return x.a.copyBasicStyle(this,t),t.zIndex=this.zIndex,this._stateStack.push(t),this}},{key:"restore",value:function(){var t=this._stateStack.pop();return t&&(x.a.copyBasicStyle(t,this),this.zIndex=t.zIndex),this}},{key:"visible",get:function(){return this._visible&&(this.isFillVisible()||this.isStrokeVisible())}},{key:"getGlobalDimensions",value:function(){var t=v.a.create();return y.a.svd(null,t,null,this.globalXform),t[0]*=this.width,t[1]*=this.height,t}},{key:"containsPoint",value:function(t,e,r,n){var i=!1,o=this.aabox;return this.visible&&d.containsPt(o,e)&&(n.save(),n.setTransform(1,0,0,1,0,0),n.beginPath(),this._draw(n),n.strokeStyle="rgba(0,0,0,0)",n.lineWidth=this.strokeWidth+5,n.dashPattern=[],n.setTransform(1,0,0,1,0,0),n.stroke(),(this.isFillVisible()&&n.isPointInPath(t[0],t[1])||this.isStrokeVisible()&&n.isPointInStroke(t[0],t[1]))&&(i=!0),n.restore()),i}},{key:"renderBounds",value:function(t,e,r){t.save(),t.setTransform(1,0,0,1,0,0),r.setStrokeCtx(t);var n=_.create(),i=_.create(),o=_.create(),a=this.aabox;d.getCenter(i,a),d.getExtents(o,a),t.beginPath(),_.set(n,i[0]-o[0],i[1]-o[1]),_.transformMat2d(n,n,e),t.moveTo(n[0],n[1]),_.set(n,i[0]+o[0],i[1]-o[1]),_.transformMat2d(n,n,e),t.lineTo(n[0],n[1]),_.set(n,i[0]+o[0],i[1]+o[1]),_.transformMat2d(n,n,e),t.lineTo(n[0],n[1]),_.set(n,i[0]-o[0],i[1]+o[1]),_.transformMat2d(n,n,e),t.lineTo(n[0],n[1]),t.closePath(),t.setTransform(1,0,0,1,0,0),t.stroke(),t.restore()}},{key:"_localXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"_globalXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"render",value:function(t,e,r){var n=arguments.length>3&&void 0!==arguments[3]?arguments[3]:null,i=arguments.length>4&&void 0!==arguments[4]?arguments[4]:null;y.a.multiply(this._fullXform,e,this.globalXform),t.beginPath();var o=this._draw(t);(o||void 0===o)&&(this.isFillVisible()&&(null===n||Boolean(n))&&(r.setFillStyle(t,this),t.fill()),this.isStrokeVisible()&&(null===i||Boolean(i))&&(r.setStrokeStyle(t,this),t.setTransform(1,0,0,1,0,0),t.stroke()),this._doDebugDraw&&this._drawDebug(t))}},{key:"setStyle",value:function(t){return x.a.copyBasicStyle(t,this),this}},{key:"toJSON",value:function(){var t=this;return this._stateStack&&this._stateStack.length&&(t=this._stateStack[0]),Object.assign({visible:this.visible,zIndex:t.zIndex},x.a.toJSON(t),g.c.toJSON(this))}}],[{key:"shapeCompare",value:function(t,e){var r=t.zIndex,n=e.zIndex;if(r<n)return-1;if(r>n)return 1;var i=b.b.compareFillStyle(t,e);return i||(i=m.b.compareStrokeStyle(t,e)),i}}]),e}(Object(w.a)(S,Object(g.b)("changed:xform"),Object(b.a)("changed:style"),Object(m.a)("changed:style")))},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return y});var d=r(7),_=r(19),v=r(21),y=function(t){function e(){return i(this,e),r.apply(this,arguments)}s(e,t);var r=u(e);return a(e,null,[{key:"copyBasicStyle",value:function(t,e){_.b.copyFillStyle(t,e),v.b.copyStrokeStyle(t,e)}},{key:"toJSON",value:function(t){return Object.assign(_.b.toJSON(t),v.b.toJSON(t))}}]),e}(Object(d.a)(function t(){i(this,t)},_.b,v.b))},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t,e,r,n,i){return l.a.identity(t),l.a.translate(t,t,[n[0]+i[0],n[1]+i[1]]),l.a.rotate(t,t,p.a.DEG_TO_RAD*e),l.a.scale(t,t,r),l.a.translate(t,t,[-i[0],-i[1]]),t}function s(t){t.forEach(function(t){t._xformDirty=!0,s(t._children)})}function c(t){return Object(h.a)(null,d,function(){function e(){n(this,e)}return o(e,[{key:"pivot",get:function(){return u.clone(this._pivot)},set:function(e){if(!u.equals(e,this._pivot)){var r=[this._pivot[0],this._pivot[1]];u.copy(this._pivot,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"pivot",prevVal:r,currVal:e})}return this}},{key:"setPosition",value:function(e){if(!u.equals(e,this._pos)){var r=[this._pos[0],this._pos[1]];u.copy(this._pos,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"position",prevVal:r,currVal:e})}return this}},{key:"translate",value:function(e){if(e[0]||e[1]){var r=[this._pos[0],this._pos[1]];u.addVec2(this._pos,this._pos,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"position",prevVal:r,currVal:[this._pos[0],this._pos[1]]})}return this}},{key:"setScale",value:function(e){if(!f.a.equals(e,this._scale)){var r=[this._scale[0],this._scale[1]];f.a.copy(this._scale,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"size",prevVal:r,currVal:e})}return this}},{key:"scale",value:function(e){if(1!==e[0]||1!==e[1]){var r=[this._scale[0],this._scale[1]];f.a.multiply(this._scale,this._scale,e),this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"size",prevVal:r,currVal:[this._scale[0],this._scale[1]]})}return this}},{key:"setRotation",value:function(e){var r=e%360;if(r!==this._rotDeg){var n=this._rotDeg;this._rotDeg=r,this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"orientation",prevVal:n,curral:this._rotDeg})}}},{key:"rotate",value:function(e){if(e){var r=this._rotDeg;this._rotDeg+=e,this._rotDeg%=360,this._lxformDirty=!0,s(this._children),this.fire(t,{attr:"orientation",prevVal:r,curral:this._rotDeg})}return this}},{key:"setTransformations",value:function(e,r,n,i,o){var a=[],c=[],l=[];if(!(void 0===e||void 0===r||p.a.floatingPtEquals(e,this._pos[0])&&p.a.floatingPtEquals(r,this._pos[1]))){var h=u.clone(this._pos);this._pos[0]=e,this._pos[1]=r,a.push("position"),c.push(h),l.push(u.clone(this._pos))}if(!(void 0===n||void 0===i||p.a.floatingPtEquals(n,this._scale[0])&&p.a.floatingPtEquals(i,this._scale[1]))){var d=f.a.clone(this._scale);f.a.set(this._scale,n,i),a.push("size"),c.push(d),l.push(f.a.clone(this._scale))}if(void 0!==o){var _=o%360;if(!p.a.floatingPtEquals(_,this._rotDeg)){var v=this._rotDeg;this._rotDeg=_,a.push("orientation"),c.push(v),l.push(this._rotDeg)}}return a.length&&(this._lxformDirty=!0,s(this._children),this.fire(t,{attrs:a,prevVals:c,currVals:l})),this}}]),e}())}e.a=a,r.d(e,"c",function(){return d}),e.b=c;var u=r(0),l=r(2),f=r(3),h=r(7),p=r(8),d=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"_initTransformFromOptions",value:function(t){t&&(void 0!==t.position&&this.setPosition(t.position),void 0!==t.scale&&this.setScale(t.scale),void 0!==t.rotation&&this.setRotation(t.rotation),void 0!==t.pivot&&(this.pivot=t.pivot))}},{key:"initializer",value:function(t){this._localXform=l.a.create(),this._lxformDirty=!1,this._pivot=u.create(0,0),this._pos=u.create(0,0),this._scale=f.a.fromValues(1,1),this._rotDeg=0,this._globalXform=l.a.create(),this._xformDirty=!1,this._parent=null,this._children=new Set,this._initTransformFromOptions(t)}},{key:"addChildXform",value:function(t){this._children.has(t)||(this._children.add(t),t._parent&&t._parent.removeChild(t),t._parent=this,t._xformDirty=!0,s(t._children))}},{key:"removeChildXform",value:function(t){this._children.delete(t)}},{key:"unparentXform",value:function(){this._parent&&(this._parent.removeChild(this),this._parent=null,l.a.copy(this._globalXform,this.localXform))}},{key:"pivot",get:function(){return u.clone(this._pivot)},set:function(t){return u.copy(this._pivot,t),this._lxformDirty=!0,s(this._children),this}},{key:"pivotRef",get:function(){return this._pivot}},{key:"parent",get:function(){return this._parent}},{key:"getPosition",value:function(){return f.a.clone(this._pos)}},{key:"getPositionRef",value:function(){return this._pos}},{key:"getWorldPosition",value:function(){var t=this.globalXform;return u.create(t[4],t[5])}},{key:"setPosition",value:function(t){u.copy(this._pos,t),this._lxformDirty=!0,s(this._children)}},{key:"translate",value:function(t){return(t[0]||t[1])&&(u.addVec2(this._pos,this._pos,t),this._lxformDirty=!0,s(this._children)),this}},{key:"getScale",value:function(){return f.a.clone(this._scale)}},{key:"getScaleRef",value:function(){return this._scale}},{key:"setScale",value:function(t){return f.a.copy(this._scale,t),this._lxformDirty=!0,s(this._children),this}},{key:"scale",value:function(t){return 1===t[0]&&1===t[1]||(f.a.multiply(this._scale,this._scale,t),this._lxformDirty=!0,s(this._children)),this}},{key:"getRotation",value:function(){return this._rotDeg}},{key:"setRotation",value:function(t){return this._rotDeg=t,this._lxformDirty=!0,s(this._children),this}},{key:"rotate",value:function(t){return t&&(this._rotDeg+=t,this._lxformDirty=!0,s(this._children)),this}},{key:"_dirtyChildren",value:function(){s(this._children)}},{key:"_updatelocalxform",value:function(){this._lxformDirty&&(a(this._localXform,this._rotDeg,this._scale,this._pos,this._pivot),this._localXformUpdated&&this._localXformUpdated(),this._lxformDirty=!1)}},{key:"_updateglobalxform",value:function(){(this._lxformDirty||this._xformDirty)&&(this._updatelocalxform(),this._parent?l.a.multiply(this._globalXform,this._parent.globalXform,this._localXform):l.a.copy(this._globalXform,this._localXform),this._globalXformUpdated&&this._globalXformUpdated(),this._xformDirty=!1)}},{key:"localXform",get:function(){return this._updatelocalxform(),this._localXform}},{key:"globalXform",get:function(){return this._updateglobalxform(),this._globalXform}}],[{key:"toJSON",value:function(t){var e=t.getPositionRef(),r=t.getScaleRef(),n=t.pivotRef;return{position:[e[0],e[1]],scale:[r[0],r[1]],rotation:t.getRotation(),pivot:[n[0],n[1]]}}}]),t}()},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t,e,r,n){var i=this;if(r>=e.length)return 0;var o=0,s=null;return s=t.get(e[r]),s&&(o=a(s[0],e,r+1,n),s[1].forEach(function(t){return t.call(i,n)}),o+=s[1].length),o}function s(t,e){var r=-1,n=t[0],i=t[1];i.length&&e.forEach(function(t){(r=i.indexOf(t))>=0&&i.splice(r,1)}),n.forEach(function(t){s(t,e)})}function c(t){var e=t;if("string"==typeof t)e=[t];else if(!Array.isArray(t))throw new Error("Input must be an array of strings");return e}r.d(e,"a",function(){return u});var u=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"initializer",value:function(t){this._listeners=new Map,this.registerEvents(t)}},{key:"registerEvents",value:function(t){var e=this;if(t){var r=c(t);if("string"==typeof t)r=[t];else if(!Array.isArray(t))throw new Error("Events must be an array of strings");r.forEach(function(t){for(var r=t.split(":"),n=e._listeners,i=0;i<r.length;i+=1){var o=n.get(r[i]);o||(o=[new Map,[]],n.set(r[i],o)),n=o[0]}})}}},{key:"on",value:function(t,e){var r=this;return c(t).forEach(function(t){var n=t.split(":"),i=r._listeners,o=null;n.forEach(function(e){if(!(o=i.get(e))){var r=[];throw i.forEach(function(t,e){return r.push(e)}),new Error("".concat(t," is not a valid event type. The registered event types at this level are [").concat(r,"]"))}i=o[0]}),o[1].indexOf(e)<0&&o[1].push(e)}),this}},{key:"off",value:function(t,e){var r=this,n=c(t),i=e;return Array.isArray(i)||(i=[e]),n.forEach(function(t){var e=t.split(":"),n=r._listeners,o=null,a=0;for(a=0;a<e.length&&(o=n.get(e[a]));a+=1)n=o[0];o&&s(o,i)}),this}},{key:"once",value:function(t,e){var r=this,n=function n(i){r.off(t,n),e.call(r,i)};return this.on(t,n),this}},{key:"fire",value:function(t,e){var r=t.split(":"),n={type:t,target:this};return Object.assign(n,e),a(this._listeners,r,0,n),this._eventParent&&(n={},Object.getOwnPropertyNames(e).forEach(function(t){n[t]=e[t]}),this._eventParent.fire(t,n)),this}},{key:"listens",value:function(t){for(var e=t.split(":"),r=this._listeners,n=null,i=0;i<e.length&&(n=r.get(e[i]));i+=1)r=n[0];return n||this._eventParent&&this._eventParent.listens(t)}},{key:"setEventedParent",value:function(t,e){return this._eventParent=t,this._eventParentData=e,this}}]),t}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function v(t,e,r,n){m.isEmpty(t)?(t[0]=e[0],t[2]=e[0],n[0]=n[2]=r,t[1]=e[1],t[3]=e[1],n[1]=n[3]=r):(e[0]<t[0]?(t[0]=e[0],n[0]=r):e[0]>t[2]&&(t[2]=e[0],n[2]=r),e[1]<t[1]?(t[1]=e[1],n[1]=r):e[1]>t[3]&&(t[3]=e[1],n[3]=r))}function y(t,e,r){var n=e[0]*r[1]-r[0]*e[1];return t[0]+=(e[0]+r[0])*n,t[1]+=(e[1]+r[1])*n,n}function b(t){return Array.isArray(t)||ArrayBuffer&&ArrayBuffer.isView(t)}r.d(e,"a",function(){return E});var m=r(4),g=r(0),w=r(2),x=r(9),k=r(8),S=r(23),O=w.a.create(),E=function(t){function e(t){var n;i(this,e);var o=t.verts||[];if(n=r.call(this,t),!b(o)||0===o.length||b(o[0])&&o.length<1||!b(o[0])&&(o.length<2||o.length%2!=0))throw new Error("PolyLine shapes must be initialized with an array of 2d points and contain at least 1 points");n._extentIndices=[-1,-1,-1,-1],n._localaabox=m.create(),n._verts=[],n._centroid=g.create(),m.initEmpty(n._aabox);var a=0,s=0;if(b(o[0])){for(s=0;s<o.length-1;s+=1)n._verts.push(g.clone(o[s])),v(n._aabox,o[s],s,n._extentIndices),a+=y(n._centroid,o[s],o[s+1]);n._verts.push(g.clone(o[s])),v(n._aabox,o[s],s,n._extentIndices),a+=y(n._centroid,o[s],o[0])}else{n._verts.push(g.create(o[0],o[1])),v(n._aabox,n._verts[0],0,n._extentIndices);var c=1;for(s=2;s<o.length-2;s+=2,c+=1)n._verts.push(g.create(o[s],o[s+1])),v(n._aabox,n._verts[c],c,n._extentIndices),a+=y(n._centroid,n._verts[c-1],n._verts[c]);n._verts.push(g.create(o[s],o[s+1])),v(n._aabox,n._verts[c],c,n._extentIndices),a+=y(n._centroid,n._verts[c],n._verts[0])}a*=.5,n._centroid[0]/=6*a,n._centroid[1]/=6*a;var u=g.create();return m.getCenter(u,n._aabox),n.pivot=u,n._verts.length<3?n._convexHull=n._verts.map(function(t,e){return e}):n._convexHull=Object(S.a)(n._verts),n}u(e,t);var r=f(e);return a(e,[{key:"getDimensions",value:function(){return[this.width,this.height]}},{key:"width",get:function(){return this._updateAABox(),!this._verts.length||this._extentIndices[0]<0||this._extentIndices[2]<0?0:this._verts[this._extentIndices[2]][0]-this._verts[this._extentIndices[0]][0]}},{key:"height",get:function(){return this._updateAABox(),!this._verts.length||this._extentIndices[0]<0||this._extentIndices[2]<0?0:this._verts[this._extentIndices[3]][1]-this._verts[this._extentIndices[1]][1]}},{key:"vertsRef",get:function(){return this._verts}},{key:"numVerts",get:function(){return this._verts.length}},{key:"_collapseVerts",value:function(){var t=this;g.set(this._pivot,0,0);var e=this.localXform;if(w.a.equals(e,O))return!1;m.initEmpty(this._aabox);for(var r=0;r<this._verts.length;r+=1)g.transformMat2d(this._verts[r],this._verts[r],e);return this._verts.length<3?this._convexHull=this._verts.map(function(t,e){return e}):this._convexHull=Object(S.a)(this._verts),this._convexHull.forEach(function(e){v(t._aabox,t._verts[e],e,t._extentIndices)}),this.setTransformations(0,0,1,1,0),!0}},{key:"translateVert",value:function(t,e){if(t>=this._verts.length)throw new Error("Cannot translate vertex at index ".concat(t,". There are only ").concat(this._verts.length," vertices in the polygon."));if(e[0]||e[1]){var r=g.clone(this._verts[t]),n=g.clone(this._verts[t]);g.addVec2(n,n,e),this._collapseVerts(),this._resetAABox=!0,this._geomDirty=!0,g.copy(n),this.fire("changed:geom",{attr:"verts[".concat(t,"]"),prevVal:r,currVal:n})}return this}},{key:"setVertPosition",value:function(t,e){if(t>=this._verts.length)throw new Error("Cannot translate vertex at index ".concat(t,". There are only ").concat(this._verts.length," vertices in the polygon."));if(!g.equals(e,this._verts[t])){var r=g.clone(this._verts[t]);this._collapseVerts(),g.copy(this._verts[t],e),this._resetAABox=!0,this._geomDirty=!0,this.fire("changed:geom",{attr:"verts[".concat(t,"]"),prevVal:r,currVal:e})}}},{key:"insertVert",value:function(t,e){var r=k.a.min(k.a.max(t,0),this._verts.length);return this._collapseVerts(),t>=this._verts.length?(this._verts.push(g.clone(e)),r=this._verts.length-1):this._verts.splice(t,0,g.clone(e)),this._resetAABox=!0,this._geomDirty=!0,this.fire("changed:geom:addvert",{attr:"verts[".concat(r,"]"),currVal:e}),r}},{key:"appendVert",value:function(t){return this.insertVert(this._verts.length,t)}},{key:"removeVert",value:function(t){if(t>=this._verts.length||t<0)throw new Error("Cannot remove vertex ".concat(t,". Invalid index. There are only ").concat(this._verts.length," vertices in the shape."));var e=this._verts[t];return this._verts.splice(t,1),this._collapseVerts(),this._resetAABox=!0,this._geomDirty=!0,this.fire("changed:geom:removevert",{attr:"verts[".concat(t,"]"),currVal:e}),t}},{key:"_rebuildAABox",value:function(){var t=this;m.initEmpty(this._aabox),this._verts.length<3?this._convexHull=this._verts.map(function(t,e){return e}):this._convexHull=Object(S.a)(this._verts),this._convexHull.forEach(function(e){v(t._aabox,t._verts[e],e,t._extentIndices)});var e=g.create(0,0);m.getCenter(e,this._aabox),this.pivot=e}},{key:"_updateAABox",value:function(){var t=this;if(this._resetAABox&&(this._rebuildAABox(),this._resetAABox=!1),this._boundsOutOfDate||this._geomDirty){m.initEmpty(this._aabox);var e=g.create(),r=this.globalXform;if(this._convexHull.forEach(function(n){m.encapsulatePt(t._aabox,t._aabox,g.transformMat2d(e,t._verts[n],r))}),this._boundsOutOfDate=!1,this._geomDirty){var n=g.create();n[0]=this._verts[this._extentIndices[0]][0]+.5*(this._verts[this._extentIndices[2]][0]-this._verts[this._extentIndices[0]][0]),n[1]=this._verts[this._extentIndices[1]][1]+.5*(this._verts[this._extentIndices[3]][1]-this._verts[this._extentIndices[1]][1]),this.pivot=n,this._geomDirty=!1}}}},{key:"_draw",value:function(t){var e=!1;if(this._verts.length>=2){t.setTransform(1,0,0,1,0,0);var r=g.create();g.transformMat2d(r,this._verts[0],this._fullXform),t.moveTo(r[0],r[1]);for(var n=1;n<this._verts.length;n+=1)g.transformMat2d(r,this._verts[n],this._fullXform),t.lineTo(r[0],r[1]);e=!0}return e}},{key:"toJSON",value:function(){return Object.assign({type:"PolyLine",verts:this.vertsRef.map(function(t){return[t[0],t[1]]})},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(x.a);E.aaboxEncapsulatePt=v},function(t,e,r){"use strict";function n(){var t=new i.ARRAY_TYPE(9);return i.ARRAY_TYPE!=Float32Array&&(t[1]=0,t[2]=0,t[3]=0,t[5]=0,t[6]=0,t[7]=0),t[0]=1,t[4]=1,t[8]=1,t}e.a=n;var i=r(1)},function(t,e,r){"use strict";function n(t,e){return t[0]=e[12],t[1]=e[13],t[2]=e[14],t}function i(t,e){var r=e[0]+e[5]+e[10],n=0;return r>0?(n=2*Math.sqrt(r+1),t[3]=.25*n,t[0]=(e[6]-e[9])/n,t[1]=(e[8]-e[2])/n,t[2]=(e[1]-e[4])/n):e[0]>e[5]&&e[0]>e[10]?(n=2*Math.sqrt(1+e[0]-e[5]-e[10]),t[3]=(e[6]-e[9])/n,t[0]=.25*n,t[1]=(e[1]+e[4])/n,t[2]=(e[8]+e[2])/n):e[5]>e[10]?(n=2*Math.sqrt(1+e[5]-e[0]-e[10]),t[3]=(e[8]-e[2])/n,t[0]=(e[1]+e[4])/n,t[1]=.25*n,t[2]=(e[6]+e[9])/n):(n=2*Math.sqrt(1+e[10]-e[0]-e[5]),t[3]=(e[1]-e[4])/n,t[0]=(e[8]+e[2])/n,t[1]=(e[6]+e[9])/n,t[2]=.25*n),t}e.b=n,e.a=i;r(1)},function(t,e,r){"use strict";function n(){var t=new l.ARRAY_TYPE(4);return l.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0,t[2]=0),t[3]=1,t}function i(t,e,r){r*=.5;var n=Math.sin(r);return t[0]=n*e[0],t[1]=n*e[1],t[2]=n*e[2],t[3]=Math.cos(r),t}function o(t,e,r){r*=.5;var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c+a*s,t[1]=i*c+o*s,t[2]=o*c-i*s,t[3]=a*c-n*s,t}function a(t,e,r){r*=.5;var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c-o*s,t[1]=i*c+a*s,t[2]=o*c+n*s,t[3]=a*c-i*s,t}function s(t,e,r){r*=.5;var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c+i*s,t[1]=i*c-n*s,t[2]=o*c+a*s,t[3]=a*c-o*s,t}function c(t,e,r,n){var i=e[0],o=e[1],a=e[2],s=e[3],c=r[0],u=r[1],f=r[2],h=r[3],p=void 0,d=void 0,_=void 0,v=void 0,y=void 0;return d=i*c+o*u+a*f+s*h,d<0&&(d=-d,c=-c,u=-u,f=-f,h=-h),1-d>l.EPSILON?(p=Math.acos(d),_=Math.sin(p),v=Math.sin((1-n)*p)/_,y=Math.sin(n*p)/_):(v=1-n,y=n),t[0]=v*i+y*c,t[1]=v*o+y*u,t[2]=v*a+y*f,t[3]=v*s+y*h,t}function u(t,e){var r=e[0]+e[4]+e[8],n=void 0;if(r>0)n=Math.sqrt(r+1),t[3]=.5*n,n=.5/n,t[0]=(e[5]-e[7])*n,t[1]=(e[6]-e[2])*n,t[2]=(e[1]-e[3])*n;else{var i=0;e[4]>e[0]&&(i=1),e[8]>e[3*i+i]&&(i=2);var o=(i+1)%3,a=(i+2)%3;n=Math.sqrt(e[3*i+i]-e[3*o+o]-e[3*a+a]+1),t[i]=.5*n,n=.5/n,t[3]=(e[3*o+a]-e[3*a+o])*n,t[o]=(e[3*o+i]+e[3*i+o])*n,t[a]=(e[3*a+i]+e[3*i+a])*n}return t}e.b=n,e.e=o,e.f=a,e.g=s,r.d(e,"a",function(){return d}),r.d(e,"c",function(){return _}),r.d(e,"d",function(){return v}),r.d(e,"h",function(){return y});var l=r(1),f=r(14),h=r(17),p=r(18),d=(p.b,p.g,p.c),_=(p.l,p.a,p.k,p.d),v=(p.i,p.h),y=p.m,b=p.j;p.f,p.e,function(){var t=h.a(),e=h.d(1,0,0),r=h.d(0,1,0)}(),function(){var t=n(),e=n()}(),function(){var t=f.a()}()},function(t,e,r){"use strict";function n(){var t=new u.ARRAY_TYPE(3);return u.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0,t[2]=0),t}function i(t){var e=t[0],r=t[1],n=t[2];return Math.sqrt(e*e+r*r+n*n)}function o(t,e,r){var n=new u.ARRAY_TYPE(3);return n[0]=t,n[1]=e,n[2]=r,n}function a(t,e){var r=e[0],n=e[1],i=e[2],o=r*r+n*n+i*i;return o>0&&(o=1/Math.sqrt(o),t[0]=e[0]*o,t[1]=e[1]*o,t[2]=e[2]*o),t}function s(t,e){return t[0]*e[0]+t[1]*e[1]+t[2]*e[2]}function c(t,e,r){var n=e[0],i=e[1],o=e[2],a=r[0],s=r[1],c=r[2];return t[0]=i*c-o*s,t[1]=o*a-n*c,t[2]=n*s-i*a,t}e.a=n,e.d=o,e.f=a,e.c=s,e.b=c,r.d(e,"e",function(){return l});var u=r(1),l=i;!function(){var t=n()}()},function(t,e,r){"use strict";function n(){var t=new y.ARRAY_TYPE(4);return y.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0,t[2]=0,t[3]=0),t}function i(t){var e=new y.ARRAY_TYPE(4);return e[0]=t[0],e[1]=t[1],e[2]=t[2],e[3]=t[3],e}function o(t,e,r,n){var i=new y.ARRAY_TYPE(4);return i[0]=t,i[1]=e,i[2]=r,i[3]=n,i}function a(t,e){return t[0]=e[0],t[1]=e[1],t[2]=e[2],t[3]=e[3],t}function s(t,e,r,n,i){return t[0]=e,t[1]=r,t[2]=n,t[3]=i,t}function c(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t[2]=e[2]+r[2],t[3]=e[3]+r[3],t}function u(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t[2]=e[2]*r,t[3]=e[3]*r,t}function l(t){var e=t[0],r=t[1],n=t[2],i=t[3];return Math.sqrt(e*e+r*r+n*n+i*i)}function f(t){var e=t[0],r=t[1],n=t[2],i=t[3];return e*e+r*r+n*n+i*i}function h(t,e){var r=e[0],n=e[1],i=e[2],o=e[3],a=r*r+n*n+i*i+o*o;return a>0&&(a=1/Math.sqrt(a),t[0]=r*a,t[1]=n*a,t[2]=i*a,t[3]=o*a),t}function p(t,e){return t[0]*e[0]+t[1]*e[1]+t[2]*e[2]+t[3]*e[3]}function d(t,e,r,n){var i=e[0],o=e[1],a=e[2],s=e[3];return t[0]=i+n*(r[0]-i),t[1]=o+n*(r[1]-o),t[2]=a+n*(r[2]-a),t[3]=s+n*(r[3]-s),t}function _(t,e){return t[0]===e[0]&&t[1]===e[1]&&t[2]===e[2]&&t[3]===e[3]}function v(t,e){var r=t[0],n=t[1],i=t[2],o=t[3],a=e[0],s=e[1],c=e[2],u=e[3];return Math.abs(r-a)<=y.EPSILON*Math.max(1,Math.abs(r),Math.abs(a))&&Math.abs(n-s)<=y.EPSILON*Math.max(1,Math.abs(n),Math.abs(s))&&Math.abs(i-c)<=y.EPSILON*Math.max(1,Math.abs(i),Math.abs(c))&&Math.abs(o-u)<=y.EPSILON*Math.max(1,Math.abs(o),Math.abs(u))}e.b=i,e.g=o,e.c=a,e.l=s,e.a=c,e.k=u,e.h=l,e.m=f,e.j=h,e.d=p,e.i=d,e.f=_,e.e=v;var y=r(1);!function(){var t=n()}()},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t){var e=Object(s.a)(t,"fillColor");return Object(c.a)(null,u,function(){function t(){n(this,t)}return o(t,[{key:"initializer",value:function(t){this._fillColor=new e("red",this),this._initFillStyleFromOptions(t)}}]),t}())}r.d(e,"b",function(){return u}),e.a=a;var s=r(20),c=r(7),u=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"_initFillStyleFromOptions",value:function(t){t&&(void 0!==t.fillColor&&(this.fillColor=t.fillColor),void 0!==t.fillOpacity&&(this.fillOpacity=t.fillOpacity))}},{key:"initializer",value:function(t){this._fillColor=new s.b("black"),this._initFillStyleFromOptions(t)}},{key:"fillColor",get:function(){return this._fillColor.value},set:function(t){return this._fillColor.value=t,this}},{key:"fillOpacity",get:function(){return this._fillColor.opacity},set:function(t){return this._fillColor.opacity=t,this}},{key:"packedFillColor",get:function(){return this._fillColor.packedValue},set:function(t){return this._fillColor.packedValue=t,this}},{key:"isFillVisible",value:function(){return this._fillColor.opacity>0}},{key:"isTransparent",value:function(){return this._fillColor.isTransparent()}},{key:"setFillCtx",value:function(t){t.fillStyle=this.fillColor}}],[{key:"copyFillStyle",value:function(t,e){void 0===t.packedFillColor?(void 0!==t.fillColor&&(e.fillColor=t.fillColor),void 0!==t.fillOpacity&&(e.fillOpacity=t.fillOpacity)):e.packedFillColor=t.packedFillColor}},{key:"compareFillStyle",value:function(t,e){var r=t.isFillVisible(),n=e.isFillVisible();return r!==n?r-n:t.packedFillColor-e.packedFillColor}},{key:"toJSON",value:function(t){return{fillColor:t.fillColor}}}]),t}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e,r){return(i="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=o(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function o(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=h(t)););return t}function a(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&s(t,e)}function s(t,e){return(s=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function c(t){var e=f();return function(){var r,n=h(t);if(e){var i=h(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return u(this,r)}}function u(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?l(t):e}function l(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function f(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function h(t){return(h=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function p(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function d(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function _(t,e,r){return e&&d(t.prototype,e),r&&d(t,r),t}function v(t){return(255&t)/255}function y(t){return w.a.floor(255*w.a.clamp01(t))}function b(t){return"rgba(".concat(t>>>24,", ").concat((16711680&t)>>16,", ").concat((65280&t)>>8,", ").concat(v(t),")")}function m(t){if("string"!=typeof t)throw new Error("".concat(t," is not a valid color string"));var e=0,r=null;if(r=t.match(k))e=255,e|=w.a.clamp(Number.parseInt(r[3],10),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],10),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],10),0,255)<<24;else if(r=t.match(S))e=y(Number.parseFloat(r[4],10)),e|=w.a.clamp(Number.parseInt(r[3],10),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],10),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],10),0,255)<<24;else if(r=t.match(O))e=255,e|=w.a.clamp(Number.parseInt(r[3],16),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],16),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],16),0,255)<<24;else{if(!x.has(t))throw new Error("".concat(t," is not a valid color string"));r=x.get(t).match(O),e=255,e|=w.a.clamp(Number.parseInt(r[3],16),0,255)<<8,e|=w.a.clamp(Number.parseInt(r[2],16),0,255)<<16,e|=w.a.clamp(Number.parseInt(r[1],16),0,255)<<24}return e}function g(t,e){return function(r){function n(){return p(this,n),o.apply(this,arguments)}a(n,r);var o=c(n);return _(n,[{key:"initializer",value:function(t,e){this._eventHandler=e,i(h(n.prototype),"initializer",this).call(this,t)}},{key:"_checkPackedColorChanged",value:function(r){if(r!==this._color){var n=this._color,i=v(n),o=v(r);this._color=r,this._eventHandler.fire(t,{attr:e,prevVal:b(n),currVal:b(this._color)}),o!==i&&this._eventHandler.fire(t,{attr:"opacity",prevVal:i,currVal:o})}}},{key:"value",get:function(){return b(this._color)},set:function(t){var e=m(t);return this._checkPackedColorChanged(e),this}},{key:"packedValue",get:function(){return this._color},set:function(t){var e=0;return e|=t,this._checkPackedColorChanged(e),this}},{key:"opacity",get:function(){return v(this._color)},set:function(e){if("number"!=typeof e)throw new Error("Opacity must be a number between 0-1");var r=255&this._color,n=y(e);return n!==r&&(this._color&=4294967040,this._color|=n,this._eventHandler.fire(t,{attr:"opacity",prevVal:r/255,currVal:n/255})),this}}]),n}(E)}r.d(e,"b",function(){return E}),e.a=g;var w=r(8),x=new Map([["aliceblue","#F0F8FF"],["antiquewhite","#FAEBD7"],["aqua","#00FFFF"],["aquamarine","#7FFFD4"],["azure","#F0FFFF"],["beige","#F5F5DC"],["bisque","#FFE4C4"],["black","#000000"],["blanchedalmond","#FFEBCD"],["blue","#0000FF"],["blueviolet","#8A2BE2"],["brown","#A52A2A"],["burlywood","#DEB887"],["cadetblue","#5F9EA0"],["chartreuse","#7FFF00"],["chocolate","#D2691E"],["coral","#FF7F50"],["cornflowerblue","#6495ED"],["cornsilk","#FFF8DC"],["crimson","#DC143C"],["cyan","#00FFFF"],["darkblue","#00008B"],["darkcyan","#008B8B"],["darkgoldenrod","#B8860B"],["darkgray","#A9A9A9"],["darkgreen","#006400"],["darkkhaki","#BDB76B"],["darkmagenta","#8B008B"],["darkolivegreen","#556B2F"],["darkorange","#FF8C00"],["darkorchid","#9932CC"],["darkred","#8B0000"],["darksalmon","#E9967A"],["darkseagreen","#8FBC8F"],["darkslateblue","#483D8B"],["darkslategray","#2F4F4F"],["darkturquoise","#00CED1"],["darkviolet","#9400D3"],["deeppink","#FF1493"],["deepskyblue","#00BFFF"],["dimgray","#696969"],["dodgerblue","#1E90FF"],["firebrick","#B22222"],["floralwhite","#FFFAF0"],["forestgreen","#228B22"],["fuchsia","#FF00FF"],["gainsboro","#DCDCDC"],["ghostwhite","#F8F8FF"],["gold","#FFD700"],["goldenrod","#DAA520"],["gray","#808080"],["green","#008000"],["greenyellow","#ADFF2F"],["honeydew","#F0FFF0"],["hotpink","#FF69B4"],["indianred","#CD5C5C"],["indigo","#4B0082"],["ivory","#FFFFF0"],["khaki","#F0E68C"],["lavender","#E6E6FA"],["lavenderblush","#FFF0F5"],["lawngreen","#7CFC00"],["lemonchiffon","#FFFACD"],["lightblue","#ADD8E6"],["lightcoral","#F08080"],["lightcyan","#E0FFFF"],["lightgoldenrodyellow","#FAFAD2"],["lightgray","#D3D3D3"],["lightgreen","#90EE90"],["lightpink","#FFB6C1"],["lightsalmon","#FFA07A"],["lightseagreen","#20B2AA"],["lightskyblue","#87CEFA"],["lightslategray","#778899"],["lightsteelblue","#B0C4DE"],["lightyellow","#FFFFE0"],["lime","#00FF00"],["limegreen","#32CD32"],["linen","#FAF0E6"],["magenta","#FF00FF"],["maroon","#800000"],["mediumaquamarine","#66CDAA"],["mediumblue","#0000CD"],["mediumorchid","#BA55D3"],["mediumpurple","#9370DB"],["mediumseagreen","#3CB371"],["mediumslateblue","#7B68EE"],["mediumspringgreen","#00FA9A"],["mediumturquoise","#48D1CC"],["mediumvioletred","#C71585"],["midnightblue","#191970"],["mintcream","#F5FFFA"],["mistyrose","#FFE4E1"],["moccasin","#FFE4B5"],["navajowhite","#FFDEAD"],["navy","#000080"],["oldlace","#FDF5E6"],["olive","#808000"],["olivedrab","#6B8E23"],["orange","#FFA500"],["orangered","#FF4500"],["orchid","#DA70D6"],["palegoldenrod","#EEE8AA"],["palegreen","#98FB98"],["paleturquoise","#AFEEEE"],["palevioletred","#DB7093"],["papayawhip","#FFEFD5"],["peachpuff","#FFDAB9"],["peru","#CD853F"],["pink","#FFC0CB"],["plum","#DDA0DD"],["powderblue","#B0E0E6"],["purple","#800080"],["rebeccapurple","#663399"],["red","#FF0000"],["rosybrown","#BC8F8F"],["royalblue","#4169E1"],["saddlebrown","#8B4513"],["salmon","#FA8072"],["sandybrown","#F4A460"],["seagreen","#2E8B57"],["seashell","#FFF5EE"],["sienna","#A0522D"],["silver","#C0C0C0"],["skyblue","#87CEEB"],["slateblue","#6A5ACD"],["slategray","#708090"],["snow","#FFFAFA"],["springgreen","#00FF7F"],["steelblue","#4682B4"],["tan","#D2B48C"],["teal","#008080"],["thistle","#D8BFD8"],["tomato","#FF6347"],["turquoise","#40E0D0"],["violet","#EE82EE"],["wheat","#F5DEB3"],["white","#FFFFFF"],["whitesmoke","#F5F5F5"],["yellow","#FFFF00"],["yellowgreen","#9ACD32"]]),k=/^rgb\s*\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})\s*\)\s*$/i,S=/^rgba\s*\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*([0,1](?:\.\d*)?)\s*\)\s*$/i,O=/^#([0-9,a-f,A-F]{2})([0-9,a-f,A-F]{2})([0-9,a-f,A-F]{2})\s*$/i,E=function(){function t(e){p(this,t);for(var r=arguments.length,n=new Array(r>1?r-1:0),i=1;i<r;i++)n[i-1]=arguments[i];this.initializer.apply(this,[e].concat(n))}return _(t,[{key:"initializer",value:function(t){this._color=0,t&&(this.value=t)}},{key:"value",get:function(){return b(this._color)},set:function(t){return this._color=m(t),this}},{key:"packedValue",get:function(){return this._color},set:function(t){return this._color=0,this._color|=t,this}},{key:"opacity",get:function(){return v(this._color)},set:function(t){if("number"!=typeof t)throw new Error("Opacity must be a number between 0-1");var e=255&this._color,r=y(t);return r!==e&&(this._color&=4294967040,this._color|=r),this}},{key:"isTransparent",value:function(){return v(this._color)<1}}]),t}()},function(t,e,r){"use strict";function n(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function i(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function o(t,e,r){return e&&i(t.prototype,e),r&&i(t,r),t}function a(t){if("number"!=typeof t)throw new Error("Stroke width must be a number")}function s(t){var e=-1;if("string"!=typeof t||(e=_.indexOf(t.toLowerCase()))<0)throw new Error("Line join must be a string and must be one of [".concat(_.join(", "),"]"));return e}function c(t){var e=-1;if("string"!=typeof t||(e=y.indexOf(t.toLowerCase()))<0)throw new Error("Line cap must be a string and must be one of [".concat(y.join(", "),"]"));return e}function u(t){if(!t||!Array.isArray(t)||t.length%2!=0)throw new Error("The dash pattern must be an array with an even number of numbers (or an empty array)")}function l(t){if("number"!=typeof t)throw new Error("The dash offset must be a number")}function f(t){var e=Object(h.a)(t,"strokeColor");return Object(p.a)(null,b,function(){function r(){n(this,r)}return o(r,[{key:"initializer",value:function(t){this._strokeColor=new e("black",this),this._strokeWidth=0,this._lineJoin=d.MITER,this._lineCap=v.BUTT,this._dashPattern=[],this._dashOffset=0,this._initStrokeStyleFromOptions(t)}},{key:"strokeWidth",get:function(){return this._strokeWidth},set:function(e){if(a(e),e!==this._strokeWidth){var r=this._strokeWidth;this._strokeWidth=e,this.fire(t,{attr:"strokeWidth",prevVal:r,curral:this._strokeWidth})}return this}},{key:"lineJoin",get:function(){return _[this._lineJoin]},set:function(e){var r=s(e);if(r!==this._lineJoin){var n=this._lineJoin;this._lineJoin=r,this.fire(t,{attr:"lineJoin",prevVal:n,curral:this._lineJoin})}return this}},{key:"lineCap",get:function(){return y[this._lineCap]},set:function(e){var r=c(e);if(r!==this._lineCap){var n=this._lineCap;this._lineCap=r,this.fire(t,{attr:"lineCap",prevVal:n,curral:this._lineCap})}return this}},{key:"dashPattern",get:function(){return this._dashPattern.slice()},set:function(e){u(e);var r=!1;if(e.length===this._dashPattern.length){for(var n=0;n<e.length;n+=1)if(e[n]!==this._dashPattern[n]){r=!0;break}}else r=!0;if(r){var i=this._dashPattern;this._dashPattern=e.slice(),this.fire(t,{attr:"dashPattern",prevVal:i,curral:this._dashPattern.slice()})}return this}},{key:"dashOffset",get:function(){return this._dashOffset},set:function(e){if(l(e),e!==this._dashOffset){var r=this._dashOffset;this._dashOffset=e,this._dashPattern.length&&this.fire(t,{attr:"dashOffset",prevVal:r,curral:this._dashOffset})}return this}}]),r}())}r.d(e,"b",function(){return b}),e.a=f;var h=r(20),p=r(7),d={MITER:0,BEVEL:1,ROUND:2},_=["miter","bevel","round"],v={BUTT:0,SQUARE:1,ROUND:2},y=["butt","square","round"],b=function(){function t(e){n(this,t),this.initializer(e)}return o(t,[{key:"_initStrokeStyleFromOptions",value:function(t){t&&(void 0!==t.strokeColor&&(this.strokeColor=t.strokeColor),void 0!==t.strokeOpacity&&(this.strokeOpacity=t.strokeOpacity),void 0!==t.strokeWidth&&(this.strokeWidth=t.strokeWidth),void 0!==t.lineMiter&&(this.lineJoin=t.lineMiter),void 0!==t.lineCap&&(this.lineCap=t.lineCap),void 0!==t.dashPattern&&(this.dashPattern=t.dashPattern),void 0!==t.dashOffset&&(this.dashOffset=t.dashOffset))}},{key:"initializer",value:function(t){this._strokeColor=new h.b("black"),this._strokeWidth=0,this._lineJoin=d.MITER,this._lineCap=v.BUTT,this._dashPattern=[],this._dashOffset=0,this._initStrokeStyleFromOptions(t)}},{key:"strokeColor",get:function(){return this._strokeColor.value},set:function(t){return this._strokeColor.value=t,this}},{key:"strokeOpacity",get:function(){return this._strokeColor.opacity},set:function(t){this._strokeColor.opacity=t}},{key:"packedStrokeColor",get:function(){return this._strokeColor.packedValue},set:function(t){this._strokeColor.packedValue=t}},{key:"strokeWidth",get:function(){return this._strokeWidth},set:function(t){return a(t),this._strokeWidth=t,this}},{key:"lineJoin",get:function(){return _[this._lineJoin]},set:function(t){var e=s(t);return this._lineJoin=e,this}},{key:"lineCap",get:function(){return y[this._lineJoin]},set:function(t){var e=c(t);return this._lineCap=e,this}},{key:"dashPattern",get:function(){return this._dashPattern.slice()},set:function(t){return u(t),this._dashPattern=t.slice(),this}},{key:"dashOffset",get:function(){return this._dashOffset},set:function(t){return l(t),this._dashOffset=t,this}},{key:"isStrokeVisible",value:function(){return this._strokeColor.opacity>0&&this._strokeWidth>0}},{key:"isTransparent",value:function(){return this._strokeColor.isTransparent()}},{key:"setStrokeCtx",value:function(t){t.strokeStyle=this.strokeColor,t.lineWidth=this._strokeWidth,t.lineJoin=this._lineJoin,t.lineCap=this._lineCap,t.setLineDash(this._dashPattern),t.lineDashOffset=this._dashOffset}}],[{key:"copyStrokeStyle",value:function(t,e){void 0===t.packedStrokeColor?(void 0!==t.strokeColor&&(e.strokeColor=t.strokeColor),void 0!==t.strokeOpacity&&(e.strokeOpacity=t.strokeOpacity)):e.packedStrokeColor=t.packedStrokeColor,void 0!==t.strokeWidth&&(e.strokeWidth=t.strokeWidth),void 0!==t.lineJoin&&(e.lineJoin=t.lineJoin),void 0!==t.lineCap&&(e.lineCap=t.lineCap),void 0!==t.dashPattern&&(e.dashPattern=t.dashPattern),void 0!==t.dashOffset&&(e.dashOffset=t.dashOffset)}},{key:"compareStrokeStyle",value:function(t,e){var r=t.isStrokeVisible(),n=e.isStrokeVisible();if(r!==n)return r-n;if(r=t.packedStrokeColor,n=e.packedStrokeColor,r!==n)return r-n;if(r=t.strokeWidth,n=e.strokeWidth,r!==n)return r-n;if(r=t._lineJoin,n=e._lineJoin,r!==n)return r-n;if(r=t._lineCap,n=e._lineCap,r!==n)return r-n;if(r=t._dashPattern,n=e._dashPattern,r.length===n.length&&r.length>0){for(var i=0;i<r.length;i+=1)if(r[i]!==n[i])return r[i]-n[i];return t.dashOffset-e.dashOffset}return r.length-n.length}},{key:"toJSON",value:function(t){return{strokeColor:t.strokeColor,strokeWidth:t.strokeWidth,lineJoin:t.lineJoin,lineCap:t.lineCap,dashPattern:t.dashPattern,dashOffset:t.dashOffset}}}]),t}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function d(t,e){t&&" ".concat(t.className," ").indexOf(" ".concat(e," "))<0&&(t.className+=(t.className?" ":"")+e)}function _(t){var e=document.createElement("div");d(e,"mapd-draw-canvas-container");var r=document.createElement("canvas"),n=r.getContext("2d"),i=b.a(n);return d(r,"mapd-draw-canvas"),r.style.position="absolute",r.style.pointerEvents="none",e.appendChild(r),t.appendChild(e),{canvasContainer:e,canvas:r,canvasContext:n,ratio:i}}function v(t,e,r,n,i){t.forEach(function(t){e.set(t,{shapeObj:t,shapeId:r.shapeId,shapeIdx:-1}),t.on(["changed:order","changed:visibility","changed:style"],n),t.on(["changed:geom","changed:visibility","changed:xform"],i),r.shapeId+=1})}function y(t,e,r,n){var i=[];return t.forEach(function(t){var o=e.get(t);o&&i.push(o.shapeIdx),e.delete(t),t.off(["changed"],[r,n])}),i}r.d(e,"a",function(){return A});var b=r(33),m=r(0),g=r(9),w=r(10),x=r(34),k=r(35),S=r(12),O=r(36),E=r.n(O),M=["mousedown","mouseup","mousemove","click","dblclick","mouseover","mouseout"],C=["top","bottom","left","right"],P={MOUSEDOWN:"mousedown",MOUSEUP:"mouseup",MOUSEMOVE:"mousemove",CLICK:"click",DBLCLICK:"dblclick",MOUSEOVER:"mouseover",MOUSEOUT:"mouseout",SHAPE_ADD:"shape:add",SHAPE_DELETE:"shape:delete"},j=function(t){function e(){var t;i(this,e);for(var n=arguments.length,o=new Array(n),a=0;a<n;a++)o[a]=arguments[a];return t=r.call.apply(r,[this].concat(o)),t._defaults={packedFillColor:t.packedFillColor,packedStrokeColor:t.packedStrokeColor,strokeWidth:t.strokeWidth,lineJoin:t.lineJoin,lineCap:t.lineCap,dashPattern:t.dashPattern,dashOffset:t.dashOffset},t}s(e,t);var r=u(e);return a(e,[{key:"setFillStyle",value:function(t,e){e.packedFillColor!==this.packedFillColor&&(this.packedFillColor=e.packedFillColor,t.fillStyle=this.fillColor)}},{key:"setStrokeStyle",value:function(t,e){e.packedStrokeColor!==this.packedStrokeColor&&(this.packedStrokeColor=e.packedStrokeColor,t.strokeStyle=this.strokeColor),e.strokeWidth!==this._strokeWidth&&(this.strokeWidth=e.strokeWidth,t.lineWidth=this._strokeWidth),e.lineJoin!==this._lineJoin&&(this.lineJoin=e.lineJoin,t.lineJoin=this._lineJoin),e.lineCap!==this._lineCap&&(this.lineCap=e.lineCap,t.lineCap=this._lineCap);var r=e._dashPattern,n=!1;if(r.length===this._dashPattern.length){for(var i=0;i<r.length;i+=1)if(r[i]!==this._dashPattern[i]){n=!0;break}}else n=!0;n&&(this.dashPattern=r,t.setLineDash(this._dashPattern)),e.dashOffset!==this._dashOffset&&(this.dashOffset=e.dashOffset,t.lineDashOffset=this._dashOffset)}},{key:"applyDefaults",value:function(t){var e=this;Object.getOwnPropertyNames(this._defaults).forEach(function(t){e[t]=e._defaults[t]}),this.setFillCtx(t),this.setStrokeCtx(t)}}]),e}(w.a),A=function(t){function e(t,n){var o;return i(this,e),o=r.call(this),o._init(t,n),o}s(e,t);var r=u(e);return a(e,[{key:"destroy",value:function(){var t=this;this._destroyCanvas(),this._objects&&(this._objects.forEach(function(e,r){r.off("changed",[t._reorderCb,t._redrawCb])}),this._objects.clear(),this._sortedObjs=[],this._reorderedObjIdxs.clear())}},{key:"_resize",value:function(t){var e=0;this._parent.offsetWidth&&(e=Math.max(e,this._parent.offsetWidth-this._margins.left-this._margins.right));var r=0;if(this._parent.offsetHeight&&(r=Math.max(r,this._parent.offsetHeight-this._margins.top-this._margins.bottom)),this._drawCanvas.width=e*this._pixelRatio,this._drawCanvas.height=r*this._pixelRatio,this._drawCanvas.style.left="".concat(this._margins.left,"px"),this._drawCanvas.style.top="".concat(this._margins.top,"px"),this._drawCanvas.style.width="".concat(e,"px"),this._drawCanvas.style.height="".concat(r,"px"),this._camera);else{var n=t&&t.projectionDimensions?t.projectionDimensions:[e,r];this._camera=new k.a([0,0,e,r],n,!!t.flipY&&Boolean(t.flipY)),this._camera.setPosition(t&&t.cameraPosition?t.cameraPosition:[e/2,r/2]),this._camera.on("changed",this._rerenderCb)}this._rerenderCb()}},{key:"_mousedownCB",value:function(t){t.target===this._parent&&this.fire("mousedown",{originalEvent:t})}},{key:"_mouseupCB",value:function(t){t.target===this._parent&&this.fire("mouseup",{originalEvent:t})}},{key:"_mousemoveCB",value:function(t){t.target===this._parent&&this.fire("mousemove",{originalEvent:t})}},{key:"_clickCB",value:function(t){t.target===this._parent&&this.fire("click",{originalEvent:t})}},{key:"_dblclickCB",value:function(t){t.target===this._parent&&this.fire("dblclick",{originalEvent:t})}},{key:"_mouseoverCB",value:function(t){t.target===this._parent&&this.fire("mouseover",{originalEvent:t})}},{key:"_mouseoutCB",value:function(t){t.target===this._parent&&this.fire("mouseout",{originalEvent:t})}},{key:"_enableEvents",value:function(){this.registerEvents(M);for(var t=M.map(function(t){return"_".concat(t,"CB")}),e=0;e<M.length;e+=1)document.addEventListener(M[e],this[t[e]],!0)}},{key:"_disableEvents",value:function(){for(var t=M.map(function(t){return"_".concat(t,"CB")}),e=0;e<M.length;e+=1)document.removeEventListener(M[e],this[t[e]],!0)}},{key:"_initCanvas",value:function(t,e){var r=this,n=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;this._margins=e&&e.margins?Object.assign({},e.margins):{},C.forEach(function(t){"number"!=typeof r._margins[t]&&(r._margins[t]=0)});var i=_(t),o=i.canvasContainer,a=i.canvas,s=i.canvasContext,c=i.ratio;this._container=o,this._drawCanvas=a,this._drawCtx=s,this._pixelRatio=c,this._parent=t,Object(x.a)(["_resize"],this),this._resize(e),this._resizeSensor=new E.a(t,this._resize),(n||null===n&&e&&e.enableEvents)&&this._enableEvents()}},{key:"_destroyCanvas",value:function(){this._drawCanvas&&this._disableEvents(),this._parent&&(this._parent.removeChild(this._drawCanvas),this._resizeSensor&&this._resizeSensor.detach(this._parent,this._resize)),this._drawCanvas=null,this._drawCtx=null,this._parent=null}},{key:"_init",value:function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;this.registerEvents([P.SHAPE_ADD,P.SHAPE_DELETE]),Object(x.a)(["_reorderCb","_rerenderCb"],this),Object(x.a)(["_mousedownCB","_mouseupCB","_mousemoveCB","_clickCB","_dblclickCB","_mouseoverCB","_mouseoutCB"],this),this._renderFrameCb=this.renderAll.bind(this),this._renderRequestTime=0,this._ids={shapeId:1},this._objects=new Map,this._sortedObjs=[],this._reorderedObjIdxs=new Set,this._initCanvas(t,e,r),this._styleState=new j({fillColor:"red"})}},{key:"getContainer",value:function(){return this._parent}},{key:"getCanvasContainer",value:function(){return this._container}},{key:"getCanvas",value:function(){return this._drawCanvas}},{key:"sortedShapes",get:function(){return this._reorderedObjIdxs.size&&(console.assert(this._sortedObjs.length===this._objects.size,"Size mismatch when rendering objets. Something got out of sync - sorted objs length: ".concat(this._sortedObjs.length,", objects length: ").concat(this._objects.size)),this._sortedObjs.sort(g.a.shapeCompare),this._reorderedObjIdxs.clear()),this._sortedObjs}},{key:"margins",get:function(){var t=this,e={};return C.forEach(function(r){e[r]=t._margins[r]}),e},set:function(t){var e=this;C.forEach(function(r){"number"==typeof t[r]&&t[r]!==e._margins[r]&&(e._margins[r]=t.prop)}),this._resize()}},{key:"camera",get:function(){return this._camera}},{key:"viewport",get:function(){return this._camera.viewport},set:function(t){this._camera.viewport=t}},{key:"projectionDimensions",get:function(){return this._camera.projectionDimensions},set:function(t){return this._camera.projectionDimensions=t,this}},{key:"cameraPosition",get:function(){return this._camera.getPosition()},set:function(t){return this._camera.setPosition(t),this}},{key:"project",value:function(t,e){var r=this._camera.screenToWorldMatrix;return m.transformMat2d(t,e,r)}},{key:"unproject",value:function(t,e){var r=this._camera.worldToScreenMatrix;return m.transformMat2d(t,e,r)}},{key:"hasShape",value:function(t){return this._objects.has(t)}},{key:"addShape",value:function(t){var e=t;Array.isArray(e)||(e=[t]),v(e,this._objects,this._ids,this._reorderCb,this._rerenderCb),this.fire("shape:add",{shape:e});var r={target:e};return this._reorderCb(r),this}},{key:"deleteShape",value:function(t){var e=t;Array.isArray(e)||(e=[t]);for(var r=y(e,this._objects,this._reorderCb,this._rerenderCb),n=-1,i=0;i<e.length;i+=1)(n=this._sortedObjs.indexOf(e[i]))>=0&&this._sortedObjs.splice(n,1),this._reorderedObjIdxs.add(r[i]);return this._rerenderCb(),this.fire("shape:delete",{shape:e}),this}},{key:"deleteAllShapes",value:function(){return this.deleteShape(this.sortedShapes.slice()),this}},{key:"moveShapeToTop",value:function(t){if(this._objects.has(t)){var e=this.sortedShapes,r=e[e.length-1].zIndex;t.zIndex=r+1}}},{key:"moveShapeToBack",value:function(t){if(this._objects.has(t)){var e=this.sortedShapes,r=e[0].zIndex;t.zIndex=r}}},{key:"getShapesAsJSON",value:function(){return this.sortedShapes.map(function(t){return t.toJSON()})}},{key:"_rerenderCb",value:function(){window.requestAnimationFrame(this._renderFrameCb)}},{key:"_reorderCb",value:function(t){var e=this,r=t.target;Array.isArray(r)||(r=[t.target]),r.forEach(function(t){console.assert(t,"A changed event doesn't have an object");var r=e._objects.get(t);console.assert(r,"A changed event target isn't in the list of shapes ".concat(t)),r.shapeIdx<0&&(r.shapeIdx=e._sortedObjs.push(t)-1),e._reorderedObjIdxs.add(r.shapeIdx)}),this._rerenderCb()}},{key:"_renderShapes",value:function(t,e,r){var n=this,i=r.worldToScreenMatrix;e.forEach(function(e){e.visible&&e.render(t,i,n._styleState)})}},{key:"renderAll",value:function(t){if(t){if(t<=this._renderRequestTime)return;this._renderRequestTime=t}else this._renderRequestTime=performance.now();var e=this._drawCtx;if(e.clearRect(0,0,this._drawCanvas.offsetWidth,this._drawCanvas.offsetHeight),this._objects.size){e.save();var r=this.sortedShapes;this._styleState.applyDefaults(e),this._renderShapes(e,r,this._camera),e.restore()}}}]),e}(S.a);A.EventConstants=P},function(t,e,r){"use strict";function n(t,e,r){return(e[o]-t[o])*(r[a]-t[a])-(r[o]-t[o])*(e[a]-t[a])}function i(t){var e=[],r=t.length;if(r<3){for(var i=0;i<r;i+=1)e[i]=i;return e}var o=new Array(2*r+1);o.fill(-1);var a=r-2,s=a+3;o[a]=o[s]=2,n(t[0],t[1],t[2])>0?(o[a+1]=0,o[a+2]=1):(o[a+1]=1,o[a+2]=0);for(var c=3;c<r;c+=1)if(n(t[o[a]],t[o[a+1]],t[c])<=0||n(t[o[s-1]],t[o[s]],t[c])<=0){for(;o[a]>=0&&o[a+1]>=0&&n(t[o[a]],t[o[a+1]],t[c])<=0;)a+=1;for(a-=1,o[a]=c;o[s]>=0&&o[s+1]>=0&&n(t[o[s-1]],t[o[s]],t[c])<=0;)s-=1;s+=1,o[s]=c}var u=0;for(u=0;u<=s-a-1;u+=1)e[u]=o[a+u];return o[a+u]!==e[0]&&(e[u]=o[a+u]),e}e.a=i;var o=0,a=1},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return m});var v=r(4),y=r(9),b=r(0),m=function(t){function e(t){var n;return i(this,e),n=r.call(this,t),n._width=0,n._height=0,void 0!==t.width&&(n.width=t.width),void 0!==t.height&&(n.height=t.height),n}u(e,t);var r=f(e);return a(e,[{key:"getDimensions",value:function(){return[this._width,this._height]}},{key:"width",get:function(){return this._width},set:function(t){if("number"!=typeof t)throw new Error("Width must be a number");if(t!==this._width){var e=this._width;this._width=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"width",prevVal:e,currVal:this._width})}return this}},{key:"height",get:function(){return this._height},set:function(t){if("number"!=typeof t)throw new Error("Height must be a number");if(t!==this._height){var e=this._height;this._height=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"height",prevVal:e,currVal:this._height})}return this}},{key:"_updateAABox",value:function(){(this._geomDirty||this._boundsOutOfDate)&&(v.initCenterExtents(this._aabox,b.create(0,0),[this._width/2,this._height/2]),v.transformMat2d(this._aabox,this._aabox,this.globalXform),this._geomDirty=this._boundsOutOfDate=!1)}},{key:"_draw",value:function(t){t.setTransform(1,0,0,1,0,0);var e=this.width/2,r=this.height/2,n=b.create(-e,-r);b.transformMat2d(n,n,this._fullXform),t.moveTo(n[0],n[1]),b.set(n,e,-r),b.transformMat2d(n,n,this._fullXform),t.lineTo(n[0],n[1]),b.set(n,e,r),b.transformMat2d(n,n,this._fullXform),t.lineTo(n[0],n[1]),b.set(n,-e,r),b.transformMat2d(n,n,this._fullXform),t.lineTo(n[0],n[1]),t.closePath()}},{key:"toJSON",value:function(){return Object.assign({type:"Rect",width:this.width,height:this.height},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(y.a)},function(t,e,r){"use strict";Object.defineProperty(e,"__esModule",{value:!0});var n=r(26);r.n(n);r.o(n,"version")&&r.d(e,"version",function(){return n.version});var i=r(5);r.d(e,"Configure",function(){return i});var o=r(31);r.d(e,"ShapeBuilder",function(){return o.a});var a=r(22);r.d(e,"DrawEngine",function(){return a.a});var s=r(4);r.d(e,"AABox2d",function(){return s});var c=r(2);r.d(e,"Mat2d",function(){return c.a});var u=r(0);r.d(e,"Point2d",function(){return u});var l=r(39);r.d(e,"Mat2",function(){return l.a});var f=r(10);r.d(e,"BasicStyle",function(){return f.a});var h=r(3);r.d(e,"Vec2d",function(){return h.a});var p=r(40);r.d(e,"Circle",function(){return p.a});var d=r(24);r.d(e,"Rect",function(){return d.a});var _=r(41);r.d(e,"Poly",function(){return _.a});var v=r(13);r.d(e,"PolyLine",function(){return v.a});var y=r(42);r.d(e,"Point",function(){return y.a});var b=r(8);r.d(e,"Math",function(){return b.a});var m=r(23);r.d(e,"simpleHull_2D",function(){return m.a})},function(t,e){t.exports={name:"@mapd/mapd-draw",description:"A Utility Library for drawing and interacting with shapes using canvas",version:"1.1.0",homepage:"https://omnisci.com",bugs:"https://github.com/omnisci/mapd-draw/issues",main:"dist/mapd-draw.js",author:"MapD Technologies",license:"MIT",engines:{node:">=4.0.0"},repository:{type:"git",url:"git+https://github.com/omnisci/mapd-draw.git"},dependencies:{"css-element-queries":"^0.4.0","gl-matrix":"^2.3.2"},devDependencies:{"@babel/core":"^7.0.0","@babel/plugin-proposal-class-properties":"^7.0.0","@babel/plugin-proposal-decorators":"^7.0.0","@babel/plugin-proposal-do-expressions":"^7.0.0","@babel/plugin-proposal-export-default-from":"^7.0.0","@babel/plugin-proposal-export-namespace-from":"^7.0.0","@babel/plugin-proposal-function-bind":"^7.0.0","@babel/plugin-proposal-function-sent":"^7.0.0","@babel/plugin-proposal-json-strings":"^7.0.0","@babel/plugin-proposal-logical-assignment-operators":"^7.0.0","@babel/plugin-proposal-nullish-coalescing-operator":"^7.0.0","@babel/plugin-proposal-numeric-separator":"^7.0.0","@babel/plugin-proposal-optional-chaining":"^7.0.0","@babel/plugin-proposal-pipeline-operator":"^7.0.0","@babel/plugin-proposal-throw-expressions":"^7.0.0","@babel/plugin-syntax-dynamic-import":"^7.0.0","@babel/plugin-syntax-import-meta":"^7.0.0","@babel/preset-env":"^7.0.0","@babel/register":"^7.0.0","babel-eslint":"^10.0.1","babel-loader":"^8.0.0",chai:"^3.5.0",eslint:"^6.0.0","eslint-config-prettier":"^6.5.0","eslint-plugin-prettier":"^3.1.1","json-loader":"0.5.4",mocha:"^6.2.1","pre-commit":"^1.2.2",prettier:"1.18.2",webpack:"^3.12.0","webpack-dev-server":"^2.11.3"},scripts:{build:"npm run build:prod; npm run build:dev","build:prod":"npm run webpack","build:dev":"npm run webpack:dev",clean:"bash scripts/clean.sh","lint:fix":"eslint --rule 'prettier/prettier: 0' --fix $(find src -name \"*.js\" ! -name '*.spec.js'); prettier --write $(find src -name \"*.js\" ! -name '*.spec.js')",lint:"eslint $(find src -name \"*.js\" ! -name '*.spec.js')",start:"webpack-dev-server --config webpack.dev.config.js --content-base ./example --watch -d --open","watch:dev":"node node_modules/webpack/bin/webpack.js --progress --colors --watch --config webpack.dev.config.js",webpack:"node node_modules/webpack/bin/webpack.js","webpack:dev":"node node_modules/webpack/bin/webpack.js --config webpack.dev.config.js",test:"mocha --recursive --require @babel/register"},"pre-commit":["lint","test"]}},function(t,e,r){"use strict";function n(){var t=new M.ARRAY_TYPE(4);return M.ARRAY_TYPE!=Float32Array&&(t[1]=0,t[2]=0),t[0]=1,t[3]=1,t}function i(t){var e=new M.ARRAY_TYPE(4);return e[0]=t[0],e[1]=t[1],e[2]=t[2],e[3]=t[3],e}function o(t,e){return t[0]=e[0],t[1]=e[1],t[2]=e[2],t[3]=e[3],t}function a(t){return t[0]=1,t[1]=0,t[2]=0,t[3]=1,t}function s(t,e,r,n){var i=new M.ARRAY_TYPE(4);return i[0]=t,i[1]=e,i[2]=r,i[3]=n,i}function c(t,e,r,n,i){return t[0]=e,t[1]=r,t[2]=n,t[3]=i,t}function u(t,e){if(t===e){var r=e[1];t[1]=e[2],t[2]=r}else t[0]=e[0],t[1]=e[2],t[2]=e[1],t[3]=e[3];return t}function l(t,e){var r=e[0],n=e[1],i=e[2],o=e[3],a=r*o-i*n;return a?(a=1/a,t[0]=o*a,t[1]=-n*a,t[2]=-i*a,t[3]=r*a,t):null}function f(t,e){var r=e[0];return t[0]=e[3],t[1]=-e[1],t[2]=-e[2],t[3]=r,t}function h(t){return t[0]*t[3]-t[2]*t[1]}function p(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=r[0],c=r[1],u=r[2],l=r[3];return t[0]=n*s+o*c,t[1]=i*s+a*c,t[2]=n*u+o*l,t[3]=i*u+a*l,t}function d(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=Math.sin(r),c=Math.cos(r);return t[0]=n*c+o*s,t[1]=i*c+a*s,t[2]=n*-s+o*c,t[3]=i*-s+a*c,t}function _(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=r[0],c=r[1];return t[0]=n*s,t[1]=i*s,t[2]=o*c,t[3]=a*c,t}function v(t,e){var r=Math.sin(e),n=Math.cos(e);return t[0]=n,t[1]=r,t[2]=-r,t[3]=n,t}function y(t,e){return t[0]=e[0],t[1]=0,t[2]=0,t[3]=e[1],t}function b(t){return"mat2("+t[0]+", "+t[1]+", "+t[2]+", "+t[3]+")"}function m(t){return Math.sqrt(Math.pow(t[0],2)+Math.pow(t[1],2)+Math.pow(t[2],2)+Math.pow(t[3],2))}function g(t,e,r,n){return t[2]=n[2]/n[0],r[0]=n[0],r[1]=n[1],r[3]=n[3]-t[2]*r[1],[t,e,r]}function w(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t[2]=e[2]+r[2],t[3]=e[3]+r[3],t}function x(t,e,r){return t[0]=e[0]-r[0],t[1]=e[1]-r[1],t[2]=e[2]-r[2],t[3]=e[3]-r[3],t}function k(t,e){return t[0]===e[0]&&t[1]===e[1]&&t[2]===e[2]&&t[3]===e[3]}function S(t,e){var r=t[0],n=t[1],i=t[2],o=t[3],a=e[0],s=e[1],c=e[2],u=e[3];return Math.abs(r-a)<=M.EPSILON*Math.max(1,Math.abs(r),Math.abs(a))&&Math.abs(n-s)<=M.EPSILON*Math.max(1,Math.abs(n),Math.abs(s))&&Math.abs(i-c)<=M.EPSILON*Math.max(1,Math.abs(i),Math.abs(c))&&Math.abs(o-u)<=M.EPSILON*Math.max(1,Math.abs(o),Math.abs(u))}function O(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t[2]=e[2]*r,t[3]=e[3]*r,t}function E(t,e,r,n){return t[0]=e[0]+r[0]*n,t[1]=e[1]+r[1]*n,t[2]=e[2]+r[2]*n,t[3]=e[3]+r[3]*n,t}Object.defineProperty(e,"__esModule",{value:!0}),e.create=n,e.clone=i,e.copy=o,e.identity=a,e.fromValues=s,e.set=c,e.transpose=u,e.invert=l,e.adjoint=f,e.determinant=h,e.multiply=p,e.rotate=d,e.scale=_,e.fromRotation=v,e.fromScaling=y,e.str=b,e.frob=m,e.LDU=g,e.add=w,e.subtract=x,e.exactEquals=k,e.equals=S,e.multiplyScalar=O,e.multiplyScalarAndAdd=E,r.d(e,"mul",function(){return C}),r.d(e,"sub",function(){return P});var M=r(1),C=p,P=x},function(t,e,r){"use strict";function n(){var t=new E.ARRAY_TYPE(6);return E.ARRAY_TYPE!=Float32Array&&(t[1]=0,t[2]=0,t[4]=0,t[5]=0),t[0]=1,t[3]=1,t}function i(t){var e=new E.ARRAY_TYPE(6);return e[0]=t[0],e[1]=t[1],e[2]=t[2],e[3]=t[3],e[4]=t[4],e[5]=t[5],e}function o(t,e){return t[0]=e[0],t[1]=e[1],t[2]=e[2],t[3]=e[3],t[4]=e[4],t[5]=e[5],t}function a(t){return t[0]=1,t[1]=0,t[2]=0,t[3]=1,t[4]=0,t[5]=0,t}function s(t,e,r,n,i,o){var a=new E.ARRAY_TYPE(6);return a[0]=t,a[1]=e,a[2]=r,a[3]=n,a[4]=i,a[5]=o,a}function c(t,e,r,n,i,o,a){return t[0]=e,t[1]=r,t[2]=n,t[3]=i,t[4]=o,t[5]=a,t}function u(t,e){var r=e[0],n=e[1],i=e[2],o=e[3],a=e[4],s=e[5],c=r*o-n*i;return c?(c=1/c,t[0]=o*c,t[1]=-n*c,t[2]=-i*c,t[3]=r*c,t[4]=(i*s-o*a)*c,t[5]=(n*a-r*s)*c,t):null}function l(t){return t[0]*t[3]-t[1]*t[2]}function f(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=r[0],l=r[1],f=r[2],h=r[3],p=r[4],d=r[5];return t[0]=n*u+o*l,t[1]=i*u+a*l,t[2]=n*f+o*h,t[3]=i*f+a*h,t[4]=n*p+o*d+s,t[5]=i*p+a*d+c,t}function h(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=Math.sin(r),l=Math.cos(r);return t[0]=n*l+o*u,t[1]=i*l+a*u,t[2]=n*-u+o*l,t[3]=i*-u+a*l,t[4]=s,t[5]=c,t}function p(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=r[0],l=r[1];return t[0]=n*u,t[1]=i*u,t[2]=o*l,t[3]=a*l,t[4]=s,t[5]=c,t}function d(t,e,r){var n=e[0],i=e[1],o=e[2],a=e[3],s=e[4],c=e[5],u=r[0],l=r[1];return t[0]=n,t[1]=i,t[2]=o,t[3]=a,t[4]=n*u+o*l+s,t[5]=i*u+a*l+c,t}function _(t,e){var r=Math.sin(e),n=Math.cos(e);return t[0]=n,t[1]=r,t[2]=-r,t[3]=n,t[4]=0,t[5]=0,t}function v(t,e){return t[0]=e[0],t[1]=0,t[2]=0,t[3]=e[1],t[4]=0,t[5]=0,t}function y(t,e){return t[0]=1,t[1]=0,t[2]=0,t[3]=1,t[4]=e[0],t[5]=e[1],t}function b(t){return"mat2d("+t[0]+", "+t[1]+", "+t[2]+", "+t[3]+", "+t[4]+", "+t[5]+")"}function m(t){return Math.sqrt(Math.pow(t[0],2)+Math.pow(t[1],2)+Math.pow(t[2],2)+Math.pow(t[3],2)+Math.pow(t[4],2)+Math.pow(t[5],2)+1)}function g(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t[2]=e[2]+r[2],t[3]=e[3]+r[3],t[4]=e[4]+r[4],t[5]=e[5]+r[5],t}function w(t,e,r){return t[0]=e[0]-r[0],t[1]=e[1]-r[1],t[2]=e[2]-r[2],t[3]=e[3]-r[3],t[4]=e[4]-r[4],t[5]=e[5]-r[5],t}function x(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t[2]=e[2]*r,t[3]=e[3]*r,t[4]=e[4]*r,t[5]=e[5]*r,t}function k(t,e,r,n){return t[0]=e[0]+r[0]*n,t[1]=e[1]+r[1]*n,t[2]=e[2]+r[2]*n,t[3]=e[3]+r[3]*n,t[4]=e[4]+r[4]*n,t[5]=e[5]+r[5]*n,t}function S(t,e){return t[0]===e[0]&&t[1]===e[1]&&t[2]===e[2]&&t[3]===e[3]&&t[4]===e[4]&&t[5]===e[5]}function O(t,e){var r=t[0],n=t[1],i=t[2],o=t[3],a=t[4],s=t[5],c=e[0],u=e[1],l=e[2],f=e[3],h=e[4],p=e[5];return Math.abs(r-c)<=E.EPSILON*Math.max(1,Math.abs(r),Math.abs(c))&&Math.abs(n-u)<=E.EPSILON*Math.max(1,Math.abs(n),Math.abs(u))&&Math.abs(i-l)<=E.EPSILON*Math.max(1,Math.abs(i),Math.abs(l))&&Math.abs(o-f)<=E.EPSILON*Math.max(1,Math.abs(o),Math.abs(f))&&Math.abs(a-h)<=E.EPSILON*Math.max(1,Math.abs(a),Math.abs(h))&&Math.abs(s-p)<=E.EPSILON*Math.max(1,Math.abs(s),Math.abs(p))}Object.defineProperty(e,"__esModule",{value:!0}),e.create=n,e.clone=i,e.copy=o,e.identity=a,e.fromValues=s,e.set=c,e.invert=u,e.determinant=l,e.multiply=f,e.rotate=h,e.scale=p,e.translate=d,e.fromRotation=_,e.fromScaling=v,e.fromTranslation=y,e.str=b,e.frob=m,e.add=g,e.subtract=w,e.multiplyScalar=x,e.multiplyScalarAndAdd=k,e.exactEquals=S,e.equals=O,r.d(e,"mul",function(){return M}),r.d(e,"sub",function(){return C});var E=r(1),M=f,C=w},function(t,e,r){"use strict";var n=(r(1),r(16));r(15),n.a,n.a,n.c,n.d,n.h},function(t,e,r){"use strict";function n(){var t=new z.ARRAY_TYPE(2);return z.ARRAY_TYPE!=Float32Array&&(t[0]=0,t[1]=0),t}function i(t){var e=new z.ARRAY_TYPE(2);return e[0]=t[0],e[1]=t[1],e}function o(t,e){var r=new z.ARRAY_TYPE(2);return r[0]=t,r[1]=e,r}function a(t,e){return t[0]=e[0],t[1]=e[1],t}function s(t,e,r){return t[0]=e,t[1]=r,t}function c(t,e,r){return t[0]=e[0]+r[0],t[1]=e[1]+r[1],t}function u(t,e,r){return t[0]=e[0]-r[0],t[1]=e[1]-r[1],t}function l(t,e,r){return t[0]=e[0]*r[0],t[1]=e[1]*r[1],t}function f(t,e,r){return t[0]=e[0]/r[0],t[1]=e[1]/r[1],t}function h(t,e){return t[0]=Math.ceil(e[0]),t[1]=Math.ceil(e[1]),t}function p(t,e){return t[0]=Math.floor(e[0]),t[1]=Math.floor(e[1]),t}function d(t,e,r){return t[0]=Math.min(e[0],r[0]),t[1]=Math.min(e[1],r[1]),t}function _(t,e,r){return t[0]=Math.max(e[0],r[0]),t[1]=Math.max(e[1],r[1]),t}function v(t,e){return t[0]=Math.round(e[0]),t[1]=Math.round(e[1]),t}function y(t,e,r){return t[0]=e[0]*r,t[1]=e[1]*r,t}function b(t,e,r,n){return t[0]=e[0]+r[0]*n,t[1]=e[1]+r[1]*n,t}function m(t,e){var r=e[0]-t[0],n=e[1]-t[1];return Math.sqrt(r*r+n*n)}function g(t,e){var r=e[0]-t[0],n=e[1]-t[1];return r*r+n*n}function w(t){var e=t[0],r=t[1];return Math.sqrt(e*e+r*r)}function x(t){var e=t[0],r=t[1];return e*e+r*r}function k(t,e){return t[0]=-e[0],t[1]=-e[1],t}function S(t,e){return t[0]=1/e[0],t[1]=1/e[1],t}function O(t,e){var r=e[0],n=e[1],i=r*r+n*n;return i>0&&(i=1/Math.sqrt(i),t[0]=e[0]*i,t[1]=e[1]*i),t}function E(t,e){return t[0]*e[0]+t[1]*e[1]}function M(t,e,r){var n=e[0]*r[1]-e[1]*r[0];return t[0]=t[1]=0,t[2]=n,t}function C(t,e,r,n){var i=e[0],o=e[1];return t[0]=i+n*(r[0]-i),t[1]=o+n*(r[1]-o),t}function P(t,e){e=e||1;var r=2*z.RANDOM()*Math.PI;return t[0]=Math.cos(r)*e,t[1]=Math.sin(r)*e,t}function j(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[2]*i,t[1]=r[1]*n+r[3]*i,t}function A(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[2]*i+r[4],t[1]=r[1]*n+r[3]*i+r[5],t}function I(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[3]*i+r[6],t[1]=r[1]*n+r[4]*i+r[7],t}function D(t,e,r){var n=e[0],i=e[1];return t[0]=r[0]*n+r[4]*i+r[12],t[1]=r[1]*n+r[5]*i+r[13],t}function F(t,e,r,n){var i=e[0]-r[0],o=e[1]-r[1],a=Math.sin(n),s=Math.cos(n);return t[0]=i*s-o*a+r[0],t[1]=i*a+o*s+r[1],t}function R(t,e){var r=t[0],n=t[1],i=e[0],o=e[1],a=r*r+n*n;a>0&&(a=1/Math.sqrt(a));var s=i*i+o*o;s>0&&(s=1/Math.sqrt(s));var c=(r*i+n*o)*a*s;return c>1?0:c<-1?Math.PI:Math.acos(c)}function T(t){return"vec2("+t[0]+", "+t[1]+")"}function B(t,e){return t[0]===e[0]&&t[1]===e[1]}function V(t,e){var r=t[0],n=t[1],i=e[0],o=e[1];return Math.abs(r-i)<=z.EPSILON*Math.max(1,Math.abs(r),Math.abs(i))&&Math.abs(n-o)<=z.EPSILON*Math.max(1,Math.abs(n),Math.abs(o))}Object.defineProperty(e,"__esModule",{value:!0}),e.create=n,e.clone=i,e.fromValues=o,e.copy=a,e.set=s,e.add=c,e.subtract=u,e.multiply=l,e.divide=f,e.ceil=h,e.floor=p,e.min=d,e.max=_,e.round=v,e.scale=y,e.scaleAndAdd=b,e.distance=m,e.squaredDistance=g,e.length=w,e.squaredLength=x,e.negate=k,e.inverse=S,e.normalize=O,e.dot=E,e.cross=M,e.lerp=C,e.random=P,e.transformMat2=j,e.transformMat2d=A,e.transformMat3=I,e.transformMat4=D,e.rotate=F,e.angle=R,e.str=T,e.exactEquals=B,e.equals=V,r.d(e,"len",function(){return N}),r.d(e,"sub",function(){return L}),r.d(e,"mul",function(){return X}),r.d(e,"div",function(){return W}),r.d(e,"dist",function(){return q}),r.d(e,"sqrDist",function(){return Y}),r.d(e,"sqrLen",function(){return H}),r.d(e,"forEach",function(){return J});var z=r(1),N=w,L=u,X=l,W=f,q=m,Y=g,H=x,J=function(){var t=n();return function(e,r,n,i,o,a){var s=void 0,c=void 0;for(r||(r=2),n||(n=0),c=i?Math.min(i*r+n,e.length):e.length,s=n;s<c;s+=r)t[0]=e[s],t[1]=e[s+1],o(t,t,a),e[s]=t[0],e[s+1]=t[1];return e}}()},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function v(t,e,r){var n=t.getBoundingClientRect(),i=0,o=0;return(i=e-n.left-t.clientLeft)>=0&&i<=t.clientWidth&&(o=r-n.top-t.clientTop)>=0&&o<=t.clientHeight}function y(t,e,r){var n=e.getBoundingClientRect();t[0]=r.clientX-n.left-e.clientLeft,t[1]=r.clientY-n.top-e.clientTop}function b(t,e,r,n,i,o){y(t,r,n),j.transformMat2d(e,t,o.screenToWorldMatrix);var a=i.shape;a instanceof T.a?P.a(a,i,t,e,o):a instanceof R.a?P.c(a,i,t,e,o):P.b(a,i,t,e,o)}function m(t,e){e.keys={altKey:t.altKey,ctrlKey:t.ctrlKey,shiftKey:t.shiftKey,metaKey:t.metaKey}}function g(t){var e=[];return t.forEach(function(t,r){e.push(r)}),e}function w(t,e,r,n,i,o){var a={unselectedShapes:g(r)};x(r),t.save();var s=e[e.length-1].zIndex;t.zIndex=s+1,A.a.copyBasicStyle(n,t),t.selected=!0;var c=null;return(o.scalable||o.rotatable)&&(c=new T.a(i||L,o),t.addChildXform(c)),r.set(t,c),a.selectedShapes=[t],a}function x(t){t.forEach(function(t,e){e.restore(),e.selected=!1,e.removeChildXform(t)}),t.clear()}function k(t,e){var r=[];return e.forEach(function(e){var n=t.get(e);e.restore(),e.selected=!1,e.removeChildXform(n),t.delete(e),r.push(e)}),r}function S(t,e){var r=document.querySelector("".concat("#".concat(e.id," canvas")));return{x:t.offsetX+r.offsetLeft,y:t.offsetY+r.offsetTop}}function O(t,e,r){var n=arguments.length>3&&void 0!==arguments[3]?arguments[3]:N.SVG_OFFSET,i=arguments.length>4&&void 0!==arguments[4]?arguments[4]:N.SVG_OFFSET,o=document.getElementById("cursor"),a=S(t,e);if(null===o){var s=document.createElement("span");s.setAttribute("id","cursor"),s.setAttribute("style","position: absolute; top: ".concat("".concat(a.y,"px"),"; left: ","".concat(a.x,"px"),"; width: 28px; height: 28px; background: ",r,"; cursor: none; z-index: 10; pointer-events: none; transform: translate(").concat(n,"px, ").concat(i,"px)")),e.appendChild(s)}else o.style.background===r?C(t,e):(o.style.background=r,C(t,e))}function E(){var t=document.getElementById("cursor");null!==t&&t.parentNode.removeChild(t)}function M(t,e,r){var n=arguments.length>3&&void 0!==arguments[3]&&arguments[3];t.style.cursor=e;for(var i=0;i<t.childNodes.length;i+=1)t.childNodes[i].style.cursor=e,null===r||!n&&"canvas"===t.childNodes[i].nodeName.toLowerCase()||(t.childNodes[i].style.pointerEvents=r)}function C(t,e){var r=document.getElementById("cursor"),n=S(t,e);null!==r&&(r.style.top="".concat("".concat(n.y,"px")),r.style.left="".concat("".concat(n.x,"px")))}r.d(e,"a",function(){return H});var P=r(32),j=r(0),A=r(10),I=r(22),D=r(2),F=r(13),R=r(37),T=r(38),B="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg transform='rotate(<degrees>,24,24)'%3E%3Cpolygon style='fill:%23ffffff;' points='16,20 16,12 4,24 16,36 16,28 32,28 32,36 44,24 32,12 32,20 '/%3E%3Cpolygon points='14,22 14,17 7,24 14,31 14,26 34,26 34,31 41,24 34,17 34,22 '/%3E%3C/g%3E%3C/svg%3E\") no-repeat",V="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg transform='rotate(<degrees>,24,24)'%3E%3Cpath style='fill:%23ffffff;' d='M25.9,4C16.6,4,8.8,11.2,7.4,20.8H6.7H3.3l1.6,2.9l3.8,7.1l1.8,3.3l1.8-3.3l3.8-7.1l1.6-2.9h-3.3h-0.1 c1.3-5.7,6.1-9.9,11.7-9.9c8,0,12.1,4.4,12.1,13.1c0,7.2-5.4,13.1-12.1,13.1h-2v2V42v2h2c10.4,0,18.8-9,18.8-20 C44.7,11.7,37.5,4,25.9,4L25.9,4z'/%3E%3Cpath d='M25.9,6c10.5,0,16.8,6.7,16.8,18c0,9.9-7.5,18-16.8,18v-2.9c7.8,0,14.1-6.8,14.1-15.1c0-5.6-1.8-15.1-14.1-15.1 c-7.4,0-13.4,6.1-14,13.9h2.4l-3.8,7.1l-3.8-7.1h2.5C9.7,13.4,17,6,25.9,6'/%3E%3C/g%3E%3C/svg%3E\") no-repeat",z={SELECTION_CHANGED:"draw:selectionChanged",DRAG_BEGIN:"draw:drag:begin",DRAG_END:"draw:drag:end"},N={SVG_OFFSET:-14,QUICK_CLICK_TIME:500,RIGHT_ANGLE:90,STRAIGHT_ANGLE:180,FORTY_FIVE_ANGLE:45},L={fillColor:"white",strokeColor:"black",strokeWidth:2},X=function(){var t=document.getElementById("cursor");null!==t&&(t.style.display="none")},W=function(){var t=document.getElementById("cursor");null!==t&&(t.style.display="block")},q=function(t){t.target.parentNode.style.cursor="default",X()},Y=function(t){t.target.parentNode.style.cursor="none",W()},H=function(t){function e(t,n){var o;return i(this,e),o=r.call(this,t,n),o._tmp_pt1=j.create(),o._tmp_pt2=j.create(),o}u(e,t);var r=f(e);return a(e,[{key:"_mousedownCB",value:function(t){if(v(this._drawCanvas,t.clientX,t.clientY)){this.timer=performance.now(),j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);var e=this._camera.worldToScreenMatrix,r=this.sortedShapes,n=-1,i=null,o=null;for(n=r.length-1;n>=0;n-=1){var a=this._objects.get(r[n]);if(r[n].selected){i=this._selectedShapes.get(r[n]),o=a;var s=null;if(i&&(s=i.containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)).hit){if(i instanceof R.a&&t.altKey&&s.controlIndex<r[n].numVerts)r[n].removeVert(s.controlIndex),i=null;else{var c=i.parent.localXform,u=D.a.clone(c);D.a.invert(u,u);var l=j.clone(this._tmp_pt2);j.transformMat2d(l,l,u),this._dragInfo=Object.assign({rotate:Boolean(s.rotate),controlIndex:s.controlIndex,startObjectPos:l,worldToObjectMatrix:u,startLocalPos:i.parent.getPosition(),startLocalScale:i.parent.getScale(),startLocalRot:i.parent.getRotation(),shapeWidth:i.parent.width,shapeHeight:i.parent.height},o)}break}if(r[n].containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)){i=r[n];break}}}if(n<0&&this._selectedShapes.size)this._selectedShapes.size&&this.fire(z.SELECTION_CHANGED,{unselectedShapes:g(this._selectedShapes),selectedShapes:[]}),this._dragInfo=null,x(this._selectedShapes);else if(i&&o&&(o.movable||o.rotatable||o.scalable)){var f=document.querySelector("".concat("#".concat(this._parent.id," > canvas")));null===f?(this._parent.addEventListener("mouseout",X),this._parent.addEventListener("mouseover",W)):(f.addEventListener("mouseout",q),f.addEventListener("mouseover",Y)),!this._dragInfo&&o.movable&&(this._dragInfo={startLocalPos:i.getPosition()}),this._dragInfo&&(this._dragInfo.shape=i,this._dragInfo.startPos=j.clone(this._tmp_pt1),this._dragInfo.startWorldPos=j.clone(this._tmp_pt2),this._dragInfo.objectToWorldMatrix=D.a.clone(i.globalXform),m(t,this._dragInfo),t.stopImmediatePropagation(),this.fire(z.DRAG_BEGIN,{shapes:g(this._selectedShapes)})),t.preventDefault()}}}},{key:"_mouseupCB",value:function(t){if(this._dragInfo&&this._dragInfo.shape){t.stopImmediatePropagation(),t.preventDefault();var e=document.querySelector("".concat("#".concat(this._parent.id," > canvas")));null===e?(this._parent.removeEventListener("mouseout",X),this._parent.removeEventListener("mouseover",W)):(e.removeEventListener("mouseout",q),e.removeEventListener("mouseover",Y)),this._dragInfo=null,this.fire(z.DRAG_END,{shapes:g(this._selectedShapes)})}else if(performance.now()-this.timer<N.QUICK_CLICK_TIME){j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);for(var r=this._camera.worldToScreenMatrix,n=this.sortedShapes,i=null,o=null,a=n.length-1;a>=0;a-=1)if(o=this._objects.get(n[a]),o.selectable&&n[a].containsPoint(this._tmp_pt1,this._tmp_pt2,r,this._drawCtx)){i=n[a];break}if(i&&!i.selected){var s=w(i,n,this._selectedShapes,this._selectStyle,this._xformStyle,o);this.fire(z.SELECTION_CHANGED,s)}}}},{key:"_mousemoveCB",value:function(t){if(v(this._drawCanvas,t.clientX,t.clientY)||this._dragInfo)if(this._dragInfo&&this._dragInfo.shape)C(t,this._parent),m(t,this._dragInfo),b(this._tmp_pt1,this._tmp_pt2,this._drawCanvas,t,this._dragInfo,this._camera),t.stopImmediatePropagation(),t.preventDefault();else if(!t.buttons&&this._selectedShapes.size){j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);var e=this._camera.worldToScreenMatrix,r=this.sortedShapes,n=0,i=this._camera.isYFlipped();for(n=r.length-1;n>=0;n-=1)if(r[n].selected){var o=this._objects.get(r[n]),a=this._selectedShapes.get(r[n]),s=null;if(M(this._parent,"none","none",!1),a&&(s=a.containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)).hit){if(a instanceof T.a)if(s.rotate){var c=r[n].getRotation();i?(c*=-1,1===s.controlIndex?c-=N.RIGHT_ANGLE:0===s.controlIndex?c+=N.STRAIGHT_ANGLE:2===s.controlIndex&&(c+=N.RIGHT_ANGLE)):0===s.controlIndex?c-=N.RIGHT_ANGLE:1===s.controlIndex?c+=N.STRAIGHT_ANGLE:3===s.controlIndex&&(c+=N.RIGHT_ANGLE),O(t,this._parent,"".concat(V.replace(/<degrees>/g,"".concat(c))))}else s.controlIndex<4?0===s.controlIndex||3===s.controlIndex?O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation()-N.FORTY_FIVE_ANGLE)))):1!==s.controlIndex&&2!==s.controlIndex||O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation()+N.FORTY_FIVE_ANGLE)))):s.controlIndex%2==0?O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation())))):O(t,this._parent,"".concat(B.replace(/<degrees>/g,"".concat(-r[n].getRotation()+N.RIGHT_ANGLE))));else a instanceof R.a&&(M(this._parent,"none","none",!1),s.controlIndex>=r[n].numVerts?O(t,this._parent,"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpolygon style='fill:%23ffffff;' points='31.2,28 24.8,28 24.8,32.8 20,32.8 20,39.2 24.8,39.2 24.8,44 31.2,44 31.2,39.2 36,39.2 36,32.8 31.2,32.8 '/%3E %3Cpolygon style='fill:%23ffffff' points='12,32 12,4 32.3,24.3 20,24.3 19.7,24.6 '/%3E%3Cpolygon points='13.8,8.2 13.8,27.8 19,22.8 19.2,22.5 28,22.5 '/%3E%3Cpolyline points='29.6,29.6 29.6,34.4 34.4,34.4 34.4,37.6 29.6,37.6 29.6,42.4 26.4,42.4 26.4,37.6 21.6,37.6 21.6,34.4 26.4,34.4 26.4,29.6 29.6,29.6  '/%3E%3C/svg%3E\") no-repeat",-8,-6):t.altKey?O(t,this._parent,"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect style='fill:%23ffffff;' x='20' y='32.8' width='16' height='6.4'/%3E%3Cpolygon  style='fill:%23ffffff;' points='12,32 12,4 32.3,24.3 20,24.3 19.7,24.6 '/%3E%3Cpolygon points='13.8,8.2 13.8,27.8 19,22.8 19.2,22.5 28,22.5 '/%3E%3Cpolyline points='34.4,34.4 34.4,37.6 21.6,37.6 21.6,34.4 '/%3E%3C/svg%3E\") no-repeat",-8,-6):O(t,this._parent,"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath style='fill:%23ffffff;' d='M24,17.5c-3.6,0-6.5,2.9-6.5,6.5s2.9,6.5,6.5,6.5s6.5-2.9,6.5-6.5S27.6,17.5,24,17.5L24,17.5z'/%3E%3Cpath style='fill:%23ffffff;' d='M24,4L4,24l20,20l20-20L24,4z M31.5,31.5h-15v-15h15V31.5z'/%3E%3Cpolygon points='17,34 24,40.5 31,34  '/%3E%3Cpolygon points='31,14 24,7.5 17,14     '/%3E%3Cpolygon points='14,17 7.5,24 14,31   '/%3E%3Cpolygon points='34,31 40.5,24 34,17    '/%3E%3Cpath d='M24,20c2.2,0,4,1.8,4,4s-1.8,4-4,4s-4-1.8-4-4S21.8,20,24,20'/%3E%3C/svg%3E\") no-repeat",N.SVG_OFFSET,N.SVG_OFFSET));t.stopImmediatePropagation(),t.preventDefault();break}if(r[n].containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)){if(o&&o.movable){var u=document.getElementById("cursor");null!==u&&u.parentNode.removeChild(u),M(this._parent,"move",null),t.stopImmediatePropagation(),t.preventDefault()}break}}n<0&&(E(),M(this._parent,"default","auto",!1))}}},{key:"_clickCB",value:function(){}},{key:"_dblclickCB",value:function(t){if(v(this._drawCanvas,t.clientX,t.clientY)){j.set(this._tmp_pt1,t.offsetX,t.offsetY),j.transformMat2d(this._tmp_pt2,this._tmp_pt1,this._camera.screenToWorldMatrix);var e=this._camera.worldToScreenMatrix,r=this.sortedShapes,n=-1;for(n=r.length-1;n>=0;n-=1){var i=this._objects.get(r[n]);if(i.selectable&&r[n].containsPoint(this._tmp_pt1,this._tmp_pt2,e,this._drawCtx)){if(i.editable&&r[n]instanceof F.a){var o=r[n],a=!1;if(r[n].selected){var s=this._selectedShapes.get(r[n]);s&&(o.restore(),o.removeChildXform(s),a=!(s instanceof T.a))}o.selected=!0,o.save();var c=r[r.length-1].zIndex;o.zIndex=c+1,A.a.copyBasicStyle(this._selectStyle,o);var u=null;a?(i.rotatable||i.scalable)&&(u=new T.a(this._xformStyle||L,i),o.addChildXform(u)):(u=new R.a(o,this._xformStyle),o.addChildXform(u)),this._selectedShapes.set(o,u)}else if(!r[n].selected){var l=w(r[n],r,this._selectedShapes,this._selectStyle,this._xformStyle,i);this.fire(z.SELECTION_CHANGED,l)}break}}n<0&&this._selectedShapes.size?(this._selectedShapes.size&&this.fire(z.SELECTION_CHANGED,{unselectedShapes:g(this._selectedShapes),selectedShapes:[]}),this._dragInfo=null,x(this._selectedShapes),E(),M(this._parent,"default","auto",!1)):t.stopImmediatePropagation(),t.preventDefault()}}},{key:"_mouseoverCB",value:function(){}},{key:"_mouseoutCB",value:function(){}},{key:"_init",value:function(t,r){this._activated=r&&r.enableInteractions,s(_(e.prototype),"_init",this).call(this,t,r,this._activated);var n=Object.getOwnPropertyNames(z).map(function(t){return z[t]});this.registerEvents(n),this._dragInfo=null,this._selectedShapes=new Map,this._selectStyle=new A.a(r&&r.selectStyle?r.selectStyle:{fillColor:"orange"}),this._xformStyle=new A.a(r&&r.xformStyle?r.xformStyle:{fillColor:"white",strokeColor:"black",strokeWidth:2}),this.timer=0}},{key:"_renderShapes",value:function(t,e,r){var n=this,i=r.worldToScreenMatrix;e.forEach(function(e){if(e.visible&&(e.render(t,i,n._styleState),e.selected)){var r=n._selectedShapes.get(e);r&&r.render(t,i,n._styleState)}})}},{key:"selectStyle",get:function(){return this._selectStyle},set:function(t){A.a.copyBasicStyle(t,this._selectStyle)}},{key:"selectedShapes",get:function(){return g(this._selectedShapes)}},{key:"selectShape",value:function(t){var e=this._objects.get(t);if(e&&e.selectable){var r=w(t,this.sortedShapes,this._selectedShapes,this._selectStyle,this._xformStyle,e);this.fire(z.SELECTION_CHANGED,r)}}},{key:"clearSelection",value:function(){if(this._selectedShapes.size){var t=g(this._selectedShapes);x(this._selectedShapes),this.fire(z.SELECTION_CHANGED,{unselectedShapes:t,selectedShapes:[]}),this._rerenderCb()}}},{key:"addShape",value:function(t){var r=this,n=arguments.length>1&&void 0!==arguments[1]?arguments[1]:null,i=arguments.length>2&&void 0!==arguments[2]&&arguments[2],o=t;if(Array.isArray(o)||(o=[t]),s(_(e.prototype),"addShape",this).call(this,o),o.forEach(function(t){var e=r._objects.get(t);e&&(e.selectable=!n||void 0===n.selectable||Boolean(n.selectable),e.movable=!n||void 0===n.movable||Boolean(n.movable),e.rotatable=!n||void 0===n.rotatable||Boolean(n.rotatable),e.scalable=!n||void 0===n.scalable||Boolean(n.scalable),e.uniformScaleOnly=!(!n||void 0===n.uniformScaleOnly)&&Boolean(n.uniformScaleOnly),e.centerScaleOnly=!(!n||void 0===n.centerScaleOnly)&&Boolean(n.centerScaleOnly),e.editable=!n||void 0===n.editable||Boolean(n.editable))}),i){var a={unselectedShapes:g(this._selectedShapes)},c=[];o.forEach(function(t){var e=r._objects.get(t);e.selectable&&(w(t,r.sortedShapes,r._selectedShapes,r._selectStyle,r._xformStyle,e),c.push(t))}),c.length&&(a.selectedShapes=c,this.fire(z.SELECTION_CHANGED,a))}return this}},{key:"deleteShape",value:function(t){var r=t;Array.isArray(r)||(r=[t]);var n=k(this._selectedShapes,r);return this.fire(z.SELECTION_CHANGED,{unselectedShapes:n,selectedShapes:g(this._selectedShapes)}),E(),M(this._parent,"default","auto",!0),s(_(e.prototype),"deleteShape",this).call(this,r)}},{key:"deleteSelectedShapes",value:function(){var t=g(this._selectedShapes);return x(this._selectedShapes),this.fire(z.SELECTION_CHANGED,{unselectedShapes:t,selectedShapes:[]}),E(),M(this._parent,"default","auto",!0),s(_(e.prototype),"deleteShape",this).call(this,t)}},{key:"interactionsEnabled",get:function(){return this._activated}},{key:"enableInteractions",value:function(){return this._enableEvents(),this._activated=!0,this}},{key:"disableInteractions",value:function(){return(!(arguments.length>0&&void 0!==arguments[0])||arguments[0])&&this.clearSelection(),this._disableEvents(),this._activated=!1,this}}]),e}(I.a);Object.assign(z,I.a.EventConstants),H.EventConstants=z},function(t,e,r){"use strict";function n(t,e,r,n,i){var o=s.create(),a=u.a.create();c.a.svd(o,a,null,r.objectToWorldMatrix);var l=u.a.create();s.sub(l,r.startWorldPos,o),u.a.normalize(l,l);var f=o;s.sub(f,i,o),u.a.normalize(f,f);var h=u.a.angle(l,f);r.keys.shiftKey&&(h=Math.round(h/Math.QUATER_PI)*Math.QUATER_PI),e.setRotation(r.startLocalRot+Math.RAD_TO_DEG*h)}function i(t,e,r,i,o){var a=t.parent,l=s.create(),f=s.create(),h=s.create();if(e.rotate)return void n(t,a,e,r,i,o);var p=e.keys.shiftKey||e.uniformScaleOnly,d=e.keys.altKey||e.centerScaleOnly,_=s.create();if(c.a.svd(_,null,null,e.objectToWorldMatrix),u.a.sub(f,i,e.startWorldPos),p&&e.controlIndex<4){var v=[e.objectToWorldMatrix[0],e.objectToWorldMatrix[1]],y=[e.objectToWorldMatrix[2],e.objectToWorldMatrix[3]],b=u.a.create();e.controlIndex<2&&u.a.negate(v,v),e.controlIndex%2==0&&u.a.negate(y,y),u.a.normalize(v,v),u.a.normalize(y,y),u.a.add(b,v,y),u.a.normalize(b,b);var m=u.a.cross2d(f,b),g=null;0===e.controlIndex||3===e.controlIndex?(g=y,m<0&&(g=v)):(g=v,m<0&&(g=y));var w=u.a.dot(f,g);w=Math.sign(w)*Math.sqrt(2*w*w),u.a.scale(f,b,w),s.addVec2(i,e.startWorldPos,f)}s.copy(l,i),s.transformMat2d(l,l,e.worldToObjectMatrix),u.a.sub(h,l,e.startObjectPos),s.copy(_,e.startLocalPos);var x=0,k=0;if(e.controlIndex<4)x=e.controlIndex<2?-1:1,k=e.controlIndex%2==0?-1:1,d||s.addVec2(_,_,u.a.scale(f,f,.5)),a.setPosition(_);else{var S=e.controlIndex-4,O=u.a.create();S%2==0?(u.a.set(O,e.objectToWorldMatrix[0],e.objectToWorldMatrix[1]),k=0,x=S<2?-1:1,p&&(k=x,h[1]=h[0])):(u.a.set(O,e.objectToWorldMatrix[2],e.objectToWorldMatrix[3]),x=0,k=S<2?-1:1,p&&(x=k,h[0]=h[1])),d||(u.a.normalize(O,O),u.a.scale(O,O,u.a.dot(f,O)),s.addVec2(_,_,u.a.scale(O,O,.5))),a.setPosition(_)}d&&(x*=2,k*=2),a.setScale([e.startLocalScale[0]*(1+x*h[0]/e.shapeWidth),e.startLocalScale[1]*(1+k*h[1]/e.shapeHeight)])}function o(t,e,r,n,i){var o=u.a.create(),a=s.create();if(c.a.svd(a,null,null,e.objectToWorldMatrix),e.keys.shiftKey){s.sub(o,r,e.startPos);var l=Math.atan2(o[1],o[0]);l=Math.round(l/Math.QUATER_PI)*Math.QUATER_PI;var f=[Math.cos(l),Math.sin(l)];u.a.scale(o,f,u.a.dot(o,f)),u.a.transformMat2(o,o,i.screenToWorldMatrix)}else u.a.sub(o,n,e.startWorldPos);s.addVec2(a,e.startLocalPos,o),t.setPosition(a)}function a(t,e,r,n){var i=t.parent,o=i.numVerts;if(e.controlIndex>=o){var a=Math.min(e.controlIndex-o,o-1),c=a===o-1?0:a+1,l=s.create(),f=s.create(),h=s.create(),p=u.a.create(),d=i.vertsRef,_=i.globalXform;s.transformMat2d(f,d[a],_),s.transformMat2d(h,d[c],_),s.sub(p,h,f),u.a.scale(p,p,.5),s.addVec2(l,f,p),e.controlIndex=i.insertVert(a+1,l)}else i.setVertPosition(e.controlIndex,n)}e.a=i,e.b=o,e.c=a;var s=r(0),c=r(2),u=r(3)},function(t,e,r){"use strict";function n(t){var e=t.backingStorePixelRatio||t.webkitBackingStorePixelRatio||t.mozBackingStorePixelRatio||t.msBackingStorePixelRatio||t.oBackingStorePixelRatio||t.backingStorePixelRatio||1;return(window.devicePixelRatio||1)/e}function i(t){var e=n(t);if(1===e)return 1;["fillRect","clearRect","strokeRect","isPointInPath","isPointInStroke"].forEach(function(r){t[r]=function(t){return function(){for(var r=arguments.length,n=new Array(r),i=0;i<r;i++)n[i]=arguments[i];return n=n.map(function(t){return t*e}),t.apply(this,n)}}(t[r])});var r=[e,0,0,e,0,0];return t.setTransform=function(t){return function(){t.apply(this,r),this.transform.apply(this,arguments)}}(t.setTransform),e}e.a=i},function(t,e,r){"use strict";function n(t,e){t.forEach(function(t){e[t]&&(e[t]=e[t].bind(e))})}e.a=n},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return x});var d=r(4),_=r(0),v=r(3),y=r(2),b=r(7),m=r(11),g=r(12),w=function(t){function e(t,n){var o,a=arguments.length>2&&void 0!==arguments[2]&&arguments[2];return i(this,e),o=r.call(this,["changed","changed:xform"]),o._viewport=d.clone(t),o._projectionDimensions=v.a.clone(n),o._yflip=a,o._screenMatrix=y.a.create(),o._screenDirty=!0,o}s(e,t);var r=u(e);return a(e,[{key:"isYFlipped",value:function(){return this._yflip}},{key:"viewport",get:function(){return d.clone(this._viewport)},set:function(t){if(!d.equals(t,this._viewport)){var e=d.clone(this._viewport);d.copy(this._viewport,t),this._screenDirty=!0,this._worldToScreenOutdated=!0,this.fire("changed",{attr:"viewport",prevVal:e,currVal:t})}return this}},{key:"viewportRef",get:function(){return this._viewport}},{key:"screenMatrix",get:function(){if(this._screenDirty){var t=_.create(),e=v.a.create();d.getCenter(t,this._viewport),d.getExtents(e,this._viewport),y.a.set(this._screenMatrix,e[0],0,0,e[1],t[0],t[1]),this._worldToScreenOutdated=!0,this._screenDirty=!1}return this._screenMatrix}}]),e}(g.a),x=function(t){function e(t,n,o){var a;return i(this,e),a=r.call(this,t,n,o),a._viewMatrix=y.a.create(),a._viewDirty=!0,a._projMatrix=y.a.create(),a._projDirty=!0,a}s(e,t);var r=u(e);return a(e,[{key:"projectionDimensions",get:function(){return v.a.clone(this._projectionDimensions)},set:function(t){if(!v.a.equals(t,this._projectionDimensions)){var e=v.a.clone(this._projectionDimensions);d.copy(this._projectionDimensions,t),this._viewDirty=!0,this._projDirty=!0,this.fire("changed",{attr:"projectionDimensions",prevVal:e,currVal:t})}return this}},{key:"projectionDimensionsRef",get:function(){return this._projectionDimensions}},{key:"_localXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"_globalXformUpdated",value:function(){this._boundsOutOfDate=!0}},{key:"viewMatrix",get:function(){if(this._viewDirty||this._boundsOutOfDate||this._xformDirty||this._lxformDirty){var t=_.create(),e=v.a.create(),r=v.a.create(),n=this.globalXform;y.a.svd(t,e,r,n),y.a.fromTranslation(this._viewMatrix,v.a.negate(t,t)),y.a.rotate(this._viewMatrix,this._viewMatrix,-r[0]),y.a.scale(this._viewMatrix,this._viewMatrix,e),y.a.rotate(this._viewMatrix,this._viewMatrix,-r[1]),this._worldToScreenOutdated=!0,this._viewDirty=!1}return this._viewMatrix}},{key:"projMatrix",get:function(){if(this._projDirty){var t=this._yflip?-1:1;y.a.set(this._projMatrix,2/this._projectionDimensions[0],0,0,2*t/this._projectionDimensions[1],0,0),this._worldToScreenOutdated=!0,this._projDirty=!1}return this._projMatrix}},{key:"_matricesDirty",value:function(){return this._boundsOutOfDate||this._lxformDirty||this._xformDirty||this._viewDirty||this._projDirty||this._screenDirty}},{key:"worldToScreenMatrix",get:function(){return(!this._worldToScreenMatrix||this._worldToScreenOutdated||this._matricesDirty())&&(this._worldToScreenMatrix||(this._worldToScreenMatrix=y.a.create()),y.a.copy(this._worldToScreenMatrix,this.viewMatrix),y.a.multiply(this._worldToScreenMatrix,this.projMatrix,this._worldToScreenMatrix),y.a.multiply(this._worldToScreenMatrix,this.screenMatrix,this._worldToScreenMatrix),this._worldToScreenOutdated=!1,this._screenToWorldOutdated=!0),this._worldToScreenMatrix}},{key:"screenToWorldMatrix",get:function(){return(!this._screenToWorld||this._screenToWorldOutdated||this._matricesDirty())&&(this._screenToWorld||(this._screenToWorld=y.a.create()),y.a.copy(this._screenToWorld,this.worldToScreenMatrix),y.a.invert(this._screenToWorld,this._screenToWorld),this._screenToWorldOutdated=!1),this._screenToWorld}},{key:"worldViewBounds",get:function(){var t=this.viewport;return d.transformMat2d(t,t,this.screenToWorldMatrix),t}}]),e}(Object(b.a)(w,Object(m.b)("changed:xform")))},function(t,e,r){var n,i;!function(o,a){n=a,void 0!==(i="function"==typeof n?n.call(e,r,e,t):n)&&(t.exports=i)}(0,function(){function t(t,e){var r=Object.prototype.toString.call(t),n="[object Array]"===r||"[object NodeList]"===r||"[object HTMLCollection]"===r||"[object Object]"===r||"undefined"!=typeof jQuery&&t instanceof jQuery||"undefined"!=typeof Elements&&t instanceof Elements,i=0,o=t.length;if(n)for(;i<o;i++)e(t[i]);else e(t)}if("undefined"==typeof window)return null;var e=window.requestAnimationFrame||window.mozRequestAnimationFrame||window.webkitRequestAnimationFrame||function(t){return window.setTimeout(t,20)},r=function(n,i){function o(){var t=[];this.add=function(e){t.push(e)};var e,r;this.call=function(){for(e=0,r=t.length;e<r;e++)t[e].call()},this.remove=function(n){var i=[];for(e=0,r=t.length;e<r;e++)t[e]!==n&&i.push(t[e]);t=i},this.length=function(){return t.length}}function a(t,e){return t.currentStyle?t.currentStyle[e]:window.getComputedStyle?window.getComputedStyle(t,null).getPropertyValue(e):t.style[e]}function s(t,r){if(t.resizedAttached){if(t.resizedAttached)return void t.resizedAttached.add(r)}else t.resizedAttached=new o,t.resizedAttached.add(r);t.resizeSensor=document.createElement("div"),t.resizeSensor.className="resize-sensor";var n="position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; z-index: -1; visibility: hidden;",i="position: absolute; left: 0; top: 0; transition: 0s;";t.resizeSensor.style.cssText=n,t.resizeSensor.innerHTML='<div class="resize-sensor-expand" style="'+n+'"><div style="'+i+'"></div></div><div class="resize-sensor-shrink" style="'+n+'"><div style="'+i+' width: 200%; height: 200%"></div></div>',t.appendChild(t.resizeSensor),"static"==a(t,"position")&&(t.style.position="relative");var s,c,u,l,f=t.resizeSensor.childNodes[0],h=f.childNodes[0],p=t.resizeSensor.childNodes[1],d=t.offsetWidth,_=t.offsetHeight,v=function(){h.style.width="100000px",h.style.height="100000px",f.scrollLeft=1e5,f.scrollTop=1e5,p.scrollLeft=1e5,p.scrollTop=1e5};v();var y=function(){c=0,s&&(d=u,_=l,t.resizedAttached&&t.resizedAttached.call())},b=function(){u=t.offsetWidth,l=t.offsetHeight,s=u!=d||l!=_,s&&!c&&(c=e(y)),v()},m=function(t,e,r){t.attachEvent?t.attachEvent("on"+e,r):t.addEventListener(e,r)};m(f,"scroll",b),m(p,"scroll",b)}t(n,function(t){s(t,i)}),this.detach=function(t){r.detach(n,t)}};return r.detach=function(e,r){t(e,function(t){t.resizedAttached&&"function"==typeof r&&(t.resizedAttached.remove(r),t.resizedAttached.length())||t.resizeSensor&&(t.contains(t.resizeSensor)&&t.removeChild(t.resizeSensor),delete t.resizeSensor,delete t.resizedAttached)})},r})},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&c(t,e)}function c(t,e){return(c=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function u(t){var e=h();return function(){var r,n=p(t);if(e){var i=p(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return l(this,r)}}function l(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?f(t):e}function f(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function h(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function p(t){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return m});var d=r(4),_=r(0),v=r(2),y=r(3),b=r(9),m=function(t){function e(t,n){var o;return i(this,e),o=r.call(this,n),o._baseVertShape=t,o._vertRadius=4,o._transformedVerts=[],o._baseaabox=d.create(),o._worldToScreenMatrix=v.a.create(),o}s(e,t);var r=u(e);return a(e,[{key:"_updateAABox",value:function(t){var e=this._baseVertShape.aabox;if(!d.equals(e,this._baseaabox)||!v.a.equals(t,this._worldToScreenMatrix)){d.copy(this._baseaabox,e),v.a.copy(this._worldToScreenMatrix,t),d.transformMat2d(this._aabox,this._baseaabox,this._worldToScreenMatrix);var r=this._vertRadius+this.strokeWidth;d.expand(this._aabox,this._aabox,[r,r])}}},{key:"containsPoint",value:function(t,e,r,n){var i={hit:!1,controlIndex:-1};if(this._updateAABox(r),this.visible&&d.containsPt(this._aabox,t)){var o=d.create(),a=this._vertRadius+this.strokeWidth/2,s=[a,a],c=0;for(c=0;c<this._transformedVerts.length;c+=1)if(d.initCenterExtents(o,this._transformedVerts[c],s),d.containsPt(o,t)){i.hit=!0,i.controlIndex=c;break}if(!i.hit){var u=_.create(),l=y.a.create(),f=1.5*n.lineWidth;for(y.a.set(s,f,f),c=0;c<this._transformedVerts.length-1;c+=1)if(_.sub(l,this._transformedVerts[c+1],this._transformedVerts[c]),y.a.scale(l,l,.5),_.addVec2(u,this._transformedVerts[c],l),d.initCenterExtents(o,u,s),d.containsPt(o,t)){i.hit=!0,i.controlIndex=this._transformedVerts.length+c;break}c>0&&c===this._transformedVerts.length-1&&(_.sub(l,this._transformedVerts[0],this._transformedVerts[c]),y.a.scale(l,l,.5),_.addVec2(u,this._transformedVerts[c],l),d.initCenterExtents(o,u,s),d.containsPt(o,t)&&(i.hit=!0,i.controlIndex=this._transformedVerts.length+c))}}return i}},{key:"renderBounds",value:function(t,e,r){this._updateAABox(e),t.save(),t.setTransform(1,0,0,1,0,0),r.setStrokeCtx(t);var n=_.create(),i=y.a.create();d.getCenter(n,this._aabox),d.getExtents(i,this._aabox),t.beginPath(),t.rect(n[0]-i[0],n[1]-i[1],2*i[0],2*i[1]),t.stroke(),t.restore()}},{key:"render",value:function(t){var e=this;t.save(),t.setTransform(1,0,0,1,0,0);var r=this._baseVertShape._fullXform,n=this._baseVertShape.vertsRef;this._transformedVerts=new Array(n.length);var i=_.create(),o=y.a.create();t.beginPath();var a=0;this._transformedVerts[a]=_.create(),_.transformMat2d(this._transformedVerts[a],n[a],r);var s=Math.max(1.5*t.lineWidth,2.5);for(a=0;a<n.length-1;a+=1)this._transformedVerts[a+1]=_.create(),_.transformMat2d(this._transformedVerts[a+1],n[a+1],r),_.sub(o,this._transformedVerts[a+1],this._transformedVerts[a]),y.a.scale(o,o,.5),_.addVec2(i,this._transformedVerts[a],o),t.moveTo(i[0]+s,i[1]),t.arc(i[0],i[1],s,0,Math.TWO_PI);a>0&&(_.sub(o,this._transformedVerts[0],this._transformedVerts[a]),y.a.scale(o,o,.5),_.addVec2(i,this._transformedVerts[a],o),t.moveTo(i[0]+s,i[1]),t.arc(i[0],i[1],s,0,Math.TWO_PI),t.fillStyle=t.strokeStyle,t.fill()),t.beginPath(),this._transformedVerts.forEach(function(r){t.moveTo(r[0]+e._vertRadius,r[1]),t.arc(r[0],r[1],e._vertRadius,0,Math.TWO_PI)}),this.isFillVisible()&&(this.setFillCtx(t),t.fill()),this.isStrokeVisible()&&(this.setStrokeCtx(t),t.stroke()),t.restore()}}]),e}(b.a)},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}function v(t,e,r,n,i,o,a){m.transformMat2d(e,e,r),t.setTransform(1,0,0,1,0,0),t.translate(e[0],e[1]),t.rotate(o[1]),t.scale(a[0],a[1]),t.rotate(o[0]),t.translate(-e[0],-e[1]),t.rect(e[0]-i,e[1]-i,n,n)}function y(t,e,r,n,i,o,a,s,c,u){var l=!1,f=!1;if(m.transformMat2d(e,e,r),m.distance(e,t)<=s){k.a.negate(e,e),n[4]=n[0]*e[0]+n[2]*e[1],n[5]=n[1]*e[0]+n[3]*e[1];var h=0,p=0;m.transformMat2d(e,t,n),(Math.abs(e[0])<=i&&Math.abs(e[1])<=i||Boolean(c)&&Boolean(u)&&(f=(h=c*e[0])>-i&&h<=a&&(p=u*e[1])>-i&&p<=a))&&(l=!0)}return{hit:l,rotate:f}}r.d(e,"a",function(){return O});var b=r(4),m=r(0),g=r(11),w=r(2),x=r(24),k=r(3),S={SIDES:4},O=function(t){function e(t){var n,o=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{scalable:!0,rotatable:!0};return i(this,e),n=r.call(this,t),n._interactiveBoxSize=8,n._interactiveBoxPadding=10,t&&void 0!==t.vertexSize&&(n._interactiveBoxSize=t.vertexSize),n._scalable=!0,n._rotatable=!0,o&&(void 0!==o.scalable&&(n._scalable=Boolean(o.scalable)),void 0!==o.rotatable&&(n._rotatable=Boolean(o.rotatable))),n}u(e,t);var r=f(e);return a(e,[{key:"containsPoint",value:function(t){var e={hit:!1,rotate:!1,controlIndex:-1},r=this.aabox;if((this._rotatable||this._scalable)&&this.visible&&b.containsPt(r,t)){var n=k.a.create(),i=k.a.create();w.a.svd(null,n,i,this._fullXform);var o=w.a.create();n[0]=n[0]<0?-1:1,n[1]=n[1]<0?-1:1,n[0]*n[1]>0&&k.a.negate(i,i),w.a.rotate(o,o,i[1]),w.a.scale(o,o,n),w.a.rotate(o,o,i[0]);for(var a=this._rotatable?this._interactiveBoxPadding:0,s=this._interactiveBoxSize/2,c=this.width/2,u=this.height/2,l=m.create(),f=s+a,h=Math.sqrt(2*f*f),p=0,d=0,_=0;_<S.SIDES;_+=1)if(p=_<2?-1:1,d=_%2==0?-1:1,m.set(l,p*c,d*u),e=y(t,l,this._fullXform,o,s,this._interactiveBoxSize,f,h,p,d),e.hit){e.controlIndex=_;break}if(!e.hit&&this._scalable)for(var v=0;v<S.SIDES;v+=1)if(p=v%2==0?v<2?-1:1:0,d=v%2==0?0:v<2?-1:1,m.set(l,p*c,d*u),e=y(t,l,this._fullXform,o,s,this._interactiveBoxSize,f,h,p,d),e.hit){e.controlIndex=v+S.SIDES;break}e.rotate&&!this._rotatable?e.rotate=!1:e.rotate||this._scalable||(e.rotate=!0)}return e}},{key:"_updatelocalxform",value:function(t){if(this._lxformDirty||t){var e=m.clone(this._pos);m.addVec2(e,e,this._parent.pivotRef),Object(g.a)(this._localXform,this._rotDeg,this._scale,e,this._pivot),this._localXformUpdated&&this._localXformUpdated(),this._lxformDirty=!1}}},{key:"_updateglobalxform",value:function(){(this._lxformDirty||this._xformDirty)&&(this._updatelocalxform(!0),this._parent?w.a.multiply(this._globalXform,this._parent.globalXform,this._localXform):w.a.copy(this._globalXform,this._localXform),this._globalXformUpdated&&this._globalXformUpdated(),this._xformDirty=!1)}},{key:"_updateAABox",value:function(){if(arguments.length>0&&void 0!==arguments[0]&&arguments[0]||this._geomDirty||this._boundsOutOfDate){var t=this._rotatable?this._interactiveBoxPadding:0,e=t+this._interactiveBoxSize/2;b.initCenterExtents(this._aabox,m.create(0,0),[this.width/2,this.height/2]),b.transformMat2d(this._aabox,this._aabox,this._fullXform),b.expand(this._aabox,this._aabox,[e,e]),this._aaboxUpdated=!0,this._geomDirty=this._boundsOutOfDate=!1}}},{key:"width",get:function(){return this.parent&&"undefined"!==this.parent.width?this.parent.width:0}},{key:"height",get:function(){return this.parent&&"undefined"!==this.parent.height?this.parent.height:0}},{key:"renderBounds",value:function(t,e,r){var n=this.aabox;t.save(),t.setTransform(1,0,0,1,0,0),r.setStrokeCtx(t);var i=m.create(),o=k.a.create();b.getCenter(i,n),b.getExtents(o,n),t.beginPath(),t.rect(i[0]-o[0],i[1]-o[1],2*o[0],2*o[1]),t.stroke(),t.restore()}},{key:"render",value:function(t,r,n){if(this.parent&&void 0!==this.parent.width&&"undefined"!==this.parent.height){this._aaboxUpdated=!1,s(_(e.prototype),"render",this).call(this,t,r,n,!1),this._aaboxUpdated||this._updateAABox(!0);var i=k.a.create(),o=k.a.create();w.a.svd(null,i,o,this._fullXform),i[0]=i[0]<0?-1:1,i[1]=i[1]<0?-1:1;var a=this._interactiveBoxSize/2,c=this.width/2,u=this.height/2,l=[c,u];t.save(),t.beginPath(),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,c,-u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,-c,-u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,-c,u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),this._scalable&&(m.set(l,0,u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,0,-u),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,c,0),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i),m.set(l,-c,0),v(t,l,this._fullXform,this._interactiveBoxSize,a,o,i)),this.isFillVisible()&&(n.setFillStyle(t,this),t.fill()),this.isStrokeVisible()&&(n.setStrokeStyle(t,this),t.setTransform(1,0,0,1,0,0),t.stroke()),t.restore()}}}]),e}(x.a)},function(t,e,r){"use strict";var n=r(6),i=r(5);n.b.equals=function(t,e){var r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null,n=t[0],o=t[1],a=t[2],s=t[3],c=e[0],u=e[1],l=e[2],f=e[3],h=null!==r?r:i.EPSILON;return Math.abs(n-c)<=h*Math.max(1,Math.abs(n),Math.abs(c))&&Math.abs(o-u)<=h*Math.max(1,Math.abs(o),Math.abs(u))&&Math.abs(a-l)<=h*Math.max(1,Math.abs(a),Math.abs(l))&&Math.abs(s-f)<=h*Math.max(1,Math.abs(s),Math.abs(f))},e.a=n.b},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return g});var v=r(4),y=r(0),b=r(9),m=r(8),g=function(t){function e(t){var n;return i(this,e),n=r.call(this,t),n._radius=10,void 0!==t.radius&&(n.radius=t.radius),v.initCenterExtents(n._aabox,y.create(0,0),[n._radius,n._radius]),n}u(e,t);var r=f(e);return a(e,[{key:"radius",get:function(){return this._radius},set:function(t){if("number"!=typeof t)throw new Error("Radius must be a number");if(t!==this._radius){var e=this._radius;this._radius=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"radius",prevVal:e,currVal:this._radius})}return this}},{key:"getDimensions",value:function(){var t=2*this.radius;return[t,t]}},{key:"width",get:function(){return 2*this.radius}},{key:"height",get:function(){return 2*this.radius}},{key:"_updateAABox",value:function(){if(this._geomDirty||this._boundsOutOfDate){var t=this._pos,e=this._scale,r=m.a.DEG_TO_RAD*this._rotDeg,n=m.a.pow(m.a.cos(r),2),i=m.a.pow(m.a.sin(r),2),o=m.a.pow(e[0]*this._radius,2),a=m.a.pow(e[1]*this._radius,2),s=m.a.sqrt(a*i+o*n),c=m.a.sqrt(o*i+a*n);v.initCenterExtents(this._aabox,t,[s,c]),this._geomDirty=!1,this._boundsOutOfDate=!1}}},{key:"_draw",value:function(t){t.setTransform(this._fullXform[0],this._fullXform[1],this._fullXform[2],this._fullXform[3],this._fullXform[4],this._fullXform[5]),t.arc(0,0,this._radius,0,m.a.TWO_PI,!1)}},{key:"toJSON",value:function(){return Object.assign({type:"Circle",radius:this.radius},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(b.a)},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return m});var v=r(13),y=r(0),b={MINIMUM_POINTS:3},m=function(t){function e(t){var n;if(i(this,e),n=r.call(this,t),n._verts.length<b.MINIMUM_POINTS)throw new Error("Poly shapes must be initialized with an array of 2d points and contain at least 3 points");return n}u(e,t);var r=f(e);return a(e,[{key:"removeVert",value:function(t){if(this._verts.length<b.MINIMUM_POINTS)throw new Error("Cannot remove vertex ".concat(t,". It would result in a poly with < 3 points. A poly must contain at least 3 points."));s(_(e.prototype),"removeVert",this).call(this,t)}},{key:"_draw",value:function(t){var e=!1;if(this._verts.length>=b.MINIMUM_POINTS){t.setTransform(1,0,0,1,0,0);var r=y.create();y.transformMat2d(r,this._verts[0],this._fullXform),t.moveTo(r[0],r[1]);for(var n=1;n<this._verts.length;n+=1)y.transformMat2d(r,this._verts[n],this._fullXform),t.lineTo(r[0],r[1]);t.closePath(),e=!0}return e}},{key:"toJSON",value:function(){return Object.assign(s(_(e.prototype),"toJSON",this).call(this),{type:"Poly"})}}]),e}(v.a)},function(t,e,r){"use strict";function n(t){"@babel/helpers - typeof";return(n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t})(t)}function i(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}function o(t,e){for(var r=0;r<e.length;r++){var n=e[r];n.enumerable=n.enumerable||!1,n.configurable=!0,"value"in n&&(n.writable=!0),Object.defineProperty(t,n.key,n)}}function a(t,e,r){return e&&o(t.prototype,e),r&&o(t,r),t}function s(t,e,r){return(s="undefined"!=typeof Reflect&&Reflect.get?Reflect.get:function(t,e,r){var n=c(t,e);if(n){var i=Object.getOwnPropertyDescriptor(n,e);return i.get?i.get.call(r):i.value}})(t,e,r||t)}function c(t,e){for(;!Object.prototype.hasOwnProperty.call(t,e)&&null!==(t=_(t)););return t}function u(t,e){if("function"!=typeof e&&null!==e)throw new TypeError("Super expression must either be null or a function");t.prototype=Object.create(e&&e.prototype,{constructor:{value:t,writable:!0,configurable:!0}}),e&&l(t,e)}function l(t,e){return(l=Object.setPrototypeOf||function(t,e){return t.__proto__=e,t})(t,e)}function f(t){var e=d();return function(){var r,n=_(t);if(e){var i=_(this).constructor;r=Reflect.construct(n,arguments,i)}else r=n.apply(this,arguments);return h(this,r)}}function h(t,e){return!e||"object"!==n(e)&&"function"!=typeof e?p(t):e}function p(t){if(void 0===t)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return t}function d(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){})),!0}catch(t){return!1}}function _(t){return(_=Object.setPrototypeOf?Object.getPrototypeOf:function(t){return t.__proto__||Object.getPrototypeOf(t)})(t)}r.d(e,"a",function(){return w});var v=r(4),y=r(9),b=r(2),m=r(8),g=r(0),w=function(t){function e(t){var n;return i(this,e),n=r.call(this,t),n._size=5,void 0!==t.size&&(n.size=t.size),v.initCenterExtents(n._aabox,g.create(0,0),[n._radius,n._radius]),n.translate(t.x||0,t.y||0),n}u(e,t);var r=f(e);return a(e,[{key:"size",get:function(){return this._size},set:function(t){if("number"!=typeof t)throw new Error("Radius must be a number");if(t!==this._size){var e=this._size;this._size=t,this._geomDirty=!0,this.fire("changed:geom",{attr:"size",prevVal:e,currVal:this._size})}}},{key:"_updateAABox",value:function(){if(this._geomDirty||this._boundsOutOfDate){var t=this._pos,e=this._scale,r=m.a.DEG_TO_RAD*this._rotDeg,n=m.a.pow(m.a.cos(r),2),i=m.a.pow(m.a.sin(r),2),o=m.a.pow(e[0]*this._size,2),a=m.a.pow(e[1]*this._size,2),s=m.a.sqrt(a*i+o*n),c=m.a.sqrt(o*i+a*n);v.initCenterExtents(this._aabox,t,[s,c]),this._geomDirty=!1,this._boundsOutOfDate=!1}}},{key:"_draw",value:function(t){t.setTransform(1,0,0,1,0,0);var e=g.create();b.a.svd(e,null,null,this._fullXform),t.arc(e[0],e[1],this._size,0,m.a.TWO_PI,!1)}},{key:"toJSON",value:function(){return Object.assign({type:"Point",size:this.size},s(_(e.prototype),"toJSON",this).call(this))}}]),e}(y.a)}])});
-
-/***/ }),
 /* 15 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (immutable) */ __webpack_exports__["a"] = createParser;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(256);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(257);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(258);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_source__ = __webpack_require__(64);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(269);
-
-
-
-
-
-
-/**
- * Creates a parser than can parse expressions, transforms, and intermediary
- * SQL representations. This parser is used internally by the data graph.
- * @see {@link Parser} for further information.
- * @memberof API
- */
-function createParser() {
-  var transformParsers = {};
-  var expressionParsers = {};
-
-  /**
-   * A collection of functions used for parsing expressions, transforms, and
-   * intermediary SQL representations
-   * @namespace Parser
-   */
-  var parser = {
-    parseExpression: parseExpression,
-    parseTransform: parseTransform,
-    parseDataState: parseDataState,
-    parseSource: parseSource,
-    writeSQL: writeSQL,
-    write: __WEBPACK_IMPORTED_MODULE_4__write_sql__["b" /* write */],
-    registerParser: registerParser
-  };
-
-  /**
-   * Returns all child data node instances of the graph.
-   * @memberof Parser
-   * @inner
-   */
-  function registerParser(definition, typeParser) {
-    if (definition.meta === "expression") {
-      expressionParsers[definition.type] = typeParser;
-    } else if (definition.meta === "transform") {
-      transformParsers[definition.type] = typeParser;
-    }
-  }
-
-  /**
-   * Parses expressions and returns a valid SQL expression string
-   * @memberof Parser
-   * @inner
-   * @see {@link Expression} for further information.
-   */
-  function parseExpression(expression) {
-    if (expressionParsers[expression.type]) {
-      return expressionParsers[expression.type](expression, parser);
-    }
-    return Object(__WEBPACK_IMPORTED_MODULE_0__parse_expression__["a" /* default */])(expression, parser);
-  }
-
-  /**
-   * Parses transforms and returns an intermediary SQL representation
-   * @memberof Parser
-   * @inner
-   * @see {@link Transform} for further information.
-   */
-  function parseTransform(sql, transform) {
-    if (transformParsers[transform.type]) {
-      return transformParsers[transform.type](sql, transform, parser);
-    }
-    return Object(__WEBPACK_IMPORTED_MODULE_2__parse_transform__["a" /* default */])(sql, transform, parser);
-  }
-
-  /**
-   * Parses a data node state and returns an intermediary SQL representation
-   * @memberof Parser
-   * @inner
-   */
-  function parseDataState(data, sql) {
-    return Object(__WEBPACK_IMPORTED_MODULE_1__parse_datastate__["a" /* default */])(data, parser, sql);
-  }
-
-  /**
-   * Parses a source transform and returns a valid SQL FROM clause
-   * @memberof Parser
-   * @inner
-   */
-  function parseSource(sourceTransforms) {
-    return Object(__WEBPACK_IMPORTED_MODULE_3__parse_source__["a" /* default */])(sourceTransforms, parser);
-  }
-
-  /**
-  * Parses a data node state and returns a valid SQL string
-   * @memberof Parser
-   * @inner
-   */
-  function writeSQL(state) {
-    return Object(__WEBPACK_IMPORTED_MODULE_4__write_sql__["a" /* default */])(state, parser);
-  }
-
-  return parser;
-}
-
-/* harmony default export */ __webpack_exports__["b"] = (createParser());
-
-/***/ }),
-/* 16 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.default = colorMixin;
-
-var _d = __webpack_require__(1);
-
-var _d2 = _interopRequireDefault(_d);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-/**
- * The Color Mixin is an abstract chart functional class providing universal coloring support
- * as a mix-in for any concrete chart implementation.
- * @name colorMixin
- * @memberof dc
- * @mixin
- * @param {Object} _chart
- * @return {dc.colorMixin}
- */
-function colorMixin(_chart) {
-  var _colors = _d2.default.scale.category20c();
-  var _defaultAccessor = true;
-
-  var _colorAccessor = function _colorAccessor(d) {
-    return _chart.keyAccessor()(d);
-  };
-
-  /**
-   * Retrieve current color scale or set a new color scale. This methods accepts any function that
-   * operates like a d3 scale.
-   * @name colors
-   * @memberof dc.colorMixin
-   * @instance
-   * @see {@link http://github.com/mbostock/d3/wiki/Scales d3.scale}
-   * @example
-   * // alternate categorical scale
-   * chart.colors(d3.scale.category20b());
-   * // ordinal scale
-   * chart.colors(d3.scale.ordinal().range(['red','green','blue']));
-   * // convenience method, the same as above
-   * chart.ordinalColors(['red','green','blue']);
-   * // set a linear scale
-   * chart.linearColors(["#4575b4", "#ffffbf", "#a50026"]);
-   * @param {d3.scale} [colorScale=d3.scale.category20c()]
-   * @return {d3.scale}
-   * @return {dc.colorMixin}
-   */
-  _chart.colors = function (colorScale) {
-    if (!arguments.length) {
-      return _colors;
-    }
-    if (colorScale instanceof Array) {
-      _colors = _d2.default.scale.quantize().range(colorScale); // deprecated legacy support, note: this fails for ordinal domains
-    } else {
-      _colors = _d2.default.functor(colorScale);
-    }
-    return _chart;
-  };
-
-  /**
-   * Convenience method to set the color scale to
-   * {@link https://github.com/mbostock/d3/wiki/Ordinal-Scales#ordinal d3.scale.ordinal} with
-   * range `r`.
-   * @name ordinalColors
-   * @memberof dc.colorMixin
-   * @instance
-   * @param {Array<String>} r
-   * @return {dc.colorMixin}
-   */
-  _chart.ordinalColors = function (r) {
-    return _chart.colors(_d2.default.scale.ordinal().range(r));
-  };
-
-  /**
-   * Convenience method to set the color scale to an Hcl interpolated linear scale with range `r`.
-   * @name linearColors
-   * @memberof dc.colorMixin
-   * @instance
-   * @param {Array<Number>} r
-   * @return {dc.colorMixin}
-   */
-  _chart.linearColors = function (r) {
-    return _chart.colors(_d2.default.scale.linear().range(r).interpolate(_d2.default.interpolateHcl));
-  };
-
-  /**
-   * Set or the get color accessor function. This function will be used to map a data point in a
-   * crossfilter group to a color value on the color scale. The default function uses the key
-   * accessor.
-   * @name colorAccessor
-   * @memberof dc.colorMixin
-   * @instance
-   * @example
-   * // default index based color accessor
-   * .colorAccessor(function (d, i){return i;})
-   * // color accessor for a multi-value crossfilter reduction
-   * .colorAccessor(function (d){return d.value.absGain;})
-   * @param {Function} [colorAccessor]
-   * @return {Function}
-   * @return {dc.colorMixin}
-   */
-  _chart.colorAccessor = function (colorAccessor) {
-    if (!arguments.length) {
-      return _colorAccessor;
-    }
-    _colorAccessor = colorAccessor;
-    _defaultAccessor = false;
-    return _chart;
-  };
-
-  // what is this?
-  _chart.defaultColorAccessor = function () {
-    return _defaultAccessor;
-  };
-
-  /**
-   * Set or get the current domain for the color mapping function. The domain must be supplied as an
-   * array.
-   *
-   * Note: previously this method accepted a callback function. Instead you may use a custom scale
-   * set by {@link #dc.colorMixin+colors .colors}.
-   * @name colorDomain
-   * @memberof dc.colorMixin
-   * @instance
-   * @param {Array<String>} [domain]
-   * @return {Array<String>}
-   * @return {dc.colorMixin}
-   */
-  _chart.colorDomain = function (domain) {
-    if (!arguments.length) {
-      return _colors.domain();
-    }
-    _colors.domain(domain);
-    return _chart;
-  };
-
-  /**
-   * Set the domain by determining the min and max values as retrieved by
-   * {@link #dc.colorMixin+colorAccessor .colorAccessor} over the chart's dataset.
-   * @name calculateColorDomain
-   * @memberof dc.colorMixin
-   * @instance
-   * @return {dc.colorMixin}
-   */
-  _chart.calculateColorDomain = function () {
-    var newDomain = [_d2.default.min(_chart.data(), _chart.colorAccessor()), _d2.default.max(_chart.data(), _chart.colorAccessor())];
-    _colors.domain(newDomain);
-    return _chart;
-  };
-
-  /**
-   * Get the color for the datum d and counter i. This is used internally by charts to retrieve a color.
-   * @name getColor
-   * @memberof dc.colorMixin
-   * @instance
-   * @param {*} d
-   * @param {Number} [i]
-   * @return {String}
-   */
-  _chart.getColor = function (data, index) {
-    if (typeof data === "undefined") {
-      var GREY = "#e2e2e2";
-      return GREY;
-    }
-
-    var range = _chart.colors().range();
-    var middleColor = range[Math.floor(range.length / 2)];
-
-    return _colors(_colorAccessor.call(this, data, index)) || middleColor;
-  };
-
-  /**
-   * Get the color for the datum d and counter i. This is used internally by charts to retrieve a color.
-   * @name colorCalculator
-   * @memberof dc.colorMixin
-   * @instance
-   * @param {*} [colorCalculator]
-   * @return {*}
-   */
-  _chart.colorCalculator = function (colorCalculator) {
-    if (!arguments.length) {
-      return _chart.getColor;
-    }
-    _chart.getColor = colorCalculator;
-    return _chart;
-  };
-
-  return _chart;
-}
-
-/***/ }),
-/* 17 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -11635,11 +11337,11 @@ var _d2 = __webpack_require__(1);
 
 var _d3 = _interopRequireDefault(_d2);
 
-var _wellknown = __webpack_require__(301);
+var _wellknown = __webpack_require__(307);
 
 var _wellknown2 = _interopRequireDefault(_wellknown);
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -12099,14 +11801,14 @@ function __displayPopup(svgProps) {
   var layerType = _layer.layerType();
 
   var geoPathFormatter = null;
-  if (chart._useGeoTypes) {
+  if (chart.useGeoTypes()) {
     if (!state.encoding.geocol) {
       throw new Error("No poly/multipolygon column specified. Cannot build poly outline popup.");
     }
     // For linemap dimension selection, we are using alias "sampled_geo"
     var geoCol = state.transform.groupby && state.transform.groupby.length && state.mark.type === "lines" ? "sampled_geo" : state.encoding.geocol;
     geoPathFormatter = new GeoSvgFormatter(geoCol);
-  } else if (!chart._useGeoTypes && layerType === "polys") {
+  } else if (!chart.useGeoTypes() && layerType === "polys") {
     geoPathFormatter = new LegacyPolySvgFormatter();
   } else {
     throw new Error("Cannot build outline popup.");
@@ -12343,6 +12045,317 @@ function getRealLayers(layers) {
 }
 
 /***/ }),
+/* 16 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (immutable) */ __webpack_exports__["a"] = createParser;
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(262);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(263);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(264);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_source__ = __webpack_require__(67);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(275);
+
+
+
+
+
+
+/**
+ * Creates a parser than can parse expressions, transforms, and intermediary
+ * SQL representations. This parser is used internally by the data graph.
+ * @see {@link Parser} for further information.
+ * @memberof API
+ */
+function createParser() {
+  var transformParsers = {};
+  var expressionParsers = {};
+
+  /**
+   * A collection of functions used for parsing expressions, transforms, and
+   * intermediary SQL representations
+   * @namespace Parser
+   */
+  var parser = {
+    parseExpression: parseExpression,
+    parseTransform: parseTransform,
+    parseDataState: parseDataState,
+    parseSource: parseSource,
+    writeSQL: writeSQL,
+    write: __WEBPACK_IMPORTED_MODULE_4__write_sql__["b" /* write */],
+    registerParser: registerParser
+  };
+
+  /**
+   * Returns all child data node instances of the graph.
+   * @memberof Parser
+   * @inner
+   */
+  function registerParser(definition, typeParser) {
+    if (definition.meta === "expression") {
+      expressionParsers[definition.type] = typeParser;
+    } else if (definition.meta === "transform") {
+      transformParsers[definition.type] = typeParser;
+    }
+  }
+
+  /**
+   * Parses expressions and returns a valid SQL expression string
+   * @memberof Parser
+   * @inner
+   * @see {@link Expression} for further information.
+   */
+  function parseExpression(expression) {
+    if (expressionParsers[expression.type]) {
+      return expressionParsers[expression.type](expression, parser);
+    }
+    return Object(__WEBPACK_IMPORTED_MODULE_0__parse_expression__["a" /* default */])(expression, parser);
+  }
+
+  /**
+   * Parses transforms and returns an intermediary SQL representation
+   * @memberof Parser
+   * @inner
+   * @see {@link Transform} for further information.
+   */
+  function parseTransform(sql, transform) {
+    if (transformParsers[transform.type]) {
+      return transformParsers[transform.type](sql, transform, parser);
+    }
+    return Object(__WEBPACK_IMPORTED_MODULE_2__parse_transform__["a" /* default */])(sql, transform, parser);
+  }
+
+  /**
+   * Parses a data node state and returns an intermediary SQL representation
+   * @memberof Parser
+   * @inner
+   */
+  function parseDataState(data, sql) {
+    return Object(__WEBPACK_IMPORTED_MODULE_1__parse_datastate__["a" /* default */])(data, parser, sql);
+  }
+
+  /**
+   * Parses a source transform and returns a valid SQL FROM clause
+   * @memberof Parser
+   * @inner
+   */
+  function parseSource(sourceTransforms) {
+    return Object(__WEBPACK_IMPORTED_MODULE_3__parse_source__["a" /* default */])(sourceTransforms, parser);
+  }
+
+  /**
+  * Parses a data node state and returns a valid SQL string
+   * @memberof Parser
+   * @inner
+   */
+  function writeSQL(state) {
+    return Object(__WEBPACK_IMPORTED_MODULE_4__write_sql__["a" /* default */])(state, parser);
+  }
+
+  return parser;
+}
+
+/* harmony default export */ __webpack_exports__["b"] = (createParser());
+
+/***/ }),
+/* 17 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = colorMixin;
+
+var _d = __webpack_require__(1);
+
+var _d2 = _interopRequireDefault(_d);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+/**
+ * The Color Mixin is an abstract chart functional class providing universal coloring support
+ * as a mix-in for any concrete chart implementation.
+ * @name colorMixin
+ * @memberof dc
+ * @mixin
+ * @param {Object} _chart
+ * @return {dc.colorMixin}
+ */
+function colorMixin(_chart) {
+  var _colors = _d2.default.scale.category20c();
+  var _defaultAccessor = true;
+
+  var _colorAccessor = function _colorAccessor(d) {
+    return _chart.keyAccessor()(d);
+  };
+
+  /**
+   * Retrieve current color scale or set a new color scale. This methods accepts any function that
+   * operates like a d3 scale.
+   * @name colors
+   * @memberof dc.colorMixin
+   * @instance
+   * @see {@link http://github.com/mbostock/d3/wiki/Scales d3.scale}
+   * @example
+   * // alternate categorical scale
+   * chart.colors(d3.scale.category20b());
+   * // ordinal scale
+   * chart.colors(d3.scale.ordinal().range(['red','green','blue']));
+   * // convenience method, the same as above
+   * chart.ordinalColors(['red','green','blue']);
+   * // set a linear scale
+   * chart.linearColors(["#4575b4", "#ffffbf", "#a50026"]);
+   * @param {d3.scale} [colorScale=d3.scale.category20c()]
+   * @return {d3.scale}
+   * @return {dc.colorMixin}
+   */
+  _chart.colors = function (colorScale) {
+    if (!arguments.length) {
+      return _colors;
+    }
+    if (colorScale instanceof Array) {
+      _colors = _d2.default.scale.quantize().range(colorScale); // deprecated legacy support, note: this fails for ordinal domains
+    } else {
+      _colors = _d2.default.functor(colorScale);
+    }
+    return _chart;
+  };
+
+  /**
+   * Convenience method to set the color scale to
+   * {@link https://github.com/mbostock/d3/wiki/Ordinal-Scales#ordinal d3.scale.ordinal} with
+   * range `r`.
+   * @name ordinalColors
+   * @memberof dc.colorMixin
+   * @instance
+   * @param {Array<String>} r
+   * @return {dc.colorMixin}
+   */
+  _chart.ordinalColors = function (r) {
+    return _chart.colors(_d2.default.scale.ordinal().range(r));
+  };
+
+  /**
+   * Convenience method to set the color scale to an Hcl interpolated linear scale with range `r`.
+   * @name linearColors
+   * @memberof dc.colorMixin
+   * @instance
+   * @param {Array<Number>} r
+   * @return {dc.colorMixin}
+   */
+  _chart.linearColors = function (r) {
+    return _chart.colors(_d2.default.scale.linear().range(r).interpolate(_d2.default.interpolateHcl));
+  };
+
+  /**
+   * Set or the get color accessor function. This function will be used to map a data point in a
+   * crossfilter group to a color value on the color scale. The default function uses the key
+   * accessor.
+   * @name colorAccessor
+   * @memberof dc.colorMixin
+   * @instance
+   * @example
+   * // default index based color accessor
+   * .colorAccessor(function (d, i){return i;})
+   * // color accessor for a multi-value crossfilter reduction
+   * .colorAccessor(function (d){return d.value.absGain;})
+   * @param {Function} [colorAccessor]
+   * @return {Function}
+   * @return {dc.colorMixin}
+   */
+  _chart.colorAccessor = function (colorAccessor) {
+    if (!arguments.length) {
+      return _colorAccessor;
+    }
+    _colorAccessor = colorAccessor;
+    _defaultAccessor = false;
+    return _chart;
+  };
+
+  // what is this?
+  _chart.defaultColorAccessor = function () {
+    return _defaultAccessor;
+  };
+
+  /**
+   * Set or get the current domain for the color mapping function. The domain must be supplied as an
+   * array.
+   *
+   * Note: previously this method accepted a callback function. Instead you may use a custom scale
+   * set by {@link #dc.colorMixin+colors .colors}.
+   * @name colorDomain
+   * @memberof dc.colorMixin
+   * @instance
+   * @param {Array<String>} [domain]
+   * @return {Array<String>}
+   * @return {dc.colorMixin}
+   */
+  _chart.colorDomain = function (domain) {
+    if (!arguments.length) {
+      return _colors.domain();
+    }
+    _colors.domain(domain);
+    return _chart;
+  };
+
+  /**
+   * Set the domain by determining the min and max values as retrieved by
+   * {@link #dc.colorMixin+colorAccessor .colorAccessor} over the chart's dataset.
+   * @name calculateColorDomain
+   * @memberof dc.colorMixin
+   * @instance
+   * @return {dc.colorMixin}
+   */
+  _chart.calculateColorDomain = function () {
+    var newDomain = [_d2.default.min(_chart.data(), _chart.colorAccessor()), _d2.default.max(_chart.data(), _chart.colorAccessor())];
+    _colors.domain(newDomain);
+    return _chart;
+  };
+
+  /**
+   * Get the color for the datum d and counter i. This is used internally by charts to retrieve a color.
+   * @name getColor
+   * @memberof dc.colorMixin
+   * @instance
+   * @param {*} d
+   * @param {Number} [i]
+   * @return {String}
+   */
+  _chart.getColor = function (data, index) {
+    if (typeof data === "undefined") {
+      var GREY = "#e2e2e2";
+      return GREY;
+    }
+
+    var range = _chart.colors().range();
+    var middleColor = range[Math.floor(range.length / 2)];
+
+    return _colors(_colorAccessor.call(this, data, index)) || middleColor;
+  };
+
+  /**
+   * Get the color for the datum d and counter i. This is used internally by charts to retrieve a color.
+   * @name colorCalculator
+   * @memberof dc.colorMixin
+   * @instance
+   * @param {*} [colorCalculator]
+   * @return {*}
+   */
+  _chart.colorCalculator = function (colorCalculator) {
+    if (!arguments.length) {
+      return _chart.getColor;
+    }
+    _chart.getColor = colorCalculator;
+    return _chart;
+  };
+
+  return _chart;
+}
+
+/***/ }),
 /* 18 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -12360,11 +12373,11 @@ var _baseMixin = __webpack_require__(8);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _binningMixin = __webpack_require__(282);
+var _binningMixin = __webpack_require__(288);
 
 var _binningMixin2 = _interopRequireDefault(_binningMixin);
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
@@ -12376,11 +12389,11 @@ var _events = __webpack_require__(19);
 
 var _filters = __webpack_require__(26);
 
-var _lockAxisMixin = __webpack_require__(50);
+var _lockAxisMixin = __webpack_require__(54);
 
 var _lockAxisMixin2 = _interopRequireDefault(_lockAxisMixin);
 
-var _marginMixin = __webpack_require__(23);
+var _marginMixin = __webpack_require__(24);
 
 var _marginMixin2 = _interopRequireDefault(_marginMixin);
 
@@ -14414,6 +14427,238 @@ function capMixin(_chart) {
 Object.defineProperty(exports, "__esModule", {
   value: true
 });
+exports.MeasurementType = exports.PropLocation = undefined;
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+// jsdoc import only
+// eslint-disable-next-line no-unused-vars
+
+
+var _PropLocation = __webpack_require__(238);
+
+var _PropLocation2 = _interopRequireDefault(_PropLocation);
+
+var _MeasurementType = __webpack_require__(31);
+
+var _MeasurementType2 = _interopRequireDefault(_MeasurementType);
+
+var _RasterLayerContext = __webpack_require__(32);
+
+var _RasterLayerContext2 = _interopRequireDefault(_RasterLayerContext);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+exports.PropLocation = _PropLocation2.default;
+exports.MeasurementType = _MeasurementType2.default;
+
+var PropDescriptor = function () {
+  /**
+   * @param {string} prop_name
+   * @param {string} [vega_prop_name=null]
+   * @param {PropLocation} [prop_location=PropLocation.kEncodingPlusMarkDef]
+   * @param {PropDescriptor} [fallback_prop=null]
+   * @param {boolean} [can_have_scale_definition=true]
+   */
+  function PropDescriptor(prop_name) {
+    var vega_prop_name = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+    var prop_location = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : _PropLocation2.default.kEncodingPlusMarkDef;
+    var fallback_prop = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
+    var can_have_scale_definition = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : true;
+
+    _classCallCheck(this, PropDescriptor);
+
+    this.prop_name_ = prop_name;
+    /**
+     * @type {string[]}
+     */
+    this.vega_prop_names_ = [];
+    if (vega_prop_name === null) {
+      this.vega_prop_names_.push(prop_name);
+    } else if (vega_prop_name.length > 0) {
+      this.vega_prop_names_.push(vega_prop_name);
+    }
+
+    this.fallback_prop_ = fallback_prop;
+    if (this.fallback_prop_) {
+      var context = this;
+      this.vega_mark_prop_names.forEach(function (vega_prop_name) {
+        if (!context.fallback_prop_.vega_prop_names_.includes(vega_prop_name)) {
+          context.fallback_prop_.vega_prop_names_.push(vega_prop_name);
+        }
+      });
+    }
+    this.prop_location_ = prop_location;
+    this.can_have_scale_definition_ = can_have_scale_definition;
+  }
+
+  /**
+   * @returns {string}
+   */
+
+
+  _createClass(PropDescriptor, [{
+    key: "validateContext",
+
+
+    /**
+     * Validates the property descriptor with the active context
+     * Should throw an error if validation fails
+     * @param {RasterLayerContext} raster_layer_context
+     */
+    // eslint-disable-next-line no-unused-vars
+    value: function validateContext(raster_layer_context) {}
+
+    /**
+     * @param {(string|number|boolean)} prop_definition
+     */
+
+  }, {
+    key: "isValidMarkDefinition",
+    value: function isValidMarkDefinition(prop_definition) {
+      var is_valid = typeof prop_definition === "number" || typeof prop_definition === "string" || typeof prop_definition === "boolean";
+      if (!is_valid) {
+        prop_definition.error_message = "Invalid value " + prop_definition + ". It must be a number, string, or boolean";
+      }
+      return is_valid;
+    }
+
+    /**
+     * @param {(Object|string|number|boolean)} prop_definition
+     * @returns {(Object|string|numbr|boolean)}
+     */
+
+  }, {
+    key: "materializeMarkDefinitionForVega",
+    value: function materializeMarkDefinitionForVega(prop_definition) {
+      // pass thru, as long as everything validated
+      return prop_definition;
+    }
+
+    /**
+     * @param {ValueDefinitionObject} value_definition_object
+     */
+
+  }, {
+    key: "isValidValueDefinition",
+    value: function isValidValueDefinition(value_definition_object) {
+      if (!this.isValidMarkDefinition(value_definition_object.value)) {
+        value_definition_object.error_message = value_definition_object.value.error_message;
+        return false;
+      }
+      return true;
+    }
+
+    /**
+     * @param {(Object|string|number|boolean)} prop_definition
+     * @returns {(Object|string|numbr|boolean)}
+     */
+
+  }, {
+    key: "materiailzeEncodingValueDefinitionForVega",
+    value: function materiailzeEncodingValueDefinitionForVega(prop_definition) {
+      return this.materializeMarkDefinitionForVega(prop_definition);
+    }
+
+    /**
+     * @param {MeasurementType} measurement_type
+     */
+    // eslint-disable-next-line no-unused-vars
+
+  }, {
+    key: "validateMeasurementType",
+    value: function validateMeasurementType(measurement_type) {}
+    // no-op. Can be overwritten by derived classes that need
+    // specialization
+
+
+    /**
+     * @returns {MeasurementType}
+     */
+
+  }, {
+    key: "getDefaultMeasurementType",
+    value: function getDefaultMeasurementType() {
+      return _MeasurementType2.default.kNominal;
+    }
+
+    /**
+     * @param {ParentInfo} parent_info
+     * @returns {Object}
+     */
+    // eslint-disable-next-line no-unused-vars
+
+  }, {
+    key: "buildDefaultScaleDefinition",
+    value: function buildDefaultScaleDefinition(parent_info) {
+      // eslint-disable-next-line no-warning-comments
+      // TODO(croot): move this into a scale-enabled descriptor mixin
+      return {};
+    }
+  }, {
+    key: "prop_name",
+    get: function get() {
+      return this.prop_name_;
+    }
+
+    /**
+     * @returns {PropLocation}
+     */
+
+  }, {
+    key: "prop_location",
+    get: function get() {
+      return this.prop_location_;
+    }
+
+    /**
+     * @returns {PropDescriptor}
+     */
+
+  }, {
+    key: "fallback_prop",
+    get: function get() {
+      return this.fallback_prop_;
+    }
+
+    /**
+     * @type {string[]}
+     */
+
+  }, {
+    key: "vega_mark_prop_names",
+    get: function get() {
+      return this.vega_prop_names_;
+    }
+
+    /**
+     * @returns {boolean}
+     */
+
+  }, {
+    key: "can_have_scale_definition",
+    get: function get() {
+      return this.can_have_scale_definition_;
+    }
+  }]);
+
+  return PropDescriptor;
+}();
+
+exports.default = PropDescriptor;
+
+/***/ }),
+/* 22 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
@@ -14421,35 +14666,35 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _ScaleDefinitionObject = __webpack_require__(32);
+var _ScaleDefinitionObject = __webpack_require__(35);
 
 var _ScaleDefinitionObject2 = _interopRequireDefault(_ScaleDefinitionObject);
 
-var _FieldDefinitionObject = __webpack_require__(31);
+var _FieldDefinitionObject = __webpack_require__(34);
 
 var _FieldDefinitionObject2 = _interopRequireDefault(_FieldDefinitionObject);
 
-var _MeasurementType = __webpack_require__(30);
+var _MeasurementType = __webpack_require__(31);
 
 var _MeasurementType2 = _interopRequireDefault(_MeasurementType);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
-var _InterpolateType = __webpack_require__(374);
+var _InterpolateType = __webpack_require__(378);
 
 var _InterpolateType2 = _interopRequireDefault(_InterpolateType);
 
-var _ExtentFlags = __webpack_require__(56);
+var _ExtentFlags = __webpack_require__(59);
 
 var _ExtentFlags2 = _interopRequireDefault(_ExtentFlags);
 
-var _AccumulatorType = __webpack_require__(375);
+var _AccumulatorType = __webpack_require__(379);
 
 var _AccumulatorType2 = _interopRequireDefault(_AccumulatorType);
 
-var _ColorChannelDescriptor = __webpack_require__(235);
+var _ColorChannelDescriptor = __webpack_require__(237);
 
 var _ColorChannelDescriptor2 = _interopRequireDefault(_ColorChannelDescriptor);
 
@@ -14665,7 +14910,7 @@ var ContinuousScale = function (_ScaleDefinitionObjec) {
 exports.default = ContinuousScale;
 
 /***/ }),
-/* 22 */
+/* 23 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -14677,8 +14922,8 @@ exports.default = ContinuousScale;
 /* harmony export (immutable) */ __webpack_exports__["c"] = createTokenInstance;
 /* harmony export (immutable) */ __webpack_exports__["f"] = tokenMatcher;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lexer_public__ = __webpack_require__(40);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__tokens__ = __webpack_require__(33);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lexer_public__ = __webpack_require__(44);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__tokens__ = __webpack_require__(36);
 
 
 
@@ -14768,7 +15013,7 @@ function tokenMatcher(token, tokType) {
 //# sourceMappingURL=tokens_public.js.map
 
 /***/ }),
-/* 23 */
+/* 24 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -14824,218 +15069,6 @@ function marginMixin(_chart) {
 
   return _chart;
 }
-
-/***/ }),
-/* 24 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.MeasurementType = exports.PropLocation = undefined;
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _PropLocation = __webpack_require__(236);
-
-var _PropLocation2 = _interopRequireDefault(_PropLocation);
-
-var _MeasurementType = __webpack_require__(30);
-
-var _MeasurementType2 = _interopRequireDefault(_MeasurementType);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-exports.PropLocation = _PropLocation2.default;
-exports.MeasurementType = _MeasurementType2.default;
-
-var PropDescriptor = function () {
-  /**
-   * @param {string} prop_name
-   * @param {string} [vega_prop_name=null]
-   * @param {PropLocation} [prop_location=PropLocation.kEncodingPlusMarkDef]
-   * @param {PropDescriptor} [fallback_prop=null]
-   * @param {boolean} [can_have_scale_definition=true]
-   */
-  function PropDescriptor(prop_name) {
-    var vega_prop_name = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
-    var prop_location = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : _PropLocation2.default.kEncodingPlusMarkDef;
-    var fallback_prop = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
-    var can_have_scale_definition = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : true;
-
-    _classCallCheck(this, PropDescriptor);
-
-    this.prop_name_ = prop_name;
-    /**
-     * @type {string[]}
-     */
-    this.vega_prop_names_ = [];
-    if (vega_prop_name === null) {
-      this.vega_prop_names_.push(prop_name);
-    } else if (vega_prop_name.length > 0) {
-      this.vega_prop_names_.push(vega_prop_name);
-    }
-
-    this.fallback_prop_ = fallback_prop;
-    if (this.fallback_prop_) {
-      var context = this;
-      this.vega_mark_prop_names.forEach(function (vega_prop_name) {
-        if (!context.fallback_prop_.vega_prop_names_.includes(vega_prop_name)) {
-          context.fallback_prop_.vega_prop_names_.push(vega_prop_name);
-        }
-      });
-    }
-    this.prop_location_ = prop_location;
-    this.can_have_scale_definition_ = can_have_scale_definition;
-  }
-
-  /**
-   * @returns {string}
-   */
-
-
-  _createClass(PropDescriptor, [{
-    key: "isValidMarkDefinition",
-
-
-    /**
-     * @param {(string|number|boolean)} prop_definition
-     */
-    value: function isValidMarkDefinition(prop_definition) {
-      var is_valid = typeof prop_definition === "number" || typeof prop_definition === "string" || typeof prop_definition === "boolean";
-      if (!is_valid) {
-        prop_definition.error_message = "Invalid value " + prop_definition + ". It must be a number, string, or boolean";
-      }
-      return is_valid;
-    }
-
-    /**
-     * @param {(Object|string|number|boolean)} prop_definition
-     * @returns {(Object|string|numbr|boolean)}
-     */
-
-  }, {
-    key: "materializeMarkDefinitionForVega",
-    value: function materializeMarkDefinitionForVega(prop_definition) {
-      // pass thru, as long as everything validated
-      return prop_definition;
-    }
-
-    /**
-     * @param {ValueDefinitionObject} value_definition_object
-     */
-
-  }, {
-    key: "isValidValueDefinition",
-    value: function isValidValueDefinition(value_definition_object) {
-      if (!this.isValidMarkDefinition(value_definition_object.value)) {
-        value_definition_object.error_message = value_definition_object.value.error_message;
-        return false;
-      }
-      return true;
-    }
-
-    /**
-     * @param {(Object|string|number|boolean)} prop_definition
-     * @returns {(Object|string|numbr|boolean)}
-     */
-
-  }, {
-    key: "materiailzeEncodingValueDefinitionForVega",
-    value: function materiailzeEncodingValueDefinitionForVega(prop_definition) {
-      return this.materializeMarkDefinitionForVega(prop_definition);
-    }
-
-    /**
-     * @param {MeasurementType} measurement_type
-     */
-    // eslint-disable-next-line no-unused-vars
-
-  }, {
-    key: "validateMeasurementType",
-    value: function validateMeasurementType(measurement_type) {}
-    // no-op. Can be overwritten by derived classes that need
-    // specialization
-
-
-    /**
-     * @returns {MeasurementType}
-     */
-
-  }, {
-    key: "getDefaultMeasurementType",
-    value: function getDefaultMeasurementType() {
-      return _MeasurementType2.default.kNominal;
-    }
-
-    /**
-     * @param {ParentInfo} parent_info
-     * @returns {Object}
-     */
-    // eslint-disable-next-line no-unused-vars
-
-  }, {
-    key: "buildDefaultScaleDefinition",
-    value: function buildDefaultScaleDefinition(parent_info) {
-      // TODO(croot): move this into a scale-enabled descriptor mixin
-      return {};
-    }
-  }, {
-    key: "prop_name",
-    get: function get() {
-      return this.prop_name_;
-    }
-
-    /**
-     * @returns {PropLocation}
-     */
-
-  }, {
-    key: "prop_location",
-    get: function get() {
-      return this.prop_location_;
-    }
-
-    /**
-     * @returns {PropDescriptor}
-     */
-
-  }, {
-    key: "fallback_prop",
-    get: function get() {
-      return this.fallback_prop_;
-    }
-
-    /**
-     * @type {string[]}
-     */
-
-  }, {
-    key: "vega_mark_prop_names",
-    get: function get() {
-      return this.vega_prop_names_;
-    }
-
-    /**
-     * @returns {boolean}
-     */
-
-  }, {
-    key: "can_have_scale_definition",
-    get: function get() {
-      return this.can_have_scale_definition_;
-    }
-  }]);
-
-  return PropDescriptor;
-}();
-
-exports.default = PropDescriptor;
 
 /***/ }),
 /* 25 */
@@ -15103,7 +15136,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.filters = undefined;
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 /**
  * The dc.js filters are functions which are passed into crossfilter to chose which records will be
@@ -15252,7 +15285,7 @@ exports.getFirstNonNullDatumForAxis = exports.createBinParams = exports.BIN_INPU
 exports.autoBinParams = autoBinParams;
 exports.checkIfTimeBinInRange = checkIfTimeBinInRange;
 
-var _datesAndTimes = __webpack_require__(37);
+var _datesAndTimes = __webpack_require__(40);
 
 var DEFAULT_EXTRACT_INTERVAL = exports.DEFAULT_EXTRACT_INTERVAL = "isodow";
 
@@ -32562,7 +32595,7 @@ var getFirstNonNullDatumForAxis = exports.getFirstNonNullDatumForAxis = function
   }
 }.call(this));
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(45), __webpack_require__(66)(module)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(49), __webpack_require__(69)(module)))
 
 /***/ }),
 /* 29 */
@@ -32582,7 +32615,7 @@ exports.conv4326To900913X = conv4326To900913X;
 exports.conv4326To900913Y = conv4326To900913Y;
 exports.conv4326To900913 = conv4326To900913;
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
 var Draw = _interopRequireWildcard(_mapdDraw);
 
@@ -32674,6 +32707,85 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
+var _ColorChannelDescriptor = __webpack_require__(237);
+
+Object.defineProperty(exports, "ColorChannelDescriptor", {
+  enumerable: true,
+  get: function get() {
+    return _interopRequireDefault(_ColorChannelDescriptor).default;
+  }
+});
+
+var _GeographicChannelDescriptor = __webpack_require__(364);
+
+Object.defineProperty(exports, "GeographicChannelDescriptor", {
+  enumerable: true,
+  get: function get() {
+    return _interopRequireDefault(_GeographicChannelDescriptor).default;
+  }
+});
+
+var _OpacityChannelDescriptor = __webpack_require__(365);
+
+Object.defineProperty(exports, "OpacityChannelDescriptor", {
+  enumerable: true,
+  get: function get() {
+    return _interopRequireDefault(_OpacityChannelDescriptor).default;
+  }
+});
+
+var _PositionChannelDescriptor = __webpack_require__(366);
+
+Object.defineProperty(exports, "PositionChannelDescriptor", {
+  enumerable: true,
+  get: function get() {
+    return _interopRequireDefault(_PositionChannelDescriptor).default;
+  }
+});
+
+var _SizeChannelDescriptor = __webpack_require__(367);
+
+Object.defineProperty(exports, "SizeChannelDescriptor", {
+  enumerable: true,
+  get: function get() {
+    return _interopRequireDefault(_SizeChannelDescriptor).default;
+  }
+});
+
+var _PropDescriptor = __webpack_require__(21);
+
+Object.defineProperty(exports, "PropDescriptor", {
+  enumerable: true,
+  get: function get() {
+    return _interopRequireDefault(_PropDescriptor).default;
+  }
+});
+Object.defineProperty(exports, "PropLocation", {
+  enumerable: true,
+  get: function get() {
+    return _PropDescriptor.PropLocation;
+  }
+});
+Object.defineProperty(exports, "MeasurementType", {
+  enumerable: true,
+  get: function get() {
+    return _PropDescriptor.MeasurementType;
+  }
+});
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+/***/ }),
+/* 31 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
@@ -32732,7 +32844,7 @@ MeasurementType.kNominal = new MeasurementType("nominal");
 exports.default = MeasurementType;
 
 /***/ }),
-/* 31 */
+/* 32 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -32750,37 +32862,467 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+var RasterLayerContext = function () {
+  /**
+   * @param {Object} chart
+   * @param {string} table_name
+   * @param {string} layer_type
+   * @param {Object} layer
+   * @param {string} layer_name
+   * @param {(number|null)} [last_filtered_size=null]
+   */
+  function RasterLayerContext(chart, table_name, layer_type, layer, layer_name) {
+    var last_filtered_size = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : null;
+
+    _classCallCheck(this, RasterLayerContext);
+
+    (0, _assert2.default)(Boolean(chart));
+    (0, _assert2.default)((typeof chart === "undefined" ? "undefined" : _typeof(chart)) === "object");
+
+    /**
+     * @type {Object}
+     */
+    this.chart_ = chart;
+
+    (0, _assert2.default)(typeof table_name === "string");
+    /**
+     * @type {string}
+     */
+    this.table_name_ = table_name;
+
+    (0, _assert2.default)(typeof layer_type === "string");
+    /**
+     * @type {string}
+     */
+    this.layer_type_ = layer_type;
+
+    (0, _assert2.default)(Boolean(layer));
+    (0, _assert2.default)((typeof layer === "undefined" ? "undefined" : _typeof(layer)) === "object");
+    /**
+     * @type {Object}
+     */
+    this.layer_ = layer;
+
+    (0, _assert2.default)(typeof layer_name === "string");
+    /**
+     * @type {string}
+     */
+    this.layer_name_ = layer_name;
+
+    this.last_filtered_size_ = last_filtered_size;
+  }
+
+  /**
+   * @type {Object}
+   */
+
+
+  _createClass(RasterLayerContext, [{
+    key: "chart",
+    get: function get() {
+      return this.chart_;
+    }
+
+    /**
+     * @type {string}
+     */
+
+  }, {
+    key: "table_name",
+    get: function get() {
+      return this.table_name_;
+    }
+
+    /**
+     * @type {string}
+     */
+
+  }, {
+    key: "layer_type",
+    get: function get() {
+      return this.layer_type_;
+    }
+
+    /**
+     * @type {Object}
+     */
+
+  }, {
+    key: "layer",
+    get: function get() {
+      return this.layer_;
+    }
+
+    /**
+     * @type {string}
+     */
+
+  }, {
+    key: "layer_name",
+    get: function get() {
+      return this.layer_name_;
+    }
+
+    /**
+     * @type {(number|null)}
+     */
+
+  }, {
+    key: "last_filtered_size",
+    get: function get() {
+      return this.last_filtered_size_;
+    }
+  }]);
+
+  return RasterLayerContext;
+}();
+
+exports.default = RasterLayerContext;
+
+/***/ }),
+/* 33 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+/**
+ * @typedef {Object} VegaStateMaps
+ * @property {Map} sql_parser_transforms
+ * @property {Map} vega_data_formats
+ * @property {Map} vega_transforms
+ * @property {Map} vega_scales
+ * @property {Map} mark_properties
+ * @property {Map} legend_properties
+ */
+
+/**
+ * @typedef {Object} VegaStateArrays
+ * @property {Object[]} sql_parser_transforms
+ * @property {Object[]} vega_data_formats
+ * @property {Object[]} vega_transforms
+ * @property {Object[]} vega_scales
+ * @property {Object[]} mark_properties
+ */
+
+var VegaPropertyOutputState = function () {
+  function VegaPropertyOutputState() {
+    _classCallCheck(this, VegaPropertyOutputState);
+
+    /**
+     * @type {VegaStateMaps}
+     */
+    this.vega_state_maps_ = {
+      sql_parser_transforms: new Map(),
+      vega_data_formats: new Map(),
+      vega_transforms: new Map(),
+      vega_scales: new Map(),
+      mark_properties: new Map(),
+      legend_properties: new Map()
+    };
+
+    this.realignment_definitions = [];
+  }
+
+  _createClass(VegaPropertyOutputState, [{
+    key: "has",
+
+
+    /**
+     * @param {string} prop_name
+     * @returns {boolean}
+     */
+    value: function has(prop_name) {
+      var _iteratorNormalCompletion = true;
+      var _didIteratorError = false;
+      var _iteratorError = undefined;
+
+      try {
+        for (var _iterator = Object.values(this.vega_state_maps_)[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
+          var map_instance = _step.value;
+
+          if (map_instance.has(prop_name)) {
+            return true;
+          }
+        }
+      } catch (err) {
+        _didIteratorError = true;
+        _iteratorError = err;
+      } finally {
+        try {
+          if (!_iteratorNormalCompletion && _iterator.return) {
+            _iterator.return();
+          }
+        } finally {
+          if (_didIteratorError) {
+            throw _iteratorError;
+          }
+        }
+      }
+
+      return false;
+    }
+
+    /**
+     * @returns {VegaStateArrays}
+     */
+
+  }, {
+    key: "flatten",
+    value: function flatten() {
+      var output_object = {};
+      var _iteratorNormalCompletion2 = true;
+      var _didIteratorError2 = false;
+      var _iteratorError2 = undefined;
+
+      try {
+        for (var _iterator2 = Object.entries(this.vega_state_maps_)[Symbol.iterator](), _step2; !(_iteratorNormalCompletion2 = (_step2 = _iterator2.next()).done); _iteratorNormalCompletion2 = true) {
+          var _step2$value = _slicedToArray(_step2.value, 2),
+              key = _step2$value[0],
+              map_instance = _step2$value[1];
+
+          output_object[key] = Array.from(map_instance.values());
+        }
+      } catch (err) {
+        _didIteratorError2 = true;
+        _iteratorError2 = err;
+      } finally {
+        try {
+          if (!_iteratorNormalCompletion2 && _iterator2.return) {
+            _iterator2.return();
+          }
+        } finally {
+          if (_didIteratorError2) {
+            throw _iteratorError2;
+          }
+        }
+      }
+
+      return output_object;
+    }
+
+    /**
+     * @param {string} prop_name
+     * @param {Object} transform_obj
+     */
+
+  }, {
+    key: "addSqlParserTransform",
+    value: function addSqlParserTransform(prop_name, transform_obj) {
+      this.vega_state_maps_.sql_parser_transforms.set(prop_name, transform_obj);
+    }
+
+    /**
+     * @param {string} prop_name
+     * @param {Object} vega_data_format_obj
+     */
+
+  }, {
+    key: "addVegaDataFormat",
+    value: function addVegaDataFormat(prop_name, vega_data_format_obj) {
+      if (this.vega_state_maps_.vega_data_formats.size > 0) {
+        throw new Error("Cannot add new vega data format with prop name '" + prop_name + "'. A vega data format objet is already defined for '" + this.vega_state_maps_.vega_data_formats.keys()[0] + "'. Only 1 data format object at a time is supported.");
+      }
+      this.vega_state_maps_.vega_data_formats.set(prop_name, vega_data_format_obj);
+    }
+
+    /**
+     * @param {string} prop_name
+     * @param {Object} vega_transform_obj
+     */
+
+  }, {
+    key: "addVegaTransform",
+    value: function addVegaTransform(prop_name, vega_transform_obj) {
+      this.vega_state_maps_.vega_transforms.set(prop_name, vega_transform_obj);
+    }
+
+    /**
+     * @param {string} prop_name
+     * @param {Object} vega_scale_obj
+     */
+
+  }, {
+    key: "addVegaScale",
+    value: function addVegaScale(prop_name, vega_scale_obj) {
+      this.vega_state_maps_.vega_scales.set(prop_name, vega_scale_obj);
+    }
+
+    /**
+     *
+     * @param {PropDescriptor} prop_descriptor
+     */
+
+  }, {
+    key: "getScaleForProp",
+    value: function getScaleForProp(prop_descriptor) {
+      var scale_obj = this.vega_state_maps_.vega_scales.get(prop_descriptor.prop_name);
+      if (!scale_obj) {
+        var fallback_prop_descriptor = prop_descriptor.fallback_prop;
+        if (fallback_prop_descriptor) {
+          scale_obj = this.getScaleForProp(fallback_prop_descriptor);
+        } else {
+          scale_obj = null;
+        }
+      }
+      return scale_obj;
+    }
+
+    /**
+     * @param {string} prop_name
+     * @param {Object} property_obj
+     */
+
+  }, {
+    key: "addMarkProperty",
+    value: function addMarkProperty(prop_name, property_obj) {
+      this.vega_state_maps_.mark_properties.set(prop_name, property_obj);
+    }
+
+    /**
+     * @param {string} prop_name
+     * @param {Object} legend_obj
+     */
+
+  }, {
+    key: "addLegendForProperty",
+    value: function addLegendForProperty(prop_name, legend_obj) {
+      this.vega_state_maps_.legend_properties.set(prop_name, legend_obj);
+    }
+
+    /**
+     * @param {PropDescriptor} prop_descriptor
+     */
+
+  }, {
+    key: "getLegendForProperty",
+    value: function getLegendForProperty(prop_descriptor) {
+      var legend_obj = this.vega_state_maps_.legend_properties.get(prop_descriptor.prop_name);
+      if (!legend_obj) {
+        var fallback_prop_descriptor = prop_descriptor.fallback_prop;
+        if (fallback_prop_descriptor) {
+          legend_obj = this.getLegendForProperty(fallback_prop_descriptor);
+        } else {
+          legend_obj = null;
+        }
+      }
+      return legend_obj;
+    }
+  }, {
+    key: "addRealignmentDefinition",
+    value: function addRealignmentDefinition(property_definition) {
+      this.realignment_definitions.push(property_definition);
+    }
+  }, {
+    key: "clearRealignments",
+    value: function clearRealignments() {
+      this.realignment_definitions = [];
+    }
+  }, {
+    key: "sql_parser_transforms",
+    get: function get() {
+      return this.vega_state_maps_.sql_parser_transforms;
+    }
+  }, {
+    key: "vega_data_formats",
+    get: function get() {
+      return this.vega_state_maps_.vega_data_formats;
+    }
+  }, {
+    key: "vega_transforms",
+    get: function get() {
+      return this.vega_state_maps_.vega_transforms;
+    }
+  }, {
+    key: "vega_scales",
+    get: function get() {
+      return this.vega_state_maps_.vega_scales;
+    }
+  }, {
+    key: "mark_properties",
+    get: function get() {
+      return this.vega_state_maps_.mark_properties;
+    }
+  }, {
+    key: "legend_properties",
+    get: function get() {
+      return this.vega_state_maps_.legend_properties;
+    }
+  }]);
+
+  return VegaPropertyOutputState;
+}();
+
+exports.default = VegaPropertyOutputState;
+
+/***/ }),
+/* 34 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+var _assert = __webpack_require__(5);
+
+var _assert2 = _interopRequireDefault(_assert);
+
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
-var _MeasurementType = __webpack_require__(30);
+var _MeasurementType = __webpack_require__(31);
 
 var _MeasurementType2 = _interopRequireDefault(_MeasurementType);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
-var _ContinuousScale = __webpack_require__(21);
+var _ContinuousScale = __webpack_require__(22);
 
 var _ContinuousScale2 = _interopRequireDefault(_ContinuousScale);
 
-var _DiscreteScale = __webpack_require__(239);
+var _DiscreteScale = __webpack_require__(244);
 
 var _DiscreteScale2 = _interopRequireDefault(_DiscreteScale);
 
-var _DiscretizingScale = __webpack_require__(57);
+var _DiscretizingScale = __webpack_require__(60);
 
 var _DiscretizingScale2 = _interopRequireDefault(_DiscretizingScale);
 
-var _LegendDefinitionObject = __webpack_require__(376);
+var _LegendDefinitionObject = __webpack_require__(380);
 
 var _LegendDefinitionObject2 = _interopRequireDefault(_LegendDefinitionObject);
 
-var _Utils = __webpack_require__(377);
+var _Utils = __webpack_require__(381);
 
-var _CommonChannelDescriptors = __webpack_require__(234);
+var _CommonChannelDescriptors = __webpack_require__(30);
+
+var _VegaPropertyOutputState = __webpack_require__(33);
+
+var _VegaPropertyOutputState2 = _interopRequireDefault(_VegaPropertyOutputState);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -32789,6 +33331,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
 
 function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
+
+// jsdoc imports only
+// eslint-disable-next-line no-unused-vars
+
 
 var FieldDefinitionObject = function (_PropertiesDefinition) {
   _inherits(FieldDefinitionObject, _PropertiesDefinition);
@@ -33005,7 +33551,7 @@ var FieldDefinitionObject = function (_PropertiesDefinition) {
 exports.default = FieldDefinitionObject;
 
 /***/ }),
-/* 32 */
+/* 35 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -33021,7 +33567,7 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
@@ -33199,7 +33745,7 @@ var ScaleDefinitionObject = function (_PropertiesDefinition) {
 exports.default = ScaleDefinitionObject;
 
 /***/ }),
-/* 33 */
+/* 36 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -33335,7 +33881,7 @@ function isTokenType(tokType) {
 //# sourceMappingURL=tokens.js.map
 
 /***/ }),
-/* 34 */
+/* 37 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -33513,7 +34059,7 @@ function collectMethods(rule) {
 //# sourceMappingURL=gast.js.map
 
 /***/ }),
-/* 35 */
+/* 38 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -33569,7 +34115,7 @@ function getKeyForAltIndex(ruleIdx, dslMethodIdx, occurrence, altIdx) {
 //# sourceMappingURL=keys.js.map
 
 /***/ }),
-/* 36 */
+/* 39 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -33632,7 +34178,7 @@ EarlyExitException.prototype = Error.prototype;
 //# sourceMappingURL=exceptions_public.js.map
 
 /***/ }),
-/* 37 */
+/* 40 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -33678,11 +34224,11 @@ var TIME_LABEL_TO_SECONDS = exports.TIME_LABEL_TO_SECONDS = {
 };
 
 /***/ }),
-/* 38 */
+/* 41 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(39);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(42);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (function(x) {
@@ -33691,7 +34237,7 @@ var TIME_LABEL_TO_SECONDS = exports.TIME_LABEL_TO_SECONDS = {
 
 
 /***/ }),
-/* 39 */
+/* 42 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -33719,17 +34265,810 @@ function formatDecimalParts(x, p) {
 
 
 /***/ }),
-/* 40 */
+/* 43 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.AGGREGATES = undefined;
+
+var _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; };
+
+var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
+
+exports.isValidPostFilter = isValidPostFilter;
+exports.default = rasterLayerPointMixin;
+
+var _coreAsync = __webpack_require__(6);
+
+var _utilsVega = __webpack_require__(15);
+
+var _utils = __webpack_require__(4);
+
+var _d = __webpack_require__(1);
+
+var d3 = _interopRequireWildcard(_d);
+
+var _mapdDraw = __webpack_require__(13);
+
+function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
+
+function _toConsumableArray(arr) { if (Array.isArray(arr)) { for (var i = 0, arr2 = Array(arr.length); i < arr.length; i++) { arr2[i] = arr[i]; } return arr2; } else { return Array.from(arr); } }
+
+var AUTOSIZE_DOMAIN_DEFAULTS = [100000, 0];
+var AUTOSIZE_RANGE_DEFAULTS = [2.0, 5.0];
+var AUTOSIZE_RANGE_MININUM = [1, 1];
+var SIZING_THRESHOLD_FOR_AUTOSIZE_RANGE_MININUM = 1500000;
+var ANGLE_SHAPE_SIZE_MULTIPLIER = 2.5;
+
+var AGGREGATES = exports.AGGREGATES = {
+  average: "AVG",
+  count: "COUNT",
+  min: "MIN",
+  max: "MAX",
+  sum: "SUM",
+  sample: "SAMPLE"
+};
+
+function validSymbol(type) {
+  switch (type) {
+    case "circle":
+    case "cross":
+    case "diamond":
+    case "hexagon":
+    case "square":
+    case "triangle-down":
+    case "triangle-left":
+    case "triangle-right":
+    case "triangle-up":
+    case "hexagon-vert":
+    case "hexagon-horiz":
+    case "wedge":
+    case "arrow":
+    case "airplane":
+      return true;
+    default:
+      return false;
+  }
+}
+
+function getMarkType() {
+  var config = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : { point: {} };
+
+  if (validSymbol(config.point.shape)) {
+    return config.point.shape;
+  } else {
+    return "circle";
+  }
+}
+
+function getSizing(sizeAttr, cap) {
+  var lastFilteredSize = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : cap;
+  var pixelRatio = arguments[3];
+  var layerName = arguments[4];
+  var markType = arguments[5];
+
+  if (typeof sizeAttr === "number") {
+    return markType === "wedge" || markType === "arrow" ? sizeAttr * ANGLE_SHAPE_SIZE_MULTIPLIER : sizeAttr;
+  } else if ((typeof sizeAttr === "undefined" ? "undefined" : _typeof(sizeAttr)) === "object" && sizeAttr.type === "quantitative") {
+    return {
+      scale: (0, _utilsVega.getSizeScaleName)(layerName),
+      field: "size"
+    };
+  } else if (sizeAttr === "auto") {
+    var size = Math.min(lastFilteredSize, cap);
+    var dynamicRScale = d3.scale.sqrt().domain(AUTOSIZE_DOMAIN_DEFAULTS).range(size > SIZING_THRESHOLD_FOR_AUTOSIZE_RANGE_MININUM ? AUTOSIZE_RANGE_MININUM : AUTOSIZE_RANGE_DEFAULTS).clamp(true);
+    var sizeRounded = Math.round(dynamicRScale(size) * pixelRatio);
+    return markType === "wedge" || markType === "arrow" ? sizeRounded * ANGLE_SHAPE_SIZE_MULTIPLIER : sizeRounded;
+  } else {
+    return null;
+  }
+}
+
+function getColor(color, layerName) {
+  if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && color.type === "density") {
+    return {
+      scale: (0, _utilsVega.getColorScaleName)(layerName),
+      value: 0
+    };
+  } else if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && (color.type === "ordinal" || color.type === "quantitative")) {
+    return {
+      scale: (0, _utilsVega.getColorScaleName)(layerName),
+      field: "color"
+    };
+  } else if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object") {
+    return (0, _utilsVega.adjustOpacity)(color.value, color.opacity);
+  } else {
+    return color;
+  }
+}
+
+function getOrientation(orientation, layerName) {
+  if ((typeof orientation === "undefined" ? "undefined" : _typeof(orientation)) === "object" && orientation.type === "quantitative") {
+    return {
+      scale: layerName + "_symbolAngle",
+      field: "orientation"
+    };
+  } else {
+    return {
+      scale: "x",
+      field: "orientation"
+    };
+  }
+}
+
+function isValidPostFilter(postFilter) {
+  var operator = postFilter.operator,
+      min = postFilter.min,
+      max = postFilter.max,
+      aggType = postFilter.aggType,
+      value = postFilter.value,
+      custom = postFilter.custom;
+
+
+  if (value && (aggType || custom)) {
+    if ((operator === "not between" || operator === "between") && typeof min === "number" && !isNaN(min) && typeof max === "number" && !isNaN(max)) {
+      return true;
+    } else if ((operator === "equals" || operator === "not equals" || operator === "greater than or equals") && typeof min === "number" && !isNaN(min)) {
+      return true;
+    } else if (operator === "less than or equals" && typeof max === "number" && !isNaN(max)) {
+      return true;
+    } else if (operator === "null" || operator === "not null") {
+      return true;
+    } else {
+      return false;
+    }
+  } else {
+    return false;
+  }
+}
+
+function rasterLayerPointMixin(_layer) {
+  var state = null;
+  _layer.colorDomain = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+  _layer.sizeDomain = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+
+  _layer.setState = function (setter) {
+    if (typeof setter === "function") {
+      state = setter(state);
+    } else {
+      state = setter;
+    }
+
+    if (!state.hasOwnProperty("transform")) {
+      state.transform = {};
+    }
+
+    return _layer;
+  };
+
+  _layer.getState = function () {
+    return state;
+  };
+
+  _layer.getTransforms = function (table, filter, globalFilter, _ref, lastFilteredSize, isDataExport) {
+    var transform = _ref.transform,
+        _ref$encoding = _ref.encoding,
+        x = _ref$encoding.x,
+        y = _ref$encoding.y,
+        size = _ref$encoding.size,
+        color = _ref$encoding.color,
+        orientation = _ref$encoding.orientation,
+        postFilters = _ref.postFilters;
+
+    var transforms = [];
+
+    if ((typeof transform === "undefined" ? "undefined" : _typeof(transform)) === "object" && _typeof(transform.groupby) === "object" && transform.groupby.length) {
+      var fields = isDataExport ? [] : [x.field, y.field];
+      var alias = isDataExport ? [] : ["x", "y"];
+      var ops = isDataExport ? [] : [x.aggregate, y.aggregate];
+
+      if ((typeof size === "undefined" ? "undefined" : _typeof(size)) === "object" && size.type === "quantitative") {
+        fields.push(size.field);
+        alias.push("size");
+        ops.push(size.aggregate);
+      }
+
+      if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && (color.type === "quantitative" || color.type === "ordinal")) {
+        fields.push(color.field);
+        alias.push("color");
+        ops.push(color.aggregate);
+      }
+
+      if (orientation) {
+        fields.push(orientation.field);
+        alias.push("orientation");
+        ops.push(orientation.aggregate);
+      }
+
+      // Since we use ST_POINT for pointmap data export, we need to include /*+ cpu_mode */ in pointmap chart data export queries.
+      // The reason is ST_Point projections need buffer allocation to hold the coords and thus require cpu execution
+      transforms.push({
+        type: "aggregate",
+        fields: fields,
+        ops: ops,
+        as: alias,
+        // For some reason, we're receiving duplicate tables here, causing headaches w/ export SQL generation
+        //  in heavyai-data-layer2. So, just gonna filter them out.
+        //  https://heavyai.atlassian.net/browse/FE-14213
+        groupby: [].concat(_toConsumableArray(new Set(transform.groupby))).map(function (g, i) {
+          return {
+            type: "project",
+            expr: "" + (isDataExport && i === 0 ? "/*+ cpu_mode */ " : "") + g,
+            as: isDataExport ? g : "key" + i
+          };
+        })
+      });
+      if (isDataExport) {
+        transforms.push({
+          type: "project",
+          expr: "ST_SetSRID(ST_Point(" + AGGREGATES[x.aggregate] + "(" + x.field + "), " + AGGREGATES[y.aggregate] + "(" + y.field + ")), 4326) AS location"
+        });
+      }
+    } else {
+      if (isDataExport) {
+        transforms.push({
+          type: "project",
+          expr: "/*+ cpu_mode */ ST_SetSRID(ST_Point(" + x.field + ", " + y.field + "), 4326)"
+        });
+      } else {
+        transforms.push({
+          type: "project",
+          expr: x.field,
+          as: "x"
+        });
+        transforms.push({
+          type: "project",
+          expr: y.field,
+          as: "y"
+        });
+      }
+
+      if (typeof transform.limit === "number") {
+        transforms.push({
+          type: "limit",
+          row: transform.limit
+        });
+        if (transform.sample) {
+          transforms.push({
+            type: "sample",
+            method: "multiplicative",
+            size: lastFilteredSize || transform.tableSize,
+            limit: transform.limit,
+            sampleTable: table
+          });
+        }
+      }
+
+      if ((typeof size === "undefined" ? "undefined" : _typeof(size)) === "object" && size.type === "quantitative") {
+        transforms.push({
+          type: "project",
+          expr: size.field,
+          as: "size"
+        });
+      }
+
+      if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && (color.type === "quantitative" || color.type === "ordinal")) {
+        transforms.push({
+          type: "project",
+          expr: color.field,
+          as: "color"
+        });
+      }
+
+      if (orientation) {
+        transforms.push({
+          type: "project",
+          expr: orientation.field,
+          as: "orientation"
+        });
+      }
+    }
+
+    if (typeof filter === "string" && filter.length) {
+      transforms.push({
+        type: "filter",
+        expr: filter
+      });
+    }
+
+    var postFilter = postFilters ? postFilters[0] : null; // may change to map when we have more than one postFilter
+    if (postFilter && isValidPostFilter(postFilter)) {
+      transforms.push({
+        type: "postFilter",
+        table: postFilter.table || null,
+        aggType: postFilter.aggType,
+        custom: postFilter.custom,
+        fields: [postFilter.value],
+        ops: postFilter.operator,
+        min: postFilter.min,
+        max: postFilter.max
+      });
+    }
+
+    if (typeof globalFilter === "string" && globalFilter.length) {
+      transforms.push({
+        type: "filter",
+        expr: globalFilter
+      });
+    }
+
+    return transforms;
+  };
+
+  _layer.getProjections = function () {
+    return _layer.getTransforms("", "", "", state, (0, _coreAsync.lastFilteredSize)(_layer.crossfilter().getId())).filter(function (transform) {
+      return transform.type === "project" && transform.hasOwnProperty("as");
+    }).map(function (projection) {
+      return _utils.parser.parseTransform({ select: [] }, projection);
+    }).map(function (sql) {
+      return sql.select[0];
+    });
+  };
+
+  function usesAutoColors() {
+    return state.encoding.color.domain === "auto";
+  }
+
+  function usesAutoSize() {
+    return state.encoding.size.domain === "auto";
+  }
+
+  function getAutoColorVegaTransforms(aggregateNode) {
+    var rtnobj = { transforms: [], fields: [] };
+    if (state.encoding.color.type === "quantitative") {
+      var minoutput = "mincolor",
+          maxoutput = "maxcolor";
+      aggregateNode.fields = aggregateNode.fields.concat(["color", "color", "color", "color"]);
+      aggregateNode.ops = aggregateNode.ops.concat(["min", "max", "avg", "stddev"]);
+      aggregateNode.as = aggregateNode.as.concat(["mincol", "maxcol", "avgcol", "stdcol"]);
+      rtnobj.transforms.push({
+        type: "formula",
+        expr: "max(mincol, avgcol-2*stdcol)",
+        as: minoutput
+      }, {
+        type: "formula",
+        expr: "min(maxcol, avgcol+2*stdcol)",
+        as: maxoutput
+      });
+      rtnobj.fields = [minoutput, maxoutput];
+    } else if (state.encoding.color.type === "ordinal") {
+      var output = "distinctcolor";
+      aggregateNode.fields.push("color");
+      aggregateNode.ops.push("distinct");
+      aggregateNode.as.push(output);
+      rtnobj.fields.push(output);
+    }
+    return rtnobj;
+  }
+
+  function getAutoSizeVegaTransforms(aggregateNode) {
+    var minoutput = "minsize",
+        maxoutput = "maxsize";
+    aggregateNode.fields.push("size", "size", "size", "size");
+    aggregateNode.ops.push("min", "max", "avg", "stddev");
+    aggregateNode.as.push("minsz", "maxsz", "avgsz", "stdsz");
+    return {
+      transforms: [{
+        type: "formula",
+        expr: "max(minsz, avgsz-2*stdsz)",
+        as: minoutput
+      }, {
+        type: "formula",
+        expr: "min(maxsz, avgsz+2*stdsz)",
+        as: maxoutput
+      }],
+      fields: [minoutput, maxoutput]
+    };
+  }
+
+  _layer._updateFromMetadata = function (metadata) {
+    var layerName = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "";
+
+    var autoColors = usesAutoColors();
+    var autoSize = usesAutoSize();
+    if ((autoColors || autoSize) && Array.isArray(metadata.scales)) {
+      var colorScaleName = (0, _utilsVega.getColorScaleName)(layerName);
+      var sizeScaleName = (0, _utilsVega.getSizeScaleName)(layerName);
+      var _iteratorNormalCompletion = true;
+      var _didIteratorError = false;
+      var _iteratorError = undefined;
+
+      try {
+        for (var _iterator = metadata.scales[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
+          var scale = _step.value;
+
+          if (autoColors && scale.name === colorScaleName) {
+            _layer.colorDomain(scale.domain);
+          } else if (autoSize && scale.name === sizeScaleName) {
+            _layer.sizeDomain(scale.domain);
+          }
+        }
+      } catch (err) {
+        _didIteratorError = true;
+        _iteratorError = err;
+      } finally {
+        try {
+          if (!_iteratorNormalCompletion && _iterator.return) {
+            _iterator.return();
+          }
+        } finally {
+          if (_didIteratorError) {
+            throw _iteratorError;
+          }
+        }
+      }
+    }
+  };
+
+  _layer.__genVega = function (_ref2) {
+    var table = _ref2.table,
+        filter = _ref2.filter,
+        lastFilteredSize = _ref2.lastFilteredSize,
+        globalFilter = _ref2.globalFilter,
+        pixelRatio = _ref2.pixelRatio,
+        layerName = _ref2.layerName;
+
+    var autocolors = usesAutoColors();
+    var autosize = usesAutoSize();
+    var getStatsLayerName = function getStatsLayerName() {
+      return layerName + "_stats";
+    };
+
+    var markType = getMarkType(state.config);
+
+    var size = getSizing(state.encoding.size, state.transform && state.transform.limit, lastFilteredSize, pixelRatio, layerName, markType);
+
+    var data = [];
+
+    if (state.encoding.color.prioritizedColor && state.encoding.color.prioritizedColor.length > 0 && layerName !== "backendScatter") {
+      for (var i = 0; i < state.encoding.color.prioritizedColor.length; i++) {
+        if (layerName.includes("_z" + i * 2)) {
+          data = [{
+            name: layerName,
+            sql: _utils.parser.writeSQL({
+              type: "root",
+              source: table,
+              transform: _layer.getTransforms(table, filter + (" AND " + state.encoding.color.field + " != '" + state.encoding.color.prioritizedColor[i].value + "'"), globalFilter, state, lastFilteredSize)
+            }),
+            enableHitTesting: state.enableHitTesting
+          }];
+        } else if (layerName.includes("_z" + (i * 2 + 1))) {
+          data = [{
+            name: layerName,
+            sql: _utils.parser.writeSQL({
+              type: "root",
+              source: table,
+              transform: _layer.getTransforms(table, filter + (" AND " + state.encoding.color.field + " = '" + state.encoding.color.prioritizedColor[i].value + "'"), globalFilter, state, lastFilteredSize)
+            }),
+            enableHitTesting: state.enableHitTesting
+          }];
+        }
+      }
+    } else {
+      data = [{
+        name: layerName,
+        sql: _utils.parser.writeSQL({
+          type: "root",
+          source: table,
+          transform: _layer.getTransforms(table, filter, globalFilter, state, lastFilteredSize)
+        }),
+        enableHitTesting: state.enableHitTesting
+      }];
+    }
+
+    var scaledomainfields = {};
+    if (autocolors || autosize) {
+      var aggregateNode = {
+        type: "aggregate",
+        fields: [],
+        ops: [],
+        as: []
+      };
+      var transforms = [aggregateNode];
+      if (autocolors) {
+        var xformdata = getAutoColorVegaTransforms(aggregateNode);
+        scaledomainfields.color = xformdata.fields;
+        transforms = transforms.concat(xformdata.transforms);
+      }
+      if (autosize) {
+        var _xformdata = getAutoSizeVegaTransforms(aggregateNode);
+        scaledomainfields.size = _xformdata.fields;
+        transforms = transforms.concat(_xformdata.transforms);
+      }
+      data.push({
+        name: getStatsLayerName(),
+        source: layerName,
+        transform: transforms
+      });
+    }
+
+    var scales = (0, _utilsVega.getScales)(state.encoding, layerName, scaledomainfields, getStatsLayerName());
+
+    var marks = [{
+      type: "symbol",
+      from: {
+        data: layerName
+      },
+      properties: Object.assign({}, {
+        xc: {
+          scale: "x",
+          field: "x"
+        },
+        yc: {
+          scale: "y",
+          field: "y"
+        },
+        fillColor: getColor(state.encoding.color, layerName)
+      }, _extends({
+        shape: markType
+      }, state.encoding.orientation && {
+        angle: getOrientation(state.encoding.orientation, layerName)
+      }, {
+        width: size,
+        height: size
+      }))
+    }];
+
+    return {
+      data: data,
+      scales: scales,
+      marks: marks
+    };
+  };
+
+  _layer.xDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+  _layer.yDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+
+  // NOTE: builds _layer.defaultSize(), _layer.nullSize(),
+  //              _layer.sizeScale(), & _layer.sizeAttr()
+  (0, _utilsVega.createVegaAttrMixin)(_layer, "size", 3, 1, true);
+
+  _layer.dynamicSize = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+
+  _layer.xAttr = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+  _layer.yAttr = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+
+  var _point_wrap_class = "map-point-wrap";
+  var _point_class = "map-point-new";
+  var _point_gfx_class = "map-point-gfx";
+
+  var _vega = null;
+  var _scaledPopups = {};
+  var _minMaxCache = {};
+  var _cf = null;
+
+  _layer.crossfilter = function (cf) {
+    if (!arguments.length) {
+      return _cf;
+    }
+    _cf = cf;
+    return _layer;
+  };
+
+  _layer._requiresCap = function () {
+    return false;
+  };
+
+  _layer.xRangeFilter = function (range) {
+    if (!_layer.xDim()) {
+      throw new Error("Must set layer's xDim before invoking xRange");
+    }
+
+    var xValue = _layer.xDim().value()[0];
+
+    if (!arguments.length) {
+      return _minMaxCache[xValue];
+    }
+
+    _minMaxCache[xValue] = range;
+    return _layer;
+  };
+
+  _layer.yRangeFilter = function (range) {
+    if (!_layer.yDim()) {
+      throw new Error("Must set layer's yDim before invoking yRange");
+    }
+
+    var yValue = _layer.yDim().value()[0];
+
+    if (!arguments.length) {
+      return _minMaxCache[yValue];
+    }
+
+    _minMaxCache[yValue] = range;
+    return _layer;
+  };
+
+  _layer._genVega = function (chart, layerName, group, query) {
+    // Pointmap prioritized color hack. Need to use the real layer name for crossfilter
+    var realLayerName = layerName;
+    if (layerName && layerName !== "backendScatter" && layerName.includes("_z")) {
+      var idx = layerName.indexOf("_z");
+      realLayerName = layerName.substring(0, idx);
+    }
+
+    // needed to set LastFilteredSize when point map first initialized
+    if (_layer.yDim()) {
+      _layer.yDim().groupAll().valueAsync(false, false, false, realLayerName).then(function (value) {
+        (0, _coreAsync.setLastFilteredSize)(_layer.crossfilter().getId(), value);
+      });
+    }
+
+    _vega = _layer.__genVega({
+      layerName: layerName,
+      table: _layer.crossfilter().getTable()[0],
+      filter: _layer.crossfilter().getFilterString(realLayerName),
+      globalFilter: _layer.crossfilter().getGlobalFilterString(),
+      lastFilteredSize: (0, _coreAsync.lastFilteredSize)(_layer.crossfilter().getId()),
+      pixelRatio: chart._getPixelRatio()
+    });
+
+    return _vega;
+  };
+
+  var renderAttributes = ["xc", "yc", "width", "height", "fillColor", "angle"];
+
+  _layer._addRenderAttrsToPopupColumnSet = function (chart, popupColumnsSet) {
+    if (_vega && Array.isArray(_vega.marks) && _vega.marks.length > 0 && _vega.marks[0].properties) {
+      renderAttributes.forEach(function (prop) {
+        _layer._addQueryDrivenRenderPropToSet(popupColumnsSet, _vega.marks[0].properties, prop);
+      });
+    }
+  };
+
+  _layer._areResultsValidForPopup = function (results) {
+    if (typeof results.x === "undefined" || typeof results.y === "undefined") {
+      return false;
+    } else {
+      return true;
+    }
+  };
+
+  _layer._displayPopup = function (svgProps) {
+    var chart = svgProps.chart,
+        parentElem = svgProps.parentElem,
+        data = svgProps.data,
+        height = svgProps.height,
+        margins = svgProps.margins,
+        xscale = svgProps.xscale,
+        yscale = svgProps.yscale,
+        minPopupArea = svgProps.minPopupArea,
+        animate = svgProps.animate;
+
+
+    var rndrProps = {};
+    if (_vega && Array.isArray(_vega.marks) && _vega.marks.length > 0 && _vega.marks[0].properties) {
+      var propObj = _vega.marks[0].properties;
+      renderAttributes.forEach(function (prop) {
+        if (_typeof(propObj[prop]) === "object" && propObj[prop].field && typeof propObj[prop].field === "string") {
+          rndrProps[prop] = propObj[prop].field;
+        }
+      });
+    }
+
+    var pixel = _mapdDraw.Point2d.create(xscale(data[rndrProps.xc || rndrProps.x]) + margins.left, height - yscale(data[rndrProps.yc || rndrProps.y]) + margins.top);
+
+    var sizeFromData = data[rndrProps.size || rndrProps.width || rndrProps.height];
+    sizeFromData = Math.max(sizeFromData, 1); // size must be > 0 (#164)
+    var dotSize = _layer.getSizeVal(sizeFromData);
+
+    var scale = 1;
+    var scaleRatio = minPopupArea / (dotSize * dotSize);
+    var isScaled = scaleRatio > 1;
+    if (isScaled) {
+      scale = Math.sqrt(scaleRatio);
+      dotSize = dotSize * scale;
+    }
+
+    var popupStyle = _layer.popupStyle();
+    var bgColor = _layer.getFillColorVal(data[rndrProps.fillColor]);
+    var strokeColor = void 0,
+        strokeWidth = void 0;
+    if ((typeof popupStyle === "undefined" ? "undefined" : _typeof(popupStyle)) === "object" && !isScaled) {
+      bgColor = popupStyle.fillColor || bgColor;
+      strokeColor = popupStyle.strokeColor;
+      strokeWidth = popupStyle.strokeWidth;
+    }
+
+    var wrapDiv = parentElem.append("div").attr("class", _point_wrap_class);
+
+    var pointDiv = wrapDiv.append("div").attr("class", _point_class).style({ left: pixel[0] + "px", top: pixel[1] + "px" });
+
+    if (animate) {
+      if (isScaled) {
+        pointDiv.classed("popupPoint", true);
+      } else {
+        pointDiv.classed("fadeInPoint", true);
+      }
+    }
+
+    _scaledPopups[chart] = isScaled;
+
+    var gfxDiv = pointDiv.append("div").attr("class", _point_gfx_class).style("background", bgColor).style("width", dotSize + "px").style("height", dotSize + "px");
+
+    if (strokeColor) {
+      gfxDiv.style("border-color", strokeColor);
+    }
+
+    if (typeof strokeWidth === "number") {
+      gfxDiv.style("border-width", strokeWidth);
+    }
+
+    return _mapdDraw.AABox2d.initCenterExtents(_mapdDraw.AABox2d.create(), pixel, [dotSize / 2, dotSize / 2]);
+  };
+
+  _layer._hidePopup = function (chart, hideCallback) {
+    var mapPoint = chart.select("." + _point_class);
+    if (mapPoint) {
+      if (_scaledPopups[chart]) {
+        mapPoint.classed("removePoint", true);
+      } else {
+        mapPoint.classed("fadeOutPoint", true);
+      }
+
+      if (hideCallback) {
+        mapPoint.on("animationend", function () {
+          hideCallback(chart);
+        });
+      }
+
+      delete _scaledPopups[chart];
+    }
+  };
+
+  _layer._destroyLayer = function (chart) {
+    var xDim = _layer.xDim();
+    if (xDim) {
+      xDim.dispose();
+    }
+
+    var yDim = _layer.yDim();
+    if (yDim) {
+      yDim.dispose();
+    }
+  };
+
+  _layer.setZIndexedLayers = function (chart, prioritizedColors) {
+    var layers = chart.getLayers();
+    var layerNames = chart.getLayerNames();
+    if (layers.length === 1 && layerNames[0] === "pointmap" && prioritizedColors.length) {
+      chart.popLayer();
+      chart.pushLayer("pointmap", _layer);
+    }
+  };
+
+  _layer.removeZIndexedLayers = function (chart) {
+    var layers = chart.getLayers();
+    var layerNames = chart.getLayerNames();
+    if (layers.length === 2 && layerNames[0].includes("_z") && layerNames[1].includes("_z")) {
+      chart.popAllLayers();
+      chart.pushLayer("pointmap", _layer);
+    }
+  };
+
+  _layer.getLayerNames = function (chart) {
+    return chart.getLayerNames();
+  };
+  return _layer;
+}
+
+/***/ }),
+/* 44 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return LexerDefinitionErrorType; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return Lexer; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__lexer__ = __webpack_require__(244);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__lexer__ = __webpack_require__(250);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__tokens__ = __webpack_require__(33);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_lexer_errors_public__ = __webpack_require__(245);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__reg_exp_parser__ = __webpack_require__(60);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__tokens__ = __webpack_require__(36);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_lexer_errors_public__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__reg_exp_parser__ = __webpack_require__(63);
 
 
 
@@ -34404,18 +35743,18 @@ var Lexer = /** @class */ (function () {
 //# sourceMappingURL=lexer_public.js.map
 
 /***/ }),
-/* 41 */
+/* 45 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return defaultParserErrorProvider; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return defaultGrammarResolverErrorProvider; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return defaultGrammarValidatorErrorProvider; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__scan_tokens_public__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__scan_tokens_public__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_gast_gast_public__ = __webpack_require__(7);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_gast_gast__ = __webpack_require__(34);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_checks__ = __webpack_require__(42);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_gast_gast__ = __webpack_require__(37);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_checks__ = __webpack_require__(46);
 
 
 
@@ -34621,7 +35960,7 @@ var defaultGrammarValidatorErrorProvider = {
 //# sourceMappingURL=errors_public.js.map
 
 /***/ }),
-/* 42 */
+/* 46 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -34644,11 +35983,11 @@ var defaultGrammarValidatorErrorProvider = {
 /* unused harmony export validateSomeNonEmptyLookaheadPath */
 /* unused harmony export checkPrefixAlternativesAmbiguities */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser_parser__ = __webpack_require__(11);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_gast__ = __webpack_require__(34);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lookahead__ = __webpack_require__(43);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__cst_cst__ = __webpack_require__(61);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__interpreter__ = __webpack_require__(44);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser_parser__ = __webpack_require__(12);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_gast__ = __webpack_require__(37);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lookahead__ = __webpack_require__(47);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__cst_cst__ = __webpack_require__(64);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__interpreter__ = __webpack_require__(48);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__gast_gast_public__ = __webpack_require__(7);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__gast_gast_visitor_public__ = __webpack_require__(25);
 var __extends = (this && this.__extends) || (function () {
@@ -35227,7 +36566,7 @@ function validateDuplicateNestedRules(topLevelRules, errMsgProvider) {
 //# sourceMappingURL=checks.js.map
 
 /***/ }),
-/* 43 */
+/* 47 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -35244,9 +36583,9 @@ function validateDuplicateNestedRules(topLevelRules, errMsgProvider) {
 /* harmony export (immutable) */ __webpack_exports__["j"] = isStrictPrefixOfPath;
 /* unused harmony export areTokenCategoriesNotUsed */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__interpreter__ = __webpack_require__(44);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__rest__ = __webpack_require__(58);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_tokens__ = __webpack_require__(33);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__interpreter__ = __webpack_require__(48);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__rest__ = __webpack_require__(61);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_tokens__ = __webpack_require__(36);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast_gast_public__ = __webpack_require__(7);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__gast_gast_visitor_public__ = __webpack_require__(25);
 var __extends = (this && this.__extends) || (function () {
@@ -35740,7 +37079,7 @@ function areTokenCategoriesNotUsed(lookAheadPaths) {
 //# sourceMappingURL=lookahead.js.map
 
 /***/ }),
-/* 44 */
+/* 48 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -35753,9 +37092,9 @@ function areTokenCategoriesNotUsed(lookAheadPaths) {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return NextTerminalAfterAtLeastOneSepWalker; });
 /* harmony export (immutable) */ __webpack_exports__["g"] = possiblePathsFrom;
 /* harmony export (immutable) */ __webpack_exports__["f"] = nextPossibleTokensAfter;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(58);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(61);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__first__ = __webpack_require__(246);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__first__ = __webpack_require__(252);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__gast_gast_public__ = __webpack_require__(7);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
@@ -36303,7 +37642,7 @@ function expandTopLevelRule(topRule, currIdx, currRuleStack, currOccurrenceStack
 //# sourceMappingURL=interpreter.js.map
 
 /***/ }),
-/* 45 */
+/* 49 */
 /***/ (function(module, exports) {
 
 var g;
@@ -36330,7 +37669,7 @@ module.exports = g;
 
 
 /***/ }),
-/* 46 */
+/* 50 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36384,7 +37723,7 @@ logger.deprecate = function (fn, msg) {
 };
 
 /***/ }),
-/* 47 */
+/* 51 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36451,7 +37790,7 @@ var DestroyedChartError = exports.DestroyedChartError = function (_Error) {
 }(Error);
 
 /***/ }),
-/* 48 */
+/* 52 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36462,7 +37801,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = bubbleMixin;
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
@@ -36770,7 +38109,7 @@ function bubbleMixin(_chart) {
 }
 
 /***/ }),
-/* 49 */
+/* 53 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36791,7 +38130,7 @@ var _d2 = _interopRequireDefault(_d);
 
 var _core = __webpack_require__(3);
 
-var _multipleKeyAccessors = __webpack_require__(204);
+var _multipleKeyAccessors = __webpack_require__(207);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -37184,7 +38523,7 @@ function stackMixin(_chart) {
 }
 
 /***/ }),
-/* 50 */
+/* 54 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -37199,7 +38538,7 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 var _moment = __webpack_require__(0);
 
@@ -37207,7 +38546,7 @@ var _moment2 = _interopRequireDefault(_moment);
 
 var _utils = __webpack_require__(4);
 
-var _heatmap = __webpack_require__(208);
+var _heatmap = __webpack_require__(211);
 
 var _binningHelpers = __webpack_require__(27);
 
@@ -37487,7 +38826,7 @@ function lockAxisMixin(chart) {
 }
 
 /***/ }),
-/* 51 */
+/* 55 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -37515,7 +38854,7 @@ var _coreAsync = __webpack_require__(6);
 
 var _utils = __webpack_require__(4);
 
-var _rasterDrawMixin = __webpack_require__(210);
+var _rasterDrawMixin = __webpack_require__(213);
 
 function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
 
@@ -38448,7 +39787,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
 }
 
 /***/ }),
-/* 52 */
+/* 56 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -39181,800 +40520,7 @@ function validateId(id) {
 
 
 /***/ }),
-/* 53 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.AGGREGATES = undefined;
-
-var _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; };
-
-var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
-
-exports.isValidPostFilter = isValidPostFilter;
-exports.default = rasterLayerPointMixin;
-
-var _coreAsync = __webpack_require__(6);
-
-var _utilsVega = __webpack_require__(17);
-
-var _utils = __webpack_require__(4);
-
-var _d = __webpack_require__(1);
-
-var d3 = _interopRequireWildcard(_d);
-
-var _mapdDraw = __webpack_require__(14);
-
-function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
-
-function _toConsumableArray(arr) { if (Array.isArray(arr)) { for (var i = 0, arr2 = Array(arr.length); i < arr.length; i++) { arr2[i] = arr[i]; } return arr2; } else { return Array.from(arr); } }
-
-var AUTOSIZE_DOMAIN_DEFAULTS = [100000, 0];
-var AUTOSIZE_RANGE_DEFAULTS = [2.0, 5.0];
-var AUTOSIZE_RANGE_MININUM = [1, 1];
-var SIZING_THRESHOLD_FOR_AUTOSIZE_RANGE_MININUM = 1500000;
-var ANGLE_SHAPE_SIZE_MULTIPLIER = 2.5;
-
-var AGGREGATES = exports.AGGREGATES = {
-  average: "AVG",
-  count: "COUNT",
-  min: "MIN",
-  max: "MAX",
-  sum: "SUM",
-  sample: "SAMPLE"
-};
-
-function validSymbol(type) {
-  switch (type) {
-    case "circle":
-    case "cross":
-    case "diamond":
-    case "hexagon":
-    case "square":
-    case "triangle-down":
-    case "triangle-left":
-    case "triangle-right":
-    case "triangle-up":
-    case "hexagon-vert":
-    case "hexagon-horiz":
-    case "wedge":
-    case "arrow":
-    case "airplane":
-      return true;
-    default:
-      return false;
-  }
-}
-
-function getMarkType() {
-  var config = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : { point: {} };
-
-  if (validSymbol(config.point.shape)) {
-    return config.point.shape;
-  } else {
-    return "circle";
-  }
-}
-
-function getSizing(sizeAttr, cap) {
-  var lastFilteredSize = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : cap;
-  var pixelRatio = arguments[3];
-  var layerName = arguments[4];
-  var markType = arguments[5];
-
-  if (typeof sizeAttr === "number") {
-    return markType === "wedge" || markType === "arrow" ? sizeAttr * ANGLE_SHAPE_SIZE_MULTIPLIER : sizeAttr;
-  } else if ((typeof sizeAttr === "undefined" ? "undefined" : _typeof(sizeAttr)) === "object" && sizeAttr.type === "quantitative") {
-    return {
-      scale: (0, _utilsVega.getSizeScaleName)(layerName),
-      field: "size"
-    };
-  } else if (sizeAttr === "auto") {
-    var size = Math.min(lastFilteredSize, cap);
-    var dynamicRScale = d3.scale.sqrt().domain(AUTOSIZE_DOMAIN_DEFAULTS).range(size > SIZING_THRESHOLD_FOR_AUTOSIZE_RANGE_MININUM ? AUTOSIZE_RANGE_MININUM : AUTOSIZE_RANGE_DEFAULTS).clamp(true);
-    var sizeRounded = Math.round(dynamicRScale(size) * pixelRatio);
-    return markType === "wedge" || markType === "arrow" ? sizeRounded * ANGLE_SHAPE_SIZE_MULTIPLIER : sizeRounded;
-  } else {
-    return null;
-  }
-}
-
-function getColor(color, layerName) {
-  if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && color.type === "density") {
-    return {
-      scale: (0, _utilsVega.getColorScaleName)(layerName),
-      value: 0
-    };
-  } else if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && (color.type === "ordinal" || color.type === "quantitative")) {
-    return {
-      scale: (0, _utilsVega.getColorScaleName)(layerName),
-      field: "color"
-    };
-  } else if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object") {
-    return (0, _utilsVega.adjustOpacity)(color.value, color.opacity);
-  } else {
-    return color;
-  }
-}
-
-function getOrientation(orientation, layerName) {
-  if ((typeof orientation === "undefined" ? "undefined" : _typeof(orientation)) === "object" && orientation.type === "quantitative") {
-    return {
-      scale: layerName + "_symbolAngle",
-      field: "orientation"
-    };
-  } else {
-    return {
-      scale: "x",
-      field: "orientation"
-    };
-  }
-}
-
-function isValidPostFilter(postFilter) {
-  var operator = postFilter.operator,
-      min = postFilter.min,
-      max = postFilter.max,
-      aggType = postFilter.aggType,
-      value = postFilter.value,
-      custom = postFilter.custom;
-
-
-  if (value && (aggType || custom)) {
-    if ((operator === "not between" || operator === "between") && typeof min === "number" && !isNaN(min) && typeof max === "number" && !isNaN(max)) {
-      return true;
-    } else if ((operator === "equals" || operator === "not equals" || operator === "greater than or equals") && typeof min === "number" && !isNaN(min)) {
-      return true;
-    } else if (operator === "less than or equals" && typeof max === "number" && !isNaN(max)) {
-      return true;
-    } else if (operator === "null" || operator === "not null") {
-      return true;
-    } else {
-      return false;
-    }
-  } else {
-    return false;
-  }
-}
-
-function rasterLayerPointMixin(_layer) {
-  var state = null;
-  _layer.colorDomain = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
-  _layer.sizeDomain = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
-
-  _layer.setState = function (setter) {
-    if (typeof setter === "function") {
-      state = setter(state);
-    } else {
-      state = setter;
-    }
-
-    if (!state.hasOwnProperty("transform")) {
-      state.transform = {};
-    }
-
-    return _layer;
-  };
-
-  _layer.getState = function () {
-    return state;
-  };
-
-  _layer.getTransforms = function (table, filter, globalFilter, _ref, lastFilteredSize, isDataExport) {
-    var transform = _ref.transform,
-        _ref$encoding = _ref.encoding,
-        x = _ref$encoding.x,
-        y = _ref$encoding.y,
-        size = _ref$encoding.size,
-        color = _ref$encoding.color,
-        orientation = _ref$encoding.orientation,
-        postFilters = _ref.postFilters;
-
-    var transforms = [];
-
-    if ((typeof transform === "undefined" ? "undefined" : _typeof(transform)) === "object" && _typeof(transform.groupby) === "object" && transform.groupby.length) {
-      var fields = isDataExport ? [] : [x.field, y.field];
-      var alias = isDataExport ? [] : ["x", "y"];
-      var ops = isDataExport ? [] : [x.aggregate, y.aggregate];
-
-      if ((typeof size === "undefined" ? "undefined" : _typeof(size)) === "object" && size.type === "quantitative") {
-        fields.push(size.field);
-        alias.push("size");
-        ops.push(size.aggregate);
-      }
-
-      if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && (color.type === "quantitative" || color.type === "ordinal")) {
-        fields.push(color.field);
-        alias.push("color");
-        ops.push(color.aggregate);
-      }
-
-      if (orientation) {
-        fields.push(orientation.field);
-        alias.push("orientation");
-        ops.push(orientation.aggregate);
-      }
-
-      // Since we use ST_POINT for pointmap data export, we need to include /*+ cpu_mode */ in pointmap chart data export queries.
-      // The reason is ST_Point projections need buffer allocation to hold the coords and thus require cpu execution
-      transforms.push({
-        type: "aggregate",
-        fields: fields,
-        ops: ops,
-        as: alias,
-        // For some reason, we're receiving duplicate tables here, causing headaches w/ export SQL generation
-        //  in heavyai-data-layer2. So, just gonna filter them out.
-        //  https://heavyai.atlassian.net/browse/FE-14213
-        groupby: [].concat(_toConsumableArray(new Set(transform.groupby))).map(function (g, i) {
-          return {
-            type: "project",
-            expr: "" + (isDataExport && i === 0 ? "/*+ cpu_mode */ " : "") + g,
-            as: isDataExport ? g : "key" + i
-          };
-        })
-      });
-      if (isDataExport) {
-        transforms.push({
-          type: "project",
-          expr: "ST_SetSRID(ST_Point(" + AGGREGATES[x.aggregate] + "(" + x.field + "), " + AGGREGATES[y.aggregate] + "(" + y.field + ")), 4326) AS location"
-        });
-      }
-    } else {
-      if (isDataExport) {
-        transforms.push({
-          type: "project",
-          expr: "/*+ cpu_mode */ ST_SetSRID(ST_Point(" + x.field + ", " + y.field + "), 4326)"
-        });
-      } else {
-        transforms.push({
-          type: "project",
-          expr: x.field,
-          as: "x"
-        });
-        transforms.push({
-          type: "project",
-          expr: y.field,
-          as: "y"
-        });
-      }
-
-      if (typeof transform.limit === "number") {
-        transforms.push({
-          type: "limit",
-          row: transform.limit
-        });
-        if (transform.sample) {
-          transforms.push({
-            type: "sample",
-            method: "multiplicative",
-            size: lastFilteredSize || transform.tableSize,
-            limit: transform.limit,
-            sampleTable: table
-          });
-        }
-      }
-
-      if ((typeof size === "undefined" ? "undefined" : _typeof(size)) === "object" && size.type === "quantitative") {
-        transforms.push({
-          type: "project",
-          expr: size.field,
-          as: "size"
-        });
-      }
-
-      if ((typeof color === "undefined" ? "undefined" : _typeof(color)) === "object" && (color.type === "quantitative" || color.type === "ordinal")) {
-        transforms.push({
-          type: "project",
-          expr: color.field,
-          as: "color"
-        });
-      }
-
-      if (orientation) {
-        transforms.push({
-          type: "project",
-          expr: orientation.field,
-          as: "orientation"
-        });
-      }
-    }
-
-    if (typeof filter === "string" && filter.length) {
-      transforms.push({
-        type: "filter",
-        expr: filter
-      });
-    }
-
-    var postFilter = postFilters ? postFilters[0] : null; // may change to map when we have more than one postFilter
-    if (postFilter && isValidPostFilter(postFilter)) {
-      transforms.push({
-        type: "postFilter",
-        table: postFilter.table || null,
-        aggType: postFilter.aggType,
-        custom: postFilter.custom,
-        fields: [postFilter.value],
-        ops: postFilter.operator,
-        min: postFilter.min,
-        max: postFilter.max
-      });
-    }
-
-    if (typeof globalFilter === "string" && globalFilter.length) {
-      transforms.push({
-        type: "filter",
-        expr: globalFilter
-      });
-    }
-
-    return transforms;
-  };
-
-  _layer.getProjections = function () {
-    return _layer.getTransforms("", "", "", state, (0, _coreAsync.lastFilteredSize)(_layer.crossfilter().getId())).filter(function (transform) {
-      return transform.type === "project" && transform.hasOwnProperty("as");
-    }).map(function (projection) {
-      return _utils.parser.parseTransform({ select: [] }, projection);
-    }).map(function (sql) {
-      return sql.select[0];
-    });
-  };
-
-  function usesAutoColors() {
-    return state.encoding.color.domain === "auto";
-  }
-
-  function usesAutoSize() {
-    return state.encoding.size.domain === "auto";
-  }
-
-  function getAutoColorVegaTransforms(aggregateNode) {
-    var rtnobj = { transforms: [], fields: [] };
-    if (state.encoding.color.type === "quantitative") {
-      var minoutput = "mincolor",
-          maxoutput = "maxcolor";
-      aggregateNode.fields = aggregateNode.fields.concat(["color", "color", "color", "color"]);
-      aggregateNode.ops = aggregateNode.ops.concat(["min", "max", "avg", "stddev"]);
-      aggregateNode.as = aggregateNode.as.concat(["mincol", "maxcol", "avgcol", "stdcol"]);
-      rtnobj.transforms.push({
-        type: "formula",
-        expr: "max(mincol, avgcol-2*stdcol)",
-        as: minoutput
-      }, {
-        type: "formula",
-        expr: "min(maxcol, avgcol+2*stdcol)",
-        as: maxoutput
-      });
-      rtnobj.fields = [minoutput, maxoutput];
-    } else if (state.encoding.color.type === "ordinal") {
-      var output = "distinctcolor";
-      aggregateNode.fields.push("color");
-      aggregateNode.ops.push("distinct");
-      aggregateNode.as.push(output);
-      rtnobj.fields.push(output);
-    }
-    return rtnobj;
-  }
-
-  function getAutoSizeVegaTransforms(aggregateNode) {
-    var minoutput = "minsize",
-        maxoutput = "maxsize";
-    aggregateNode.fields.push("size", "size", "size", "size");
-    aggregateNode.ops.push("min", "max", "avg", "stddev");
-    aggregateNode.as.push("minsz", "maxsz", "avgsz", "stdsz");
-    return {
-      transforms: [{
-        type: "formula",
-        expr: "max(minsz, avgsz-2*stdsz)",
-        as: minoutput
-      }, {
-        type: "formula",
-        expr: "min(maxsz, avgsz+2*stdsz)",
-        as: maxoutput
-      }],
-      fields: [minoutput, maxoutput]
-    };
-  }
-
-  _layer._updateFromMetadata = function (metadata) {
-    var layerName = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "";
-
-    var autoColors = usesAutoColors();
-    var autoSize = usesAutoSize();
-    if ((autoColors || autoSize) && Array.isArray(metadata.scales)) {
-      var colorScaleName = (0, _utilsVega.getColorScaleName)(layerName);
-      var sizeScaleName = (0, _utilsVega.getSizeScaleName)(layerName);
-      var _iteratorNormalCompletion = true;
-      var _didIteratorError = false;
-      var _iteratorError = undefined;
-
-      try {
-        for (var _iterator = metadata.scales[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
-          var scale = _step.value;
-
-          if (autoColors && scale.name === colorScaleName) {
-            _layer.colorDomain(scale.domain);
-          } else if (autoSize && scale.name === sizeScaleName) {
-            _layer.sizeDomain(scale.domain);
-          }
-        }
-      } catch (err) {
-        _didIteratorError = true;
-        _iteratorError = err;
-      } finally {
-        try {
-          if (!_iteratorNormalCompletion && _iterator.return) {
-            _iterator.return();
-          }
-        } finally {
-          if (_didIteratorError) {
-            throw _iteratorError;
-          }
-        }
-      }
-    }
-  };
-
-  _layer.__genVega = function (_ref2) {
-    var table = _ref2.table,
-        filter = _ref2.filter,
-        lastFilteredSize = _ref2.lastFilteredSize,
-        globalFilter = _ref2.globalFilter,
-        pixelRatio = _ref2.pixelRatio,
-        layerName = _ref2.layerName;
-
-    var autocolors = usesAutoColors();
-    var autosize = usesAutoSize();
-    var getStatsLayerName = function getStatsLayerName() {
-      return layerName + "_stats";
-    };
-
-    var markType = getMarkType(state.config);
-
-    var size = getSizing(state.encoding.size, state.transform && state.transform.limit, lastFilteredSize, pixelRatio, layerName, markType);
-
-    var data = [];
-
-    if (state.encoding.color.prioritizedColor && state.encoding.color.prioritizedColor.length > 0 && layerName !== "backendScatter") {
-      for (var i = 0; i < state.encoding.color.prioritizedColor.length; i++) {
-        if (layerName.includes("_z" + i * 2)) {
-          data = [{
-            name: layerName,
-            sql: _utils.parser.writeSQL({
-              type: "root",
-              source: table,
-              transform: _layer.getTransforms(table, filter + (" AND " + state.encoding.color.field + " != '" + state.encoding.color.prioritizedColor[i].value + "'"), globalFilter, state, lastFilteredSize)
-            }),
-            enableHitTesting: state.enableHitTesting
-          }];
-        } else if (layerName.includes("_z" + (i * 2 + 1))) {
-          data = [{
-            name: layerName,
-            sql: _utils.parser.writeSQL({
-              type: "root",
-              source: table,
-              transform: _layer.getTransforms(table, filter + (" AND " + state.encoding.color.field + " = '" + state.encoding.color.prioritizedColor[i].value + "'"), globalFilter, state, lastFilteredSize)
-            }),
-            enableHitTesting: state.enableHitTesting
-          }];
-        }
-      }
-    } else {
-      data = [{
-        name: layerName,
-        sql: _utils.parser.writeSQL({
-          type: "root",
-          source: table,
-          transform: _layer.getTransforms(table, filter, globalFilter, state, lastFilteredSize)
-        }),
-        enableHitTesting: state.enableHitTesting
-      }];
-    }
-
-    var scaledomainfields = {};
-    if (autocolors || autosize) {
-      var aggregateNode = {
-        type: "aggregate",
-        fields: [],
-        ops: [],
-        as: []
-      };
-      var transforms = [aggregateNode];
-      if (autocolors) {
-        var xformdata = getAutoColorVegaTransforms(aggregateNode);
-        scaledomainfields.color = xformdata.fields;
-        transforms = transforms.concat(xformdata.transforms);
-      }
-      if (autosize) {
-        var _xformdata = getAutoSizeVegaTransforms(aggregateNode);
-        scaledomainfields.size = _xformdata.fields;
-        transforms = transforms.concat(_xformdata.transforms);
-      }
-      data.push({
-        name: getStatsLayerName(),
-        source: layerName,
-        transform: transforms
-      });
-    }
-
-    var scales = (0, _utilsVega.getScales)(state.encoding, layerName, scaledomainfields, getStatsLayerName());
-
-    var marks = [{
-      type: "symbol",
-      from: {
-        data: layerName
-      },
-      properties: Object.assign({}, {
-        xc: {
-          scale: "x",
-          field: "x"
-        },
-        yc: {
-          scale: "y",
-          field: "y"
-        },
-        fillColor: getColor(state.encoding.color, layerName)
-      }, _extends({
-        shape: markType
-      }, state.encoding.orientation && {
-        angle: getOrientation(state.encoding.orientation, layerName)
-      }, {
-        width: size,
-        height: size
-      }))
-    }];
-
-    return {
-      data: data,
-      scales: scales,
-      marks: marks
-    };
-  };
-
-  _layer.xDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
-  _layer.yDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
-
-  // NOTE: builds _layer.defaultSize(), _layer.nullSize(),
-  //              _layer.sizeScale(), & _layer.sizeAttr()
-  (0, _utilsVega.createVegaAttrMixin)(_layer, "size", 3, 1, true);
-
-  _layer.dynamicSize = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
-
-  _layer.xAttr = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
-  _layer.yAttr = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
-
-  var _point_wrap_class = "map-point-wrap";
-  var _point_class = "map-point-new";
-  var _point_gfx_class = "map-point-gfx";
-
-  var _vega = null;
-  var _scaledPopups = {};
-  var _minMaxCache = {};
-  var _cf = null;
-
-  _layer.crossfilter = function (cf) {
-    if (!arguments.length) {
-      return _cf;
-    }
-    _cf = cf;
-    return _layer;
-  };
-
-  _layer._requiresCap = function () {
-    return false;
-  };
-
-  _layer.xRangeFilter = function (range) {
-    if (!_layer.xDim()) {
-      throw new Error("Must set layer's xDim before invoking xRange");
-    }
-
-    var xValue = _layer.xDim().value()[0];
-
-    if (!arguments.length) {
-      return _minMaxCache[xValue];
-    }
-
-    _minMaxCache[xValue] = range;
-    return _layer;
-  };
-
-  _layer.yRangeFilter = function (range) {
-    if (!_layer.yDim()) {
-      throw new Error("Must set layer's yDim before invoking yRange");
-    }
-
-    var yValue = _layer.yDim().value()[0];
-
-    if (!arguments.length) {
-      return _minMaxCache[yValue];
-    }
-
-    _minMaxCache[yValue] = range;
-    return _layer;
-  };
-
-  _layer._genVega = function (chart, layerName, group, query) {
-    // Pointmap prioritized color hack. Need to use the real layer name for crossfilter
-    var realLayerName = layerName;
-    if (layerName && layerName !== "backendScatter" && layerName.includes("_z")) {
-      var idx = layerName.indexOf("_z");
-      realLayerName = layerName.substring(0, idx);
-    }
-
-    // needed to set LastFilteredSize when point map first initialized
-    if (_layer.yDim()) {
-      _layer.yDim().groupAll().valueAsync(false, false, false, realLayerName).then(function (value) {
-        (0, _coreAsync.setLastFilteredSize)(_layer.crossfilter().getId(), value);
-      });
-    }
-
-    _vega = _layer.__genVega({
-      layerName: layerName,
-      table: _layer.crossfilter().getTable()[0],
-      filter: _layer.crossfilter().getFilterString(realLayerName),
-      globalFilter: _layer.crossfilter().getGlobalFilterString(),
-      lastFilteredSize: (0, _coreAsync.lastFilteredSize)(_layer.crossfilter().getId()),
-      pixelRatio: chart._getPixelRatio()
-    });
-
-    return _vega;
-  };
-
-  var renderAttributes = ["xc", "yc", "width", "height", "fillColor", "angle"];
-
-  _layer._addRenderAttrsToPopupColumnSet = function (chart, popupColumnsSet) {
-    if (_vega && Array.isArray(_vega.marks) && _vega.marks.length > 0 && _vega.marks[0].properties) {
-      renderAttributes.forEach(function (prop) {
-        _layer._addQueryDrivenRenderPropToSet(popupColumnsSet, _vega.marks[0].properties, prop);
-      });
-    }
-  };
-
-  _layer._areResultsValidForPopup = function (results) {
-    if (typeof results.x === "undefined" || typeof results.y === "undefined") {
-      return false;
-    } else {
-      return true;
-    }
-  };
-
-  _layer._displayPopup = function (svgProps) {
-    var chart = svgProps.chart,
-        parentElem = svgProps.parentElem,
-        data = svgProps.data,
-        height = svgProps.height,
-        margins = svgProps.margins,
-        xscale = svgProps.xscale,
-        yscale = svgProps.yscale,
-        minPopupArea = svgProps.minPopupArea,
-        animate = svgProps.animate;
-
-
-    var rndrProps = {};
-    if (_vega && Array.isArray(_vega.marks) && _vega.marks.length > 0 && _vega.marks[0].properties) {
-      var propObj = _vega.marks[0].properties;
-      renderAttributes.forEach(function (prop) {
-        if (_typeof(propObj[prop]) === "object" && propObj[prop].field && typeof propObj[prop].field === "string") {
-          rndrProps[prop] = propObj[prop].field;
-        }
-      });
-    }
-
-    var pixel = _mapdDraw.Point2d.create(xscale(data[rndrProps.xc || rndrProps.x]) + margins.left, height - yscale(data[rndrProps.yc || rndrProps.y]) + margins.top);
-
-    var sizeFromData = data[rndrProps.size || rndrProps.width || rndrProps.height];
-    sizeFromData = Math.max(sizeFromData, 1); // size must be > 0 (#164)
-    var dotSize = _layer.getSizeVal(sizeFromData);
-
-    var scale = 1;
-    var scaleRatio = minPopupArea / (dotSize * dotSize);
-    var isScaled = scaleRatio > 1;
-    if (isScaled) {
-      scale = Math.sqrt(scaleRatio);
-      dotSize = dotSize * scale;
-    }
-
-    var popupStyle = _layer.popupStyle();
-    var bgColor = _layer.getFillColorVal(data[rndrProps.fillColor]);
-    var strokeColor = void 0,
-        strokeWidth = void 0;
-    if ((typeof popupStyle === "undefined" ? "undefined" : _typeof(popupStyle)) === "object" && !isScaled) {
-      bgColor = popupStyle.fillColor || bgColor;
-      strokeColor = popupStyle.strokeColor;
-      strokeWidth = popupStyle.strokeWidth;
-    }
-
-    var wrapDiv = parentElem.append("div").attr("class", _point_wrap_class);
-
-    var pointDiv = wrapDiv.append("div").attr("class", _point_class).style({ left: pixel[0] + "px", top: pixel[1] + "px" });
-
-    if (animate) {
-      if (isScaled) {
-        pointDiv.classed("popupPoint", true);
-      } else {
-        pointDiv.classed("fadeInPoint", true);
-      }
-    }
-
-    _scaledPopups[chart] = isScaled;
-
-    var gfxDiv = pointDiv.append("div").attr("class", _point_gfx_class).style("background", bgColor).style("width", dotSize + "px").style("height", dotSize + "px");
-
-    if (strokeColor) {
-      gfxDiv.style("border-color", strokeColor);
-    }
-
-    if (typeof strokeWidth === "number") {
-      gfxDiv.style("border-width", strokeWidth);
-    }
-
-    return _mapdDraw.AABox2d.initCenterExtents(_mapdDraw.AABox2d.create(), pixel, [dotSize / 2, dotSize / 2]);
-  };
-
-  _layer._hidePopup = function (chart, hideCallback) {
-    var mapPoint = chart.select("." + _point_class);
-    if (mapPoint) {
-      if (_scaledPopups[chart]) {
-        mapPoint.classed("removePoint", true);
-      } else {
-        mapPoint.classed("fadeOutPoint", true);
-      }
-
-      if (hideCallback) {
-        mapPoint.on("animationend", function () {
-          hideCallback(chart);
-        });
-      }
-
-      delete _scaledPopups[chart];
-    }
-  };
-
-  _layer._destroyLayer = function (chart) {
-    var xDim = _layer.xDim();
-    if (xDim) {
-      xDim.dispose();
-    }
-
-    var yDim = _layer.yDim();
-    if (yDim) {
-      yDim.dispose();
-    }
-  };
-
-  _layer.setZIndexedLayers = function (chart, prioritizedColors) {
-    var layers = chart.getLayers();
-    var layerNames = chart.getLayerNames();
-    if (layers.length === 1 && layerNames[0] === "pointmap" && prioritizedColors.length) {
-      chart.popLayer();
-      chart.pushLayer("pointmap", _layer);
-    }
-  };
-
-  _layer.removeZIndexedLayers = function (chart) {
-    var layers = chart.getLayers();
-    var layerNames = chart.getLayerNames();
-    if (layers.length === 2 && layerNames[0].includes("_z") && layerNames[1].includes("_z")) {
-      chart.popAllLayers();
-      chart.pushLayer("pointmap", _layer);
-    }
-  };
-
-  _layer.getLayerNames = function (chart) {
-    return chart.getLayerNames();
-  };
-  return _layer;
-}
-
-/***/ }),
-/* 54 */
+/* 57 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -39987,7 +40533,7 @@ exports.MeasurementType = exports.PropLocation = exports.PropDescriptor = undefi
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropDescriptor2 = __webpack_require__(24);
+var _PropDescriptor2 = __webpack_require__(21);
 
 var _PropDescriptor3 = _interopRequireDefault(_PropDescriptor2);
 
@@ -40062,7 +40608,7 @@ var NumericPropDescriptor = function (_PropDescriptor) {
 exports.default = NumericPropDescriptor;
 
 /***/ }),
-/* 55 */
+/* 58 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -40093,7 +40639,7 @@ exports.is_gte_zero = is_gte_zero;
 exports.is_zero_to_one = is_zero_to_one;
 
 /***/ }),
-/* 56 */
+/* 59 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -40323,7 +40869,7 @@ ExtentFlags.kMax = new ExtentFlags(1 << 8, "max");
 exports.default = ExtentFlags;
 
 /***/ }),
-/* 57 */
+/* 60 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -40339,27 +40885,27 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _ScaleDefinitionObject = __webpack_require__(32);
+var _ScaleDefinitionObject = __webpack_require__(35);
 
 var _ScaleDefinitionObject2 = _interopRequireDefault(_ScaleDefinitionObject);
 
-var _FieldDefinitionObject = __webpack_require__(31);
+var _FieldDefinitionObject = __webpack_require__(34);
 
 var _FieldDefinitionObject2 = _interopRequireDefault(_FieldDefinitionObject);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
-var _ExtentFlags = __webpack_require__(56);
+var _ExtentFlags = __webpack_require__(59);
 
 var _ExtentFlags2 = _interopRequireDefault(_ExtentFlags);
 
-var _MeasurementType = __webpack_require__(30);
+var _MeasurementType = __webpack_require__(31);
 
 var _MeasurementType2 = _interopRequireDefault(_MeasurementType);
 
-var _ContinuousScale = __webpack_require__(21);
+var _ContinuousScale = __webpack_require__(22);
 
 var _ContinuousScale2 = _interopRequireDefault(_ContinuousScale);
 
@@ -40480,7 +41026,7 @@ var DiscretizingScale = function (_ScaleDefinitionObjec) {
 exports.default = DiscretizingScale;
 
 /***/ }),
-/* 58 */
+/* 61 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -40599,7 +41145,7 @@ function restForRepetitionWithSeparator(repSepProd, currRest, prevRest) {
 //# sourceMappingURL=rest.js.map
 
 /***/ }),
-/* 59 */
+/* 62 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;;(function(root, factory) {
@@ -41580,13 +42126,13 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
 
 
 /***/ }),
-/* 60 */
+/* 63 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["b"] = getRegExpAst;
 /* harmony export (immutable) */ __webpack_exports__["a"] = clearRegExpParserCache;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__ = __webpack_require__(59);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__ = __webpack_require__(62);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__);
 
 var regExpAstCache = {};
@@ -41608,7 +42154,7 @@ function clearRegExpParserCache() {
 //# sourceMappingURL=reg_exp_parser.js.map
 
 /***/ }),
-/* 61 */
+/* 64 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -41619,7 +42165,7 @@ function clearRegExpParserCache() {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return NamedDSLMethodsCollectorVisitor; });
 /* harmony export (immutable) */ __webpack_exports__["d"] = expandAllNestedRuleNames;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_keys__ = __webpack_require__(35);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_keys__ = __webpack_require__(38);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_gast_gast_public__ = __webpack_require__(7);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_gast_gast_visitor_public__ = __webpack_require__(25);
 var __extends = (this && this.__extends) || (function () {
@@ -41811,7 +42357,7 @@ function expandAllNestedRuleNames(topRules, fullToShortName) {
 //# sourceMappingURL=cst.js.map
 
 /***/ }),
-/* 62 */
+/* 65 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -41860,12 +42406,12 @@ function escapeQuotes(string) {
 }
 
 /***/ }),
-/* 63 */
+/* 66 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseFilter;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(16);
 var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
 
 
@@ -41883,12 +42429,12 @@ function parseFilter(sql, transform) {
 }
 
 /***/ }),
-/* 64 */
+/* 67 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseSource;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(16);
 
 
 function joinRelation(type) {
@@ -41930,7 +42476,7 @@ function parseSource(transforms) {
 }
 
 /***/ }),
-/* 65 */
+/* 68 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -41986,7 +42532,7 @@ module.exports = invariant;
 
 
 /***/ }),
-/* 66 */
+/* 69 */
 /***/ (function(module, exports) {
 
 module.exports = function(module) {
@@ -42014,7 +42560,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 67 */
+/* 70 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -42101,7 +42647,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 68 */
+/* 71 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -42306,7 +42852,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 69 */
+/* 72 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -42478,7 +43024,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 70 */
+/* 73 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -42549,7 +43095,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 71 */
+/* 74 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -42736,7 +43282,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 72 */
+/* 75 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -42808,7 +43354,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 73 */
+/* 76 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -42929,7 +43475,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 74 */
+/* 77 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43000,7 +43546,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 75 */
+/* 78 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43118,7 +43664,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 76 */
+/* 79 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43276,7 +43822,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 77 */
+/* 80 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43379,7 +43925,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 78 */
+/* 81 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43446,7 +43992,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 79 */
+/* 82 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43581,7 +44127,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 80 */
+/* 83 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43726,7 +44272,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 81 */
+/* 84 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -43866,7 +44412,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 82 */
+/* 85 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44050,7 +44596,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 83 */
+/* 86 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44216,7 +44762,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 84 */
+/* 87 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44332,7 +44878,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 85 */
+/* 88 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44528,7 +45074,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 86 */
+/* 89 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44607,7 +45153,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 87 */
+/* 90 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44721,7 +45267,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 88 */
+/* 91 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44790,7 +45336,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 89 */
+/* 92 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44884,7 +45430,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 90 */
+/* 93 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -44979,7 +45525,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 91 */
+/* 94 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45071,7 +45617,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 92 */
+/* 95 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45177,7 +45723,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 93 */
+/* 96 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45299,7 +45845,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 94 */
+/* 97 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45383,7 +45929,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 95 */
+/* 98 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45463,7 +46009,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 96 */
+/* 99 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45547,7 +46093,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 97 */
+/* 100 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45631,7 +46177,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 98 */
+/* 101 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45711,7 +46257,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 99 */
+/* 102 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45795,7 +46341,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 100 */
+/* 103 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45879,7 +46425,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 101 */
+/* 104 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -45963,7 +46509,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 102 */
+/* 105 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46047,7 +46593,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 103 */
+/* 106 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46173,7 +46719,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 104 */
+/* 107 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46297,7 +46843,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 105 */
+/* 108 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46423,7 +46969,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 106 */
+/* 109 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46549,7 +47095,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 107 */
+/* 110 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46643,7 +47189,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 108 */
+/* 111 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46724,7 +47270,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 109 */
+/* 112 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46853,7 +47399,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 110 */
+/* 113 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -46993,7 +47539,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 111 */
+/* 114 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47067,7 +47613,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 112 */
+/* 115 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47140,7 +47686,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 113 */
+/* 116 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47264,7 +47810,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 114 */
+/* 117 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47350,7 +47896,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 115 */
+/* 118 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47440,7 +47986,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 116 */
+/* 119 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47531,7 +48077,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 117 */
+/* 120 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47642,7 +48188,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 118 */
+/* 121 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47753,7 +48299,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 119 */
+/* 122 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47844,7 +48390,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 120 */
+/* 123 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -47986,7 +48532,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 121 */
+/* 124 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -48126,7 +48672,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 122 */
+/* 125 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -48264,7 +48810,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 123 */
+/* 126 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -48374,7 +48920,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 124 */
+/* 127 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -48558,7 +49104,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 125 */
+/* 128 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -48730,7 +49276,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 126 */
+/* 129 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -48864,7 +49410,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 127 */
+/* 130 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -48974,7 +49520,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 128 */
+/* 131 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49066,7 +49612,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 129 */
+/* 132 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49222,7 +49768,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 130 */
+/* 133 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49344,7 +49890,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 131 */
+/* 134 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49424,7 +49970,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 132 */
+/* 135 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49588,7 +50134,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 133 */
+/* 136 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49680,7 +50226,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 134 */
+/* 137 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49788,7 +50334,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 135 */
+/* 138 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -49886,7 +50432,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 136 */
+/* 139 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50005,7 +50551,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 137 */
+/* 140 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50145,7 +50691,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 138 */
+/* 141 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50236,7 +50782,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 139 */
+/* 142 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50370,7 +50916,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 140 */
+/* 143 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50470,7 +51016,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 141 */
+/* 144 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50623,7 +51169,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 142 */
+/* 145 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50705,7 +51251,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 143 */
+/* 146 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50846,7 +51392,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 144 */
+/* 147 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -50956,7 +51502,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 145 */
+/* 148 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51089,7 +51635,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 146 */
+/* 149 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51165,7 +51711,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 147 */
+/* 150 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51267,7 +51813,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 148 */
+/* 151 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51365,7 +51911,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 149 */
+/* 152 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51481,7 +52027,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 150 */
+/* 153 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51700,7 +52246,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 151 */
+/* 154 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51791,7 +52337,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 152 */
+/* 155 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51883,7 +52429,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 153 */
+/* 156 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -51955,7 +52501,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 154 */
+/* 157 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52062,7 +52608,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 155 */
+/* 158 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52138,7 +52684,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 156 */
+/* 159 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52275,7 +52821,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 157 */
+/* 160 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52395,7 +52941,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 158 */
+/* 161 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52513,7 +53059,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 159 */
+/* 162 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52588,7 +53134,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 160 */
+/* 163 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52689,7 +53235,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 161 */
+/* 164 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52827,7 +53373,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 162 */
+/* 165 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -52983,7 +53529,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 163 */
+/* 166 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53062,7 +53608,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 164 */
+/* 167 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53136,7 +53682,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 165 */
+/* 168 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53228,7 +53774,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 166 */
+/* 169 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53457,7 +54003,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 167 */
+/* 170 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53554,7 +54100,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 168 */
+/* 171 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53627,7 +54173,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 169 */
+/* 172 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53712,7 +54258,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 170 */
+/* 173 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -53873,7 +54419,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 171 */
+/* 174 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54060,7 +54606,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 172 */
+/* 175 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54141,7 +54687,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 173 */
+/* 176 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54286,7 +54832,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 174 */
+/* 177 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54429,7 +54975,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 175 */
+/* 178 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54529,7 +55075,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 176 */
+/* 179 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54613,7 +55159,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 177 */
+/* 180 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54684,7 +55230,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 178 */
+/* 181 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54831,7 +55377,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 179 */
+/* 182 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -54935,7 +55481,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 180 */
+/* 183 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55019,7 +55565,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 181 */
+/* 184 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55152,7 +55698,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 182 */
+/* 185 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55233,7 +55779,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 183 */
+/* 186 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55340,7 +55886,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 184 */
+/* 187 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55413,7 +55959,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 185 */
+/* 188 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55553,7 +56099,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 186 */
+/* 189 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55675,7 +56221,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 187 */
+/* 190 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55780,7 +56326,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 188 */
+/* 191 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55850,7 +56396,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 189 */
+/* 192 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -55920,7 +56466,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 190 */
+/* 193 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56047,7 +56593,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 191 */
+/* 194 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56230,7 +56776,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 192 */
+/* 195 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56328,7 +56874,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 193 */
+/* 196 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56395,7 +56941,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 194 */
+/* 197 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56465,7 +57011,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 195 */
+/* 198 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56561,7 +57107,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 196 */
+/* 199 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56650,7 +57196,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 197 */
+/* 200 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56719,7 +57265,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 198 */
+/* 201 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56855,7 +57401,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 199 */
+/* 202 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -56972,7 +57518,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 200 */
+/* 203 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -57088,7 +57634,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 201 */
+/* 204 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //! moment.js locale configuration
@@ -57203,7 +57749,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 202 */
+/* 205 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -57265,7 +57811,7 @@ module.exports = function equal(a, b) {
 
 
 /***/ }),
-/* 203 */
+/* 206 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -57437,7 +57983,7 @@ function asyncMixin(_chart) {
 }
 
 /***/ }),
-/* 204 */
+/* 207 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -57448,7 +57994,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.multipleKeysAccessorForStack = exports.multipleKeysAccessorForCap = undefined;
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 var INDEX_NONE = -1;
 var identity = function identity(a) {
@@ -57494,7 +58040,7 @@ var multipleKeysAccessorForCap = exports.multipleKeysAccessorForCap = createAcce
 var multipleKeysAccessorForStack = exports.multipleKeysAccessorForStack = createAccessor(getMinOfRange);
 
 /***/ }),
-/* 205 */
+/* 208 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -57505,7 +58051,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = multipleKeysLabelMixin;
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 var INDEX_NONE = -1;
 var SHOULD_RENDER_LABELS = true;
@@ -57561,7 +58107,7 @@ function multipleKeysLabelMixin(_chart) {
 }
 
 /***/ }),
-/* 206 */
+/* 209 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -57579,7 +58125,7 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _dcConstants = __webpack_require__(279);
+var _dcConstants = __webpack_require__(285);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -57693,7 +58239,7 @@ function spinnerMixin(_chart) {
 }
 
 /***/ }),
-/* 207 */
+/* 210 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -57704,7 +58250,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = elasticDimensionMixin;
 
-var _ramda = __webpack_require__(281);
+var _ramda = __webpack_require__(287);
 
 var _d = __webpack_require__(1);
 
@@ -57769,7 +58315,7 @@ function elasticDimensionMixin(_chart) {
 }
 
 /***/ }),
-/* 208 */
+/* 211 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -57791,17 +58337,17 @@ exports.yAxisDataIsNonNumerical = yAxisDataIsNonNumerical;
 exports.xAxisDataIsNonNumerical = xAxisDataIsNonNumerical;
 exports.default = heatMap;
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
-var _marginMixin = __webpack_require__(23);
+var _marginMixin = __webpack_require__(24);
 
 var _marginMixin2 = _interopRequireDefault(_marginMixin);
 
@@ -58547,7 +59093,7 @@ function heatMap(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 209 */
+/* 212 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -58798,7 +59344,7 @@ function multiSeriesMixin(chart) {
 }
 
 /***/ }),
-/* 210 */
+/* 213 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -58813,7 +59359,7 @@ var _utilsLatlon = __webpack_require__(29);
 
 var LatLonUtils = _interopRequireWildcard(_utilsLatlon);
 
-var _lassoToolUi = __webpack_require__(289);
+var _lassoToolUi = __webpack_require__(295);
 
 var _lassoToolUi2 = _interopRequireDefault(_lassoToolUi);
 
@@ -58821,17 +59367,17 @@ var _lodash = __webpack_require__(28);
 
 var _ = _interopRequireWildcard(_lodash);
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
 var Draw = _interopRequireWildcard(_mapdDraw);
 
 var _coreAsync = __webpack_require__(6);
 
-var _LatLonCircle = __webpack_require__(211);
+var _LatLonCircle = __webpack_require__(214);
 
 var _LatLonCircle2 = _interopRequireDefault(_LatLonCircle);
 
-var _LatLonPoly = __webpack_require__(213);
+var _LatLonPoly = __webpack_require__(216);
 
 var _LatLonPoly2 = _interopRequireDefault(_LatLonPoly);
 
@@ -59392,7 +59938,7 @@ function rasterDrawMixin(chart) {
 }
 
 /***/ }),
-/* 211 */
+/* 214 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -59412,11 +59958,11 @@ var _utilsLatlon = __webpack_require__(29);
 
 var LatLonUtils = _interopRequireWildcard(_utilsLatlon);
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
 var Draw = _interopRequireWildcard(_mapdDraw);
 
-var _LatLonViewIntersectUtils = __webpack_require__(212);
+var _LatLonViewIntersectUtils = __webpack_require__(215);
 
 var _LatLonViewIntersectUtils2 = _interopRequireDefault(_LatLonViewIntersectUtils);
 
@@ -60264,7 +60810,7 @@ var LatLonCircle = function (_Draw$Circle) {
 exports.default = LatLonCircle;
 
 /***/ }),
-/* 212 */
+/* 215 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -60278,7 +60824,7 @@ var _utilsLatlon = __webpack_require__(29);
 
 var LatLonUtils = _interopRequireWildcard(_utilsLatlon);
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
 var Draw = _interopRequireWildcard(_mapdDraw);
 
@@ -60674,7 +61220,7 @@ exports.default = {
 };
 
 /***/ }),
-/* 213 */
+/* 216 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -60694,11 +61240,11 @@ var _utilsLatlon = __webpack_require__(29);
 
 var LatLonUtils = _interopRequireWildcard(_utilsLatlon);
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
 var Draw = _interopRequireWildcard(_mapdDraw);
 
-var _LatLonViewIntersectUtils = __webpack_require__(212);
+var _LatLonViewIntersectUtils = __webpack_require__(215);
 
 var _LatLonViewIntersectUtils2 = _interopRequireDefault(_LatLonViewIntersectUtils);
 
@@ -60937,7 +61483,7 @@ var LatLonPoly = function (_Draw$Poly) {
 exports.default = LatLonPoly;
 
 /***/ }),
-/* 214 */
+/* 217 */
 /***/ (function(module, exports) {
 
 // shim for using process in browser
@@ -61127,25 +61673,25 @@ process.umask = function() { return 0; };
 
 
 /***/ }),
-/* 215 */
+/* 218 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__ = __webpack_require__(306);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__ = __webpack_require__(312);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatDefaultLocale", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "format", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatPrefix", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__locale_js__ = __webpack_require__(216);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__locale_js__ = __webpack_require__(219);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatLocale", function() { return __WEBPACK_IMPORTED_MODULE_1__locale_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__ = __webpack_require__(217);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__ = __webpack_require__(220);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "FormatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__ = __webpack_require__(313);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__ = __webpack_require__(319);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "precisionFixed", function() { return __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__precisionPrefix_js__ = __webpack_require__(314);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__precisionPrefix_js__ = __webpack_require__(320);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "precisionPrefix", function() { return __WEBPACK_IMPORTED_MODULE_4__precisionPrefix_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__precisionRound_js__ = __webpack_require__(315);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__precisionRound_js__ = __webpack_require__(321);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "precisionRound", function() { return __WEBPACK_IMPORTED_MODULE_5__precisionRound_js__["a"]; });
 
 
@@ -61156,18 +61702,18 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 
 /***/ }),
-/* 216 */
+/* 219 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(38);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatGroup_js__ = __webpack_require__(307);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatNumerals_js__ = __webpack_require__(308);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__formatSpecifier_js__ = __webpack_require__(217);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__formatTrim_js__ = __webpack_require__(309);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__formatTypes_js__ = __webpack_require__(310);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__formatPrefixAuto_js__ = __webpack_require__(218);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__identity_js__ = __webpack_require__(312);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(41);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatGroup_js__ = __webpack_require__(313);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatNumerals_js__ = __webpack_require__(314);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__formatSpecifier_js__ = __webpack_require__(220);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__formatTrim_js__ = __webpack_require__(315);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__formatTypes_js__ = __webpack_require__(316);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__formatPrefixAuto_js__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__identity_js__ = __webpack_require__(318);
 
 
 
@@ -61319,7 +61865,7 @@ var map = Array.prototype.map,
 
 
 /***/ }),
-/* 217 */
+/* 220 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -61375,12 +61921,12 @@ FormatSpecifier.prototype.toString = function() {
 
 
 /***/ }),
-/* 218 */
+/* 221 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return prefixExponent; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(39);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(42);
 
 
 var prefixExponent;
@@ -61400,7 +61946,7 @@ var prefixExponent;
 
 
 /***/ }),
-/* 219 */
+/* 222 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -61420,11 +61966,11 @@ var _baseMixin = __webpack_require__(8);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _coordinateGridRasterMixinUi = __webpack_require__(316);
+var _coordinateGridRasterMixinUi = __webpack_require__(322);
 
 var _coordinateGridRasterMixinUi2 = _interopRequireDefault(_coordinateGridRasterMixinUi);
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
@@ -61432,19 +61978,19 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _marginMixin = __webpack_require__(23);
+var _marginMixin = __webpack_require__(24);
 
 var _marginMixin2 = _interopRequireDefault(_marginMixin);
 
-var _axios = __webpack_require__(319);
+var _axios = __webpack_require__(325);
 
 var _axios2 = _interopRequireDefault(_axios);
 
-var _lockAxisMixin = __webpack_require__(50);
+var _lockAxisMixin = __webpack_require__(54);
 
 var _lockAxisMixin2 = _interopRequireDefault(_lockAxisMixin);
 
-var _errors = __webpack_require__(47);
+var _errors = __webpack_require__(51);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -62818,7 +63364,7 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
 }
 
 /***/ }),
-/* 220 */
+/* 223 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62836,7 +63382,7 @@ module.exports = function bind(fn, thisArg) {
 
 
 /***/ }),
-/* 221 */
+/* 224 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62914,7 +63460,7 @@ module.exports = function buildURL(url, params, paramsSerializer) {
 
 
 /***/ }),
-/* 222 */
+/* 225 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62926,14 +63472,14 @@ module.exports = function isCancel(value) {
 
 
 /***/ }),
-/* 223 */
+/* 226 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 /* WEBPACK VAR INJECTION */(function(process) {
 
 var utils = __webpack_require__(9);
-var normalizeHeaderName = __webpack_require__(325);
+var normalizeHeaderName = __webpack_require__(331);
 
 var DEFAULT_CONTENT_TYPE = {
   'Content-Type': 'application/x-www-form-urlencoded'
@@ -62949,10 +63495,10 @@ function getDefaultAdapter() {
   var adapter;
   if (typeof XMLHttpRequest !== 'undefined') {
     // For browsers use XHR adapter
-    adapter = __webpack_require__(224);
+    adapter = __webpack_require__(227);
   } else if (typeof process !== 'undefined' && Object.prototype.toString.call(process) === '[object process]') {
     // For node use HTTP adapter
-    adapter = __webpack_require__(224);
+    adapter = __webpack_require__(227);
   }
   return adapter;
 }
@@ -63028,22 +63574,22 @@ utils.forEach(['post', 'put', 'patch'], function forEachMethodWithData(method) {
 
 module.exports = defaults;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(214)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(217)))
 
 /***/ }),
-/* 224 */
+/* 227 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(9);
-var settle = __webpack_require__(326);
-var buildURL = __webpack_require__(221);
-var buildFullPath = __webpack_require__(328);
-var parseHeaders = __webpack_require__(331);
-var isURLSameOrigin = __webpack_require__(332);
-var createError = __webpack_require__(225);
+var settle = __webpack_require__(332);
+var buildURL = __webpack_require__(224);
+var buildFullPath = __webpack_require__(334);
+var parseHeaders = __webpack_require__(337);
+var isURLSameOrigin = __webpack_require__(338);
+var createError = __webpack_require__(228);
 
 module.exports = function xhrAdapter(config) {
   return new Promise(function dispatchXhrRequest(resolve, reject) {
@@ -63140,7 +63686,7 @@ module.exports = function xhrAdapter(config) {
     // This is only done if running in a standard browser environment.
     // Specifically not if we're in a web worker, or react-native.
     if (utils.isStandardBrowserEnv()) {
-      var cookies = __webpack_require__(333);
+      var cookies = __webpack_require__(339);
 
       // Add xsrf header
       var xsrfValue = (config.withCredentials || isURLSameOrigin(fullPath)) && config.xsrfCookieName ?
@@ -63218,13 +63764,13 @@ module.exports = function xhrAdapter(config) {
 
 
 /***/ }),
-/* 225 */
+/* 228 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var enhanceError = __webpack_require__(327);
+var enhanceError = __webpack_require__(333);
 
 /**
  * Create an Error with the specified message, config, error code, request and response.
@@ -63243,7 +63789,7 @@ module.exports = function createError(message, config, code, request, response) 
 
 
 /***/ }),
-/* 226 */
+/* 229 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63323,7 +63869,7 @@ module.exports = function mergeConfig(config1, config2) {
 
 
 /***/ }),
-/* 227 */
+/* 230 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63349,7 +63895,7 @@ module.exports = Cancel;
 
 
 /***/ }),
-/* 228 */
+/* 231 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63362,7 +63908,7 @@ exports.default = scatterMixin;
 
 var _utils = __webpack_require__(4);
 
-var _rasterDrawMixin = __webpack_require__(210);
+var _rasterDrawMixin = __webpack_require__(213);
 
 function extend(destination, source) {
   for (var k in source) {
@@ -63597,7 +64143,7 @@ function scatterMixin(_chart, _mapboxgl) {
 }
 
 /***/ }),
-/* 229 */
+/* 232 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -63611,7 +64157,7 @@ function vnode(sel, data, children, text, elm) {
 //# sourceMappingURL=vnode.js.map
 
 /***/ }),
-/* 230 */
+/* 233 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -63624,13 +64170,13 @@ function primitive(s) {
 //# sourceMappingURL=is.js.map
 
 /***/ }),
-/* 231 */
+/* 234 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = h;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(229);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(230);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(232);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(233);
 
 
 function addNS(data, children, sel) {
@@ -63689,7 +64235,7 @@ function h(sel, b, c) {
 //# sourceMappingURL=h.js.map
 
 /***/ }),
-/* 232 */
+/* 235 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63700,7 +64246,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = rasterLayerHeatmapMixin;
 
-var _utilsVega = __webpack_require__(17);
+var _utilsVega = __webpack_require__(15);
 
 var _utils = __webpack_require__(4);
 
@@ -63992,7 +64538,7 @@ function rasterLayerHeatmapMixin(_layer) {
 }
 
 /***/ }),
-/* 233 */
+/* 236 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64008,35 +64554,35 @@ exports.default = rasterLayerWindBarbMixin;
 
 var _coreAsync = __webpack_require__(6);
 
-var _utilsVega = __webpack_require__(17);
+var _utilsVega = __webpack_require__(15);
 
 var _utils = __webpack_require__(4);
 
-var _rasterLayerPointMixin = __webpack_require__(53);
+var _rasterLayerPointMixin = __webpack_require__(43);
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
-var _CommonChannelDescriptors = __webpack_require__(234);
+var _CommonChannelDescriptors = __webpack_require__(30);
 
-var _BoolPropDescriptor = __webpack_require__(362);
+var _BoolPropDescriptor = __webpack_require__(368);
 
 var _BoolPropDescriptor2 = _interopRequireDefault(_BoolPropDescriptor);
 
-var _NumericPropDescriptor = __webpack_require__(54);
+var _NumericPropDescriptor = __webpack_require__(57);
 
 var _NumericPropDescriptor2 = _interopRequireDefault(_NumericPropDescriptor);
 
-var _NumericPropValidators = __webpack_require__(55);
+var _NumericPropValidators = __webpack_require__(58);
 
-var _RasterLayerContext = __webpack_require__(363);
+var _RasterLayerContext = __webpack_require__(32);
 
 var _RasterLayerContext2 = _interopRequireDefault(_RasterLayerContext);
 
-var _WindBarbConfigDefinitionObject = __webpack_require__(237);
+var _WindBarbConfigDefinitionObject = __webpack_require__(239);
 
 var _WindBarbConfigDefinitionObject2 = _interopRequireDefault(_WindBarbConfigDefinitionObject);
 
-var _RenderVegaLite = __webpack_require__(366);
+var _RenderVegaLite = __webpack_require__(242);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -64382,86 +64928,7 @@ function rasterLayerWindBarbMixin(_layer) {
 }
 
 /***/ }),
-/* 234 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _ColorChannelDescriptor = __webpack_require__(235);
-
-Object.defineProperty(exports, "ColorChannelDescriptor", {
-  enumerable: true,
-  get: function get() {
-    return _interopRequireDefault(_ColorChannelDescriptor).default;
-  }
-});
-
-var _GeographicChannelDescriptor = __webpack_require__(358);
-
-Object.defineProperty(exports, "GeographicChannelDescriptor", {
-  enumerable: true,
-  get: function get() {
-    return _interopRequireDefault(_GeographicChannelDescriptor).default;
-  }
-});
-
-var _OpacityChannelDescriptor = __webpack_require__(359);
-
-Object.defineProperty(exports, "OpacityChannelDescriptor", {
-  enumerable: true,
-  get: function get() {
-    return _interopRequireDefault(_OpacityChannelDescriptor).default;
-  }
-});
-
-var _PositionChannelDescriptor = __webpack_require__(360);
-
-Object.defineProperty(exports, "PositionChannelDescriptor", {
-  enumerable: true,
-  get: function get() {
-    return _interopRequireDefault(_PositionChannelDescriptor).default;
-  }
-});
-
-var _SizeChannelDescriptor = __webpack_require__(361);
-
-Object.defineProperty(exports, "SizeChannelDescriptor", {
-  enumerable: true,
-  get: function get() {
-    return _interopRequireDefault(_SizeChannelDescriptor).default;
-  }
-});
-
-var _PropDescriptor = __webpack_require__(24);
-
-Object.defineProperty(exports, "PropDescriptor", {
-  enumerable: true,
-  get: function get() {
-    return _interopRequireDefault(_PropDescriptor).default;
-  }
-});
-Object.defineProperty(exports, "PropLocation", {
-  enumerable: true,
-  get: function get() {
-    return _PropDescriptor.PropLocation;
-  }
-});
-Object.defineProperty(exports, "MeasurementType", {
-  enumerable: true,
-  get: function get() {
-    return _PropDescriptor.MeasurementType;
-  }
-});
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-/***/ }),
-/* 235 */
+/* 237 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64473,7 +64940,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropDescriptor2 = __webpack_require__(24);
+var _PropDescriptor2 = __webpack_require__(21);
 
 var _PropDescriptor3 = _interopRequireDefault(_PropDescriptor2);
 
@@ -64527,7 +64994,7 @@ var ColorChannelDescriptor = function (_PropDescriptor) {
 exports.default = ColorChannelDescriptor;
 
 /***/ }),
-/* 236 */
+/* 238 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64580,7 +65047,7 @@ PropLocation.kEncodingPlusMarkDef = new PropLocation(PropLocation.kEncodingOnly 
 exports.default = PropLocation;
 
 /***/ }),
-/* 237 */
+/* 239 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64592,7 +65059,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _MarkConfigDefinitionObject = __webpack_require__(238);
+var _MarkConfigDefinitionObject = __webpack_require__(240);
 
 var _MarkConfigDefinitionObject2 = _interopRequireDefault(_MarkConfigDefinitionObject);
 
@@ -64665,7 +65132,7 @@ WindBarbConfigDefinitionObject.defaults = Object.assign({
 exports.default = WindBarbConfigDefinitionObject;
 
 /***/ }),
-/* 238 */
+/* 240 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64677,7 +65144,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _ConfigDefinitionInterface = __webpack_require__(364);
+var _ConfigDefinitionInterface = __webpack_require__(241);
 
 var _ConfigDefinitionInterface2 = _interopRequireDefault(_ConfigDefinitionInterface);
 
@@ -64825,7 +65292,341 @@ MarkConfigDefinitionObject.defaults = {
 exports.default = MarkConfigDefinitionObject;
 
 /***/ }),
-/* 239 */
+/* 241 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+var _PropertiesDefinitionInterface = __webpack_require__(10);
+
+var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
+
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
+
+var ConfigDefinitionInterface = function (_PropertiesDefinition) {
+  _inherits(ConfigDefinitionInterface, _PropertiesDefinition);
+
+  function ConfigDefinitionInterface() {
+    _classCallCheck(this, ConfigDefinitionInterface);
+
+    return _possibleConstructorReturn(this, (ConfigDefinitionInterface.__proto__ || Object.getPrototypeOf(ConfigDefinitionInterface)).apply(this, arguments));
+  }
+
+  _createClass(ConfigDefinitionInterface, [{
+    key: "materializeProperty",
+
+    /**
+     * @param {PropDescriptor} prop_descriptor
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+    value: function materializeProperty(prop_descriptor, vega_property_output_state) {
+      var prop_name = prop_descriptor.prop_name;
+      if (typeof this[prop_name] !== "undefined") {
+        var prop_value = this[prop_name];
+        if (prop_value !== undefined) {
+          if (!prop_descriptor.isValidMarkDefinition(prop_value)) {
+            throw new TypeError("Invalid value for config property '" + prop_name + "'");
+          }
+          var vega_mark_property_object = {};
+          var context = this;
+          prop_descriptor.vega_mark_prop_names.forEach(function (vega_mark_prop_name) {
+            vega_mark_property_object[vega_mark_prop_name] = context[prop_name];
+          });
+          vega_property_output_state.addMarkProperty(prop_name, vega_mark_property_object);
+        }
+        return true;
+      }
+      return false;
+    }
+  }]);
+
+  return ConfigDefinitionInterface;
+}(_PropertiesDefinitionInterface2.default);
+
+exports.default = ConfigDefinitionInterface;
+
+/***/ }),
+/* 242 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.materializePropDescriptors = undefined;
+
+var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
+
+// jsdoc imports only
+/* eslint-disable no-unused-vars */
+
+
+var _VegaPropertyOutputState = __webpack_require__(33);
+
+var _VegaPropertyOutputState2 = _interopRequireDefault(_VegaPropertyOutputState);
+
+var _ConfigDefinitionObject = __webpack_require__(370);
+
+var _ConfigDefinitionObject2 = _interopRequireDefault(_ConfigDefinitionObject);
+
+var _TransformDefinitionObject = __webpack_require__(371);
+
+var _TransformDefinitionObject2 = _interopRequireDefault(_TransformDefinitionObject);
+
+var _MarkDefinitionObject = __webpack_require__(376);
+
+var _MarkDefinitionObject2 = _interopRequireDefault(_MarkDefinitionObject);
+
+var _EncodingDefinitionObject = __webpack_require__(377);
+
+var _EncodingDefinitionObject2 = _interopRequireDefault(_EncodingDefinitionObject);
+
+var _PropLocation = __webpack_require__(238);
+
+var _PropLocation2 = _interopRequireDefault(_PropLocation);
+
+var _PropDescriptor = __webpack_require__(21);
+
+var _PropDescriptor2 = _interopRequireDefault(_PropDescriptor);
+
+var _RasterLayerContext = __webpack_require__(32);
+
+var _RasterLayerContext2 = _interopRequireDefault(_RasterLayerContext);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+/* eslint-enable no-unused-vars */
+
+/**
+ * @param {PropDescriptor} prop_descriptor
+ * @param {PropertiesDefinitionInterface} props_definition
+ * @param {VegaPropertyOutputState} vega_property_output_state
+ */
+var handle_prop = function handle_prop(prop_descriptor, props_definition, vega_property_output_state) {
+  if (vega_property_output_state.has(prop_descriptor.prop_name)) {
+    return true;
+  }
+
+  if (props_definition.hasProperty(prop_descriptor.prop_name)) {
+    props_definition.materializeProperty(prop_descriptor, vega_property_output_state);
+    return true;
+  } else {
+    var fallback_prop = prop_descriptor.fallback_prop;
+    if (fallback_prop) {
+      return handle_prop(fallback_prop, props_definition, vega_property_output_state);
+    }
+  }
+  return false;
+};
+
+/**
+ * @param {RasterLayerContext} raster_layer_context
+ * @param {Map<string,PropDescriptor>} props
+ * @param {Object} state
+ * @returns {VegaPropertyOutputState}
+ */
+var materialize_prop_descriptors = function materialize_prop_descriptors(raster_layer_context, props, state) {
+  var vega_property_output_state = new _VegaPropertyOutputState2.default();
+
+  // eslint-disable-next-line prefer-const
+  var _state$transform = state.transform,
+      transform = _state$transform === undefined ? [] : _state$transform,
+      _state$mark = state.mark,
+      mark = _state$mark === undefined ? {} : _state$mark,
+      _state$encoding = state.encoding,
+      encoding = _state$encoding === undefined ? {} : _state$encoding,
+      _state$config = state.config,
+      config = _state$config === undefined ? {} : _state$config;
+
+  if ((typeof mark === "undefined" ? "undefined" : _typeof(mark)) !== "object") {
+    mark = {};
+  }
+
+  var config_definition_object = new _ConfigDefinitionObject2.default(config, raster_layer_context);
+
+  new _TransformDefinitionObject2.default(transform, raster_layer_context).materialize(vega_property_output_state);
+
+  var mark_definition_object = new _MarkDefinitionObject2.default(mark, null, raster_layer_context);
+  var encoding_definition_object = new _EncodingDefinitionObject2.default(encoding, null, raster_layer_context);
+
+  var _iteratorNormalCompletion = true;
+  var _didIteratorError = false;
+  var _iteratorError = undefined;
+
+  try {
+    for (var _iterator = props.values()[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
+      var prop_descriptor = _step.value;
+
+      var handled = false;
+      if (prop_descriptor.prop_location.value & _PropLocation2.default.kEncodingOnly.value) {
+        handled = handle_prop(prop_descriptor, encoding_definition_object, vega_property_output_state);
+      }
+
+      if (!handled && prop_descriptor.prop_location.value & _PropLocation2.default.kMarkDefOnly.value) {
+        handled = handle_prop(prop_descriptor, mark_definition_object, vega_property_output_state);
+      }
+
+      if (!handled) {
+        handled = config_definition_object.materializeProperty(prop_descriptor, vega_property_output_state);
+      }
+
+      if (handled) {
+        prop_descriptor.validateContext(raster_layer_context);
+      }
+    }
+
+    // validate that there's no conflict of position/geographic descriptors
+  } catch (err) {
+    _didIteratorError = true;
+    _iteratorError = err;
+  } finally {
+    try {
+      if (!_iteratorNormalCompletion && _iterator.return) {
+        _iterator.return();
+      }
+    } finally {
+      if (_didIteratorError) {
+        throw _iteratorError;
+      }
+    }
+  }
+
+  var position_collision_set = new Set();
+  vega_property_output_state.vega_state_maps_.mark_properties.forEach(function (prop_vega_obj) {
+    Object.keys(prop_vega_obj).forEach(function (prop_name) {
+      if (position_collision_set.has(prop_name)) {
+        throw new Error("Invalid mark definition for raster layer '" + raster_layer_context.layer_name + "'. It has multiple definitions for property '" + prop_name + "'");
+      }
+      position_collision_set.add(prop_name);
+    });
+  });
+
+  // now do a realignment step
+  // After all the property definitions have been materialized, there is an opportunity for prop definitions
+  // to adjust the materialized state for whatever purpose. For example linking in fields that may not be present
+  // at original materialization (See RasterMesh2DDefinitionObject)
+  // Any property definition that requires realignment must register itself with the vega_property_output_state instance.
+  // Realignment is performed in a FIFO queue from that registration
+  vega_property_output_state.realignment_definitions.forEach(function (prop_definition) {
+    prop_definition.realign(props, vega_property_output_state);
+  });
+  vega_property_output_state.clearRealignments();
+
+  return vega_property_output_state;
+};
+
+exports.materializePropDescriptors = materialize_prop_descriptors;
+
+/***/ }),
+/* 243 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+var _ConfigDefinitionInterface = __webpack_require__(241);
+
+var _ConfigDefinitionInterface2 = _interopRequireDefault(_ConfigDefinitionInterface);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
+
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
+
+var Mesh2dConfigDefinitionObject = function (_ConfigDefinitionInte) {
+  _inherits(Mesh2dConfigDefinitionObject, _ConfigDefinitionInte);
+
+  /**
+   * @param {Object} definition_object
+   * @param {ParentInfo} parent_info
+   */
+
+  // eslint-disable-next-line no-undef
+  function Mesh2dConfigDefinitionObject(definition_object, parent_info) {
+    _classCallCheck(this, Mesh2dConfigDefinitionObject);
+
+    var _this = _possibleConstructorReturn(this, (Mesh2dConfigDefinitionObject.__proto__ || Object.getPrototypeOf(Mesh2dConfigDefinitionObject)).call(this, definition_object, parent_info));
+
+    _this.color_ = Mesh2dConfigDefinitionObject.defaults.color;
+    if (Object.hasOwn(definition_object, "color")) {
+      _this.color_ = definition_object.color;
+    }
+    _this.fill_ = Mesh2dConfigDefinitionObject.defaults.fill;
+    if (Object.hasOwn(definition_object, "fill")) {
+      _this.fill_ = definition_object.fill;
+    }
+    _this.opacity_ = Mesh2dConfigDefinitionObject.defaults.opacity;
+    if (Object.hasOwn(definition_object, "opacity")) {
+      _this.opacity_ = definition_object.opacity;
+    }
+    _this.fillOpacity_ = Mesh2dConfigDefinitionObject.defaults.fillOpacity;
+    if (Object.hasOwn(definition_object, "fillOpacity")) {
+      _this.fillOpacity_ = definition_object.fillOpacity;
+    }
+    return _this;
+  }
+
+  // eslint-disable-next-line no-undef
+
+
+  _createClass(Mesh2dConfigDefinitionObject, [{
+    key: "color",
+    get: function get() {
+      return this.color;
+    }
+  }, {
+    key: "fill",
+    get: function get() {
+      return this.fill_;
+    }
+  }, {
+    key: "opacity",
+    get: function get() {
+      return this.opacity_;
+    }
+  }, {
+    key: "fillOpacity",
+    get: function get() {
+      return this.fillOpacity_;
+    }
+  }]);
+
+  return Mesh2dConfigDefinitionObject;
+}(_ConfigDefinitionInterface2.default);
+
+Mesh2dConfigDefinitionObject.key = "mesh2d";
+Mesh2dConfigDefinitionObject.defaults = {
+  color: "#4682b4",
+  opacity: 1,
+  fillOpacity: 1 };
+exports.default = Mesh2dConfigDefinitionObject;
+
+/***/ }),
+/* 244 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64843,19 +65644,19 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _ScaleDefinitionObject = __webpack_require__(32);
+var _ScaleDefinitionObject = __webpack_require__(35);
 
 var _ScaleDefinitionObject2 = _interopRequireDefault(_ScaleDefinitionObject);
 
-var _FieldDefinitionObject = __webpack_require__(31);
+var _FieldDefinitionObject = __webpack_require__(34);
 
 var _FieldDefinitionObject2 = _interopRequireDefault(_FieldDefinitionObject);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
-var _MeasurementType = __webpack_require__(30);
+var _MeasurementType = __webpack_require__(31);
 
 var _MeasurementType2 = _interopRequireDefault(_MeasurementType);
 
@@ -65019,7 +65820,300 @@ var DiscreteScale = function (_ScaleDefinitionObjec) {
 exports.default = DiscreteScale;
 
 /***/ }),
-/* 240 */
+/* 245 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; };
+
+exports.default = rasterLayerMesh2dMixin;
+
+var _assert = __webpack_require__(5);
+
+var _assert2 = _interopRequireDefault(_assert);
+
+var _utils = __webpack_require__(4);
+
+var _mapdDraw = __webpack_require__(13);
+
+var _coreAsync = __webpack_require__(6);
+
+var _utilsVega = __webpack_require__(15);
+
+var _rasterLayerPointMixin = __webpack_require__(43);
+
+var _RasterLayerContext = __webpack_require__(32);
+
+var _RasterLayerContext2 = _interopRequireDefault(_RasterLayerContext);
+
+var _CommonChannelDescriptors = __webpack_require__(30);
+
+var _Mesh2dConfigDefinitionObject = __webpack_require__(243);
+
+var _Mesh2dConfigDefinitionObject2 = _interopRequireDefault(_Mesh2dConfigDefinitionObject);
+
+var _RenderVegaLite = __webpack_require__(242);
+
+var _VegaPropertyOutputState = __webpack_require__(33);
+
+var _VegaPropertyOutputState2 = _interopRequireDefault(_VegaPropertyOutputState);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _toConsumableArray(arr) { if (Array.isArray(arr)) { for (var i = 0, arr2 = Array(arr.length); i < arr.length; i++) { arr2[i] = arr[i]; } return arr2; } else { return Array.from(arr); } }
+
+// only used for jsdoc
+// eslint-disable-next-line no-unused-vars
+
+
+// eslint-disable-next-line no-warning-comments
+// TODO(croot): this seems like it is used in at least one other layer mixin. Make into a utility somewhere
+function create_post_filter_transform(post_filters) {
+  var post_filter = post_filters && Array.isArray(post_filters) ? post_filters[0] : null; // may change to map when we have more than one postFilter
+  if (post_filter && (0, _rasterLayerPointMixin.isValidPostFilter)(post_filter)) {
+    return {
+      type: "postFilter",
+      table: post_filter.table || null,
+      aggType: post_filter.aggType,
+      custom: post_filter.custom,
+      fields: [post_filter.value],
+      ops: post_filter.operator,
+      min: post_filter.min,
+      max: post_filter.max
+    };
+  }
+  return null;
+}
+
+function rasterLayerMesh2dMixin(_layer) {
+  var state = null;
+
+  /**
+   * @type {VegaPropertyOutputState}
+   */
+  var _vega_property_output_state = null;
+
+  _layer.setState = function (setter) {
+    if (typeof setter === "function") {
+      state = setter(state);
+    } else {
+      state = setter;
+    }
+    return _layer;
+  };
+
+  _layer.getState = function () {
+    return state;
+  };
+
+  // NOTE: as of 11/14/22 the "getTransforms" method that is found in most of the other raster layer mixin classes
+  // only seems to be called from immerse via the buildRasterExportSql() method in raster-sql.ts
+  //
+  // It is not currently believed that Mesh2d marks need to support export, so the "getTransforms" method is not
+  // going to be included
+
+  var color_prop_descriptor = new _CommonChannelDescriptors.ColorChannelDescriptor("color", "");
+  var prop_descriptors = new Map();
+
+  prop_descriptors.set("x", new _CommonChannelDescriptors.PositionChannelDescriptor("x"));
+  prop_descriptors.set("y", new _CommonChannelDescriptors.PositionChannelDescriptor("y"));
+
+  prop_descriptors.set("longitude", new _CommonChannelDescriptors.GeographicChannelDescriptor("longitude", "x"));
+
+  prop_descriptors.set("latitude", new _CommonChannelDescriptors.GeographicChannelDescriptor("latitude", "y"));
+
+  prop_descriptors.set("fill", new _CommonChannelDescriptors.ColorChannelDescriptor("fill", "fillColor", color_prop_descriptor));
+  prop_descriptors.set("opacity", new _CommonChannelDescriptors.OpacityChannelDescriptor("opacity"));
+  prop_descriptors.set("fillOpacity", new _CommonChannelDescriptors.OpacityChannelDescriptor("fillOpacity"));
+
+  _layer.__genVega = function (_ref) {
+    var chart = _ref.chart,
+        table = _ref.table,
+        filter = _ref.filter,
+        lastFilteredSize = _ref.lastFilteredSize,
+        globalFilter = _ref.globalFilter,
+        pixelRatio = _ref.pixelRatio,
+        layerName = _ref.layerName;
+
+    var raster_layer_context = new _RasterLayerContext2.default(chart, table, _Mesh2dConfigDefinitionObject2.default.key, this, layerName, lastFilteredSize);
+
+    _vega_property_output_state = (0, _RenderVegaLite.materializePropDescriptors)(raster_layer_context, prop_descriptors, state);
+
+    var _vega_property_output = _vega_property_output_state.flatten(),
+        sql_parser_transforms = _vega_property_output.sql_parser_transforms,
+        vega_data_formats = _vega_property_output.vega_data_formats,
+        vega_transforms = _vega_property_output.vega_transforms,
+        vega_scales = _vega_property_output.vega_scales,
+        mark_properties = _vega_property_output.mark_properties;
+
+    (0, _assert2.default)(vega_data_formats.length <= 1);
+
+    if (typeof filter === "string" && filter.length) {
+      sql_parser_transforms.push({
+        type: "filter",
+        expr: filter
+      });
+    }
+
+    var post_filter_transform = create_post_filter_transform(state.postFilters);
+
+    if (post_filter_transform) {
+      sql_parser_transforms.push(post_filter_transform);
+    }
+
+    if (typeof globalFilter === "string" && globalFilter.length) {
+      sql_parser_transforms.push({
+        type: "filter",
+        expr: globalFilter
+      });
+    }
+
+    var data = [_extends({
+      name: layerName
+    }, vega_data_formats.length ? vega_data_formats[0] : {}, {
+      sql: _utils.parser.writeSQL({
+        type: "root",
+        source: table,
+        transform: sql_parser_transforms
+      }),
+      enableHitTesting: state.enableHitTesting
+    })].concat(_toConsumableArray(vega_transforms));
+
+    var marks = [{
+      type: _Mesh2dConfigDefinitionObject2.default.key,
+      from: {
+        data: layerName
+      },
+      properties: Object.assign.apply(Object, [{}].concat(_toConsumableArray(mark_properties)))
+    }];
+
+    return { data: data, scales: vega_scales, marks: marks };
+  };
+
+  function isCrossFilterObject(obj) {
+    if (Object.hasOwn(obj, "type") && Object.hasOwn(obj, "getCrossfilter") && Object.hasOwn(obj, "filter")) {
+      // is this safe to assume that if these properties exist, then the object
+      // is a crossfilter-related object?
+      return true;
+    }
+    return false;
+  }
+
+  function createCrossfilterDimensionProxy(range) {
+    (0, _assert2.default)(Array.isArray(range));
+    (0, _assert2.default)(range.length === 2);
+    var range_ = [].concat(_toConsumableArray(range));
+    return {
+      type: "crossfilter_dimension_proxy",
+      getFilter: function getFilter() {
+        return [range_];
+      },
+      filter: function filter(new_range) {
+        (0, _assert2.default)(Array.isArray(new_range));
+        (0, _assert2.default)(new_range.length === 2);
+        range_ = new_range;
+      }
+    };
+  }
+
+  _layer.xDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null, function (new_val) {
+    if (isCrossFilterObject(new_val)) {
+      return new_val;
+    }
+    return createCrossfilterDimensionProxy(new_val);
+  });
+  _layer.yDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null, function (new_val) {
+    if (isCrossFilterObject(new_val)) {
+      return new_val;
+    }
+    return createCrossfilterDimensionProxy(new_val);
+  });
+
+  var _vega = null;
+  var _cf = null;
+  _layer.crossfilter = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, _cf);
+
+  // eslint-disable-next-line no-unused-vars
+  _layer._genVega = function (chart, layerName, group, query) {
+    var realLayerName = layerName;
+    _vega = _layer.__genVega({
+      chart: chart,
+      layerName: layerName,
+      table: _layer.crossfilter().getTable()[0],
+      filter: _layer.crossfilter().getFilterString(realLayerName),
+      globalFilter: _layer.crossfilter().getGlobalFilterString(),
+      lastFilteredSize: (0, _coreAsync.lastFilteredSize)(_layer.crossfilter().getId()),
+      pixelRatio: chart._getPixelRatio()
+    });
+    return _vega;
+  };
+
+  _layer.getPrimaryColorScaleAndLegend = function () {
+    var prop_descriptor = prop_descriptors.get("fill");
+    var scale_obj = _vega_property_output_state.getScaleForProp(prop_descriptor);
+    var legend_obj = prop_descriptor ? _vega_property_output_state.getLegendForProperty(prop_descriptor) : null;
+    return [scale_obj, legend_obj];
+  };
+
+  _layer.useProjection = function () {
+    var geographic_props = [prop_descriptors.get("longitude"), prop_descriptors.get("latitude")];
+    geographic_props.forEach(function (geographic_prop) {
+      return (0, _assert2.default)(geographic_prop);
+    });
+    return _vega_property_output_state && (_vega_property_output_state.has(geographic_props[0].prop_name) || _vega_property_output_state.has(geographic_props[1].prop_name));
+  };
+
+  // eslint-disable-next-line no-unused-vars
+  _layer._addRenderAttrsToPopupColumnSet = function (chart, popupColumnsSet) {}
+  // currently no-op
+  // eslint-disable-next-line no-warning-comments
+  // TODO(croot): needs to be filled in to support mesh2d hit-testing
+
+
+  // eslint-disable-next-line no-unused-vars
+  ;_layer._areResultsValidForPopup = function (results) {
+    // eslint-disable-next-line no-warning-comments
+    // TODO(croot): needs to be filled in to support mesh2d hit-testing
+    return true;
+  };
+
+  // eslint-disable-next-line no-unused-vars
+  _layer._displayPopup = function (svgProps) {
+    // currently a no-op
+    // eslint-disable-next-line no-warning-comments
+    // TODO(croot): needs to be filled in to support mesh2d hit-testing
+    return _mapdDraw.AABox2d.create();
+  };
+
+  // eslint-disable-next-line no-unused-vars
+  _layer._hidePopup = function (chart, hideCallback) {
+    // currently a no-op
+    // eslint-disable-next-line no-warning-comments
+    // TODO(croot): needs to be filled in to support mesh2d hit-testing
+  };
+
+  _layer._destroyLayer = function () {
+    var xDim = _layer.xDim();
+    if (xDim) {
+      xDim.dispose();
+    }
+    var yDim = _layer.yDim();
+    if (yDim) {
+      yDim.dispose();
+    }
+  };
+
+  return _layer;
+}
+
+/***/ }),
+/* 246 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65035,7 +66129,7 @@ var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol
 
 exports.default = rasterLayerPolyMixin;
 
-var _utilsVega = __webpack_require__(17);
+var _utilsVega = __webpack_require__(15);
 
 var _d = __webpack_require__(1);
 
@@ -65047,11 +66141,11 @@ var _utils = __webpack_require__(4);
 
 var _coreAsync = __webpack_require__(6);
 
-var _customSqlParser = __webpack_require__(241);
+var _customSqlParser = __webpack_require__(247);
 
 var _customSqlParser2 = _interopRequireDefault(_customSqlParser);
 
-var _utilsContour = __webpack_require__(251);
+var _utilsContour = __webpack_require__(257);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -65741,7 +66835,7 @@ function rasterLayerPolyMixin(_layer) {
       layerFilter: _layer.filters(),
       lastFilteredSize: _layer.getState().bboxCount,
       filtersInverse: _layer.filtersInverse(),
-      useProjection: chart._useGeoTypes
+      useProjection: chart.useGeoTypes()
     });
     return _vega;
   };
@@ -65749,7 +66843,7 @@ function rasterLayerPolyMixin(_layer) {
   _layer._addRenderAttrsToPopupColumnSet = function (chart, popupColsSet) {
     // add the poly geometry to the query
 
-    if (chart._useGeoTypes) {
+    if (chart.useGeoTypes()) {
       if (state.encoding.geocol) {
         popupColsSet.add(state.encoding.geocol);
       }
@@ -65916,7 +67010,7 @@ function rasterLayerPolyMixin(_layer) {
 }
 
 /***/ }),
-/* 241 */
+/* 247 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65932,7 +67026,7 @@ var _createClass = function () { function defineProperties(target, props) { for 
 
 exports.default = parseFactsFromCustomSQL;
 
-var _chevrotain = __webpack_require__(242);
+var _chevrotain = __webpack_require__(248);
 
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 
@@ -67131,41 +68225,41 @@ function parseFactsFromCustomSQL(factTable, withAlias, sql) {
 }
 
 /***/ }),
-/* 242 */
+/* 248 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["clearCache"] = clearCache;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(243);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(249);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "VERSION", function() { return __WEBPACK_IMPORTED_MODULE_0__version__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__ = __webpack_require__(11);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__ = __webpack_require__(12);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Parser", function() { return __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__["g"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "CstParser", function() { return __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "EmbeddedActionsParser", function() { return __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__["f"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "ParserDefinitionErrorType", function() { return __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__["h"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "EMPTY_ALT", function() { return __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__["d"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_lexer_public__ = __webpack_require__(40);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_lexer_public__ = __webpack_require__(44);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Lexer", function() { return __WEBPACK_IMPORTED_MODULE_2__scan_lexer_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "LexerDefinitionErrorType", function() { return __WEBPACK_IMPORTED_MODULE_2__scan_lexer_public__["b"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__ = __webpack_require__(23);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createToken", function() { return __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createTokenInstance", function() { return __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__["c"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "EOF", function() { return __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "tokenLabel", function() { return __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__["e"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "tokenMatcher", function() { return __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__["f"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "tokenName", function() { return __WEBPACK_IMPORTED_MODULE_3__scan_tokens_public__["g"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_errors_public__ = __webpack_require__(41);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_errors_public__ = __webpack_require__(45);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "defaultGrammarResolverErrorProvider", function() { return __WEBPACK_IMPORTED_MODULE_4__parse_errors_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "defaultGrammarValidatorErrorProvider", function() { return __WEBPACK_IMPORTED_MODULE_4__parse_errors_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "defaultParserErrorProvider", function() { return __WEBPACK_IMPORTED_MODULE_4__parse_errors_public__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__ = __webpack_require__(36);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__ = __webpack_require__(39);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "EarlyExitException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "isRecognitionException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["e"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "MismatchedTokenException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "NotAllInputParsedException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["d"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "NoViableAltException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__ = __webpack_require__(245);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__ = __webpack_require__(251);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "defaultLexerErrorProvider", function() { return __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__ = __webpack_require__(7);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Alternation", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["b"]; });
@@ -67182,13 +68276,13 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "serializeProduction", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["m"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__ = __webpack_require__(25);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "GAstVisitor", function() { return __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__ = __webpack_require__(248);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__ = __webpack_require__(254);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "assignOccurrenceIndices", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "resolveGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "validateGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__diagrams_render_public__ = __webpack_require__(400);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__diagrams_render_public__ = __webpack_require__(404);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createSyntaxDiagramsCode", function() { return __WEBPACK_IMPORTED_MODULE_10__diagrams_render_public__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__ = __webpack_require__(401);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__ = __webpack_require__(405);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "generateParserFactory", function() { return __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "generateParserModule", function() { return __WEBPACK_IMPORTED_MODULE_11__generate_generate_public__["b"]; });
 // semantic version
@@ -67218,7 +68312,7 @@ function clearCache() {
 //# sourceMappingURL=api.js.map
 
 /***/ }),
-/* 243 */
+/* 249 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67230,7 +68324,7 @@ var VERSION = "6.5.0";
 //# sourceMappingURL=version.js.map
 
 /***/ }),
-/* 244 */
+/* 250 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67262,12 +68356,12 @@ var VERSION = "6.5.0";
 /* unused harmony export buildLineBreakIssueMessage */
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "g", function() { return minOptimizationVal; });
 /* harmony export (immutable) */ __webpack_exports__["e"] = charCodeToOptimizedIndex;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__ = __webpack_require__(59);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__ = __webpack_require__(62);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lexer_public__ = __webpack_require__(40);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lexer_public__ = __webpack_require__(44);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__reg_exp__ = __webpack_require__(388);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__reg_exp_parser__ = __webpack_require__(60);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__reg_exp__ = __webpack_require__(392);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__reg_exp_parser__ = __webpack_require__(63);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -68155,7 +69249,7 @@ function initCharCodeToOptimizedIndexMap() {
 //# sourceMappingURL=lexer.js.map
 
 /***/ }),
-/* 245 */
+/* 251 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68171,7 +69265,7 @@ var defaultLexerErrorProvider = {
 //# sourceMappingURL=lexer_errors_public.js.map
 
 /***/ }),
-/* 246 */
+/* 252 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68181,7 +69275,7 @@ var defaultLexerErrorProvider = {
 /* unused harmony export firstForTerminal */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__gast_gast_public__ = __webpack_require__(7);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_gast__ = __webpack_require__(34);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_gast__ = __webpack_require__(37);
 
 
 
@@ -68241,7 +69335,7 @@ function firstForTerminal(terminal) {
 //# sourceMappingURL=first.js.map
 
 /***/ }),
-/* 247 */
+/* 253 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68251,7 +69345,7 @@ var IN = "_~IN~_";
 //# sourceMappingURL=constants.js.map
 
 /***/ }),
-/* 248 */
+/* 254 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68259,10 +69353,10 @@ var IN = "_~IN~_";
 /* harmony export (immutable) */ __webpack_exports__["c"] = validateGrammar;
 /* harmony export (immutable) */ __webpack_exports__["a"] = assignOccurrenceIndices;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__resolver__ = __webpack_require__(389);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__checks__ = __webpack_require__(42);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__errors_public__ = __webpack_require__(41);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast__ = __webpack_require__(34);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__resolver__ = __webpack_require__(393);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__checks__ = __webpack_require__(46);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__errors_public__ = __webpack_require__(45);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast__ = __webpack_require__(37);
 
 
 
@@ -68299,7 +69393,7 @@ function assignOccurrenceIndices(options) {
 //# sourceMappingURL=gast_resolver_public.js.map
 
 /***/ }),
-/* 249 */
+/* 255 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68308,11 +69402,11 @@ function assignOccurrenceIndices(options) {
 /* unused harmony export InRuleRecoveryException */
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return Recoverable; });
 /* unused harmony export attemptInRepetitionRecovery */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__scan_tokens_public__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__scan_tokens_public__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__exceptions_public__ = __webpack_require__(36);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(247);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parser__ = __webpack_require__(11);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__exceptions_public__ = __webpack_require__(39);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(253);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parser__ = __webpack_require__(12);
 
 
 
@@ -68620,7 +69714,7 @@ function attemptInRepetitionRecovery(prodFunc, args, lookaheadFunc, dslMethodIdx
 //# sourceMappingURL=recoverable.js.map
 
 /***/ }),
-/* 250 */
+/* 256 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68667,7 +69761,7 @@ function defineNameProp(obj, nameValue) {
 //# sourceMappingURL=lang_extensions.js.map
 
 /***/ }),
-/* 251 */
+/* 257 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -68680,7 +69774,7 @@ exports.validateContourState = exports.getContourScales = exports.getContourMark
 
 var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
 
-var _utilsVega = __webpack_require__(17);
+var _utilsVega = __webpack_require__(15);
 
 var CONTOUR_TYPE = exports.CONTOUR_TYPE = "contour";
 var CONTOUR_COLOR_SCALE = exports.CONTOUR_COLOR_SCALE = "contour_color";
@@ -68848,23 +69942,23 @@ var validateContourState = exports.validateContourState = function validateConto
 };
 
 /***/ }),
-/* 252 */
+/* 258 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-__webpack_require__(253);
+__webpack_require__(259);
 
 /***/ }),
-/* 253 */
+/* 259 */
 /***/ (function(module, exports, __webpack_require__) {
 
-/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(254);
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(45)))
+/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(260);
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(49)))
 
 /***/ }),
-/* 254 */
+/* 260 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -68873,7 +69967,7 @@ __webpack_require__(253);
 Object.defineProperty(exports, "__esModule", {
   value: true
 });
-exports.parseFactsFromCustomSQL = exports.legendCont = exports.legend = exports.legendContinuous = exports.spinnerMixin = exports.scatterMixin = exports.rasterMixin = exports.rasterLayer = exports.rasterLayerPolyMixin = exports.rasterLayerWindBarbMixin = exports.rasterLayerPointMixin = exports.rasterLayerHeatmapMixin = exports.mapMixin = exports.marginMixin = exports.stackMixin = exports.coordinateGridRasterMixin = exports.coordinateGridMixin = exports.colorMixin = exports.capMixin = exports.bubbleMixin = exports.baseMixin = exports.asyncMixin = exports.countWidget = exports.boxPlot = exports.heavyaiTable = exports.scatterPlot = exports.rowChart = exports.rasterChart = exports.numberChart = exports.lineChart = exports.pieChart = exports.heatMap = exports.geoChoroplethChart = exports.dataGrid = exports.dataCount = exports.compositeChart = exports.cloudChart = exports.bubbleChart = exports.barChart = exports.bubbleOverlay = exports.errors = exports.d3 = undefined;
+exports.parseFactsFromCustomSQL = exports.legendCont = exports.legend = exports.legendContinuous = exports.spinnerMixin = exports.scatterMixin = exports.rasterMixin = exports.rasterLayer = exports.rasterLayerPolyMixin = exports.rasterLayerMesh2dMixin = exports.rasterLayerWindBarbMixin = exports.rasterLayerPointMixin = exports.rasterLayerHeatmapMixin = exports.mapMixin = exports.marginMixin = exports.stackMixin = exports.coordinateGridRasterMixin = exports.coordinateGridMixin = exports.colorMixin = exports.capMixin = exports.bubbleMixin = exports.baseMixin = exports.asyncMixin = exports.countWidget = exports.boxPlot = exports.heavyaiTable = exports.scatterPlot = exports.rowChart = exports.rasterChart = exports.numberChart = exports.lineChart = exports.pieChart = exports.heatMap = exports.geoChoroplethChart = exports.dataGrid = exports.dataCount = exports.compositeChart = exports.cloudChart = exports.bubbleChart = exports.barChart = exports.bubbleOverlay = exports.errors = exports.d3 = undefined;
 
 var _core = __webpack_require__(3);
 
@@ -68935,7 +70029,7 @@ Object.keys(_utils).forEach(function (key) {
   });
 });
 
-var _logger = __webpack_require__(46);
+var _logger = __webpack_require__(50);
 
 Object.keys(_logger).forEach(function (key) {
   if (key === "default" || key === "__esModule") return;
@@ -68947,7 +70041,7 @@ Object.keys(_logger).forEach(function (key) {
   });
 });
 
-var _bubbleOverlay = __webpack_require__(275);
+var _bubbleOverlay = __webpack_require__(281);
 
 Object.defineProperty(exports, "bubbleOverlay", {
   enumerable: true,
@@ -68956,7 +70050,7 @@ Object.defineProperty(exports, "bubbleOverlay", {
   }
 });
 
-var _barChart = __webpack_require__(280);
+var _barChart = __webpack_require__(286);
 
 Object.defineProperty(exports, "barChart", {
   enumerable: true,
@@ -68965,7 +70059,7 @@ Object.defineProperty(exports, "barChart", {
   }
 });
 
-var _bubbleChart = __webpack_require__(283);
+var _bubbleChart = __webpack_require__(289);
 
 Object.defineProperty(exports, "bubbleChart", {
   enumerable: true,
@@ -68974,7 +70068,7 @@ Object.defineProperty(exports, "bubbleChart", {
   }
 });
 
-var _cloudChart = __webpack_require__(284);
+var _cloudChart = __webpack_require__(290);
 
 Object.defineProperty(exports, "cloudChart", {
   enumerable: true,
@@ -68983,7 +70077,7 @@ Object.defineProperty(exports, "cloudChart", {
   }
 });
 
-var _compositeChart = __webpack_require__(285);
+var _compositeChart = __webpack_require__(291);
 
 Object.defineProperty(exports, "compositeChart", {
   enumerable: true,
@@ -68992,7 +70086,7 @@ Object.defineProperty(exports, "compositeChart", {
   }
 });
 
-var _dataCount = __webpack_require__(286);
+var _dataCount = __webpack_require__(292);
 
 Object.defineProperty(exports, "dataCount", {
   enumerable: true,
@@ -69001,7 +70095,7 @@ Object.defineProperty(exports, "dataCount", {
   }
 });
 
-var _dataGrid = __webpack_require__(287);
+var _dataGrid = __webpack_require__(293);
 
 Object.defineProperty(exports, "dataGrid", {
   enumerable: true,
@@ -69010,7 +70104,7 @@ Object.defineProperty(exports, "dataGrid", {
   }
 });
 
-var _geoChoroplethChart = __webpack_require__(288);
+var _geoChoroplethChart = __webpack_require__(294);
 
 Object.defineProperty(exports, "geoChoroplethChart", {
   enumerable: true,
@@ -69019,7 +70113,7 @@ Object.defineProperty(exports, "geoChoroplethChart", {
   }
 });
 
-var _heatmap = __webpack_require__(208);
+var _heatmap = __webpack_require__(211);
 
 Object.defineProperty(exports, "heatMap", {
   enumerable: true,
@@ -69028,7 +70122,7 @@ Object.defineProperty(exports, "heatMap", {
   }
 });
 
-var _pieChart = __webpack_require__(296);
+var _pieChart = __webpack_require__(302);
 
 Object.defineProperty(exports, "pieChart", {
   enumerable: true,
@@ -69037,7 +70131,7 @@ Object.defineProperty(exports, "pieChart", {
   }
 });
 
-var _lineChart = __webpack_require__(297);
+var _lineChart = __webpack_require__(303);
 
 Object.defineProperty(exports, "lineChart", {
   enumerable: true,
@@ -69046,7 +70140,7 @@ Object.defineProperty(exports, "lineChart", {
   }
 });
 
-var _numberChart = __webpack_require__(298);
+var _numberChart = __webpack_require__(304);
 
 Object.defineProperty(exports, "numberChart", {
   enumerable: true,
@@ -69055,7 +70149,7 @@ Object.defineProperty(exports, "numberChart", {
   }
 });
 
-var _rasterChart = __webpack_require__(299);
+var _rasterChart = __webpack_require__(305);
 
 Object.defineProperty(exports, "rasterChart", {
   enumerable: true,
@@ -69064,7 +70158,7 @@ Object.defineProperty(exports, "rasterChart", {
   }
 });
 
-var _rowChart = __webpack_require__(353);
+var _rowChart = __webpack_require__(359);
 
 Object.defineProperty(exports, "rowChart", {
   enumerable: true,
@@ -69073,7 +70167,7 @@ Object.defineProperty(exports, "rowChart", {
   }
 });
 
-var _scatterPlot = __webpack_require__(354);
+var _scatterPlot = __webpack_require__(360);
 
 Object.defineProperty(exports, "scatterPlot", {
   enumerable: true,
@@ -69082,7 +70176,7 @@ Object.defineProperty(exports, "scatterPlot", {
   }
 });
 
-var _heavyaiTable = __webpack_require__(355);
+var _heavyaiTable = __webpack_require__(361);
 
 Object.defineProperty(exports, "heavyaiTable", {
   enumerable: true,
@@ -69091,7 +70185,7 @@ Object.defineProperty(exports, "heavyaiTable", {
   }
 });
 
-var _boxPlot = __webpack_require__(356);
+var _boxPlot = __webpack_require__(362);
 
 Object.defineProperty(exports, "boxPlot", {
   enumerable: true,
@@ -69100,7 +70194,7 @@ Object.defineProperty(exports, "boxPlot", {
   }
 });
 
-var _countWidget = __webpack_require__(357);
+var _countWidget = __webpack_require__(363);
 
 Object.defineProperty(exports, "countWidget", {
   enumerable: true,
@@ -69109,7 +70203,7 @@ Object.defineProperty(exports, "countWidget", {
   }
 });
 
-var _asyncMixin = __webpack_require__(203);
+var _asyncMixin = __webpack_require__(206);
 
 Object.defineProperty(exports, "asyncMixin", {
   enumerable: true,
@@ -69127,7 +70221,7 @@ Object.defineProperty(exports, "baseMixin", {
   }
 });
 
-var _bubbleMixin = __webpack_require__(48);
+var _bubbleMixin = __webpack_require__(52);
 
 Object.defineProperty(exports, "bubbleMixin", {
   enumerable: true,
@@ -69145,7 +70239,7 @@ Object.defineProperty(exports, "capMixin", {
   }
 });
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 Object.defineProperty(exports, "colorMixin", {
   enumerable: true,
@@ -69163,7 +70257,7 @@ Object.defineProperty(exports, "coordinateGridMixin", {
   }
 });
 
-var _coordinateGridRasterMixin = __webpack_require__(219);
+var _coordinateGridRasterMixin = __webpack_require__(222);
 
 Object.defineProperty(exports, "coordinateGridRasterMixin", {
   enumerable: true,
@@ -69172,7 +70266,7 @@ Object.defineProperty(exports, "coordinateGridRasterMixin", {
   }
 });
 
-var _stackMixin = __webpack_require__(49);
+var _stackMixin = __webpack_require__(53);
 
 Object.defineProperty(exports, "stackMixin", {
   enumerable: true,
@@ -69181,7 +70275,7 @@ Object.defineProperty(exports, "stackMixin", {
   }
 });
 
-var _marginMixin = __webpack_require__(23);
+var _marginMixin = __webpack_require__(24);
 
 Object.defineProperty(exports, "marginMixin", {
   enumerable: true,
@@ -69190,7 +70284,7 @@ Object.defineProperty(exports, "marginMixin", {
   }
 });
 
-var _mapMixin = __webpack_require__(51);
+var _mapMixin = __webpack_require__(55);
 
 Object.defineProperty(exports, "mapMixin", {
   enumerable: true,
@@ -69199,7 +70293,7 @@ Object.defineProperty(exports, "mapMixin", {
   }
 });
 
-var _rasterLayerHeatmapMixin = __webpack_require__(232);
+var _rasterLayerHeatmapMixin = __webpack_require__(235);
 
 Object.defineProperty(exports, "rasterLayerHeatmapMixin", {
   enumerable: true,
@@ -69208,7 +70302,7 @@ Object.defineProperty(exports, "rasterLayerHeatmapMixin", {
   }
 });
 
-var _rasterLayerPointMixin = __webpack_require__(53);
+var _rasterLayerPointMixin = __webpack_require__(43);
 
 Object.defineProperty(exports, "rasterLayerPointMixin", {
   enumerable: true,
@@ -69217,7 +70311,7 @@ Object.defineProperty(exports, "rasterLayerPointMixin", {
   }
 });
 
-var _rasterLayerWindbarbMixin = __webpack_require__(233);
+var _rasterLayerWindbarbMixin = __webpack_require__(236);
 
 Object.defineProperty(exports, "rasterLayerWindBarbMixin", {
   enumerable: true,
@@ -69226,7 +70320,16 @@ Object.defineProperty(exports, "rasterLayerWindBarbMixin", {
   }
 });
 
-var _rasterLayerPolyMixin = __webpack_require__(240);
+var _rasterLayerMesh2dMixin = __webpack_require__(245);
+
+Object.defineProperty(exports, "rasterLayerMesh2dMixin", {
+  enumerable: true,
+  get: function get() {
+    return _interopRequireDefault(_rasterLayerMesh2dMixin).default;
+  }
+});
+
+var _rasterLayerPolyMixin = __webpack_require__(246);
 
 Object.defineProperty(exports, "rasterLayerPolyMixin", {
   enumerable: true,
@@ -69235,7 +70338,7 @@ Object.defineProperty(exports, "rasterLayerPolyMixin", {
   }
 });
 
-var _rasterLayer = __webpack_require__(403);
+var _rasterLayer = __webpack_require__(407);
 
 Object.defineProperty(exports, "rasterLayer", {
   enumerable: true,
@@ -69244,7 +70347,7 @@ Object.defineProperty(exports, "rasterLayer", {
   }
 });
 
-var _rasterMixin = __webpack_require__(405);
+var _rasterMixin = __webpack_require__(409);
 
 Object.defineProperty(exports, "rasterMixin", {
   enumerable: true,
@@ -69253,7 +70356,7 @@ Object.defineProperty(exports, "rasterMixin", {
   }
 });
 
-var _scatterMixin = __webpack_require__(228);
+var _scatterMixin = __webpack_require__(231);
 
 Object.defineProperty(exports, "scatterMixin", {
   enumerable: true,
@@ -69262,7 +70365,7 @@ Object.defineProperty(exports, "scatterMixin", {
   }
 });
 
-var _spinnerMixin = __webpack_require__(206);
+var _spinnerMixin = __webpack_require__(209);
 
 Object.defineProperty(exports, "spinnerMixin", {
   enumerable: true,
@@ -69271,7 +70374,7 @@ Object.defineProperty(exports, "spinnerMixin", {
   }
 });
 
-var _legendContinuous = __webpack_require__(406);
+var _legendContinuous = __webpack_require__(410);
 
 Object.defineProperty(exports, "legendContinuous", {
   enumerable: true,
@@ -69280,7 +70383,7 @@ Object.defineProperty(exports, "legendContinuous", {
   }
 });
 
-var _legend = __webpack_require__(407);
+var _legend = __webpack_require__(411);
 
 Object.defineProperty(exports, "legend", {
   enumerable: true,
@@ -69289,7 +70392,7 @@ Object.defineProperty(exports, "legend", {
   }
 });
 
-var _dcLegendCont = __webpack_require__(409);
+var _dcLegendCont = __webpack_require__(413);
 
 Object.defineProperty(exports, "legendCont", {
   enumerable: true,
@@ -69298,7 +70401,7 @@ Object.defineProperty(exports, "legendCont", {
   }
 });
 
-var _customSqlParser = __webpack_require__(241);
+var _customSqlParser = __webpack_require__(247);
 
 Object.defineProperty(exports, "parseFactsFromCustomSQL", {
   enumerable: true,
@@ -69311,20 +70414,20 @@ var _d2 = __webpack_require__(1);
 
 var _d = _interopRequireWildcard(_d2);
 
-var _errors = __webpack_require__(47);
+var _errors = __webpack_require__(51);
 
 function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
-__webpack_require__(410);
-__webpack_require__(411);
-__webpack_require__(412);
-__webpack_require__(413);
 __webpack_require__(414);
+__webpack_require__(415);
+__webpack_require__(416);
+__webpack_require__(417);
+__webpack_require__(418);
 
 if (Object({"NODE_ENV":"production"}).BABEL_ENV !== "test") {
-  window.mapboxgl = __webpack_require__(415);
+  window.mapboxgl = __webpack_require__(419);
 }
 
 exports.d3 = _d; // eslint-disable-line
@@ -69336,18 +70439,18 @@ var errors = exports.errors = {
 };
 
 /***/ }),
-/* 255 */
+/* 261 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__ = __webpack_require__(16);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createParser", function() { return __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(270);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(276);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createDataGraph", function() { return __WEBPACK_IMPORTED_MODULE_1__create_data_graph__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(272);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(278);
 /* harmony reexport (module object) */ __webpack_require__.d(__webpack_exports__, "expr", function() { return __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(273);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(279);
 /* harmony reexport (module object) */ __webpack_require__.d(__webpack_exports__, "rel", function() { return __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__; });
 /**
  * The exported `mapd-data-layer` module. Consists of a graph constructor and
@@ -69364,13 +70467,13 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 
 /***/ }),
-/* 256 */
+/* 262 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseExpression;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(15);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils__ = __webpack_require__(62);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils__ = __webpack_require__(65);
 var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
 
 
@@ -69465,7 +70568,7 @@ function parseExpression(expression) {
 }
 
 /***/ }),
-/* 257 */
+/* 263 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69503,23 +70606,23 @@ function parseDataState(state, parser) {
 }
 
 /***/ }),
-/* 258 */
+/* 264 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseTransform;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(259);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(260);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(261);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(262);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(263);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parse_filter__ = __webpack_require__(63);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(264);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(265);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(266);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(267);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__parse_source__ = __webpack_require__(64);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(268);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(265);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(266);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(267);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(268);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(269);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parse_filter__ = __webpack_require__(66);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(270);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(271);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(272);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(273);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__parse_source__ = __webpack_require__(67);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(274);
 
 
 
@@ -69564,12 +70667,12 @@ function parseTransform(sql, t, parser) {
 }
 
 /***/ }),
-/* 259 */
+/* 265 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseAggregate;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(16);
 
 
 var AGGREGATES = {
@@ -69629,7 +70732,7 @@ function parseGroupBy(sql, groupby, parser) {
 }
 
 /***/ }),
-/* 260 */
+/* 266 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69659,13 +70762,13 @@ function parseBin(sql, _ref) {
 }
 
 /***/ }),
-/* 261 */
+/* 267 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseCrossfilter;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(15);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_filter__ = __webpack_require__(63);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_filter__ = __webpack_require__(66);
 var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
 
 
@@ -69696,7 +70799,7 @@ function parseCrossfilter(sql, transform) {
 }
 
 /***/ }),
-/* 262 */
+/* 268 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69717,7 +70820,7 @@ function parseSort(sql, transform) {
 }
 
 /***/ }),
-/* 263 */
+/* 269 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69731,7 +70834,7 @@ function parseLimit(sql, transform) {
 }
 
 /***/ }),
-/* 264 */
+/* 270 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69779,12 +70882,12 @@ function parsePostFilter(sql, transform) {
 }
 
 /***/ }),
-/* 265 */
+/* 271 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseProject;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(16);
 
 
 
@@ -69796,7 +70899,7 @@ function parseProject(sql, transform) {
 }
 
 /***/ }),
-/* 266 */
+/* 272 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69819,7 +70922,7 @@ function parseResolvefilter(sql, transform) {
 }
 
 /***/ }),
-/* 267 */
+/* 273 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69849,12 +70952,12 @@ function sample(sql, transform) {
 }
 
 /***/ }),
-/* 268 */
+/* 274 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseWith;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_parser__ = __webpack_require__(16);
 
 
 
@@ -69869,7 +70972,7 @@ function parseWith(sql, transform) {
 }
 
 /***/ }),
-/* 269 */
+/* 275 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69924,14 +71027,14 @@ function writeWith(With) {
 }
 
 /***/ }),
-/* 270 */
+/* 276 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createDataGraph;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(271);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser_create_parser__ = __webpack_require__(15);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant__ = __webpack_require__(65);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(277);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser_create_parser__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant__ = __webpack_require__(68);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_invariant__);
 var _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; };
 
@@ -70003,14 +71106,14 @@ function createDataGraph(connector) {
 }
 
 /***/ }),
-/* 271 */
+/* 277 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createDataNode;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_invariant__ = __webpack_require__(65);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_invariant__ = __webpack_require__(68);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_invariant___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_invariant__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils__ = __webpack_require__(62);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils__ = __webpack_require__(65);
 var _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; };
 
 
@@ -70096,7 +71199,7 @@ function createDataNode(context) {
 }
 
 /***/ }),
-/* 272 */
+/* 278 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70304,7 +71407,7 @@ function between(field, range) {
 }
 
 /***/ }),
-/* 273 */
+/* 279 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70532,280 +71635,280 @@ function bottom(field, limit, offset) {
 }
 
 /***/ }),
-/* 274 */
+/* 280 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var map = {
-	"./af": 67,
-	"./af.js": 67,
-	"./ar": 68,
-	"./ar-dz": 69,
-	"./ar-dz.js": 69,
-	"./ar-kw": 70,
-	"./ar-kw.js": 70,
-	"./ar-ly": 71,
-	"./ar-ly.js": 71,
-	"./ar-ma": 72,
-	"./ar-ma.js": 72,
-	"./ar-sa": 73,
-	"./ar-sa.js": 73,
-	"./ar-tn": 74,
-	"./ar-tn.js": 74,
-	"./ar.js": 68,
-	"./az": 75,
-	"./az.js": 75,
-	"./be": 76,
-	"./be.js": 76,
-	"./bg": 77,
-	"./bg.js": 77,
-	"./bm": 78,
-	"./bm.js": 78,
-	"./bn": 79,
-	"./bn-bd": 80,
-	"./bn-bd.js": 80,
-	"./bn.js": 79,
-	"./bo": 81,
-	"./bo.js": 81,
-	"./br": 82,
-	"./br.js": 82,
-	"./bs": 83,
-	"./bs.js": 83,
-	"./ca": 84,
-	"./ca.js": 84,
-	"./cs": 85,
-	"./cs.js": 85,
-	"./cv": 86,
-	"./cv.js": 86,
-	"./cy": 87,
-	"./cy.js": 87,
-	"./da": 88,
-	"./da.js": 88,
-	"./de": 89,
-	"./de-at": 90,
-	"./de-at.js": 90,
-	"./de-ch": 91,
-	"./de-ch.js": 91,
-	"./de.js": 89,
-	"./dv": 92,
-	"./dv.js": 92,
-	"./el": 93,
-	"./el.js": 93,
-	"./en-au": 94,
-	"./en-au.js": 94,
-	"./en-ca": 95,
-	"./en-ca.js": 95,
-	"./en-gb": 96,
-	"./en-gb.js": 96,
-	"./en-ie": 97,
-	"./en-ie.js": 97,
-	"./en-il": 98,
-	"./en-il.js": 98,
-	"./en-in": 99,
-	"./en-in.js": 99,
-	"./en-nz": 100,
-	"./en-nz.js": 100,
-	"./en-sg": 101,
-	"./en-sg.js": 101,
-	"./eo": 102,
-	"./eo.js": 102,
-	"./es": 103,
-	"./es-do": 104,
-	"./es-do.js": 104,
-	"./es-mx": 105,
-	"./es-mx.js": 105,
-	"./es-us": 106,
-	"./es-us.js": 106,
-	"./es.js": 103,
-	"./et": 107,
-	"./et.js": 107,
-	"./eu": 108,
-	"./eu.js": 108,
-	"./fa": 109,
-	"./fa.js": 109,
-	"./fi": 110,
-	"./fi.js": 110,
-	"./fil": 111,
-	"./fil.js": 111,
-	"./fo": 112,
-	"./fo.js": 112,
-	"./fr": 113,
-	"./fr-ca": 114,
-	"./fr-ca.js": 114,
-	"./fr-ch": 115,
-	"./fr-ch.js": 115,
-	"./fr.js": 113,
-	"./fy": 116,
-	"./fy.js": 116,
-	"./ga": 117,
-	"./ga.js": 117,
-	"./gd": 118,
-	"./gd.js": 118,
-	"./gl": 119,
-	"./gl.js": 119,
-	"./gom-deva": 120,
-	"./gom-deva.js": 120,
-	"./gom-latn": 121,
-	"./gom-latn.js": 121,
-	"./gu": 122,
-	"./gu.js": 122,
-	"./he": 123,
-	"./he.js": 123,
-	"./hi": 124,
-	"./hi.js": 124,
-	"./hr": 125,
-	"./hr.js": 125,
-	"./hu": 126,
-	"./hu.js": 126,
-	"./hy-am": 127,
-	"./hy-am.js": 127,
-	"./id": 128,
-	"./id.js": 128,
-	"./is": 129,
-	"./is.js": 129,
-	"./it": 130,
-	"./it-ch": 131,
-	"./it-ch.js": 131,
-	"./it.js": 130,
-	"./ja": 132,
-	"./ja.js": 132,
-	"./jv": 133,
-	"./jv.js": 133,
-	"./ka": 134,
-	"./ka.js": 134,
-	"./kk": 135,
-	"./kk.js": 135,
-	"./km": 136,
-	"./km.js": 136,
-	"./kn": 137,
-	"./kn.js": 137,
-	"./ko": 138,
-	"./ko.js": 138,
-	"./ku": 139,
-	"./ku.js": 139,
-	"./ky": 140,
-	"./ky.js": 140,
-	"./lb": 141,
-	"./lb.js": 141,
-	"./lo": 142,
-	"./lo.js": 142,
-	"./lt": 143,
-	"./lt.js": 143,
-	"./lv": 144,
-	"./lv.js": 144,
-	"./me": 145,
-	"./me.js": 145,
-	"./mi": 146,
-	"./mi.js": 146,
-	"./mk": 147,
-	"./mk.js": 147,
-	"./ml": 148,
-	"./ml.js": 148,
-	"./mn": 149,
-	"./mn.js": 149,
-	"./mr": 150,
-	"./mr.js": 150,
-	"./ms": 151,
-	"./ms-my": 152,
-	"./ms-my.js": 152,
-	"./ms.js": 151,
-	"./mt": 153,
-	"./mt.js": 153,
-	"./my": 154,
-	"./my.js": 154,
-	"./nb": 155,
-	"./nb.js": 155,
-	"./ne": 156,
-	"./ne.js": 156,
-	"./nl": 157,
-	"./nl-be": 158,
-	"./nl-be.js": 158,
-	"./nl.js": 157,
-	"./nn": 159,
-	"./nn.js": 159,
-	"./oc-lnc": 160,
-	"./oc-lnc.js": 160,
-	"./pa-in": 161,
-	"./pa-in.js": 161,
-	"./pl": 162,
-	"./pl.js": 162,
-	"./pt": 163,
-	"./pt-br": 164,
-	"./pt-br.js": 164,
-	"./pt.js": 163,
-	"./ro": 165,
-	"./ro.js": 165,
-	"./ru": 166,
-	"./ru.js": 166,
-	"./sd": 167,
-	"./sd.js": 167,
-	"./se": 168,
-	"./se.js": 168,
-	"./si": 169,
-	"./si.js": 169,
-	"./sk": 170,
-	"./sk.js": 170,
-	"./sl": 171,
-	"./sl.js": 171,
-	"./sq": 172,
-	"./sq.js": 172,
-	"./sr": 173,
-	"./sr-cyrl": 174,
-	"./sr-cyrl.js": 174,
-	"./sr.js": 173,
-	"./ss": 175,
-	"./ss.js": 175,
-	"./sv": 176,
-	"./sv.js": 176,
-	"./sw": 177,
-	"./sw.js": 177,
-	"./ta": 178,
-	"./ta.js": 178,
-	"./te": 179,
-	"./te.js": 179,
-	"./tet": 180,
-	"./tet.js": 180,
-	"./tg": 181,
-	"./tg.js": 181,
-	"./th": 182,
-	"./th.js": 182,
-	"./tk": 183,
-	"./tk.js": 183,
-	"./tl-ph": 184,
-	"./tl-ph.js": 184,
-	"./tlh": 185,
-	"./tlh.js": 185,
-	"./tr": 186,
-	"./tr.js": 186,
-	"./tzl": 187,
-	"./tzl.js": 187,
-	"./tzm": 188,
-	"./tzm-latn": 189,
-	"./tzm-latn.js": 189,
-	"./tzm.js": 188,
-	"./ug-cn": 190,
-	"./ug-cn.js": 190,
-	"./uk": 191,
-	"./uk.js": 191,
-	"./ur": 192,
-	"./ur.js": 192,
-	"./uz": 193,
-	"./uz-latn": 194,
-	"./uz-latn.js": 194,
-	"./uz.js": 193,
-	"./vi": 195,
-	"./vi.js": 195,
-	"./x-pseudo": 196,
-	"./x-pseudo.js": 196,
-	"./yo": 197,
-	"./yo.js": 197,
-	"./zh-cn": 198,
-	"./zh-cn.js": 198,
-	"./zh-hk": 199,
-	"./zh-hk.js": 199,
-	"./zh-mo": 200,
-	"./zh-mo.js": 200,
-	"./zh-tw": 201,
-	"./zh-tw.js": 201
+	"./af": 70,
+	"./af.js": 70,
+	"./ar": 71,
+	"./ar-dz": 72,
+	"./ar-dz.js": 72,
+	"./ar-kw": 73,
+	"./ar-kw.js": 73,
+	"./ar-ly": 74,
+	"./ar-ly.js": 74,
+	"./ar-ma": 75,
+	"./ar-ma.js": 75,
+	"./ar-sa": 76,
+	"./ar-sa.js": 76,
+	"./ar-tn": 77,
+	"./ar-tn.js": 77,
+	"./ar.js": 71,
+	"./az": 78,
+	"./az.js": 78,
+	"./be": 79,
+	"./be.js": 79,
+	"./bg": 80,
+	"./bg.js": 80,
+	"./bm": 81,
+	"./bm.js": 81,
+	"./bn": 82,
+	"./bn-bd": 83,
+	"./bn-bd.js": 83,
+	"./bn.js": 82,
+	"./bo": 84,
+	"./bo.js": 84,
+	"./br": 85,
+	"./br.js": 85,
+	"./bs": 86,
+	"./bs.js": 86,
+	"./ca": 87,
+	"./ca.js": 87,
+	"./cs": 88,
+	"./cs.js": 88,
+	"./cv": 89,
+	"./cv.js": 89,
+	"./cy": 90,
+	"./cy.js": 90,
+	"./da": 91,
+	"./da.js": 91,
+	"./de": 92,
+	"./de-at": 93,
+	"./de-at.js": 93,
+	"./de-ch": 94,
+	"./de-ch.js": 94,
+	"./de.js": 92,
+	"./dv": 95,
+	"./dv.js": 95,
+	"./el": 96,
+	"./el.js": 96,
+	"./en-au": 97,
+	"./en-au.js": 97,
+	"./en-ca": 98,
+	"./en-ca.js": 98,
+	"./en-gb": 99,
+	"./en-gb.js": 99,
+	"./en-ie": 100,
+	"./en-ie.js": 100,
+	"./en-il": 101,
+	"./en-il.js": 101,
+	"./en-in": 102,
+	"./en-in.js": 102,
+	"./en-nz": 103,
+	"./en-nz.js": 103,
+	"./en-sg": 104,
+	"./en-sg.js": 104,
+	"./eo": 105,
+	"./eo.js": 105,
+	"./es": 106,
+	"./es-do": 107,
+	"./es-do.js": 107,
+	"./es-mx": 108,
+	"./es-mx.js": 108,
+	"./es-us": 109,
+	"./es-us.js": 109,
+	"./es.js": 106,
+	"./et": 110,
+	"./et.js": 110,
+	"./eu": 111,
+	"./eu.js": 111,
+	"./fa": 112,
+	"./fa.js": 112,
+	"./fi": 113,
+	"./fi.js": 113,
+	"./fil": 114,
+	"./fil.js": 114,
+	"./fo": 115,
+	"./fo.js": 115,
+	"./fr": 116,
+	"./fr-ca": 117,
+	"./fr-ca.js": 117,
+	"./fr-ch": 118,
+	"./fr-ch.js": 118,
+	"./fr.js": 116,
+	"./fy": 119,
+	"./fy.js": 119,
+	"./ga": 120,
+	"./ga.js": 120,
+	"./gd": 121,
+	"./gd.js": 121,
+	"./gl": 122,
+	"./gl.js": 122,
+	"./gom-deva": 123,
+	"./gom-deva.js": 123,
+	"./gom-latn": 124,
+	"./gom-latn.js": 124,
+	"./gu": 125,
+	"./gu.js": 125,
+	"./he": 126,
+	"./he.js": 126,
+	"./hi": 127,
+	"./hi.js": 127,
+	"./hr": 128,
+	"./hr.js": 128,
+	"./hu": 129,
+	"./hu.js": 129,
+	"./hy-am": 130,
+	"./hy-am.js": 130,
+	"./id": 131,
+	"./id.js": 131,
+	"./is": 132,
+	"./is.js": 132,
+	"./it": 133,
+	"./it-ch": 134,
+	"./it-ch.js": 134,
+	"./it.js": 133,
+	"./ja": 135,
+	"./ja.js": 135,
+	"./jv": 136,
+	"./jv.js": 136,
+	"./ka": 137,
+	"./ka.js": 137,
+	"./kk": 138,
+	"./kk.js": 138,
+	"./km": 139,
+	"./km.js": 139,
+	"./kn": 140,
+	"./kn.js": 140,
+	"./ko": 141,
+	"./ko.js": 141,
+	"./ku": 142,
+	"./ku.js": 142,
+	"./ky": 143,
+	"./ky.js": 143,
+	"./lb": 144,
+	"./lb.js": 144,
+	"./lo": 145,
+	"./lo.js": 145,
+	"./lt": 146,
+	"./lt.js": 146,
+	"./lv": 147,
+	"./lv.js": 147,
+	"./me": 148,
+	"./me.js": 148,
+	"./mi": 149,
+	"./mi.js": 149,
+	"./mk": 150,
+	"./mk.js": 150,
+	"./ml": 151,
+	"./ml.js": 151,
+	"./mn": 152,
+	"./mn.js": 152,
+	"./mr": 153,
+	"./mr.js": 153,
+	"./ms": 154,
+	"./ms-my": 155,
+	"./ms-my.js": 155,
+	"./ms.js": 154,
+	"./mt": 156,
+	"./mt.js": 156,
+	"./my": 157,
+	"./my.js": 157,
+	"./nb": 158,
+	"./nb.js": 158,
+	"./ne": 159,
+	"./ne.js": 159,
+	"./nl": 160,
+	"./nl-be": 161,
+	"./nl-be.js": 161,
+	"./nl.js": 160,
+	"./nn": 162,
+	"./nn.js": 162,
+	"./oc-lnc": 163,
+	"./oc-lnc.js": 163,
+	"./pa-in": 164,
+	"./pa-in.js": 164,
+	"./pl": 165,
+	"./pl.js": 165,
+	"./pt": 166,
+	"./pt-br": 167,
+	"./pt-br.js": 167,
+	"./pt.js": 166,
+	"./ro": 168,
+	"./ro.js": 168,
+	"./ru": 169,
+	"./ru.js": 169,
+	"./sd": 170,
+	"./sd.js": 170,
+	"./se": 171,
+	"./se.js": 171,
+	"./si": 172,
+	"./si.js": 172,
+	"./sk": 173,
+	"./sk.js": 173,
+	"./sl": 174,
+	"./sl.js": 174,
+	"./sq": 175,
+	"./sq.js": 175,
+	"./sr": 176,
+	"./sr-cyrl": 177,
+	"./sr-cyrl.js": 177,
+	"./sr.js": 176,
+	"./ss": 178,
+	"./ss.js": 178,
+	"./sv": 179,
+	"./sv.js": 179,
+	"./sw": 180,
+	"./sw.js": 180,
+	"./ta": 181,
+	"./ta.js": 181,
+	"./te": 182,
+	"./te.js": 182,
+	"./tet": 183,
+	"./tet.js": 183,
+	"./tg": 184,
+	"./tg.js": 184,
+	"./th": 185,
+	"./th.js": 185,
+	"./tk": 186,
+	"./tk.js": 186,
+	"./tl-ph": 187,
+	"./tl-ph.js": 187,
+	"./tlh": 188,
+	"./tlh.js": 188,
+	"./tr": 189,
+	"./tr.js": 189,
+	"./tzl": 190,
+	"./tzl.js": 190,
+	"./tzm": 191,
+	"./tzm-latn": 192,
+	"./tzm-latn.js": 192,
+	"./tzm.js": 191,
+	"./ug-cn": 193,
+	"./ug-cn.js": 193,
+	"./uk": 194,
+	"./uk.js": 194,
+	"./ur": 195,
+	"./ur.js": 195,
+	"./uz": 196,
+	"./uz-latn": 197,
+	"./uz-latn.js": 197,
+	"./uz.js": 196,
+	"./vi": 198,
+	"./vi.js": 198,
+	"./x-pseudo": 199,
+	"./x-pseudo.js": 199,
+	"./yo": 200,
+	"./yo.js": 200,
+	"./zh-cn": 201,
+	"./zh-cn.js": 201,
+	"./zh-hk": 202,
+	"./zh-hk.js": 202,
+	"./zh-mo": 203,
+	"./zh-mo.js": 203,
+	"./zh-tw": 204,
+	"./zh-tw.js": 204
 };
 function webpackContext(req) {
 	return __webpack_require__(webpackContextResolve(req));
@@ -70821,10 +71924,10 @@ webpackContext.keys = function webpackContextKeys() {
 };
 webpackContext.resolve = webpackContextResolve;
 module.exports = webpackContext;
-webpackContext.id = 274;
+webpackContext.id = 280;
 
 /***/ }),
-/* 275 */
+/* 281 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -70843,7 +71946,7 @@ var _baseMixin = __webpack_require__(8);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _bubbleMixin = __webpack_require__(48);
+var _bubbleMixin = __webpack_require__(52);
 
 var _bubbleMixin2 = _interopRequireDefault(_bubbleMixin);
 
@@ -71247,7 +72350,7 @@ function bubbleOverlay(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 276 */
+/* 282 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71368,7 +72471,7 @@ function legendMixin(chart) {
 }
 
 /***/ }),
-/* 277 */
+/* 283 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71387,7 +72490,7 @@ exports.default = filterMixin;
 
 var _lodash = __webpack_require__(28);
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 var _events = __webpack_require__(19);
 
@@ -71620,7 +72723,7 @@ function filterMixin(_chart) {
 }
 
 /***/ }),
-/* 278 */
+/* 284 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71764,7 +72867,7 @@ function labelMixin(chart) {
 }
 
 /***/ }),
-/* 279 */
+/* 285 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71776,7 +72879,7 @@ Object.defineProperty(exports, "__esModule", {
 var SPINNER_DELAY = exports.SPINNER_DELAY = 1000;
 
 /***/ }),
-/* 280 */
+/* 286 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71791,17 +72894,17 @@ var _core = __webpack_require__(3);
 
 var _utils = __webpack_require__(4);
 
-var _datesAndTimes = __webpack_require__(37);
+var _datesAndTimes = __webpack_require__(40);
 
 var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _stackMixin = __webpack_require__(49);
+var _stackMixin = __webpack_require__(53);
 
 var _stackMixin2 = _interopRequireDefault(_stackMixin);
 
-var _elasticDimensionMixin = __webpack_require__(207);
+var _elasticDimensionMixin = __webpack_require__(210);
 
 var _elasticDimensionMixin2 = _interopRequireDefault(_elasticDimensionMixin);
 
@@ -71809,7 +72912,7 @@ var _coordinateGridMixin = __webpack_require__(18);
 
 var _coordinateGridMixin2 = _interopRequireDefault(_coordinateGridMixin);
 
-var _multiSeriesMixin = __webpack_require__(209);
+var _multiSeriesMixin = __webpack_require__(212);
 
 var _multiSeriesMixin2 = _interopRequireDefault(_multiSeriesMixin);
 
@@ -72327,7 +73430,7 @@ var EXTRACT_UNIT_NUM_BUCKETS = {
 }
 
 /***/ }),
-/* 281 */
+/* 287 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //  Ramda v0.21.0
@@ -81117,7 +82220,7 @@ var EXTRACT_UNIT_NUM_BUCKETS = {
 
 
 /***/ }),
-/* 282 */
+/* 288 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -81318,7 +82421,7 @@ function binningMixin(chart) {
 }
 
 /***/ }),
-/* 283 */
+/* 289 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -81333,7 +82436,7 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _bubbleMixin = __webpack_require__(48);
+var _bubbleMixin = __webpack_require__(52);
 
 var _bubbleMixin2 = _interopRequireDefault(_bubbleMixin);
 
@@ -81790,7 +82893,7 @@ function bubbleChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 284 */
+/* 290 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -81813,11 +82916,11 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
-var _marginMixin = __webpack_require__(23);
+var _marginMixin = __webpack_require__(24);
 
 var _marginMixin2 = _interopRequireDefault(_marginMixin);
 
@@ -81940,7 +83043,7 @@ function cloudChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 285 */
+/* 291 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82508,7 +83611,7 @@ function compositeChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 286 */
+/* 292 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82677,7 +83780,7 @@ function dataCount(parent, chartGroup) {
 }
 
 /***/ }),
-/* 287 */
+/* 293 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82932,7 +84035,7 @@ function dataGrid(parent, chartGroup) {
 }
 
 /***/ }),
-/* 288 */
+/* 294 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82950,7 +84053,7 @@ var _baseMixin = __webpack_require__(8);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
@@ -82958,7 +84061,7 @@ var _d2 = __webpack_require__(1);
 
 var _d3 = _interopRequireDefault(_d2);
 
-var _mapMixin = __webpack_require__(51);
+var _mapMixin = __webpack_require__(55);
 
 var _mapMixin2 = _interopRequireDefault(_mapMixin);
 
@@ -82966,11 +84069,11 @@ var _core = __webpack_require__(3);
 
 var _utils = __webpack_require__(4);
 
-var _bbox = __webpack_require__(291);
+var _bbox = __webpack_require__(297);
 
 var _bbox2 = _interopRequireDefault(_bbox);
 
-var _bboxClip = __webpack_require__(293);
+var _bboxClip = __webpack_require__(299);
 
 var _bboxClip2 = _interopRequireDefault(_bboxClip);
 
@@ -83396,7 +84499,7 @@ function geoChoroplethChart(parent, useMap, chartGroup, mapbox) {
 }
 
 /***/ }),
-/* 289 */
+/* 295 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83412,21 +84515,21 @@ var _utilsLatlon = __webpack_require__(29);
 
 var LatLonUtils = _interopRequireWildcard(_utilsLatlon);
 
-var _mapdDraw = __webpack_require__(14);
+var _mapdDraw = __webpack_require__(13);
 
 var Draw = _interopRequireWildcard(_mapdDraw);
 
-var _simplifyJs = __webpack_require__(290);
+var _simplifyJs = __webpack_require__(296);
 
 var _simplifyJs2 = _interopRequireDefault(_simplifyJs);
 
-var _logger = __webpack_require__(46);
+var _logger = __webpack_require__(50);
 
-var _LatLonCircle = __webpack_require__(211);
+var _LatLonCircle = __webpack_require__(214);
 
 var _LatLonCircle2 = _interopRequireDefault(_LatLonCircle);
 
-var _LatLonPoly = __webpack_require__(213);
+var _LatLonPoly = __webpack_require__(216);
 
 var _LatLonPoly2 = _interopRequireDefault(_LatLonPoly);
 
@@ -84406,7 +85509,7 @@ var LassoButtonGroupController = function () {
 exports.default = LassoButtonGroupController;
 
 /***/ }),
-/* 290 */
+/* 296 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_RESULT__;/*
@@ -84536,12 +85639,12 @@ else window.simplify = simplify;
 
 
 /***/ }),
-/* 291 */
+/* 297 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_meta__ = __webpack_require__(292);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_meta__ = __webpack_require__(298);
 
 /**
  * Takes a set of features, calculates the bbox of all input features, and returns a bounding box.
@@ -84580,7 +85683,7 @@ bbox["default"] = bbox;
 
 
 /***/ }),
-/* 292 */
+/* 298 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -84601,7 +85704,7 @@ bbox["default"] = bbox;
 /* unused harmony export propReduce */
 /* unused harmony export segmentEach */
 /* unused harmony export segmentReduce */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(52);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(56);
 
 
 /**
@@ -86006,15 +87109,15 @@ function findPoint(geojson, options) {
 
 
 /***/ }),
-/* 293 */
+/* 299 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["default"] = bboxClip;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(52);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__turf_invariant__ = __webpack_require__(294);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__lib_lineclip_js__ = __webpack_require__(295);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(56);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__turf_invariant__ = __webpack_require__(300);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__lib_lineclip_js__ = __webpack_require__(301);
 
 
 
@@ -86086,7 +87189,7 @@ function clipPolygon(rings, bbox) {
 
 
 /***/ }),
-/* 294 */
+/* 300 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -86098,7 +87201,7 @@ function clipPolygon(rings, bbox) {
 /* unused harmony export collectionOf */
 /* harmony export (immutable) */ __webpack_exports__["a"] = getGeom;
 /* unused harmony export getType */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(52);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(56);
 
 /**
  * Unwrap a coordinate from a Point Feature, Geometry or a single coordinate.
@@ -86325,7 +87428,7 @@ function getType(geojson, _name) {
 
 
 /***/ }),
-/* 295 */
+/* 301 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -86441,7 +87544,7 @@ function bitCode(p, bbox) {
 
 
 /***/ }),
-/* 296 */
+/* 302 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -86460,7 +87563,7 @@ var _capMixin = __webpack_require__(20);
 
 var _capMixin2 = _interopRequireDefault(_capMixin);
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
@@ -86468,11 +87571,11 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _multipleKeyLabelMixin = __webpack_require__(205);
+var _multipleKeyLabelMixin = __webpack_require__(208);
 
 var _multipleKeyLabelMixin2 = _interopRequireDefault(_multipleKeyLabelMixin);
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 var _core = __webpack_require__(3);
 
@@ -87451,7 +88554,7 @@ function pieChart(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 297 */
+/* 303 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -87474,15 +88577,15 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _elasticDimensionMixin = __webpack_require__(207);
+var _elasticDimensionMixin = __webpack_require__(210);
 
 var _elasticDimensionMixin2 = _interopRequireDefault(_elasticDimensionMixin);
 
-var _stackMixin = __webpack_require__(49);
+var _stackMixin = __webpack_require__(53);
 
 var _stackMixin2 = _interopRequireDefault(_stackMixin);
 
-var _multiSeriesMixin = __webpack_require__(209);
+var _multiSeriesMixin = __webpack_require__(212);
 
 var _multiSeriesMixin2 = _interopRequireDefault(_multiSeriesMixin);
 
@@ -88074,7 +89177,7 @@ function lineChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 298 */
+/* 304 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -88158,7 +89261,7 @@ function numberChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 299 */
+/* 305 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -88176,13 +89279,13 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _stackedLegend = __webpack_require__(300);
+var _stackedLegend = __webpack_require__(306);
 
-var _coordinateGridRasterMixin = __webpack_require__(219);
+var _coordinateGridRasterMixin = __webpack_require__(222);
 
 var _coordinateGridRasterMixin2 = _interopRequireDefault(_coordinateGridRasterMixin);
 
-var _mapMixin = __webpack_require__(51);
+var _mapMixin = __webpack_require__(55);
 
 var _mapMixin2 = _interopRequireDefault(_mapMixin);
 
@@ -88190,21 +89293,21 @@ var _baseMixin = __webpack_require__(8);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _scatterMixin = __webpack_require__(228);
+var _scatterMixin = __webpack_require__(231);
 
 var _scatterMixin2 = _interopRequireDefault(_scatterMixin);
 
 var _coreAsync = __webpack_require__(6);
 
-var _legendables = __webpack_require__(336);
+var _legendables = __webpack_require__(342);
 
 var _lodash = __webpack_require__(28);
 
 var _ = _interopRequireWildcard(_lodash);
 
-var _paused = __webpack_require__(352);
+var _paused = __webpack_require__(358);
 
-var _utilsVega = __webpack_require__(17);
+var _utilsVega = __webpack_require__(15);
 
 var _assert = __webpack_require__(5);
 
@@ -88479,7 +89582,10 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   };
 
   _chart.useGeoTypes = function (geoTypesEnabled) {
-    _chart._useGeoTypes = geoTypesEnabled;
+    if (!arguments.length) {
+      return _useGeoTypes;
+    }
+    _useGeoTypes = Boolean(geoTypesEnabled);
     return _chart;
   };
 
@@ -88618,7 +89724,7 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
 
     // if _chart.useLonLat() is not true, the chart bounds have already been projected into mercator space
     // TODO(adb): could probably collape this into line 353
-    if (_chart._useGeoTypes && typeof _chart.useLonLat === "function" && _chart.useLonLat()) {
+    if (_useGeoTypes && typeof _chart.useLonLat === "function" && _chart.useLonLat()) {
       _xLatLngBnds = [renderBounds[0][0], renderBounds[1][0]];
       _yLatLngBnds = [renderBounds[2][1], renderBounds[0][1]];
     }
@@ -88943,9 +90049,10 @@ function genLayeredVega(chart) {
 
   // NOTE(adb): When geo types are enabled, vega spatial projections are applied and the scales for the x and y properties are not being used. However, we still need the legacy scaling terms to properly size poly popups on hover, which is why _xLatLngBnds, etc are separate scales
   var projections = [];
-  if (chart._useGeoTypes) {
+  var projection_name = "mercator_map_projection";
+  if (chart.useGeoTypes()) {
     projections.push({
-      name: "mercator_map_projection",
+      name: projection_name,
       type: "mercator",
       bounds: {
         x: chart.xLatLngBnds(),
@@ -88956,7 +90063,16 @@ function genLayeredVega(chart) {
   var marks = [];
 
   chart.getLayerNames().forEach(function (layerName) {
-    var layerVega = chart.getLayer(layerName).genVega(chart, layerName);
+    var raster_layer = chart.getLayer(layerName);
+    var layerVega = raster_layer.genVega(chart, layerName);
+
+    if (projections.length === 1 && typeof raster_layer.useProjection === "function" && raster_layer.useProjection()) {
+      layerVega.marks.forEach(function (mark_json) {
+        mark_json.transform = _extends({
+          projection: projection_name
+        }, mark_json.transform);
+      });
+    }
 
     data.push.apply(data, _toConsumableArray(layerVega.data));
     scales.push.apply(scales, _toConsumableArray(layerVega.scales));
@@ -88982,7 +90098,7 @@ function genLayeredVega(chart) {
 }
 
 /***/ }),
-/* 300 */
+/* 306 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -89010,13 +90126,13 @@ var _lodash = __webpack_require__(28);
 
 var _ = _interopRequireWildcard(_lodash);
 
-var _utilsVega = __webpack_require__(17);
+var _utilsVega = __webpack_require__(15);
 
 var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _d3Format = __webpack_require__(215);
+var _d3Format = __webpack_require__(218);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -89522,7 +90638,7 @@ function isNullLegend(domain) {
 }
 
 /***/ }),
-/* 301 */
+/* 307 */
 /***/ (function(module, exports) {
 
 /*eslint-disable no-cond-assign */
@@ -89798,7 +90914,7 @@ function stringify (gj) {
 
 
 /***/ }),
-/* 302 */
+/* 308 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -89895,7 +91011,7 @@ module.exports = shouldUseNative() ? Object.assign : function (target, source) {
 
 
 /***/ }),
-/* 303 */
+/* 309 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(process) {// Copyright Joyent, Inc. and other Node contributors.
@@ -90433,7 +91549,7 @@ function isPrimitive(arg) {
 }
 exports.isPrimitive = isPrimitive;
 
-exports.isBuffer = __webpack_require__(304);
+exports.isBuffer = __webpack_require__(310);
 
 function objectToString(o) {
   return Object.prototype.toString.call(o);
@@ -90477,7 +91593,7 @@ exports.log = function() {
  *     prototype.
  * @param {function} superCtor Constructor function to inherit prototype from.
  */
-exports.inherits = __webpack_require__(305);
+exports.inherits = __webpack_require__(311);
 
 exports._extend = function(origin, add) {
   // Don't do anything if add isn't an object
@@ -90602,10 +91718,10 @@ function callbackify(original) {
 }
 exports.callbackify = callbackify;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(214)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(217)))
 
 /***/ }),
-/* 304 */
+/* 310 */
 /***/ (function(module, exports) {
 
 module.exports = function isBuffer(arg) {
@@ -90616,7 +91732,7 @@ module.exports = function isBuffer(arg) {
 }
 
 /***/ }),
-/* 305 */
+/* 311 */
 /***/ (function(module, exports) {
 
 if (typeof Object.create === 'function') {
@@ -90645,14 +91761,14 @@ if (typeof Object.create === 'function') {
 
 
 /***/ }),
-/* 306 */
+/* 312 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return format; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return formatPrefix; });
 /* harmony export (immutable) */ __webpack_exports__["a"] = defaultLocale;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__locale_js__ = __webpack_require__(216);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__locale_js__ = __webpack_require__(219);
 
 
 var locale;
@@ -90676,7 +91792,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 307 */
+/* 313 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -90701,7 +91817,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 308 */
+/* 314 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -90715,7 +91831,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 309 */
+/* 315 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -90733,13 +91849,13 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 310 */
+/* 316 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(39);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatPrefixAuto_js__ = __webpack_require__(218);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatRounded_js__ = __webpack_require__(311);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(42);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatPrefixAuto_js__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatRounded_js__ = __webpack_require__(317);
 
 
 
@@ -90762,11 +91878,11 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 311 */
+/* 317 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(39);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(42);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (function(x, p) {
@@ -90781,7 +91897,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 312 */
+/* 318 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -90791,11 +91907,11 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 313 */
+/* 319 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(38);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(41);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (function(step) {
@@ -90804,11 +91920,11 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 314 */
+/* 320 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(38);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(41);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (function(step, value) {
@@ -90817,11 +91933,11 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 315 */
+/* 321 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(38);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(41);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (function(step, max) {
@@ -90831,7 +91947,7 @@ function defaultLocale(definition) {
 
 
 /***/ }),
-/* 316 */
+/* 322 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -90847,7 +91963,7 @@ exports.default = bindEventHandlers;
 
 var _coreAsync = __webpack_require__(6);
 
-var _mapboxPortedFunctions = __webpack_require__(317);
+var _mapboxPortedFunctions = __webpack_require__(323);
 
 function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
 
@@ -91934,7 +93050,7 @@ function bindEventHandlers(chart, container, dataBounds, dataScale, dataOffset, 
 }
 
 /***/ }),
-/* 317 */
+/* 323 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -91946,7 +93062,7 @@ Object.defineProperty(exports, "__esModule", {
 exports.timed = undefined;
 exports.bezier = bezier;
 
-var _unitbezier = __webpack_require__(318);
+var _unitbezier = __webpack_require__(324);
 
 var _unitbezier2 = _interopRequireDefault(_unitbezier);
 
@@ -92023,7 +93139,7 @@ var timed = exports.timed = function timed(fn, dur, ctx) {
 };
 
 /***/ }),
-/* 318 */
+/* 324 */
 /***/ (function(module, exports) {
 
 /*
@@ -92134,23 +93250,23 @@ UnitBezier.prototype.solve = function(x, epsilon) {
 
 
 /***/ }),
-/* 319 */
+/* 325 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(320);
+module.exports = __webpack_require__(326);
 
 /***/ }),
-/* 320 */
+/* 326 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(9);
-var bind = __webpack_require__(220);
-var Axios = __webpack_require__(321);
-var mergeConfig = __webpack_require__(226);
-var defaults = __webpack_require__(223);
+var bind = __webpack_require__(223);
+var Axios = __webpack_require__(327);
+var mergeConfig = __webpack_require__(229);
+var defaults = __webpack_require__(226);
 
 /**
  * Create an instance of Axios
@@ -92183,15 +93299,15 @@ axios.create = function create(instanceConfig) {
 };
 
 // Expose Cancel & CancelToken
-axios.Cancel = __webpack_require__(227);
-axios.CancelToken = __webpack_require__(334);
-axios.isCancel = __webpack_require__(222);
+axios.Cancel = __webpack_require__(230);
+axios.CancelToken = __webpack_require__(340);
+axios.isCancel = __webpack_require__(225);
 
 // Expose all/spread
 axios.all = function all(promises) {
   return Promise.all(promises);
 };
-axios.spread = __webpack_require__(335);
+axios.spread = __webpack_require__(341);
 
 module.exports = axios;
 
@@ -92200,17 +93316,17 @@ module.exports.default = axios;
 
 
 /***/ }),
-/* 321 */
+/* 327 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(9);
-var buildURL = __webpack_require__(221);
-var InterceptorManager = __webpack_require__(322);
-var dispatchRequest = __webpack_require__(323);
-var mergeConfig = __webpack_require__(226);
+var buildURL = __webpack_require__(224);
+var InterceptorManager = __webpack_require__(328);
+var dispatchRequest = __webpack_require__(329);
+var mergeConfig = __webpack_require__(229);
 
 /**
  * Create a new instance of Axios
@@ -92301,7 +93417,7 @@ module.exports = Axios;
 
 
 /***/ }),
-/* 322 */
+/* 328 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92360,16 +93476,16 @@ module.exports = InterceptorManager;
 
 
 /***/ }),
-/* 323 */
+/* 329 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(9);
-var transformData = __webpack_require__(324);
-var isCancel = __webpack_require__(222);
-var defaults = __webpack_require__(223);
+var transformData = __webpack_require__(330);
+var isCancel = __webpack_require__(225);
+var defaults = __webpack_require__(226);
 
 /**
  * Throws a `Cancel` if cancellation has been requested.
@@ -92446,7 +93562,7 @@ module.exports = function dispatchRequest(config) {
 
 
 /***/ }),
-/* 324 */
+/* 330 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92473,7 +93589,7 @@ module.exports = function transformData(data, headers, fns) {
 
 
 /***/ }),
-/* 325 */
+/* 331 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92492,13 +93608,13 @@ module.exports = function normalizeHeaderName(headers, normalizedName) {
 
 
 /***/ }),
-/* 326 */
+/* 332 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var createError = __webpack_require__(225);
+var createError = __webpack_require__(228);
 
 /**
  * Resolve or reject a Promise based on response status.
@@ -92524,7 +93640,7 @@ module.exports = function settle(resolve, reject, response) {
 
 
 /***/ }),
-/* 327 */
+/* 333 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92573,14 +93689,14 @@ module.exports = function enhanceError(error, config, code, request, response) {
 
 
 /***/ }),
-/* 328 */
+/* 334 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var isAbsoluteURL = __webpack_require__(329);
-var combineURLs = __webpack_require__(330);
+var isAbsoluteURL = __webpack_require__(335);
+var combineURLs = __webpack_require__(336);
 
 /**
  * Creates a new URL by combining the baseURL with the requestedURL,
@@ -92600,7 +93716,7 @@ module.exports = function buildFullPath(baseURL, requestedURL) {
 
 
 /***/ }),
-/* 329 */
+/* 335 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92621,7 +93737,7 @@ module.exports = function isAbsoluteURL(url) {
 
 
 /***/ }),
-/* 330 */
+/* 336 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92642,7 +93758,7 @@ module.exports = function combineURLs(baseURL, relativeURL) {
 
 
 /***/ }),
-/* 331 */
+/* 337 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92702,7 +93818,7 @@ module.exports = function parseHeaders(headers) {
 
 
 /***/ }),
-/* 332 */
+/* 338 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92777,7 +93893,7 @@ module.exports = (
 
 
 /***/ }),
-/* 333 */
+/* 339 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92837,13 +93953,13 @@ module.exports = (
 
 
 /***/ }),
-/* 334 */
+/* 340 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var Cancel = __webpack_require__(227);
+var Cancel = __webpack_require__(230);
 
 /**
  * A `CancelToken` is an object that can be used to request cancellation of an operation.
@@ -92901,7 +94017,7 @@ module.exports = CancelToken;
 
 
 /***/ }),
-/* 335 */
+/* 341 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92935,18 +94051,18 @@ module.exports = function spread(callback) {
 
 
 /***/ }),
-/* 336 */
+/* 342 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-var legend_1 = __webpack_require__(337);
+var legend_1 = __webpack_require__(343);
 exports.Legend = legend_1.default;
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 337 */
+/* 343 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -92960,10 +94076,10 @@ var __assign = (this && this.__assign) || Object.assign || function(t) {
     return t;
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-var h_1 = __webpack_require__(338);
-var vdom_1 = __webpack_require__(341);
-var d3_dispatch_1 = __webpack_require__(350);
-var d3_format_1 = __webpack_require__(215);
+var h_1 = __webpack_require__(344);
+var vdom_1 = __webpack_require__(347);
+var d3_dispatch_1 = __webpack_require__(356);
+var d3_format_1 = __webpack_require__(218);
 var commafy = function (d) { return typeof d === "number" ? d3_format_1.format(",")(parseFloat(d.toFixed(2))) : d; };
 var formatNumber = function (d) {
     if (String(d).length <= 4) {
@@ -93155,14 +94271,14 @@ exports.default = Legend;
 //# sourceMappingURL=legend.js.map
 
 /***/ }),
-/* 338 */
+/* 344 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-var vnode_1 = __webpack_require__(339);
-var is = __webpack_require__(340);
+var vnode_1 = __webpack_require__(345);
+var is = __webpack_require__(346);
 function addNS(data, children, sel) {
     data.ns = 'http://www.w3.org/2000/svg';
     if (sel !== 'foreignObject' && children !== undefined) {
@@ -93220,7 +94336,7 @@ exports.default = h;
 //# sourceMappingURL=h.js.map
 
 /***/ }),
-/* 339 */
+/* 345 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93236,7 +94352,7 @@ exports.default = vnode;
 //# sourceMappingURL=vnode.js.map
 
 /***/ }),
-/* 340 */
+/* 346 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93250,18 +94366,18 @@ exports.primitive = primitive;
 //# sourceMappingURL=is.js.map
 
 /***/ }),
-/* 341 */
+/* 347 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-var snabbdom_1 = __webpack_require__(342);
-var attributes_1 = __webpack_require__(345);
-var class_1 = __webpack_require__(346);
-var props_1 = __webpack_require__(347);
-var style_1 = __webpack_require__(348);
-var eventlisteners_1 = __webpack_require__(349);
+var snabbdom_1 = __webpack_require__(348);
+var attributes_1 = __webpack_require__(351);
+var class_1 = __webpack_require__(352);
+var props_1 = __webpack_require__(353);
+var style_1 = __webpack_require__(354);
+var eventlisteners_1 = __webpack_require__(355);
 exports.patch = snabbdom_1.init([
     class_1.default,
     props_1.default,
@@ -93272,18 +94388,18 @@ exports.patch = snabbdom_1.init([
 //# sourceMappingURL=vdom.js.map
 
 /***/ }),
-/* 342 */
+/* 348 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["init"] = init;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(229);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(230);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__htmldomapi__ = __webpack_require__(343);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__h__ = __webpack_require__(231);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(232);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(233);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__htmldomapi__ = __webpack_require__(349);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__h__ = __webpack_require__(234);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "h", function() { return __WEBPACK_IMPORTED_MODULE_3__h__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__thunk__ = __webpack_require__(344);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__thunk__ = __webpack_require__(350);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "thunk", function() { return __WEBPACK_IMPORTED_MODULE_4__thunk__["a"]; });
 
 
@@ -93591,7 +94707,7 @@ function init(modules, domApi) {
 //# sourceMappingURL=snabbdom.js.map
 
 /***/ }),
-/* 343 */
+/* 349 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -93662,12 +94778,12 @@ var htmlDomApi = {
 //# sourceMappingURL=htmldomapi.js.map
 
 /***/ }),
-/* 344 */
+/* 350 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return thunk; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__h__ = __webpack_require__(231);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__h__ = __webpack_require__(234);
 
 function copyToThunk(vnode, thunk) {
     thunk.elm = vnode.elm;
@@ -93715,7 +94831,7 @@ var thunk = function thunk(sel, key, fn, args) {
 //# sourceMappingURL=thunk.js.map
 
 /***/ }),
-/* 345 */
+/* 351 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93776,7 +94892,7 @@ exports.default = exports.attributesModule;
 //# sourceMappingURL=attributes.js.map
 
 /***/ }),
-/* 346 */
+/* 352 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93807,7 +94923,7 @@ exports.default = exports.classModule;
 //# sourceMappingURL=class.js.map
 
 /***/ }),
-/* 347 */
+/* 353 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93839,7 +94955,7 @@ exports.default = exports.propsModule;
 //# sourceMappingURL=props.js.map
 
 /***/ }),
-/* 348 */
+/* 354 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -93940,7 +95056,7 @@ exports.default = exports.styleModule;
 //# sourceMappingURL=style.js.map
 
 /***/ }),
-/* 349 */
+/* 355 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94041,18 +95157,18 @@ exports.default = exports.eventListenersModule;
 //# sourceMappingURL=eventlisteners.js.map
 
 /***/ }),
-/* 350 */
+/* 356 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__dispatch_js__ = __webpack_require__(351);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__dispatch_js__ = __webpack_require__(357);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "dispatch", function() { return __WEBPACK_IMPORTED_MODULE_0__dispatch_js__["a"]; });
 
 
 
 /***/ }),
-/* 351 */
+/* 357 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -94143,7 +95259,7 @@ function set(type, name, callback) {
 
 
 /***/ }),
-/* 352 */
+/* 358 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94160,7 +95276,7 @@ function setPaused(status) {
 }
 
 /***/ }),
-/* 353 */
+/* 359 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -94179,7 +95295,7 @@ var _capMixin = __webpack_require__(20);
 
 var _capMixin2 = _interopRequireDefault(_capMixin);
 
-var _colorMixin = __webpack_require__(16);
+var _colorMixin = __webpack_require__(17);
 
 var _colorMixin2 = _interopRequireDefault(_colorMixin);
 
@@ -94187,11 +95303,11 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _lockAxisMixin = __webpack_require__(50);
+var _lockAxisMixin = __webpack_require__(54);
 
 var _lockAxisMixin2 = _interopRequireDefault(_lockAxisMixin);
 
-var _marginMixin = __webpack_require__(23);
+var _marginMixin = __webpack_require__(24);
 
 var _marginMixin2 = _interopRequireDefault(_marginMixin);
 
@@ -94199,7 +95315,7 @@ var _core = __webpack_require__(3);
 
 var _utils = __webpack_require__(4);
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -94829,7 +95945,7 @@ function rowChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 354 */
+/* 360 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -95131,7 +96247,7 @@ function scatterPlot(parent, chartGroup) {
 }
 
 /***/ }),
-/* 355 */
+/* 361 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -95147,7 +96263,7 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _formattingHelpers = __webpack_require__(13);
+var _formattingHelpers = __webpack_require__(14);
 
 var _baseMixin = __webpack_require__(8);
 
@@ -95795,7 +96911,7 @@ function heavyaiTable(parent, chartGroup) {
 }
 
 /***/ }),
-/* 356 */
+/* 362 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96053,7 +97169,7 @@ function boxPlot(parent, chartGroup) {
 }
 
 /***/ }),
-/* 357 */
+/* 363 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96182,7 +97298,7 @@ function countWidget(parent, chartGroup) {
 }
 
 /***/ }),
-/* 358 */
+/* 364 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96194,13 +97310,17 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropDescriptor2 = __webpack_require__(24);
-
-var _PropDescriptor3 = _interopRequireDefault(_PropDescriptor2);
-
 var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
+
+var _PropDescriptor2 = __webpack_require__(21);
+
+var _PropDescriptor3 = _interopRequireDefault(_PropDescriptor2);
+
+var _RasterLayerContext = __webpack_require__(32);
+
+var _RasterLayerContext2 = _interopRequireDefault(_RasterLayerContext);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -96209,6 +97329,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
 
 function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
+
+// jsdoc imports only
+// eslint-disable-next-line no-unused-vars
+
 
 var GeographicChannelDescriptor = function (_PropDescriptor) {
   _inherits(GeographicChannelDescriptor, _PropDescriptor);
@@ -96222,10 +97346,24 @@ var GeographicChannelDescriptor = function (_PropDescriptor) {
 
     _classCallCheck(this, GeographicChannelDescriptor);
 
-    return _possibleConstructorReturn(this, (GeographicChannelDescriptor.__proto__ || Object.getPrototypeOf(GeographicChannelDescriptor)).call(this, prop_name, vega_prop_name, _PropDescriptor2.PropLocation.kEncodingOnly, [], false));
+    return _possibleConstructorReturn(this, (GeographicChannelDescriptor.__proto__ || Object.getPrototypeOf(GeographicChannelDescriptor)).call(this, prop_name, vega_prop_name, _PropDescriptor2.PropLocation.kEncodingOnly, null, false));
   }
 
+  /**
+   * Validates the property descriptor with the active context
+   * Should throw an error if validation fails
+   * @param {RasterLayerContext} raster_layer_context
+   */
+
+
   _createClass(GeographicChannelDescriptor, [{
+    key: "validateContext",
+    value: function validateContext(raster_layer_context) {
+      if (!raster_layer_context.chart.useGeoTypes()) {
+        throw new Error("Cannot use the Geographic property '" + this.prop_name + "' with the raster chart as the raster chart is not configured to use geographic data");
+      }
+    }
+  }, {
     key: "isValidMarkDefinition",
     value: function isValidMarkDefinition() {
       (0, _assert2.default)(false, "This should never be called");
@@ -96273,7 +97411,7 @@ var GeographicChannelDescriptor = function (_PropDescriptor) {
 exports.default = GeographicChannelDescriptor;
 
 /***/ }),
-/* 359 */
+/* 365 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96283,11 +97421,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _NumericPropDescriptor = __webpack_require__(54);
+var _NumericPropDescriptor = __webpack_require__(57);
 
 var _NumericPropDescriptor2 = _interopRequireDefault(_NumericPropDescriptor);
 
-var _NumericPropValidators = __webpack_require__(55);
+var _NumericPropValidators = __webpack_require__(58);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -96324,7 +97462,7 @@ var OpacityChannelDescriptor = function (_NumericPropDescripto) {
 exports.default = OpacityChannelDescriptor;
 
 /***/ }),
-/* 360 */
+/* 366 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96336,7 +97474,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropDescriptor2 = __webpack_require__(24);
+var _PropDescriptor2 = __webpack_require__(21);
 
 var _PropDescriptor3 = _interopRequireDefault(_PropDescriptor2);
 
@@ -96432,7 +97570,7 @@ var PositionChannelDescriptor = function (_PropDescriptor) {
 exports.default = PositionChannelDescriptor;
 
 /***/ }),
-/* 361 */
+/* 367 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96442,11 +97580,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _NumericPropDescriptor = __webpack_require__(54);
+var _NumericPropDescriptor = __webpack_require__(57);
 
 var _NumericPropDescriptor2 = _interopRequireDefault(_NumericPropDescriptor);
 
-var _NumericPropValidators = __webpack_require__(55);
+var _NumericPropValidators = __webpack_require__(58);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -96483,7 +97621,7 @@ var SizeChannelDescriptor = function (_NumericPropDescripto) {
 exports.default = SizeChannelDescriptor;
 
 /***/ }),
-/* 362 */
+/* 368 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96495,7 +97633,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropDescriptor2 = __webpack_require__(24);
+var _PropDescriptor2 = __webpack_require__(21);
 
 var _PropDescriptor3 = _interopRequireDefault(_PropDescriptor2);
 
@@ -96546,214 +97684,7 @@ var BoolPropDescriptor = function (_PropDescriptor) {
 exports.default = BoolPropDescriptor;
 
 /***/ }),
-/* 363 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _assert = __webpack_require__(5);
-
-var _assert2 = _interopRequireDefault(_assert);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-var RasterLayerContext = function () {
-  /**
-   * @param {Object} chart
-   * @param {string} table_name
-   * @param {string} layer_type
-   * @param {Object} layer
-   * @param {string} layer_name
-   * @param {(number|null)} [last_filtered_size=null]
-   */
-  function RasterLayerContext(chart, table_name, layer_type, layer, layer_name) {
-    var last_filtered_size = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : null;
-
-    _classCallCheck(this, RasterLayerContext);
-
-    (0, _assert2.default)(Boolean(chart));
-    (0, _assert2.default)((typeof chart === "undefined" ? "undefined" : _typeof(chart)) === "object");
-
-    /**
-     * @type {Object}
-     */
-    this.chart_ = chart;
-
-    (0, _assert2.default)(typeof table_name === "string");
-    /**
-     * @type {string}
-     */
-    this.table_name_ = table_name;
-
-    (0, _assert2.default)(typeof layer_type === "string");
-    /**
-     * @type {string}
-     */
-    this.layer_type_ = layer_type;
-
-    (0, _assert2.default)(Boolean(layer));
-    (0, _assert2.default)((typeof layer === "undefined" ? "undefined" : _typeof(layer)) === "object");
-    /**
-     * @type {Object}
-     */
-    this.layer_ = layer;
-
-    (0, _assert2.default)(typeof layer_name === "string");
-    /**
-     * @type {string}
-     */
-    this.layer_name_ = layer_name;
-
-    this.last_filtered_size_ = last_filtered_size;
-  }
-
-  /**
-   * @type {Object}
-   */
-
-
-  _createClass(RasterLayerContext, [{
-    key: "chart",
-    get: function get() {
-      return this.chart_;
-    }
-
-    /**
-     * @type {string}
-     */
-
-  }, {
-    key: "table_name",
-    get: function get() {
-      return this.table_name_;
-    }
-
-    /**
-     * @type {string}
-     */
-
-  }, {
-    key: "layer_type",
-    get: function get() {
-      return this.layer_type_;
-    }
-
-    /**
-     * @type {Object}
-     */
-
-  }, {
-    key: "layer",
-    get: function get() {
-      return this.layer_;
-    }
-
-    /**
-     * @type {string}
-     */
-
-  }, {
-    key: "layer_name",
-    get: function get() {
-      return this.layer_name_;
-    }
-
-    /**
-     * @type {(number|null)}
-     */
-
-  }, {
-    key: "last_filtered_size",
-    get: function get() {
-      return this.last_filtered_size_;
-    }
-  }]);
-
-  return RasterLayerContext;
-}();
-
-exports.default = RasterLayerContext;
-
-/***/ }),
-/* 364 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _PropertiesDefinitionInterface = __webpack_require__(12);
-
-var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
-
-var ConfigDefinitionInterface = function (_PropertiesDefinition) {
-  _inherits(ConfigDefinitionInterface, _PropertiesDefinition);
-
-  function ConfigDefinitionInterface() {
-    _classCallCheck(this, ConfigDefinitionInterface);
-
-    return _possibleConstructorReturn(this, (ConfigDefinitionInterface.__proto__ || Object.getPrototypeOf(ConfigDefinitionInterface)).apply(this, arguments));
-  }
-
-  _createClass(ConfigDefinitionInterface, [{
-    key: "materializeProperty",
-
-    /**
-     * @param {PropDescriptor} prop_descriptor
-     * @param {VegaPropertyOutputState} vega_property_output_state
-     */
-    value: function materializeProperty(prop_descriptor, vega_property_output_state) {
-      var prop_name = prop_descriptor.prop_name;
-      if (typeof this[prop_name] !== "undefined") {
-        var prop_value = this[prop_name];
-        if (prop_value !== undefined) {
-          if (!prop_descriptor.isValidMarkDefinition(prop_value)) {
-            throw new TypeError("Invalid value for config property '" + prop_name + "'");
-          }
-          var vega_mark_property_object = {};
-          var context = this;
-          prop_descriptor.vega_mark_prop_names.forEach(function (vega_mark_prop_name) {
-            vega_mark_property_object[vega_mark_prop_name] = context[prop_name];
-          });
-          vega_property_output_state.addMarkProperty(prop_name, vega_mark_property_object);
-        }
-        return true;
-      }
-      return false;
-    }
-  }]);
-
-  return ConfigDefinitionInterface;
-}(_PropertiesDefinitionInterface2.default);
-
-exports.default = ConfigDefinitionInterface;
-
-/***/ }),
-/* 365 */
+/* 369 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -96808,359 +97739,7 @@ var PropertyDefinition = function () {
 exports.default = PropertyDefinition;
 
 /***/ }),
-/* 366 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.materializePropDescriptors = undefined;
-
-var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
-
-var _VegaPropertyOutputState = __webpack_require__(367);
-
-var _VegaPropertyOutputState2 = _interopRequireDefault(_VegaPropertyOutputState);
-
-var _ConfigDefinitionObject = __webpack_require__(368);
-
-var _ConfigDefinitionObject2 = _interopRequireDefault(_ConfigDefinitionObject);
-
-var _TransformDefinitionObject = __webpack_require__(369);
-
-var _TransformDefinitionObject2 = _interopRequireDefault(_TransformDefinitionObject);
-
-var _MarkDefinitionObject = __webpack_require__(372);
-
-var _MarkDefinitionObject2 = _interopRequireDefault(_MarkDefinitionObject);
-
-var _EncodingDefinitionObject = __webpack_require__(373);
-
-var _EncodingDefinitionObject2 = _interopRequireDefault(_EncodingDefinitionObject);
-
-var _PropLocation = __webpack_require__(236);
-
-var _PropLocation2 = _interopRequireDefault(_PropLocation);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-/**
- * @param {PropDescriptor} prop_descriptor
- * @param {PropertiesDefinitionInterface} props_definition
- * @param {VegaPropertyOutputState} vega_property_output_state
- */
-var handle_prop = function handle_prop(prop_descriptor, props_definition, vega_property_output_state) {
-  if (vega_property_output_state.has(prop_descriptor.prop_name)) {
-    return true;
-  }
-
-  if (props_definition.hasProperty(prop_descriptor.prop_name)) {
-    props_definition.materializeProperty(prop_descriptor, vega_property_output_state);
-    return true;
-  } else {
-    var fallback_prop = prop_descriptor.fallback_prop;
-    if (fallback_prop) {
-      return handle_prop(fallback_prop, props_definition, vega_property_output_state);
-    }
-  }
-  return false;
-};
-
-/**
- * @param {RasterLayerContext} raster_layer_context
- * @param {Map<string,PropDescriptor>} props
- * @param {Object} state
- * @returns {VegaPropertyOutputState}
- */
-var materialize_prop_descriptors = function materialize_prop_descriptors(raster_layer_context, props, state) {
-  var vega_property_output_state = new _VegaPropertyOutputState2.default();
-
-  // eslint-disable-next-line prefer-const
-  var _state$transform = state.transform,
-      transform = _state$transform === undefined ? [] : _state$transform,
-      _state$mark = state.mark,
-      mark = _state$mark === undefined ? {} : _state$mark,
-      _state$encoding = state.encoding,
-      encoding = _state$encoding === undefined ? {} : _state$encoding,
-      _state$config = state.config,
-      config = _state$config === undefined ? {} : _state$config;
-
-  if ((typeof mark === "undefined" ? "undefined" : _typeof(mark)) !== "object") {
-    mark = {};
-  }
-
-  var config_definition_object = new _ConfigDefinitionObject2.default(config, raster_layer_context);
-
-  new _TransformDefinitionObject2.default(transform, raster_layer_context).materialize(vega_property_output_state);
-
-  var mark_definition_object = new _MarkDefinitionObject2.default(mark, null, raster_layer_context);
-  var encoding_definition_object = new _EncodingDefinitionObject2.default(encoding, null, raster_layer_context);
-
-  var _iteratorNormalCompletion = true;
-  var _didIteratorError = false;
-  var _iteratorError = undefined;
-
-  try {
-    for (var _iterator = props.values()[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
-      var prop_descriptor = _step.value;
-
-      var handled = false;
-      if (prop_descriptor.prop_location.value & _PropLocation2.default.kEncodingOnly.value) {
-        handled = handle_prop(prop_descriptor, encoding_definition_object, vega_property_output_state);
-      }
-
-      if (!handled && prop_descriptor.prop_location.value & _PropLocation2.default.kMarkDefOnly.value) {
-        handled = handle_prop(prop_descriptor, mark_definition_object, vega_property_output_state);
-      }
-
-      if (!handled) {
-        handled = config_definition_object.materializeProperty(prop_descriptor, vega_property_output_state);
-      }
-    }
-  } catch (err) {
-    _didIteratorError = true;
-    _iteratorError = err;
-  } finally {
-    try {
-      if (!_iteratorNormalCompletion && _iterator.return) {
-        _iterator.return();
-      }
-    } finally {
-      if (_didIteratorError) {
-        throw _iteratorError;
-      }
-    }
-  }
-
-  return vega_property_output_state;
-};
-
-exports.materializePropDescriptors = materialize_prop_descriptors;
-
-/***/ }),
-/* 367 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-/**
- * @typedef {Object} VegaStateMaps
- * @property {Map} sql_parser_transforms
- * @property {Map} vega_transforms
- * @property {Map} vega_scales
- * @property {Map} mark_properties
- * @property {Map} legend_properties
- */
-
-var VegaPropertyOutputState = function () {
-  function VegaPropertyOutputState() {
-    _classCallCheck(this, VegaPropertyOutputState);
-
-    /**
-     * @type {VegaStateMaps}
-     */
-    this.vega_state_maps_ = {
-      sql_parser_transforms: new Map(),
-      vega_transforms: new Map(),
-      vega_scales: new Map(),
-      mark_properties: new Map(),
-      legend_properties: new Map()
-    };
-  }
-
-  /**
-   * @param {string} prop_name
-   * @returns {boolean}
-   */
-
-
-  _createClass(VegaPropertyOutputState, [{
-    key: "has",
-    value: function has(prop_name) {
-      var _iteratorNormalCompletion = true;
-      var _didIteratorError = false;
-      var _iteratorError = undefined;
-
-      try {
-        for (var _iterator = Object.values(this.vega_state_maps_)[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
-          var map_instance = _step.value;
-
-          if (map_instance.has(prop_name)) {
-            return true;
-          }
-        }
-      } catch (err) {
-        _didIteratorError = true;
-        _iteratorError = err;
-      } finally {
-        try {
-          if (!_iteratorNormalCompletion && _iterator.return) {
-            _iterator.return();
-          }
-        } finally {
-          if (_didIteratorError) {
-            throw _iteratorError;
-          }
-        }
-      }
-
-      return false;
-    }
-
-    /**
-     * @returns {VegaStateArrays}
-     */
-
-  }, {
-    key: "flatten",
-    value: function flatten() {
-      var output_object = {};
-      var _iteratorNormalCompletion2 = true;
-      var _didIteratorError2 = false;
-      var _iteratorError2 = undefined;
-
-      try {
-        for (var _iterator2 = Object.entries(this.vega_state_maps_)[Symbol.iterator](), _step2; !(_iteratorNormalCompletion2 = (_step2 = _iterator2.next()).done); _iteratorNormalCompletion2 = true) {
-          var _step2$value = _slicedToArray(_step2.value, 2),
-              key = _step2$value[0],
-              map_instance = _step2$value[1];
-
-          output_object[key] = Array.from(map_instance.values());
-        }
-      } catch (err) {
-        _didIteratorError2 = true;
-        _iteratorError2 = err;
-      } finally {
-        try {
-          if (!_iteratorNormalCompletion2 && _iterator2.return) {
-            _iterator2.return();
-          }
-        } finally {
-          if (_didIteratorError2) {
-            throw _iteratorError2;
-          }
-        }
-      }
-
-      return output_object;
-    }
-
-    /**
-     * @param {string} prop_name
-     * @param {Object} transform_obj
-     */
-
-  }, {
-    key: "addSqlParserTransform",
-    value: function addSqlParserTransform(prop_name, transform_obj) {
-      this.vega_state_maps_.sql_parser_transforms.set(prop_name, transform_obj);
-    }
-
-    /**
-     * @param {string} prop_name
-     * @param {Object} vega_transform_obj
-     */
-
-  }, {
-    key: "addVegaTransform",
-    value: function addVegaTransform(prop_name, vega_transform_obj) {
-      this.vega_state_maps_.vega_transforms.set(prop_name, vega_transform_obj);
-    }
-
-    /**
-     * @param {string} prop_name
-     * @param {Object} vega_scale_obj
-     */
-
-  }, {
-    key: "addVegaScale",
-    value: function addVegaScale(prop_name, vega_scale_obj) {
-      this.vega_state_maps_.vega_scales.set(prop_name, vega_scale_obj);
-    }
-
-    /**
-     *
-     * @param {PropDescriptor} prop_descriptor
-     */
-
-  }, {
-    key: "getScaleForProp",
-    value: function getScaleForProp(prop_descriptor) {
-      var scale_obj = this.vega_state_maps_.vega_scales.get(prop_descriptor.prop_name);
-      if (!scale_obj) {
-        var fallback_prop_descriptor = prop_descriptor.fallback_prop;
-        if (fallback_prop_descriptor) {
-          scale_obj = this.getScaleForProp(fallback_prop_descriptor);
-        } else {
-          scale_obj = null;
-        }
-      }
-      return scale_obj;
-    }
-
-    /**
-     * @param {string} prop_name
-     * @param {Object} property_obj
-     */
-
-  }, {
-    key: "addMarkProperty",
-    value: function addMarkProperty(prop_name, property_obj) {
-      this.vega_state_maps_.mark_properties.set(prop_name, property_obj);
-    }
-
-    /**
-     * @param {string} prop_name
-     * @param {Object} legend_obj
-     */
-
-  }, {
-    key: "addLegendForProperty",
-    value: function addLegendForProperty(prop_name, legend_obj) {
-      this.vega_state_maps_.legend_properties.set(prop_name, legend_obj);
-    }
-
-    /**
-     * @param {PropDescriptor} prop_descriptor
-     */
-
-  }, {
-    key: "getLegendForProperty",
-    value: function getLegendForProperty(prop_descriptor) {
-      var legend_obj = this.vega_state_maps_.legend_properties.get(prop_descriptor.prop_name);
-      if (!legend_obj) {
-        var fallback_prop_descriptor = prop_descriptor.fallback_prop;
-        if (fallback_prop_descriptor) {
-          legend_obj = this.getLegendForProperty(fallback_prop_descriptor);
-        } else {
-          legend_obj = null;
-        }
-      }
-      return legend_obj;
-    }
-  }]);
-
-  return VegaPropertyOutputState;
-}();
-
-exports.default = VegaPropertyOutputState;
-
-/***/ }),
-/* 368 */
+/* 370 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97172,17 +97751,21 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
-var _MarkConfigDefinitionObject = __webpack_require__(238);
+var _MarkConfigDefinitionObject = __webpack_require__(240);
 
 var _MarkConfigDefinitionObject2 = _interopRequireDefault(_MarkConfigDefinitionObject);
 
-var _WindBarbConfigDefinitionObject = __webpack_require__(237);
+var _WindBarbConfigDefinitionObject = __webpack_require__(239);
 
 var _WindBarbConfigDefinitionObject2 = _interopRequireDefault(_WindBarbConfigDefinitionObject);
+
+var _Mesh2dConfigDefinitionObject = __webpack_require__(243);
+
+var _Mesh2dConfigDefinitionObject2 = _interopRequireDefault(_Mesh2dConfigDefinitionObject);
 
 var _assert = __webpack_require__(5);
 
@@ -97210,7 +97793,7 @@ var ConfigDefinitionObject = function (_PropertiesDefinition) {
 
     _this.configs_ = new Map();
 
-    var sub_config_classes = [_MarkConfigDefinitionObject2.default, _WindBarbConfigDefinitionObject2.default];
+    var sub_config_classes = [_MarkConfigDefinitionObject2.default, _WindBarbConfigDefinitionObject2.default, _Mesh2dConfigDefinitionObject2.default];
 
     sub_config_classes.forEach(function (sub_config_class) {
       var key = sub_config_class.key;
@@ -97256,7 +97839,7 @@ var ConfigDefinitionObject = function (_PropertiesDefinition) {
 exports.default = ConfigDefinitionObject;
 
 /***/ }),
-/* 369 */
+/* 371 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97270,17 +97853,25 @@ var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
-var _SampleDefinitionObject = __webpack_require__(370);
+var _SampleDefinitionObject = __webpack_require__(372);
 
 var _SampleDefinitionObject2 = _interopRequireDefault(_SampleDefinitionObject);
 
-var _LimitDefinitionObject = __webpack_require__(371);
+var _LimitDefinitionObject = __webpack_require__(373);
 
 var _LimitDefinitionObject2 = _interopRequireDefault(_LimitDefinitionObject);
+
+var _RasterMesh2dDefinitionObject = __webpack_require__(374);
+
+var _RasterMesh2dDefinitionObject2 = _interopRequireDefault(_RasterMesh2dDefinitionObject);
+
+var _CrossSection2dDefinitionObject = __webpack_require__(375);
+
+var _CrossSection2dDefinitionObject2 = _interopRequireDefault(_CrossSection2dDefinitionObject);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -97324,6 +97915,16 @@ var TransformDefinitionObject = function (_PropertiesDefinition) {
           parent: _this,
           prop_name: index + "/" + _LimitDefinitionObject2.default.key
         }));
+      } else if (Object.hasOwn(xform_definition, _RasterMesh2dDefinitionObject2.default.key)) {
+        _this.transforms_.push(new _RasterMesh2dDefinitionObject2.default(xform_definition, {
+          parent: _this,
+          prop_name: index + "/" + _RasterMesh2dDefinitionObject2.default.key
+        }));
+      } else if (Object.hasOwn(xform_definition, _CrossSection2dDefinitionObject2.default.key)) {
+        _this.transforms_.push(new _CrossSection2dDefinitionObject2.default(xform_definition, {
+          parent: _this,
+          prop_name: index + "/" + _CrossSection2dDefinitionObject2.default.key
+        }));
       } else {
         throw new Error("Invalid transform object " + JSON.stringify(xform_definition) + " at index " + index);
       }
@@ -97351,7 +97952,7 @@ var TransformDefinitionObject = function (_PropertiesDefinition) {
 exports.default = TransformDefinitionObject;
 
 /***/ }),
-/* 370 */
+/* 372 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97363,7 +97964,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
@@ -97466,7 +98067,7 @@ SampleDefinitionObject.key = "sample";
 exports.default = SampleDefinitionObject;
 
 /***/ }),
-/* 371 */
+/* 373 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97478,7 +98079,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
@@ -97583,7 +98184,543 @@ LimitDefinitionObject.key = "limit";
 exports.default = LimitDefinitionObject;
 
 /***/ }),
-/* 372 */
+/* 374 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+var _assert = __webpack_require__(5);
+
+var _assert2 = _interopRequireDefault(_assert);
+
+var _PropertiesDefinitionInterface = __webpack_require__(10);
+
+var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
+
+var _CommonChannelDescriptors = __webpack_require__(30);
+
+var _VegaPropertyOutputState = __webpack_require__(33);
+
+var _VegaPropertyOutputState2 = _interopRequireDefault(_VegaPropertyOutputState);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
+
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
+
+// jsdoc imports only
+/* eslint-disable no-unused-vars */
+
+
+/* eslint-enable no-unused-vars */
+
+var RasterMesh2dDefinitionObject = function (_PropertiesDefinition) {
+  _inherits(RasterMesh2dDefinitionObject, _PropertiesDefinition);
+
+  /**
+   * @param {Object} definition_object
+   * @param {ParentInfo} parent_info
+   */
+  function RasterMesh2dDefinitionObject(definition_object, parent_info) {
+    _classCallCheck(this, RasterMesh2dDefinitionObject);
+
+    var _this = _possibleConstructorReturn(this, (RasterMesh2dDefinitionObject.__proto__ || Object.getPrototypeOf(RasterMesh2dDefinitionObject)).call(this, definition_object, parent_info));
+
+    (0, _assert2.default)(Object.hasOwn(definition_object, RasterMesh2dDefinitionObject.key));
+
+    var key = RasterMesh2dDefinitionObject.key;
+
+    var obj = definition_object[key];
+    if ((typeof obj === "undefined" ? "undefined" : _typeof(obj)) !== "object") {
+      throw new Error("Invalid 2D raster mesh transform definition. The '" + key + "' property must be an object");
+    }
+
+    /**
+     * @type {string}
+     */
+    _this.x_ = "";
+
+    /**
+     * @type {string}
+     */
+    _this.y_ = "";
+    return _this;
+  }
+
+  /**
+   * The name of the column from the query that is used as the x dimension of the mesh
+   * @type {string}
+   */
+
+  // eslint-disable-next-line no-undef
+
+
+  _createClass(RasterMesh2dDefinitionObject, [{
+    key: "materialize",
+
+
+    /**
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+    value: function materialize(vega_property_output_state) {
+      vega_property_output_state.addVegaDataFormat(this.key, {
+        format: {
+          type: "raster_mesh2d",
+          coords: {
+            // stubs. the real values for x/y will be filled in the realign step
+            x: this.x,
+            y: this.y
+          }
+        }
+      });
+
+      vega_property_output_state.addRealignmentDefinition(this);
+    }
+
+    /**
+     * @param {Map<string,PropDescriptor>} prop_descriptors
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+
+  }, {
+    key: "realign",
+    value: function realign(prop_descriptors, vega_property_output_state) {
+      var format_obj = vega_property_output_state.vega_data_formats.get(this.key);
+      (0, _assert2.default)((typeof format_obj === "undefined" ? "undefined" : _typeof(format_obj)) === "object" && Object.hasOwn(format_obj, "format") && Object.hasOwn(format_obj.format, "coords") && _typeof(format_obj.format.coords) === "object" && Object.hasOwn(format_obj.format.coords, "x") && Object.hasOwn(format_obj.format.coords, "y"), "" + format_obj);
+
+      var _iteratorNormalCompletion = true;
+      var _didIteratorError = false;
+      var _iteratorError = undefined;
+
+      try {
+        for (var _iterator = prop_descriptors.values()[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
+          var prop_descriptor = _step.value;
+
+          if (prop_descriptor instanceof _CommonChannelDescriptors.PositionChannelDescriptor || prop_descriptor instanceof _CommonChannelDescriptors.GeographicChannelDescriptor) {
+            var vega_mark_prop_obj = vega_property_output_state.mark_properties.get(prop_descriptor.prop_name);
+
+            (0, _assert2.default)(prop_descriptor.vega_mark_prop_names.length === 1, "" + prop_descriptor.vega_mark_prop_names.length);
+            var vega_prop_name = prop_descriptor.vega_mark_prop_names[0];
+
+            if (vega_mark_prop_obj && Object.hasOwn(vega_mark_prop_obj, vega_prop_name) && Object.hasOwn(vega_mark_prop_obj[vega_prop_name], "field")) {
+              (0, _assert2.default)(Object.hasOwn(format_obj.format.coords, vega_prop_name), "" + vega_prop_name);
+              var value = vega_mark_prop_obj[vega_prop_name].field;
+              format_obj.format.coords[vega_prop_name] = value;
+              this[vega_prop_name + "_"] = value;
+
+              vega_mark_prop_obj[vega_prop_name].field = vega_prop_name;
+            }
+          }
+        }
+      } catch (err) {
+        _didIteratorError = true;
+        _iteratorError = err;
+      } finally {
+        try {
+          if (!_iteratorNormalCompletion && _iterator.return) {
+            _iterator.return();
+          }
+        } finally {
+          if (_didIteratorError) {
+            throw _iteratorError;
+          }
+        }
+      }
+    }
+  }, {
+    key: "x",
+    get: function get() {
+      return this.x_;
+    }
+
+    /**
+     * The name of the column from the query that is used as the y dimension of the mesh
+     * @type {string}
+     */
+
+  }, {
+    key: "y",
+    get: function get() {
+      return this.y_;
+    }
+
+    /**
+     * Used internally as the key for the materialized data stored in the VegaPropertyOutputState instance
+     * @type {string}
+     */
+
+  }, {
+    key: "key",
+    get: function get() {
+      var layer_name = this.root_context.layer_name;
+      return layer_name + "_" + RasterMesh2dDefinitionObject.key;
+    }
+  }]);
+
+  return RasterMesh2dDefinitionObject;
+}(_PropertiesDefinitionInterface2.default);
+
+RasterMesh2dDefinitionObject.key = "rasterMesh2d";
+exports.default = RasterMesh2dDefinitionObject;
+
+/***/ }),
+/* 375 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol" ? function (obj) { return typeof obj; } : function (obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; };
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
+var _assert = __webpack_require__(5);
+
+var _assert2 = _interopRequireDefault(_assert);
+
+var _PropertiesDefinitionInterface = __webpack_require__(10);
+
+var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
+
+var _CommonChannelDescriptors = __webpack_require__(30);
+
+var _VegaPropertyOutputState = __webpack_require__(33);
+
+var _VegaPropertyOutputState2 = _interopRequireDefault(_VegaPropertyOutputState);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _toConsumableArray(arr) { if (Array.isArray(arr)) { for (var i = 0, arr2 = Array(arr.length); i < arr.length; i++) { arr2[i] = arr[i]; } return arr2; } else { return Array.from(arr); } }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
+
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
+
+// jsdoc imports only
+/* eslint-disable no-unused-vars */
+
+
+/* eslint-enable no-unused-vars */
+
+var CrossSection2dDefinitionObject = function (_PropertiesDefinition) {
+  _inherits(CrossSection2dDefinitionObject, _PropertiesDefinition);
+
+  /**
+   * @param {Object} definition_object
+   * @param {ParentInfo} parent_info
+   */
+  function CrossSection2dDefinitionObject(definition_object, parent_info) {
+    _classCallCheck(this, CrossSection2dDefinitionObject);
+
+    var _this = _possibleConstructorReturn(this, (CrossSection2dDefinitionObject.__proto__ || Object.getPrototypeOf(CrossSection2dDefinitionObject)).call(this, definition_object, parent_info));
+
+    (0, _assert2.default)(Object.hasOwn(definition_object, CrossSection2dDefinitionObject.key));
+
+    var key = CrossSection2dDefinitionObject.key;
+
+    var obj = definition_object[key];
+    if ((typeof obj === "undefined" ? "undefined" : _typeof(obj)) !== "object") {
+      throw new Error("Invalid 2D cross-section transform definition. The '" + key + "' property must be an object");
+    }
+
+    /**
+     * @type {string}
+     */
+    _this.x_ = "";
+    if (typeof obj.x !== "string") {
+      throw new Error("Invalid '" + key + "' transform definition. The 'x' property must exist and be a string");
+    }
+    _this.x_ = obj.x;
+
+    /**
+     * @type {string}
+     */
+    _this.y_ = "";
+    if (typeof obj.x !== "string") {
+      throw new Error("Invalid '" + key + "' transform definition. The 'y' property must exist and be a string");
+    }
+    _this.y_ = obj.y;
+
+    /**
+     * @type {string}
+     */
+    _this.z_ = "";
+    if (typeof obj.z !== "string") {
+      throw new Error("Invalid '" + key + "' transform definition. The 'z' property must exist and be a string");
+    }
+    _this.z_ = obj.z;
+
+    /**
+     * @type {Number[]}
+     */
+    _this.cross_section_line_ = [];
+    if (!Array.isArray(obj.crossSectionLine) || obj.crossSectionLine.length !== 2 || !Array.isArray(obj.crossSectionLine[0]) || obj.crossSectionLine[0].length !== 2 || typeof obj.crossSectionLine[0][0] !== "number" || typeof obj.crossSectionLine[0][1] !== "number" || !Array.isArray(obj.crossSectionLine[1]) || obj.crossSectionLine[1].length !== 2 || typeof obj.crossSectionLine[1][0] !== "number" || typeof obj.crossSectionLine[1][1] !== "number") {
+      throw new Error("Invalid '" + key + "' transform definition. The 'crossSectionLine' property must exist and be an array of two 2d points (i.e. [[0, 1], [1, 2]])");
+    }
+
+    // deep copy
+    _this.cross_section_line_ = [[].concat(_toConsumableArray(obj.crossSectionLine[0])), [].concat(_toConsumableArray(obj.crossSectionLine[1]))];
+
+    /**
+     * @type {string}
+     */
+    _this.cross_section_dimension_name_ = "distance";
+    if (Object.hasOwn(obj, "crossSectionDimensionName")) {
+      if (typeof obj.crossSectionDimensionName !== "string") {
+        throw new Error("Invalid '" + key + "' transform definition. The 'crossSectionDimensionName' property must be a string");
+      }
+      _this.cross_section_dimension_name_ = obj.crossSectionDimensionName;
+    }
+    return _this;
+  }
+
+  /**
+   * The name of the column from the query defining the x dimension of the raster volume to cross-section
+   * @type {string}
+   */
+
+  // eslint-disable-next-line no-undef
+
+
+  _createClass(CrossSection2dDefinitionObject, [{
+    key: "materialize",
+
+
+    /**
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+    value: function materialize(vega_property_output_state) {
+      vega_property_output_state.addSqlParserTransform(this.key + "_" + this.x, {
+        type: "project",
+        expr: this.x,
+        as: this.x
+      });
+
+      vega_property_output_state.addSqlParserTransform(this.key + "_" + this.y, {
+        type: "project",
+        expr: this.y,
+        as: this.y
+      });
+
+      vega_property_output_state.addSqlParserTransform(this.key + "_" + this.z, {
+        type: "project",
+        expr: this.z,
+        as: this.z
+      });
+
+      vega_property_output_state.addVegaDataFormat(this.key, {
+        format: {
+          type: "cross_section2d",
+          coords: {
+            x: this.x,
+            y: this.y,
+            z: this.z
+          },
+          xy_cross_section: this.crossSectionLine,
+          cross_section_dimension: this.crossSectionDimensionName
+        }
+      });
+
+      vega_property_output_state.addRealignmentDefinition(this);
+    }
+
+    /**
+     * @param {Map<string,PropDescriptor>} prop_descriptors
+     * @param {VegaPropertyOutputState} vega_property_output_state
+     */
+
+  }, {
+    key: "realign",
+    value: function realign(prop_descriptors, vega_property_output_state) {
+      var transform_name = CrossSection2dDefinitionObject.key;
+      // const format_obj = vega_property_output_state.vega_data_formats.get(
+      //   this.key
+      // )
+      // assert(
+      //   typeof format_obj === "object" &&
+      //     Object.hasOwn(format_obj, "format") &&
+      //     Object.hasOwn(format_obj.format, "coords") &&
+      //     typeof format_obj.format.coords === "object" &&
+      //     Object.hasOwn(format_obj.format.coords, "x") &&
+      //     Object.hasOwn(format_obj.format.coords, "y"),
+      //   `${format_obj}`
+      // )
+      /* eslint-disable max-depth */
+      var _iteratorNormalCompletion = true;
+      var _didIteratorError = false;
+      var _iteratorError = undefined;
+
+      try {
+        for (var _iterator = prop_descriptors.values()[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
+          var prop_descriptor = _step.value;
+
+          if (prop_descriptor instanceof _CommonChannelDescriptors.PositionChannelDescriptor) {
+            var sql_obj = vega_property_output_state.sql_parser_transforms.get(prop_descriptor.prop_name);
+            if (sql_obj) {
+              (0, _assert2.default)(prop_descriptor.vega_mark_prop_names.length === 1, "" + prop_descriptor.vega_mark_prop_names.length);
+              var vega_prop_name = prop_descriptor.vega_mark_prop_names[0];
+
+              (0, _assert2.default)(vega_prop_name === "x" || vega_prop_name === "y", "" + vega_prop_name);
+
+              var new_field_name = "";
+              var cross_prop_name = "";
+              if (vega_prop_name === "x") {
+                new_field_name = this.crossSectionDimensionName;
+                cross_prop_name = "crossSectionDimensionName";
+              } else {
+                new_field_name = this.z;
+                cross_prop_name = "z";
+              }
+
+              if (sql_obj.expr !== new_field_name) {
+                throw new Error("Invalid '" + transform_name + "' transform definition. The '" + vega_prop_name + "' mark position property must be linked with the '" + cross_prop_name + "' property. It is linked to '" + sql_obj.expr + "'");
+              }
+
+              // drop any mention of the dynamically-created columns from the sql list
+              vega_property_output_state.sql_parser_transforms.delete(prop_descriptor.prop_name);
+
+              var vega_mark_prop_obj = vega_property_output_state.mark_properties.get(prop_descriptor.prop_name);
+
+              if (vega_mark_prop_obj && Object.hasOwn(vega_mark_prop_obj, vega_prop_name) && Object.hasOwn(vega_mark_prop_obj[vega_prop_name], "field")) {
+                vega_mark_prop_obj[vega_prop_name].field = new_field_name;
+              }
+            }
+            // const vega_mark_prop_obj = vega_property_output_state.mark_properties.get(
+            //   prop_descriptor.prop_name
+            // )
+            // assert(
+            //   prop_descriptor.vega_mark_prop_names.length === 1,
+            //   `${prop_descriptor.vega_mark_prop_names.length}`
+            // )
+            // const vega_prop_name = prop_descriptor.vega_mark_prop_names[0]
+            // if (
+            //   vega_mark_prop_obj &&
+            //   Object.hasOwn(vega_mark_prop_obj, vega_prop_name) &&
+            //   Object.hasOwn(vega_mark_prop_obj[vega_prop_name], "field")
+            // ) {
+            //   assert(
+            //     Object.hasOwn(format_obj.format.coords, vega_prop_name),
+            //     `${vega_prop_name}`
+            //   )
+            //   const value = vega_mark_prop_obj[vega_prop_name].field
+            //   format_obj.format.coords[vega_prop_name] = value
+            //   this[`${vega_prop_name}_`] = value
+            //   vega_mark_prop_obj[vega_prop_name].field = vega_prop_name
+            // }
+          }
+          // TODO(croot): may want to do a Geographic channel check here, but that would require the prop_descriptors input
+          // to this function to only be the prop descriptors that were "handled"
+          //  else if (prop_descriptor instanceof GeographicChannelDescriptor) {
+          //   throw new Error(
+          //     `Invalid '${transform_name}' transform definition. ${transform_name} transforms cannot be used with geographic channel '${prop_descriptor.prop_name}'`
+          //   )
+          // }
+        }
+        /* eslint-enable max-depth */
+      } catch (err) {
+        _didIteratorError = true;
+        _iteratorError = err;
+      } finally {
+        try {
+          if (!_iteratorNormalCompletion && _iterator.return) {
+            _iterator.return();
+          }
+        } finally {
+          if (_didIteratorError) {
+            throw _iteratorError;
+          }
+        }
+      }
+    }
+  }, {
+    key: "x",
+    get: function get() {
+      return this.x_;
+    }
+
+    /**
+     * The name of the column from the query defining the y dimension of the raster volume to cross-section
+     * @type {string}
+     */
+
+  }, {
+    key: "y",
+    get: function get() {
+      return this.y_;
+    }
+
+    /**
+     * The name of the column from the query defining the z dimension of the raster volume to cross-section
+     * @type {string}
+     */
+
+  }, {
+    key: "z",
+    get: function get() {
+      return this.z_;
+    }
+
+    /**
+     * The line defining the cross-section cut thru the raster volume
+     * @type {Number[]}
+     */
+
+  }, {
+    key: "crossSectionLine",
+    get: function get() {
+      return this.cross_section_line_;
+    }
+
+    /**
+     * The name of the new xy dimension created by the cross-section cut
+     * @type {string}
+     */
+
+  }, {
+    key: "crossSectionDimensionName",
+    get: function get() {
+      return this.cross_section_dimension_name_;
+    }
+
+    /**
+     * Used internally as the key for the materialized data stored in the VegaPropertyOutputState instance
+     * @type {string}
+     */
+
+  }, {
+    key: "key",
+    get: function get() {
+      var layer_name = this.root_context.layer_name;
+      return layer_name + "_" + CrossSection2dDefinitionObject.key;
+    }
+  }]);
+
+  return CrossSection2dDefinitionObject;
+}(_PropertiesDefinitionInterface2.default);
+
+CrossSection2dDefinitionObject.key = "crossSection2d";
+exports.default = CrossSection2dDefinitionObject;
+
+/***/ }),
+/* 376 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97595,7 +98732,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
@@ -97647,7 +98784,7 @@ var MarkDefinitionObject = function (_PropertiesDefinition) {
 exports.default = MarkDefinitionObject;
 
 /***/ }),
-/* 373 */
+/* 377 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97661,7 +98798,7 @@ var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
@@ -97669,11 +98806,11 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _FieldDefinitionObject = __webpack_require__(31);
+var _FieldDefinitionObject = __webpack_require__(34);
 
 var _FieldDefinitionObject2 = _interopRequireDefault(_FieldDefinitionObject);
 
-var _ValueDefinitionObject = __webpack_require__(386);
+var _ValueDefinitionObject = __webpack_require__(390);
 
 var _ValueDefinitionObject2 = _interopRequireDefault(_ValueDefinitionObject);
 
@@ -97726,7 +98863,7 @@ var EncodingDefinitionObject = function (_PropertiesDefinition) {
 exports.default = EncodingDefinitionObject;
 
 /***/ }),
-/* 374 */
+/* 378 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97796,7 +98933,7 @@ InterpolateType.kAuto = new InterpolateType("auto");
 exports.default = InterpolateType;
 
 /***/ }),
-/* 375 */
+/* 379 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97864,7 +99001,7 @@ AccumulatorType.kPct = new AccumulatorType("pct");
 exports.default = AccumulatorType;
 
 /***/ }),
-/* 376 */
+/* 380 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97876,7 +99013,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
@@ -97983,7 +99120,7 @@ var LegendDefinitionObject = function (_PropertiesDefinition) {
 exports.default = LegendDefinitionObject;
 
 /***/ }),
-/* 377 */
+/* 381 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -97998,43 +99135,43 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
-var _LinearScale = __webpack_require__(378);
+var _LinearScale = __webpack_require__(382);
 
 var _LinearScale2 = _interopRequireDefault(_LinearScale);
 
-var _PowScale = __webpack_require__(379);
+var _PowScale = __webpack_require__(383);
 
 var _PowScale2 = _interopRequireDefault(_PowScale);
 
-var _SqrtScale = __webpack_require__(380);
+var _SqrtScale = __webpack_require__(384);
 
 var _SqrtScale2 = _interopRequireDefault(_SqrtScale);
 
-var _LogScale = __webpack_require__(381);
+var _LogScale = __webpack_require__(385);
 
 var _LogScale2 = _interopRequireDefault(_LogScale);
 
-var _OrdinalScale = __webpack_require__(382);
+var _OrdinalScale = __webpack_require__(386);
 
 var _OrdinalScale2 = _interopRequireDefault(_OrdinalScale);
 
-var _QuantizeScale = __webpack_require__(383);
+var _QuantizeScale = __webpack_require__(387);
 
 var _QuantizeScale2 = _interopRequireDefault(_QuantizeScale);
 
-var _ThresholdScale = __webpack_require__(384);
+var _ThresholdScale = __webpack_require__(388);
 
 var _ThresholdScale2 = _interopRequireDefault(_ThresholdScale);
 
-var _InternalPassthruScale = __webpack_require__(385);
+var _InternalPassthruScale = __webpack_require__(389);
 
 var _InternalPassthruScale2 = _interopRequireDefault(_InternalPassthruScale);
 
-var _ScaleDefinitionObject = __webpack_require__(32);
+var _ScaleDefinitionObject = __webpack_require__(35);
 
 var _ScaleDefinitionObject2 = _interopRequireDefault(_ScaleDefinitionObject);
 
@@ -98100,7 +99237,7 @@ var constructScaleFromDefinition = function constructScaleFromDefinition(scale_d
 exports.constructScaleFromDefinition = constructScaleFromDefinition;
 
 /***/ }),
-/* 378 */
+/* 382 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98110,11 +99247,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _ContinuousScale2 = __webpack_require__(21);
+var _ContinuousScale2 = __webpack_require__(22);
 
 var _ContinuousScale3 = _interopRequireDefault(_ContinuousScale2);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
@@ -98145,7 +99282,7 @@ var LinearScale = function (_ContinuousScale) {
 exports.default = LinearScale;
 
 /***/ }),
-/* 379 */
+/* 383 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98159,11 +99296,11 @@ var _createClass = function () { function defineProperties(target, props) { for 
 
 var _get = function get(object, property, receiver) { if (object === null) object = Function.prototype; var desc = Object.getOwnPropertyDescriptor(object, property); if (desc === undefined) { var parent = Object.getPrototypeOf(object); if (parent === null) { return undefined; } else { return get(parent, property, receiver); } } else if ("value" in desc) { return desc.value; } else { var getter = desc.get; if (getter === undefined) { return undefined; } return getter.call(receiver); } };
 
-var _ContinuousScale2 = __webpack_require__(21);
+var _ContinuousScale2 = __webpack_require__(22);
 
 var _ContinuousScale3 = _interopRequireDefault(_ContinuousScale2);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
@@ -98219,7 +99356,7 @@ var PowScale = function (_ContinuousScale) {
 exports.default = PowScale;
 
 /***/ }),
-/* 380 */
+/* 384 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98229,11 +99366,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _ContinuousScale2 = __webpack_require__(21);
+var _ContinuousScale2 = __webpack_require__(22);
 
 var _ContinuousScale3 = _interopRequireDefault(_ContinuousScale2);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
@@ -98265,7 +99402,7 @@ var SqrtScale = function (_ContinuousScale) {
 exports.default = SqrtScale;
 
 /***/ }),
-/* 381 */
+/* 385 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98275,11 +99412,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _ContinuousScale2 = __webpack_require__(21);
+var _ContinuousScale2 = __webpack_require__(22);
 
 var _ContinuousScale3 = _interopRequireDefault(_ContinuousScale2);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
@@ -98311,7 +99448,7 @@ var LogScale = function (_ContinuousScale) {
 exports.default = LogScale;
 
 /***/ }),
-/* 382 */
+/* 386 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98321,11 +99458,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _DiscreteScale2 = __webpack_require__(239);
+var _DiscreteScale2 = __webpack_require__(244);
 
 var _DiscreteScale3 = _interopRequireDefault(_DiscreteScale2);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
@@ -98357,7 +99494,7 @@ var OrdinalScale = function (_DiscreteScale) {
 exports.default = OrdinalScale;
 
 /***/ }),
-/* 383 */
+/* 387 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98367,11 +99504,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _DiscretizingScale2 = __webpack_require__(57);
+var _DiscretizingScale2 = __webpack_require__(60);
 
 var _DiscretizingScale3 = _interopRequireDefault(_DiscretizingScale2);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
@@ -98403,7 +99540,7 @@ var QuantizeScale = function (_DiscretizingScale) {
 exports.default = QuantizeScale;
 
 /***/ }),
-/* 384 */
+/* 388 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98419,23 +99556,23 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _DiscretizingScale2 = __webpack_require__(57);
+var _DiscretizingScale2 = __webpack_require__(60);
 
 var _DiscretizingScale3 = _interopRequireDefault(_DiscretizingScale2);
 
-var _FieldDefinitionObject = __webpack_require__(31);
+var _FieldDefinitionObject = __webpack_require__(34);
 
 var _FieldDefinitionObject2 = _interopRequireDefault(_FieldDefinitionObject);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
-var _ExtentFlags = __webpack_require__(56);
+var _ExtentFlags = __webpack_require__(59);
 
 var _ExtentFlags2 = _interopRequireDefault(_ExtentFlags);
 
-var _ContinuousScale = __webpack_require__(21);
+var _ContinuousScale = __webpack_require__(22);
 
 var _ContinuousScale2 = _interopRequireDefault(_ContinuousScale);
 
@@ -98548,7 +99685,7 @@ var ThresholdScale = function (_DiscretizingScale) {
 exports.default = ThresholdScale;
 
 /***/ }),
-/* 385 */
+/* 389 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98560,11 +99697,11 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _ScaleDefinitionObject = __webpack_require__(32);
+var _ScaleDefinitionObject = __webpack_require__(35);
 
 var _ScaleDefinitionObject2 = _interopRequireDefault(_ScaleDefinitionObject);
 
-var _ScaleType = __webpack_require__(10);
+var _ScaleType = __webpack_require__(11);
 
 var _ScaleType2 = _interopRequireDefault(_ScaleType);
 
@@ -98619,7 +99756,7 @@ var InternalPassthruScale = function (_ScaleDefinitionObjec) {
 exports.default = InternalPassthruScale;
 
 /***/ }),
-/* 386 */
+/* 390 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -98633,7 +99770,7 @@ var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _PropertiesDefinitionInterface = __webpack_require__(12);
+var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
@@ -98714,7 +99851,7 @@ var ValueDefinitionObject = function (_PropertiesDefinition) {
 exports.default = ValueDefinitionObject;
 
 /***/ }),
-/* 387 */
+/* 391 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -98722,10 +99859,10 @@ exports.default = ValueDefinitionObject;
 /* harmony export (immutable) */ __webpack_exports__["a"] = computeAllProdsFollows;
 /* unused harmony export buildBetweenProdsFollowPrefix */
 /* unused harmony export buildInProdFollowPrefix */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(58);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__first__ = __webpack_require__(246);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(61);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__first__ = __webpack_require__(252);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(247);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(253);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast_gast_public__ = __webpack_require__(7);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
@@ -98791,7 +99928,7 @@ function buildInProdFollowPrefix(terminal) {
 //# sourceMappingURL=follow.js.map
 
 /***/ }),
-/* 388 */
+/* 392 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -98799,11 +99936,11 @@ function buildInProdFollowPrefix(terminal) {
 /* harmony export (immutable) */ __webpack_exports__["c"] = getOptimizedStartCodesIndices;
 /* unused harmony export firstCharOptimizedIndices */
 /* harmony export (immutable) */ __webpack_exports__["a"] = canMatchCharCode;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__ = __webpack_require__(59);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__ = __webpack_require__(62);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__reg_exp_parser__ = __webpack_require__(60);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lexer__ = __webpack_require__(244);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__reg_exp_parser__ = __webpack_require__(63);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lexer__ = __webpack_require__(250);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -99066,13 +100203,13 @@ function canMatchCharCode(charCodes, pattern) {
 //# sourceMappingURL=reg_exp.js.map
 
 /***/ }),
-/* 389 */
+/* 393 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = resolveGrammar;
 /* unused harmony export GastRefResolverVisitor */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_parser__ = __webpack_require__(11);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_parser__ = __webpack_require__(12);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_gast_visitor_public__ = __webpack_require__(25);
 var __extends = (this && this.__extends) || (function () {
@@ -99133,16 +100270,16 @@ var GastRefResolverVisitor = /** @class */ (function (_super) {
 //# sourceMappingURL=resolver.js.map
 
 /***/ }),
-/* 390 */
+/* 394 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return LooksAhead; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__grammar_lookahead__ = __webpack_require__(43);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__grammar_lookahead__ = __webpack_require__(47);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parser__ = __webpack_require__(11);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_keys__ = __webpack_require__(35);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_gast_gast__ = __webpack_require__(34);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parser__ = __webpack_require__(12);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_keys__ = __webpack_require__(38);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_gast_gast__ = __webpack_require__(37);
 
 
 
@@ -99251,16 +100388,16 @@ var LooksAhead = /** @class */ (function () {
 //# sourceMappingURL=looksahead.js.map
 
 /***/ }),
-/* 391 */
+/* 395 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return TreeBuilder; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__cst_cst__ = __webpack_require__(61);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__cst_cst__ = __webpack_require__(64);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__cst_cst_visitor__ = __webpack_require__(392);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_keys__ = __webpack_require__(35);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parser__ = __webpack_require__(11);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__cst_cst_visitor__ = __webpack_require__(396);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_keys__ = __webpack_require__(38);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parser__ = __webpack_require__(12);
 
 
 
@@ -99551,7 +100688,7 @@ var TreeBuilder = /** @class */ (function () {
 //# sourceMappingURL=tree_builder.js.map
 
 /***/ }),
-/* 392 */
+/* 396 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -99563,8 +100700,8 @@ var TreeBuilder = /** @class */ (function () {
 /* unused harmony export validateMissingCstMethods */
 /* unused harmony export validateRedundantMethods */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lang_lang_extensions__ = __webpack_require__(250);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_checks__ = __webpack_require__(42);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lang_lang_extensions__ = __webpack_require__(256);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_checks__ = __webpack_require__(46);
 
 
 
@@ -99688,12 +100825,12 @@ function validateRedundantMethods(visitorInstance, ruleNames) {
 //# sourceMappingURL=cst_visitor.js.map
 
 /***/ }),
-/* 393 */
+/* 397 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return LexerAdapter; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser__ = __webpack_require__(11);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser__ = __webpack_require__(12);
 
 /**
  * Trait responsible abstracting over the interaction with Lexer output (Token vector).
@@ -99770,16 +100907,16 @@ var LexerAdapter = /** @class */ (function () {
 //# sourceMappingURL=lexer_adapter.js.map
 
 /***/ }),
-/* 394 */
+/* 398 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return RecognizerApi; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__exceptions_public__ = __webpack_require__(36);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parser__ = __webpack_require__(11);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__errors_public__ = __webpack_require__(41);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_checks__ = __webpack_require__(42);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__exceptions_public__ = __webpack_require__(39);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parser__ = __webpack_require__(12);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__errors_public__ = __webpack_require__(45);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_checks__ = __webpack_require__(46);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_public__ = __webpack_require__(7);
 
 
@@ -100124,21 +101261,21 @@ var RecognizerApi = /** @class */ (function () {
 //# sourceMappingURL=recognizer_api.js.map
 
 /***/ }),
-/* 395 */
+/* 399 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return RecognizerEngine; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_keys__ = __webpack_require__(35);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__exceptions_public__ = __webpack_require__(36);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_lookahead__ = __webpack_require__(43);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_interpreter__ = __webpack_require__(44);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parser__ = __webpack_require__(11);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__recoverable__ = __webpack_require__(249);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__scan_tokens_public__ = __webpack_require__(22);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__scan_tokens__ = __webpack_require__(33);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__lang_lang_extensions__ = __webpack_require__(250);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_keys__ = __webpack_require__(38);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__exceptions_public__ = __webpack_require__(39);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_lookahead__ = __webpack_require__(47);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_interpreter__ = __webpack_require__(48);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parser__ = __webpack_require__(12);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__recoverable__ = __webpack_require__(255);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__scan_tokens_public__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__scan_tokens__ = __webpack_require__(36);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__lang_lang_extensions__ = __webpack_require__(256);
 
 
 
@@ -100784,15 +101921,15 @@ var RecognizerEngine = /** @class */ (function () {
 //# sourceMappingURL=recognizer_engine.js.map
 
 /***/ }),
-/* 396 */
+/* 400 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return ErrorHandler; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exceptions_public__ = __webpack_require__(36);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exceptions_public__ = __webpack_require__(39);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_lookahead__ = __webpack_require__(43);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parser__ = __webpack_require__(11);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_lookahead__ = __webpack_require__(47);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parser__ = __webpack_require__(12);
 
 
 
@@ -100876,12 +102013,12 @@ var ErrorHandler = /** @class */ (function () {
 //# sourceMappingURL=error_handler.js.map
 
 /***/ }),
-/* 397 */
+/* 401 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return ContentAssist; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__grammar_interpreter__ = __webpack_require__(44);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__grammar_interpreter__ = __webpack_require__(48);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 
 
@@ -100911,18 +102048,18 @@ var ContentAssist = /** @class */ (function () {
 //# sourceMappingURL=context_assist.js.map
 
 /***/ }),
-/* 398 */
+/* 402 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return GastRecorder; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_gast_gast_public__ = __webpack_require__(7);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_lexer_public__ = __webpack_require__(40);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_tokens__ = __webpack_require__(33);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__scan_tokens_public__ = __webpack_require__(22);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parser__ = __webpack_require__(11);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__grammar_keys__ = __webpack_require__(35);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_lexer_public__ = __webpack_require__(44);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_tokens__ = __webpack_require__(36);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__scan_tokens_public__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parser__ = __webpack_require__(12);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__grammar_keys__ = __webpack_require__(38);
 
 
 
@@ -101241,13 +102378,13 @@ function assertMethodIdxIsValid(idx) {
 //# sourceMappingURL=gast_recorder.js.map
 
 /***/ }),
-/* 399 */
+/* 403 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return PerformanceTracer; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser__ = __webpack_require__(11);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser__ = __webpack_require__(12);
 
 
 /**
@@ -101301,12 +102438,12 @@ var PerformanceTracer = /** @class */ (function () {
 //# sourceMappingURL=perf_tracer.js.map
 
 /***/ }),
-/* 400 */
+/* 404 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createSyntaxDiagramsCode;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(243);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(249);
 
 function createSyntaxDiagramsCode(grammar, _a) {
     var _b = _a === void 0 ? {} : _a, _c = _b.resourceBase, resourceBase = _c === void 0 ? "https://unpkg.com/chevrotain@" + __WEBPACK_IMPORTED_MODULE_0__version__["a" /* VERSION */] + "/diagrams/" : _c, _d = _b.css, css = _d === void 0 ? "https://unpkg.com/chevrotain@" + __WEBPACK_IMPORTED_MODULE_0__version__["a" /* VERSION */] + "/diagrams/diagrams.css" : _d;
@@ -101321,13 +102458,13 @@ function createSyntaxDiagramsCode(grammar, _a) {
 //# sourceMappingURL=render_public.js.map
 
 /***/ }),
-/* 401 */
+/* 405 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = generateParserFactory;
 /* harmony export (immutable) */ __webpack_exports__["b"] = generateParserModule;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__generate__ = __webpack_require__(402);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__generate__ = __webpack_require__(406);
 
 function generateParserFactory(options) {
     var wrapperText = Object(__WEBPACK_IMPORTED_MODULE_0__generate__["b" /* genWrapperFunction */])({
@@ -101338,7 +102475,7 @@ function generateParserFactory(options) {
     return function (config) {
         return constructorWrapper(options.tokenVocabulary, config, 
         // TODO: check how the require is transpiled/webpacked
-        __webpack_require__(242));
+        __webpack_require__(248));
     };
 }
 function generateParserModule(options) {
@@ -101347,7 +102484,7 @@ function generateParserModule(options) {
 //# sourceMappingURL=generate_public.js.map
 
 /***/ }),
-/* 402 */
+/* 406 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -101495,7 +102632,7 @@ function indent(howMuch, text) {
 //# sourceMappingURL=generate.js.map
 
 /***/ }),
-/* 403 */
+/* 407 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -101515,29 +102652,33 @@ var _capMixin = __webpack_require__(20);
 
 var _capMixin2 = _interopRequireDefault(_capMixin);
 
-var _rasterLayerPointMixin = __webpack_require__(53);
+var _rasterLayerPointMixin = __webpack_require__(43);
 
 var _rasterLayerPointMixin2 = _interopRequireDefault(_rasterLayerPointMixin);
 
-var _rasterLayerPolyMixin = __webpack_require__(240);
+var _rasterLayerPolyMixin = __webpack_require__(246);
 
 var _rasterLayerPolyMixin2 = _interopRequireDefault(_rasterLayerPolyMixin);
 
-var _rasterLayerHeatmapMixin = __webpack_require__(232);
+var _rasterLayerHeatmapMixin = __webpack_require__(235);
 
 var _rasterLayerHeatmapMixin2 = _interopRequireDefault(_rasterLayerHeatmapMixin);
 
-var _rasterLayerLineMixin = __webpack_require__(404);
+var _rasterLayerLineMixin = __webpack_require__(408);
 
 var _rasterLayerLineMixin2 = _interopRequireDefault(_rasterLayerLineMixin);
 
-var _rasterLayerWindbarbMixin = __webpack_require__(233);
+var _rasterLayerWindbarbMixin = __webpack_require__(236);
 
 var _rasterLayerWindbarbMixin2 = _interopRequireDefault(_rasterLayerWindbarbMixin);
 
-var _utilsVega = __webpack_require__(17);
+var _rasterLayerMesh2dMixin = __webpack_require__(245);
 
-var _mapdDraw = __webpack_require__(14);
+var _rasterLayerMesh2dMixin2 = _interopRequireDefault(_rasterLayerMesh2dMixin);
+
+var _utilsVega = __webpack_require__(15);
+
+var _mapdDraw = __webpack_require__(13);
 
 var _moment = __webpack_require__(0);
 
@@ -101545,7 +102686,7 @@ var _moment2 = _interopRequireDefault(_moment);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
-var validLayerTypes = ["points", "polys", "heat", "lines", "windbarbs"];
+var validLayerTypes = ["points", "polys", "heat", "lines", "windbarbs", "mesh2d"];
 
 function rasterLayer(layerType) {
   var _layerType = layerType;
@@ -101591,6 +102732,8 @@ function rasterLayer(layerType) {
     _layer = (0, _rasterLayerLineMixin2.default)(_layer);
   } else if (layerType === "windbarbs") {
     _layer = (0, _rasterLayerWindbarbMixin2.default)(_layer);
+  } else if (layerType === "mesh2d") {
+    _layer = (0, _rasterLayerMesh2dMixin2.default)(_layer);
   } else {
     throw new Error('"' + layerType + '" is not a valid layer type. The valid layer types are: ' + validLayerTypes.join(", "));
   }
@@ -102132,7 +103275,7 @@ function rasterLayer(layerType) {
 }
 
 /***/ }),
-/* 404 */
+/* 408 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -102148,7 +103291,7 @@ var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol
 
 exports.default = rasterLayerLineMixin;
 
-var _utilsVega = __webpack_require__(17);
+var _utilsVega = __webpack_require__(15);
 
 var _coreAsync = __webpack_require__(6);
 
@@ -102158,7 +103301,7 @@ var _d = __webpack_require__(1);
 
 var d3 = _interopRequireWildcard(_d);
 
-var _utilsContour = __webpack_require__(251);
+var _utilsContour = __webpack_require__(257);
 
 function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
 
@@ -102586,14 +103729,14 @@ function rasterLayerLineMixin(_layer) {
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
       lastFilteredSize: (0, _coreAsync.lastFilteredSize)(_layer.crossfilter().getId()),
       pixelRatio: chart._getPixelRatio(),
-      useProjection: chart._useGeoTypes
+      useProjection: chart.useGeoTypes()
     });
 
     return _vega;
   };
 
   _layer._addRenderAttrsToPopupColumnSet = function (chart, popupColsSet) {
-    if (chart._useGeoTypes) {
+    if (chart.useGeoTypes()) {
       if (state.encoding.geocol && state.transform.groupby && state.transform.groupby.length) {
         popupColsSet.add("sampled_geo");
       } else if (state.encoding.geocol) {
@@ -102651,7 +103794,7 @@ function rasterLayerLineMixin(_layer) {
 }
 
 /***/ }),
-/* 405 */
+/* 409 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -103043,7 +104186,7 @@ function rasterMixin(_chart) {
 }
 
 /***/ }),
-/* 406 */
+/* 410 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -103238,7 +104381,7 @@ function legendContinuous() {
 }
 
 /***/ }),
-/* 407 */
+/* 411 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -103255,7 +104398,7 @@ var _d2 = _interopRequireDefault(_d);
 
 var _utils = __webpack_require__(4);
 
-var _dcLegendMixin = __webpack_require__(408);
+var _dcLegendMixin = __webpack_require__(412);
 
 var _dcLegendMixin2 = _interopRequireDefault(_dcLegendMixin);
 
@@ -103512,7 +104655,7 @@ function legend() {
 }
 
 /***/ }),
-/* 408 */
+/* 412 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -103611,7 +104754,7 @@ function legendMixin(legend) {
 }
 
 /***/ }),
-/* 409 */
+/* 413 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -103808,31 +104951,31 @@ function legendCont() {
 }
 
 /***/ }),
-/* 410 */
-/***/ (function(module, exports) {
-
-// removed by extract-text-webpack-plugin
-
-/***/ }),
-/* 411 */
-/***/ (function(module, exports) {
-
-// removed by extract-text-webpack-plugin
-
-/***/ }),
-/* 412 */
-/***/ (function(module, exports) {
-
-// removed by extract-text-webpack-plugin
-
-/***/ }),
-/* 413 */
-/***/ (function(module, exports) {
-
-// removed by extract-text-webpack-plugin
-
-/***/ }),
 /* 414 */
+/***/ (function(module, exports) {
+
+// removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 415 */
+/***/ (function(module, exports) {
+
+// removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 416 */
+/***/ (function(module, exports) {
+
+// removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 417 */
+/***/ (function(module, exports) {
+
+// removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 418 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -104076,7 +105219,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 })();
 
 /***/ }),
-/* 415 */
+/* 419 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* Mapbox GL JS is licensed under the 3-Clause BSD License. Full text of license: https://github.com/mapbox/mapbox-gl-js/blob/v1.9.1/LICENSE.txt */

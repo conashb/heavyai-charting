@@ -69893,9 +69893,12 @@ var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3) 
     flip_latitude: flip_latitude
   };
 
-  var rasterSelectFilter = filterTransforms.length ? "where " + filterTransforms.map(function (ft) {
+  var validRasterTransforms = filterTransforms.filter(function (ft) {
+    return ft && ft.expr;
+  });
+  var rasterSelectFilter = validRasterTransforms.length ? "where " + validRasterTransforms.map(function (ft) {
     return ft.expr;
-  }).join("AND") : "";
+  }).join(" AND ") : "";
   var rasterSelect = "select " + lon_field + ", " + lat_field + ",  " + contour_value_field + " from " + table + " " + rasterSelectFilter;
 
   // Transform params object into 'param_name' => 'param_value', ... for sql query
@@ -89495,6 +89498,28 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   _chart._resetLayers = function () {
     _layers = [];
     _layerNames = {};
+  };
+
+  _chart.removeLayer = function (layerName) {
+    var layer = _layerNames[layerName];
+    if (layer && layer.destroyLayer && typeof layer.destroyLayer === "function") {
+      layer.destroyLayer(_chart);
+    }
+    delete _layerNames[layerName];
+    _layers = _layers.filter(function (name) {
+      return layerName !== name;
+    });
+    return layer;
+  };
+
+  _chart.unshiftLayer = function (layerName, layer) {
+    if (_layerNames[layerName]) {
+      return;
+    } else if (!layerName.match(/^\w+$/)) {
+      throw new Error("A layer name can only have alpha numeric characters (A-Z, a-z, 0-9, or _)");
+    }
+    _layers.unshift(layerName);
+    _layerNames[layerName] = layer;
   };
 
   _chart.pushLayer = function (layerName, layer) {

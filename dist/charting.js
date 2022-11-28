@@ -14770,12 +14770,7 @@ var ContinuousScale = function (_ScaleDefinitionObjec) {
     return _this;
   }
 
-  /**
-   * @param {string} field_output
-   * @param {string} layer_name
-   * @param {string} prop_name
-   * @param {ExtentFlags} extent_flags
-   */
+  // eslint-disable-next-line no-undef
 
 
   _createClass(ContinuousScale, [{
@@ -14795,9 +14790,14 @@ var ContinuousScale = function (_ScaleDefinitionObjec) {
         var parent = this.parent;
         (0, _assert2.default)(parent instanceof _FieldDefinitionObject2.default);
 
+        var num_subdivisions = this.range_.length - 2;
+        if (num_subdivisions > ContinuousScale.max_subdivisions) {
+          throw new Error("There are too many ranges (" + this.range_.length + ") to auto-fill a domain. The max number of ranges is " + (ContinuousScale.max_subdivisions + 2));
+        }
+
         var _ContinuousScale$buil = ContinuousScale.buildExtentsVegaTransform(parent.output, this.root_context.layer_name, prop_descriptor.prop_name,
         // should equate to: [max(min, avg - 2*stddev), min(max, avg + 2*stddev)]
-        _ExtentFlags2.default.kMin | _ExtentFlags2.default.kMax | _ExtentFlags2.default.kTwoSigma),
+        _ExtentFlags2.default.kMin | _ExtentFlags2.default.kMax | _ExtentFlags2.default.kTwoSigma, this.range_.length - 2),
             vega_xform_obj = _ContinuousScale$buil.vega_xform_obj,
             scale_domain_ref = _ContinuousScale$buil.scale_domain_ref;
 
@@ -14871,7 +14871,21 @@ var ContinuousScale = function (_ScaleDefinitionObjec) {
     }
   }], [{
     key: "buildExtentsVegaTransform",
+
+
+    /**
+     * @param {string} field_output
+     * @param {string} layer_name
+     * @param {string} prop_name
+     * @param {ExtentFlags} extent_flags
+     * @param {number} [num_subdivisions=0] Number of subdivisions between the computed extents.
+     *                                      This could be used, for example, to fill out a linear
+     *                                      stop for a certain number of ranges
+     */
     value: function buildExtentsVegaTransform(field_output, layer_name, prop_name, extent_flags) {
+      var num_subdivisions = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 0;
+
+      (0, _assert2.default)(num_subdivisions <= ContinuousScale.max_subdivisions);
       return _ExtentFlags2.default.buildVegaTransformFromExtentFlags(field_output, layer_name, prop_name, extent_flags, function (extent_flag, agg_xform_output, formula_xform_outputs, _ref) {
         var formula_xform_objs = _ref.formula_xform_objs,
             vega_xform_outputs = _ref.vega_xform_outputs;
@@ -14897,7 +14911,28 @@ var ContinuousScale = function (_ScaleDefinitionObjec) {
 
         if (vega_xform_outputs.length === 0) {
           (0, _assert2.default)(formula_xform_objs.length >= 2);
-          vega_xform_outputs.push(formula_xform_objs[formula_xform_objs.length - 2].as, formula_xform_objs[formula_xform_objs.length - 1].as);
+          var start_range_formula = formula_xform_objs[formula_xform_objs.length - 2];
+          var end_range_formula = formula_xform_objs[formula_xform_objs.length - 1];
+          vega_xform_outputs.push(start_range_formula.as);
+          if (num_subdivisions > 0) {
+            var diff_var_name = field_output + "_extents_diff";
+            formula_xform_objs.push({
+              type: "formula",
+              expr: "(" + end_range_formula.as + " - " + start_range_formula.as + ") / " + (num_subdivisions + 1) + ".0",
+              as: diff_var_name
+            });
+
+            for (var i = 1; i <= num_subdivisions; ++i) {
+              var var_name = field_output + "_extents_stop_" + i;
+              formula_xform_objs.push({
+                type: "formula",
+                expr: start_range_formula.as + " + " + i + "*" + diff_var_name,
+                as: var_name
+              });
+              vega_xform_outputs.push(var_name);
+            }
+          }
+          vega_xform_outputs.push(end_range_formula.as);
         }
         (0, _assert2.default)(vega_xform_outputs.length >= 2);
       });
@@ -14907,6 +14942,7 @@ var ContinuousScale = function (_ScaleDefinitionObjec) {
   return ContinuousScale;
 }(_ScaleDefinitionObject2.default);
 
+ContinuousScale.max_subdivisions = 25;
 exports.default = ContinuousScale;
 
 /***/ }),
@@ -41016,7 +41052,7 @@ var DiscretizingScale = function (_ScaleDefinitionObjec) {
   }, {
     key: "_materializeExtraVegaScaleProps",
     value: function _materializeExtraVegaScaleProps(prop_descriptor, vega_scale_object) {
-      (0, _assert2.default)(false);
+      // no-op
     }
   }]);
 
@@ -99666,10 +99702,6 @@ var ThresholdScale = function (_DiscretizingScale) {
         }),
             vega_xform_obj = _ExtentFlags$buildVeg.vega_xform_obj,
             scale_domain_ref = _ExtentFlags$buildVeg.scale_domain_ref;
-
-        _ContinuousScale2.default.buildExtentsVegaTransform(parent.output, this.root_context.layer_name, prop_descriptor.prop_name,
-        // should equate to: [max(min, avg - 2*stddev), min(max, avg + 2*stddev)]
-        _ExtentFlags2.default.kMin | _ExtentFlags2.default.kMax | _ExtentFlags2.default.kTwoSigma);
 
         vega_property_output_state.addVegaTransform(prop_descriptor.prop_name, vega_xform_obj);
 

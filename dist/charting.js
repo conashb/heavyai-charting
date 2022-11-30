@@ -69875,6 +69875,8 @@ var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3) 
       lat_field = _data$lat_field === undefined ? "raster_lat" : _data$lat_field,
       _data$lon_field = data.lon_field,
       lon_field = _data$lon_field === undefined ? "raster_lon" : _data$lon_field,
+      _data$is_geo_point_ty = data.is_geo_point_type,
+      is_geo_point_type = _data$is_geo_point_ty === undefined ? false : _data$is_geo_point_ty,
       intervals = data.intervals;
   var _intervals$isMajorFie = intervals.isMajorFieldName,
       isMajorFieldName = _intervals$isMajorFie === undefined ? "is_major" : _intervals$isMajorFie,
@@ -69899,7 +69901,7 @@ var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3) 
   var rasterSelectFilter = validRasterTransforms.length ? "where " + validRasterTransforms.map(function (ft) {
     return ft.expr;
   }).join(" AND ") : "";
-  var rasterSelect = "select " + lon_field + ", " + lat_field + ",  " + contour_value_field + " from " + table + " " + rasterSelectFilter;
+  var rasterSelect = is_geo_point_type ? "select ST_X(" + lon_field + "), ST_Y(" + lat_field + "),  " + contour_value_field + " from " + table + " " + rasterSelectFilter : "select " + lon_field + ", " + lat_field + ",  " + contour_value_field + " from " + table + " " + rasterSelectFilter;
 
   // Transform params object into 'param_name' => 'param_value', ... for sql query
   var contourParamsSQL = buildParamsSQL(contourParams);

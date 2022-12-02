@@ -66975,29 +66975,35 @@ function rasterLayerPolyMixin(_layer) {
   _layer._genVega = function (chart, layerName) {
     var polyFilterString = "";
     var bboxFilter = "";
-    if (!(0, _utilsContour.isContourType)(_layer.getState())) {
-      var mapBounds = chart.map().getBounds();
+    var mapBounds = chart.map().getBounds();
 
-      var _state = _layer.getState();
-      var columnExpr = _state.encoding.geoTable + "." + _state.encoding.geocol;
-
+    var state = _layer.getState();
+    var data = state && state.data && state.data.length ? state.data[0] : null;
+    if ((0, _utilsContour.isContourType)(state) && data) {
+      var table = data.table;
+      var isGeoPoint = data.is_geo_point_type;
+      var latField = isGeoPoint ? "ST_Y(" + table + "." + data.lat_field + ")" : table + "." + data.lat_field;
+      var lonField = isGeoPoint ? "ST_X" + data.lon_field : table + "." + data.lon_field;
+      bboxFilter = lonField + " >= " + mapBounds._sw.lng + " AND " + lonField + " <= " + mapBounds._ne.lng + " AND " + latField + " >= " + mapBounds._sw.lat + " AND " + latField + " <= " + mapBounds._ne.lat;
+    } else {
+      var columnExpr = state.encoding.geoTable + "." + state.encoding.geocol;
       bboxFilter = "ST_XMax(" + columnExpr + ") >= " + mapBounds._sw.lng + " AND ST_XMin(" + columnExpr + ") <= " + mapBounds._ne.lng + " AND ST_YMax(" + columnExpr + ") >= " + mapBounds._sw.lat + " AND ST_YMin(" + columnExpr + ") <= " + mapBounds._ne.lat;
-
-      var allFilters = _layer.crossfilter().getFilter(layerName);
-      var otherChartFilters = allFilters.filter(function (f, i) {
-        return i !== _layer.dimension().getDimensionIndex() && f !== "" && f !== null;
-      });
-
-      var firstElem = true;
-
-      otherChartFilters.forEach(function (value) {
-        if (!firstElem) {
-          polyFilterString += " AND ";
-        }
-        firstElem = false;
-        polyFilterString += value;
-      });
     }
+
+    var allFilters = _layer.crossfilter().getFilter(layerName);
+    var otherChartFilters = allFilters.filter(function (f, i) {
+      return !_layer.dimension() || i !== _layer.dimension().getDimensionIndex() && f !== "" && f !== null;
+    });
+
+    var firstElem = true;
+
+    otherChartFilters.forEach(function (value) {
+      if (!firstElem) {
+        polyFilterString += " AND ";
+      }
+      firstElem = false;
+      polyFilterString += value;
+    });
 
     _vega = _layer.__genVega({
       chart: chart,
@@ -67063,14 +67069,14 @@ function rasterLayerPolyMixin(_layer) {
       filterCol = _layer.getState().data[0].table + "." + _layer.getState().data[0].attr;
     }
 
-    if (_filtersArray.length === 1 && filterCol) {
+    if (_filtersArray.length === 1 && filterCol && _layer.dimension()) {
       _layer.dimension().set(function () {
         return [filterCol];
       });
       _layer.viewBoxDim(null);
     }
 
-    if (_filtersArray.length && filterCol) {
+    if (_filtersArray.length && filterCol && _layer.dimension()) {
       _layer.dimension().filterMulti(_filtersArray, undefined, isInverseFilter);
     } else {
       _layer.filterAll(chart);
@@ -67083,23 +67089,28 @@ function rasterLayerPolyMixin(_layer) {
 
   _layer.filterAll = function (chart) {
     _filtersArray = [];
-    _layer.dimension().filterAll();
-    var geoCol = _layer.getState().encoding.geoTable + "." + _layer.getState().encoding.geocol;
-
-    // when poly selection filter cleared, we reapply the bbox filter for the NON geo joined poly
-    // For geo joined poly, we don't run crossfilter
-    if (_layer && _layer.getState().data && _layer.getState().data.length < 2) {
-      var viewboxdim = _layer.dimension().set(function () {
-        return [geoCol];
-      });
-      var mapBounds = chart.map().getBounds();
-      _layer.viewBoxDim(viewboxdim);
-      _layer.viewBoxDim().filterST_Min_ST_Max({
-        lonMin: mapBounds._sw.lng,
-        lonMax: mapBounds._ne.lng,
-        latMin: mapBounds._sw.lat,
-        latMax: mapBounds._ne.lat
-      });
+    if (_layer.dimension()) {
+      _layer.dimension().filterAll();
+    }
+    var geoTable = _layer.getState().encoding.geoTable;
+    var geoCol = _layer.getState().encoding.geocol;
+    if (geoTable && geoCol) {
+      var geoTableCol = geoTable + "." + geoCol;
+      // when poly selection filter cleared, we reapply the bbox filter for the NON geo joined poly
+      // For geo joined poly, we don't run crossfilter
+      if (_layer && _layer.getState().data && _layer.getState().data.length < 2) {
+        var viewboxdim = _layer.dimension().set(function () {
+          return [geoTableCol];
+        });
+        var mapBounds = chart.map().getBounds();
+        _layer.viewBoxDim(viewboxdim);
+        _layer.viewBoxDim().filterST_Min_ST_Max({
+          lonMin: mapBounds._sw.lng,
+          lonMax: mapBounds._ne.lng,
+          latMin: mapBounds._sw.lat,
+          latMax: mapBounds._ne.lat
+        });
+      }
     }
 
     _listeners.filtered(_layer, _filtersArray);

@@ -70,7 +70,7 @@ return /******/ (function(modules) { // webpackBootstrap
 /******/ 	__webpack_require__.p = "";
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 259);
+/******/ 	return __webpack_require__(__webpack_require__.s = 260);
 /******/ })
 /************************************************************************/
 /******/ ([
@@ -2178,7 +2178,7 @@ return /******/ (function(modules) { // webpackBootstrap
             try {
                 oldLocale = globalLocale._abbr;
                 aliasedRequire = require;
-                __webpack_require__(281)("./" + name);
+                __webpack_require__(282)("./" + name);
                 getSetGlobalLocale(oldLocale);
             } catch (e) {
                 // mark as not found to avoid repeating expensive file require call causing high CPU
@@ -6670,7 +6670,7 @@ exports.xDomain = xDomain;
 exports.xScale = xScale;
 exports.xAxisTickFormat = xAxisTickFormat;
 
-var _dataLayer = __webpack_require__(262);
+var _dataLayer = __webpack_require__(263);
 
 var _formattingHelpers = __webpack_require__(14);
 
@@ -7182,7 +7182,7 @@ utils.compareDates = function (sorting) {
 "use strict";
 /* WEBPACK VAR INJECTION */(function(global) {
 
-var objectAssign = __webpack_require__(298);
+var objectAssign = __webpack_require__(299);
 
 // compare and isBuffer taken from https://github.com/feross/buffer/blob/680e9e5e488f22aac27599a57dc844a6315928dd/index.js
 // original notice:
@@ -7252,7 +7252,7 @@ function isBuffer(b) {
 // ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 // WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-var util = __webpack_require__(299);
+var util = __webpack_require__(300);
 var hasOwn = Object.prototype.hasOwnProperty;
 var pSlice = Array.prototype.slice;
 var functionsHaveNames = (function () {
@@ -8389,7 +8389,7 @@ var _asyncMixin = __webpack_require__(207);
 
 var _asyncMixin2 = _interopRequireDefault(_asyncMixin);
 
-var _legendMixin = __webpack_require__(283);
+var _legendMixin = __webpack_require__(284);
 
 var _legendMixin2 = _interopRequireDefault(_legendMixin);
 
@@ -8403,11 +8403,11 @@ var _errors = __webpack_require__(51);
 
 var errors = _interopRequireWildcard(_errors);
 
-var _filterMixin = __webpack_require__(284);
+var _filterMixin = __webpack_require__(285);
 
 var _filterMixin2 = _interopRequireDefault(_filterMixin);
 
-var _labelMixin = __webpack_require__(285);
+var _labelMixin = __webpack_require__(286);
 
 var _labelMixin2 = _interopRequireDefault(_labelMixin);
 
@@ -10236,7 +10236,7 @@ function baseMixin(_chart) {
 "use strict";
 
 
-var bind = __webpack_require__(224);
+var bind = __webpack_require__(225);
 
 /*global toString:true*/
 
@@ -10848,8 +10848,8 @@ exports.default = ScaleType;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_tokens_public__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__cst_cst__ = __webpack_require__(65);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__errors_public__ = __webpack_require__(45);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_resolver_public__ = __webpack_require__(255);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__traits_recoverable__ = __webpack_require__(256);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_resolver_public__ = __webpack_require__(256);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__traits_recoverable__ = __webpack_require__(257);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__traits_looksahead__ = __webpack_require__(397);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__traits_tree_builder__ = __webpack_require__(398);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__traits_lexer_adapter__ = __webpack_require__(400);
@@ -12050,11 +12050,11 @@ function getRealLayers(layers) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createParser;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(263);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(264);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(265);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(264);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(265);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(266);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_source__ = __webpack_require__(68);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(276);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(277);
 
 
 
@@ -12373,7 +12373,7 @@ var _baseMixin = __webpack_require__(8);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _binningMixin = __webpack_require__(289);
+var _binningMixin = __webpack_require__(290);
 
 var _binningMixin2 = _interopRequireDefault(_binningMixin);
 
@@ -14435,7 +14435,7 @@ var _createClass = function () { function defineProperties(target, props) { for 
 // eslint-disable-next-line no-unused-vars
 
 
-var _PropLocation = __webpack_require__(239);
+var _PropLocation = __webpack_require__(240);
 
 var _PropLocation2 = _interopRequireDefault(_PropLocation);
 
@@ -14694,7 +14694,7 @@ var _AccumulatorType = __webpack_require__(382);
 
 var _AccumulatorType2 = _interopRequireDefault(_AccumulatorType);
 
-var _ColorChannelDescriptor = __webpack_require__(238);
+var _ColorChannelDescriptor = __webpack_require__(239);
 
 var _ColorChannelDescriptor2 = _interopRequireDefault(_ColorChannelDescriptor);
 
@@ -32644,7 +32644,7 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _ColorChannelDescriptor = __webpack_require__(238);
+var _ColorChannelDescriptor = __webpack_require__(239);
 
 Object.defineProperty(exports, "ColorChannelDescriptor", {
   enumerable: true,
@@ -33241,7 +33241,7 @@ var _ContinuousScale = __webpack_require__(22);
 
 var _ContinuousScale2 = _interopRequireDefault(_ContinuousScale);
 
-var _DiscreteScale = __webpack_require__(245);
+var _DiscreteScale = __webpack_require__(246);
 
 var _DiscreteScale2 = _interopRequireDefault(_DiscreteScale);
 
@@ -35100,10 +35100,10 @@ function rasterLayerPointMixin(_layer) {
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return LexerDefinitionErrorType; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return Lexer; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__lexer__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__lexer__ = __webpack_require__(252);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__tokens__ = __webpack_require__(35);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_lexer_errors_public__ = __webpack_require__(252);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_lexer_errors_public__ = __webpack_require__(253);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__reg_exp_parser__ = __webpack_require__(64);
 
 
@@ -37130,7 +37130,7 @@ function areTokenCategoriesNotUsed(lookAheadPaths) {
 /* harmony export (immutable) */ __webpack_exports__["f"] = nextPossibleTokensAfter;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(62);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__first__ = __webpack_require__(253);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__first__ = __webpack_require__(254);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__gast_gast_public__ = __webpack_require__(7);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
@@ -58656,7 +58656,7 @@ var _d = __webpack_require__(1);
 
 var _d2 = _interopRequireDefault(_d);
 
-var _dcConstants = __webpack_require__(286);
+var _dcConstants = __webpack_require__(287);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -58781,7 +58781,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = elasticDimensionMixin;
 
-var _ramda = __webpack_require__(288);
+var _ramda = __webpack_require__(289);
 
 var _d = __webpack_require__(1);
 
@@ -59890,7 +59890,7 @@ var _utilsLatlon = __webpack_require__(40);
 
 var LatLonUtils = _interopRequireWildcard(_utilsLatlon);
 
-var _lassoToolUi = __webpack_require__(296);
+var _lassoToolUi = __webpack_require__(297);
 
 var _lassoToolUi2 = _interopRequireDefault(_lassoToolUi);
 
@@ -59912,7 +59912,11 @@ var _LatLonPoly = __webpack_require__(217);
 
 var _LatLonPoly2 = _interopRequireDefault(_LatLonPoly);
 
-var _lassoToolSetTypes = __webpack_require__(218);
+var _LatLonPolyLine = __webpack_require__(218);
+
+var _LatLonPolyLine2 = _interopRequireDefault(_LatLonPolyLine);
+
+var _lassoToolSetTypes = __webpack_require__(219);
 
 var _lassoToolSetTypes2 = _interopRequireDefault(_lassoToolSetTypes);
 
@@ -60314,6 +60318,17 @@ function rasterDrawMixin(chart) {
         }
         args.push(filterArg);
         newShape = new (Function.prototype.bind.apply(PolyClass, [null].concat(args)))();
+      } else if (filterArg.type === "LatLonPolyLine" || filterArg.type === "PolyLine") {
+        var _args = [];
+        var _PolyClass = null;
+        if (useLonLat) {
+          _PolyClass = _LatLonPolyLine2.default;
+          _args.push(drawEngine);
+        } else {
+          _PolyClass = Draw.PolyLine;
+        }
+        _args.push(filterArg);
+        newShape = new (Function.prototype.bind.apply(_PolyClass, [null].concat(_args)))();
       } else if (typeof Draw[filterArg.type] !== "undefined") {
         newShape = new Draw[filterArg.type](filterArg);
       } else {
@@ -61761,6 +61776,211 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
+var _get = function get(object, property, receiver) { if (object === null) object = Function.prototype; var desc = Object.getOwnPropertyDescriptor(object, property); if (desc === undefined) { var parent = Object.getPrototypeOf(object); if (parent === null) { return undefined; } else { return get(parent, property, receiver); } } else if ("value" in desc) { return desc.value; } else { var getter = desc.get; if (getter === undefined) { return undefined; } return getter.call(receiver); } };
+
+var _draw2 = __webpack_require__(12);
+
+var Draw = _interopRequireWildcard(_draw2);
+
+var _LatLonViewIntersectUtils = __webpack_require__(56);
+
+var _LatLonViewIntersectUtils2 = _interopRequireDefault(_LatLonViewIntersectUtils);
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
+
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
+
+var AABox2d = Draw.AABox2d,
+    Mat2d = Draw.Mat2d,
+    Point2d = Draw.Point2d;
+
+var MathExt = Draw.Math;
+
+var LatLonPolyLine = function (_Draw$PolyLine) {
+  _inherits(LatLonPolyLine, _Draw$PolyLine);
+
+  function LatLonPolyLine(draw_engine, opts) {
+    _classCallCheck(this, LatLonPolyLine);
+
+    if (opts.debug === undefined) {
+      // if true, will activate the use of the _drawDebug method for drawing
+      // extra debug info on top of the original shape draw.
+      opts.debug = false;
+    }
+
+    var _this = _possibleConstructorReturn(this, (LatLonPolyLine.__proto__ || Object.getPrototypeOf(LatLonPolyLine)).call(this, opts));
+
+    _this._draw_engine = draw_engine;
+
+    _this._screenPts = [];
+    _this._geomDirty = true;
+    _this._viewDirty = true;
+
+    // set the viewDirty flag to force a rebuild of the drawn vertices when
+    // the camera changes. This is required because we are doing a screen-space-based
+    // line subdivision that is obviously dependent on the view.
+    var context = _this;
+    _this._draw_engine.camera.on("changed", function () {
+      context._viewDirty = true;
+    });
+
+    // maximum length of subdivided line segment in pixels
+    _this._max_segment_pixel_distance = 40;
+    return _this;
+  }
+
+  /**
+   * Updates the internal geometry representation of the polygon for drawing.
+   * This means auto-subdividing line segments that are in view and are larger
+   * than the max screen-space distance threshold.
+   * @param {Mat2d} world_to_screen_matrix web-mercator-to-pixel transformation matrix
+   */
+
+
+  _createClass(LatLonPolyLine, [{
+    key: "_updateGeom",
+    value: function _updateGeom(world_to_screen_matrix) {
+      if (this._viewDirty || this._geomDirty || this._boundsOutOfDate) {
+        this._screenPts = [];
+        if (this._verts.length === 0) {
+          return;
+        }
+
+        // calculate the bounds intersection between the current view bounds
+        // and the bounds of this shape
+        var world_bounds = this._draw_engine.camera.worldViewBounds;
+        var aabox = this.aabox;
+        AABox2d.intersection(world_bounds, aabox, world_bounds);
+        if (AABox2d.isEmpty(aabox)) {
+          // Early out. Shape is not in view
+          return;
+        }
+
+        // convert our intersection bounds to WGS84 lon/lat
+        _LatLonViewIntersectUtils2.default.boundsConv900913to4326(world_bounds, world_bounds);
+
+        // Work on 2 points at a time, swapping as we interate.
+        // Keep the first point around to close the polygon loop as the final iteration
+        var first_point_data = _LatLonViewIntersectUtils2.default.buildProjectedPointData();
+        var start_point_data = _LatLonViewIntersectUtils2.default.buildProjectedPointData();
+        var end_point_data = _LatLonViewIntersectUtils2.default.buildProjectedPointData();
+
+        var model_xform = this.globalXform;
+
+        // projected point data for the first vert. The point data includes the point in
+        // web-mercator, wgs84 lon/lat, and screen space coordinates
+        _LatLonViewIntersectUtils2.default.projectPoint(this._verts[0], first_point_data, model_xform, world_to_screen_matrix);
+
+        _LatLonViewIntersectUtils2.default.copyProjectedPoint(start_point_data, first_point_data);
+
+        this._screenPts.push(Point2d.clone(start_point_data.screen_point));
+
+        var swap_tmp = null;
+        for (var i = 1; i < this._verts.length; i += 1) {
+          _LatLonViewIntersectUtils2.default.projectPoint(this._verts[i], end_point_data, model_xform, world_to_screen_matrix);
+
+          // check if this line segment needs subdividing
+          _LatLonViewIntersectUtils2.default.subdivideLineSegment(start_point_data, end_point_data, world_bounds, world_to_screen_matrix, this._max_segment_pixel_distance, this._screenPts);
+          this._screenPts.push(Point2d.clone(end_point_data.screen_point));
+
+          // now swap the endpoints
+          swap_tmp = start_point_data;
+          start_point_data = end_point_data;
+          end_point_data = swap_tmp;
+        }
+
+        // check if the final line segment that closes the loop needs subdividing
+        _LatLonViewIntersectUtils2.default.subdivideLineSegment(start_point_data, first_point_data, world_bounds, world_to_screen_matrix, this._max_segment_pixel_distance, this._screenPts);
+
+        // NOTE: we are not re-adding the first point as the draw call will close the loop
+
+        this._geomDirty = false;
+        this._boundsOutOfDate = false;
+        this._viewDirty = false;
+      }
+    }
+  }, {
+    key: "_draw",
+    value: function _draw(ctx) {
+      // separate the model-view-matrix (this._fullXform) into the model matrix (globalXform)
+      // and the view-projection matrix for separable components and to minimize
+      // the amount of math applied.
+
+      // invert the model matrix
+      var xform = Mat2d.clone(this.globalXform);
+      Mat2d.invert(xform, xform);
+
+      // and multiply w/ model-view-projection matrix resulting in just the
+      // view-projection matrix, or, in other words, the world-space-to-screen-space
+      // transformation matrix
+      Mat2d.multiply(xform, this._fullXform, xform);
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+      this._updateGeom(xform);
+
+      if (this._screenPts.length) {
+        ctx.moveTo(this._screenPts[0][0], this._screenPts[0][1]);
+        for (var i = 1; i < this._screenPts.length; i += 1) {
+          ctx.lineTo(this._screenPts[i][0], this._screenPts[i][1]);
+        }
+      }
+    }
+
+    /**
+     * Debug draw routine that visualizes the subdivided verts that are auto-generated.
+     * Only works if the 'debug' option is set to true in the constructor
+     * @param {CanvasRenderingContext2D} ctx
+     */
+
+  }, {
+    key: "_drawDebug",
+    value: function _drawDebug(ctx) {
+      if (this._screenPts.length) {
+        ctx.save();
+
+        ctx.fillStyle = "orange";
+        this._screenPts.forEach(function (point) {
+          ctx.beginPath();
+          ctx.arc(point[0], point[1], 3, 0, MathExt.TWO_PI, false);
+          ctx.fill();
+        });
+
+        ctx.restore();
+      }
+    }
+  }, {
+    key: "toJSON",
+    value: function toJSON() {
+      return Object.assign(_get(LatLonPolyLine.prototype.__proto__ || Object.getPrototypeOf(LatLonPolyLine.prototype), "toJSON", this).call(this), {
+        type: "LatLonPolyLine" // this must match the name of the class
+      });
+    }
+  }]);
+
+  return LatLonPolyLine;
+}(Draw.PolyLine);
+
+exports.default = LatLonPolyLine;
+
+/***/ }),
+/* 219 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+
+var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
+
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 
 /**
@@ -61849,7 +62069,7 @@ LassoToolSetTypes.kStandard = new LassoToolSetTypes(LassoToolSetTypes.kCircle | 
 exports.default = LassoToolSetTypes;
 
 /***/ }),
-/* 219 */
+/* 220 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -61858,9 +62078,9 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatDefaultLocale", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "format", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatPrefix", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__locale_js__ = __webpack_require__(220);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__locale_js__ = __webpack_require__(221);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatLocale", function() { return __WEBPACK_IMPORTED_MODULE_1__locale_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__ = __webpack_require__(222);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "FormatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__ = __webpack_require__(322);
@@ -61878,17 +62098,17 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 
 /***/ }),
-/* 220 */
+/* 221 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(41);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatGroup_js__ = __webpack_require__(316);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatNumerals_js__ = __webpack_require__(317);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__formatSpecifier_js__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__formatSpecifier_js__ = __webpack_require__(222);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__formatTrim_js__ = __webpack_require__(318);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__formatTypes_js__ = __webpack_require__(319);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__formatPrefixAuto_js__ = __webpack_require__(222);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__formatPrefixAuto_js__ = __webpack_require__(223);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__identity_js__ = __webpack_require__(321);
 
 
@@ -62041,7 +62261,7 @@ var map = Array.prototype.map,
 
 
 /***/ }),
-/* 221 */
+/* 222 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -62097,7 +62317,7 @@ FormatSpecifier.prototype.toString = function() {
 
 
 /***/ }),
-/* 222 */
+/* 223 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -62122,7 +62342,7 @@ var prefixExponent;
 
 
 /***/ }),
-/* 223 */
+/* 224 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63540,7 +63760,7 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
 }
 
 /***/ }),
-/* 224 */
+/* 225 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63558,7 +63778,7 @@ module.exports = function bind(fn, thisArg) {
 
 
 /***/ }),
-/* 225 */
+/* 226 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63636,7 +63856,7 @@ module.exports = function buildURL(url, params, paramsSerializer) {
 
 
 /***/ }),
-/* 226 */
+/* 227 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63648,7 +63868,7 @@ module.exports = function isCancel(value) {
 
 
 /***/ }),
-/* 227 */
+/* 228 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63671,10 +63891,10 @@ function getDefaultAdapter() {
   var adapter;
   if (typeof XMLHttpRequest !== 'undefined') {
     // For browsers use XHR adapter
-    adapter = __webpack_require__(228);
+    adapter = __webpack_require__(229);
   } else if (typeof process !== 'undefined' && Object.prototype.toString.call(process) === '[object process]') {
     // For node use HTTP adapter
-    adapter = __webpack_require__(228);
+    adapter = __webpack_require__(229);
   }
   return adapter;
 }
@@ -63753,7 +63973,7 @@ module.exports = defaults;
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(216)))
 
 /***/ }),
-/* 228 */
+/* 229 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63761,11 +63981,11 @@ module.exports = defaults;
 
 var utils = __webpack_require__(9);
 var settle = __webpack_require__(335);
-var buildURL = __webpack_require__(225);
+var buildURL = __webpack_require__(226);
 var buildFullPath = __webpack_require__(337);
 var parseHeaders = __webpack_require__(340);
 var isURLSameOrigin = __webpack_require__(341);
-var createError = __webpack_require__(229);
+var createError = __webpack_require__(230);
 
 module.exports = function xhrAdapter(config) {
   return new Promise(function dispatchXhrRequest(resolve, reject) {
@@ -63940,7 +64160,7 @@ module.exports = function xhrAdapter(config) {
 
 
 /***/ }),
-/* 229 */
+/* 230 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63965,7 +64185,7 @@ module.exports = function createError(message, config, code, request, response) 
 
 
 /***/ }),
-/* 230 */
+/* 231 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64045,7 +64265,7 @@ module.exports = function mergeConfig(config1, config2) {
 
 
 /***/ }),
-/* 231 */
+/* 232 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64071,7 +64291,7 @@ module.exports = Cancel;
 
 
 /***/ }),
-/* 232 */
+/* 233 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64319,7 +64539,7 @@ function scatterMixin(_chart, _mapboxgl) {
 }
 
 /***/ }),
-/* 233 */
+/* 234 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64333,7 +64553,7 @@ function vnode(sel, data, children, text, elm) {
 //# sourceMappingURL=vnode.js.map
 
 /***/ }),
-/* 234 */
+/* 235 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64346,13 +64566,13 @@ function primitive(s) {
 //# sourceMappingURL=is.js.map
 
 /***/ }),
-/* 235 */
+/* 236 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = h;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(233);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(234);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(234);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(235);
 
 
 function addNS(data, children, sel) {
@@ -64411,7 +64631,7 @@ function h(sel, b, c) {
 //# sourceMappingURL=h.js.map
 
 /***/ }),
-/* 236 */
+/* 237 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64714,7 +64934,7 @@ function rasterLayerHeatmapMixin(_layer) {
 }
 
 /***/ }),
-/* 237 */
+/* 238 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64754,11 +64974,11 @@ var _RasterLayerContext = __webpack_require__(31);
 
 var _RasterLayerContext2 = _interopRequireDefault(_RasterLayerContext);
 
-var _WindBarbConfigDefinitionObject = __webpack_require__(240);
+var _WindBarbConfigDefinitionObject = __webpack_require__(241);
 
 var _WindBarbConfigDefinitionObject2 = _interopRequireDefault(_WindBarbConfigDefinitionObject);
 
-var _RenderVegaLite = __webpack_require__(243);
+var _RenderVegaLite = __webpack_require__(244);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -65104,7 +65324,7 @@ function rasterLayerWindBarbMixin(_layer) {
 }
 
 /***/ }),
-/* 238 */
+/* 239 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65170,7 +65390,7 @@ var ColorChannelDescriptor = function (_PropDescriptor) {
 exports.default = ColorChannelDescriptor;
 
 /***/ }),
-/* 239 */
+/* 240 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65223,7 +65443,7 @@ PropLocation.kEncodingPlusMarkDef = new PropLocation(PropLocation.kEncodingOnly 
 exports.default = PropLocation;
 
 /***/ }),
-/* 240 */
+/* 241 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65235,7 +65455,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _MarkConfigDefinitionObject = __webpack_require__(241);
+var _MarkConfigDefinitionObject = __webpack_require__(242);
 
 var _MarkConfigDefinitionObject2 = _interopRequireDefault(_MarkConfigDefinitionObject);
 
@@ -65308,7 +65528,7 @@ WindBarbConfigDefinitionObject.defaults = Object.assign({
 exports.default = WindBarbConfigDefinitionObject;
 
 /***/ }),
-/* 241 */
+/* 242 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65320,7 +65540,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _ConfigDefinitionInterface = __webpack_require__(242);
+var _ConfigDefinitionInterface = __webpack_require__(243);
 
 var _ConfigDefinitionInterface2 = _interopRequireDefault(_ConfigDefinitionInterface);
 
@@ -65468,7 +65688,7 @@ MarkConfigDefinitionObject.defaults = {
 exports.default = MarkConfigDefinitionObject;
 
 /***/ }),
-/* 242 */
+/* 243 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65535,7 +65755,7 @@ var ConfigDefinitionInterface = function (_PropertiesDefinition) {
 exports.default = ConfigDefinitionInterface;
 
 /***/ }),
-/* 243 */
+/* 244 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65572,7 +65792,7 @@ var _EncodingDefinitionObject = __webpack_require__(380);
 
 var _EncodingDefinitionObject2 = _interopRequireDefault(_EncodingDefinitionObject);
 
-var _PropLocation = __webpack_require__(239);
+var _PropLocation = __webpack_require__(240);
 
 var _PropLocation2 = _interopRequireDefault(_PropLocation);
 
@@ -65709,7 +65929,7 @@ var materialize_prop_descriptors = function materialize_prop_descriptors(raster_
 exports.materializePropDescriptors = materialize_prop_descriptors;
 
 /***/ }),
-/* 244 */
+/* 245 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65721,7 +65941,7 @@ Object.defineProperty(exports, "__esModule", {
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _ConfigDefinitionInterface = __webpack_require__(242);
+var _ConfigDefinitionInterface = __webpack_require__(243);
 
 var _ConfigDefinitionInterface2 = _interopRequireDefault(_ConfigDefinitionInterface);
 
@@ -65802,7 +66022,7 @@ Mesh2dConfigDefinitionObject.defaults = {
 exports.default = Mesh2dConfigDefinitionObject;
 
 /***/ }),
-/* 245 */
+/* 246 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65996,7 +66216,7 @@ var DiscreteScale = function (_ScaleDefinitionObjec) {
 exports.default = DiscreteScale;
 
 /***/ }),
-/* 246 */
+/* 247 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66030,11 +66250,11 @@ var _RasterLayerContext2 = _interopRequireDefault(_RasterLayerContext);
 
 var _CommonChannelDescriptors = __webpack_require__(29);
 
-var _Mesh2dConfigDefinitionObject = __webpack_require__(244);
+var _Mesh2dConfigDefinitionObject = __webpack_require__(245);
 
 var _Mesh2dConfigDefinitionObject2 = _interopRequireDefault(_Mesh2dConfigDefinitionObject);
 
-var _RenderVegaLite = __webpack_require__(243);
+var _RenderVegaLite = __webpack_require__(244);
 
 var _VegaPropertyOutputState = __webpack_require__(32);
 
@@ -66289,7 +66509,7 @@ function rasterLayerMesh2dMixin(_layer) {
 }
 
 /***/ }),
-/* 247 */
+/* 248 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66317,11 +66537,11 @@ var _utils = __webpack_require__(4);
 
 var _coreAsync = __webpack_require__(6);
 
-var _customSqlParser = __webpack_require__(248);
+var _customSqlParser = __webpack_require__(249);
 
 var _customSqlParser2 = _interopRequireDefault(_customSqlParser);
 
-var _utilsContour = __webpack_require__(258);
+var _utilsContour = __webpack_require__(259);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -67197,7 +67417,7 @@ function rasterLayerPolyMixin(_layer) {
 }
 
 /***/ }),
-/* 248 */
+/* 249 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -67213,7 +67433,7 @@ var _createClass = function () { function defineProperties(target, props) { for 
 
 exports.default = parseFactsFromCustomSQL;
 
-var _chevrotain = __webpack_require__(249);
+var _chevrotain = __webpack_require__(250);
 
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 
@@ -68412,13 +68632,13 @@ function parseFactsFromCustomSQL(factTable, withAlias, sql) {
 }
 
 /***/ }),
-/* 249 */
+/* 250 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["clearCache"] = clearCache;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(250);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(251);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "VERSION", function() { return __WEBPACK_IMPORTED_MODULE_0__version__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__ = __webpack_require__(13);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Parser", function() { return __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__["g"]; });
@@ -68446,7 +68666,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "MismatchedTokenException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "NotAllInputParsedException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["d"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "NoViableAltException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__ = __webpack_require__(252);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__ = __webpack_require__(253);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "defaultLexerErrorProvider", function() { return __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__ = __webpack_require__(7);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Alternation", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["b"]; });
@@ -68463,7 +68683,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "serializeProduction", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["m"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__ = __webpack_require__(25);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "GAstVisitor", function() { return __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__ = __webpack_require__(255);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__ = __webpack_require__(256);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "assignOccurrenceIndices", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "resolveGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "validateGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["c"]; });
@@ -68499,7 +68719,7 @@ function clearCache() {
 //# sourceMappingURL=api.js.map
 
 /***/ }),
-/* 250 */
+/* 251 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68511,7 +68731,7 @@ var VERSION = "6.5.0";
 //# sourceMappingURL=version.js.map
 
 /***/ }),
-/* 251 */
+/* 252 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69436,7 +69656,7 @@ function initCharCodeToOptimizedIndexMap() {
 //# sourceMappingURL=lexer.js.map
 
 /***/ }),
-/* 252 */
+/* 253 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69452,7 +69672,7 @@ var defaultLexerErrorProvider = {
 //# sourceMappingURL=lexer_errors_public.js.map
 
 /***/ }),
-/* 253 */
+/* 254 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69522,7 +69742,7 @@ function firstForTerminal(terminal) {
 //# sourceMappingURL=first.js.map
 
 /***/ }),
-/* 254 */
+/* 255 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69532,7 +69752,7 @@ var IN = "_~IN~_";
 //# sourceMappingURL=constants.js.map
 
 /***/ }),
-/* 255 */
+/* 256 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69580,7 +69800,7 @@ function assignOccurrenceIndices(options) {
 //# sourceMappingURL=gast_resolver_public.js.map
 
 /***/ }),
-/* 256 */
+/* 257 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69592,7 +69812,7 @@ function assignOccurrenceIndices(options) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__scan_tokens_public__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__exceptions_public__ = __webpack_require__(38);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(254);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(255);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parser__ = __webpack_require__(13);
 
 
@@ -69901,7 +70121,7 @@ function attemptInRepetitionRecovery(prodFunc, args, lookaheadFunc, dslMethodIdx
 //# sourceMappingURL=recoverable.js.map
 
 /***/ }),
-/* 257 */
+/* 258 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69948,7 +70168,7 @@ function defineNameProp(obj, nameValue) {
 //# sourceMappingURL=lang_extensions.js.map
 
 /***/ }),
-/* 258 */
+/* 259 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -70134,23 +70354,23 @@ var validateContourState = exports.validateContourState = function validateConto
 };
 
 /***/ }),
-/* 259 */
+/* 260 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-__webpack_require__(260);
-
-/***/ }),
-/* 260 */
-/***/ (function(module, exports, __webpack_require__) {
-
-/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(261);
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(49)))
+__webpack_require__(261);
 
 /***/ }),
 /* 261 */
+/***/ (function(module, exports, __webpack_require__) {
+
+/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(262);
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(49)))
+
+/***/ }),
+/* 262 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -70233,7 +70453,7 @@ Object.keys(_logger).forEach(function (key) {
   });
 });
 
-var _bubbleOverlay = __webpack_require__(282);
+var _bubbleOverlay = __webpack_require__(283);
 
 Object.defineProperty(exports, "bubbleOverlay", {
   enumerable: true,
@@ -70242,7 +70462,7 @@ Object.defineProperty(exports, "bubbleOverlay", {
   }
 });
 
-var _barChart = __webpack_require__(287);
+var _barChart = __webpack_require__(288);
 
 Object.defineProperty(exports, "barChart", {
   enumerable: true,
@@ -70251,7 +70471,7 @@ Object.defineProperty(exports, "barChart", {
   }
 });
 
-var _bubbleChart = __webpack_require__(290);
+var _bubbleChart = __webpack_require__(291);
 
 Object.defineProperty(exports, "bubbleChart", {
   enumerable: true,
@@ -70260,7 +70480,7 @@ Object.defineProperty(exports, "bubbleChart", {
   }
 });
 
-var _cloudChart = __webpack_require__(291);
+var _cloudChart = __webpack_require__(292);
 
 Object.defineProperty(exports, "cloudChart", {
   enumerable: true,
@@ -70269,7 +70489,7 @@ Object.defineProperty(exports, "cloudChart", {
   }
 });
 
-var _compositeChart = __webpack_require__(292);
+var _compositeChart = __webpack_require__(293);
 
 Object.defineProperty(exports, "compositeChart", {
   enumerable: true,
@@ -70278,7 +70498,7 @@ Object.defineProperty(exports, "compositeChart", {
   }
 });
 
-var _dataCount = __webpack_require__(293);
+var _dataCount = __webpack_require__(294);
 
 Object.defineProperty(exports, "dataCount", {
   enumerable: true,
@@ -70287,7 +70507,7 @@ Object.defineProperty(exports, "dataCount", {
   }
 });
 
-var _dataGrid = __webpack_require__(294);
+var _dataGrid = __webpack_require__(295);
 
 Object.defineProperty(exports, "dataGrid", {
   enumerable: true,
@@ -70296,7 +70516,7 @@ Object.defineProperty(exports, "dataGrid", {
   }
 });
 
-var _geoChoroplethChart = __webpack_require__(295);
+var _geoChoroplethChart = __webpack_require__(296);
 
 Object.defineProperty(exports, "geoChoroplethChart", {
   enumerable: true,
@@ -70449,7 +70669,7 @@ Object.defineProperty(exports, "coordinateGridMixin", {
   }
 });
 
-var _coordinateGridRasterMixin = __webpack_require__(223);
+var _coordinateGridRasterMixin = __webpack_require__(224);
 
 Object.defineProperty(exports, "coordinateGridRasterMixin", {
   enumerable: true,
@@ -70485,7 +70705,7 @@ Object.defineProperty(exports, "mapMixin", {
   }
 });
 
-var _rasterLayerHeatmapMixin = __webpack_require__(236);
+var _rasterLayerHeatmapMixin = __webpack_require__(237);
 
 Object.defineProperty(exports, "rasterLayerHeatmapMixin", {
   enumerable: true,
@@ -70503,7 +70723,7 @@ Object.defineProperty(exports, "rasterLayerPointMixin", {
   }
 });
 
-var _rasterLayerWindbarbMixin = __webpack_require__(237);
+var _rasterLayerWindbarbMixin = __webpack_require__(238);
 
 Object.defineProperty(exports, "rasterLayerWindBarbMixin", {
   enumerable: true,
@@ -70512,7 +70732,7 @@ Object.defineProperty(exports, "rasterLayerWindBarbMixin", {
   }
 });
 
-var _rasterLayerMesh2dMixin = __webpack_require__(246);
+var _rasterLayerMesh2dMixin = __webpack_require__(247);
 
 Object.defineProperty(exports, "rasterLayerMesh2dMixin", {
   enumerable: true,
@@ -70521,7 +70741,7 @@ Object.defineProperty(exports, "rasterLayerMesh2dMixin", {
   }
 });
 
-var _rasterLayerPolyMixin = __webpack_require__(247);
+var _rasterLayerPolyMixin = __webpack_require__(248);
 
 Object.defineProperty(exports, "rasterLayerPolyMixin", {
   enumerable: true,
@@ -70548,7 +70768,7 @@ Object.defineProperty(exports, "rasterMixin", {
   }
 });
 
-var _scatterMixin = __webpack_require__(232);
+var _scatterMixin = __webpack_require__(233);
 
 Object.defineProperty(exports, "scatterMixin", {
   enumerable: true,
@@ -70593,7 +70813,7 @@ Object.defineProperty(exports, "legendCont", {
   }
 });
 
-var _customSqlParser = __webpack_require__(248);
+var _customSqlParser = __webpack_require__(249);
 
 Object.defineProperty(exports, "parseFactsFromCustomSQL", {
   enumerable: true,
@@ -70631,18 +70851,18 @@ var errors = exports.errors = {
 };
 
 /***/ }),
-/* 262 */
+/* 263 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__ = __webpack_require__(16);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createParser", function() { return __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(277);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(278);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "createDataGraph", function() { return __WEBPACK_IMPORTED_MODULE_1__create_data_graph__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(279);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(280);
 /* harmony reexport (module object) */ __webpack_require__.d(__webpack_exports__, "expr", function() { return __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(280);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(281);
 /* harmony reexport (module object) */ __webpack_require__.d(__webpack_exports__, "rel", function() { return __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__; });
 /**
  * The exported `mapd-data-layer` module. Consists of a graph constructor and
@@ -70659,7 +70879,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 
 /***/ }),
-/* 263 */
+/* 264 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70760,7 +70980,7 @@ function parseExpression(expression) {
 }
 
 /***/ }),
-/* 264 */
+/* 265 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70798,23 +71018,23 @@ function parseDataState(state, parser) {
 }
 
 /***/ }),
-/* 265 */
+/* 266 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseTransform;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(266);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(267);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(268);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(269);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(270);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(267);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(268);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(269);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(270);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(271);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parse_filter__ = __webpack_require__(67);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(271);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(272);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(273);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(274);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(272);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(273);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(274);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(275);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__parse_source__ = __webpack_require__(68);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(275);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(276);
 
 
 
@@ -70859,7 +71079,7 @@ function parseTransform(sql, t, parser) {
 }
 
 /***/ }),
-/* 266 */
+/* 267 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70924,7 +71144,7 @@ function parseGroupBy(sql, groupby, parser) {
 }
 
 /***/ }),
-/* 267 */
+/* 268 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70954,7 +71174,7 @@ function parseBin(sql, _ref) {
 }
 
 /***/ }),
-/* 268 */
+/* 269 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70991,7 +71211,7 @@ function parseCrossfilter(sql, transform) {
 }
 
 /***/ }),
-/* 269 */
+/* 270 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71012,7 +71232,7 @@ function parseSort(sql, transform) {
 }
 
 /***/ }),
-/* 270 */
+/* 271 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71026,7 +71246,7 @@ function parseLimit(sql, transform) {
 }
 
 /***/ }),
-/* 271 */
+/* 272 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71074,7 +71294,7 @@ function parsePostFilter(sql, transform) {
 }
 
 /***/ }),
-/* 272 */
+/* 273 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71091,7 +71311,7 @@ function parseProject(sql, transform) {
 }
 
 /***/ }),
-/* 273 */
+/* 274 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71114,7 +71334,7 @@ function parseResolvefilter(sql, transform) {
 }
 
 /***/ }),
-/* 274 */
+/* 275 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71144,7 +71364,7 @@ function sample(sql, transform) {
 }
 
 /***/ }),
-/* 275 */
+/* 276 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71164,7 +71384,7 @@ function parseWith(sql, transform) {
 }
 
 /***/ }),
-/* 276 */
+/* 277 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71219,12 +71439,12 @@ function writeWith(With) {
 }
 
 /***/ }),
-/* 277 */
+/* 278 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createDataGraph;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(278);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(279);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser_create_parser__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant__ = __webpack_require__(69);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_invariant__);
@@ -71298,7 +71518,7 @@ function createDataGraph(connector) {
 }
 
 /***/ }),
-/* 278 */
+/* 279 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71391,7 +71611,7 @@ function createDataNode(context) {
 }
 
 /***/ }),
-/* 279 */
+/* 280 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71599,7 +71819,7 @@ function between(field, range) {
 }
 
 /***/ }),
-/* 280 */
+/* 281 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71827,7 +72047,7 @@ function bottom(field, limit, offset) {
 }
 
 /***/ }),
-/* 281 */
+/* 282 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var map = {
@@ -72116,10 +72336,10 @@ webpackContext.keys = function webpackContextKeys() {
 };
 webpackContext.resolve = webpackContextResolve;
 module.exports = webpackContext;
-webpackContext.id = 281;
+webpackContext.id = 282;
 
 /***/ }),
-/* 282 */
+/* 283 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72542,7 +72762,7 @@ function bubbleOverlay(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 283 */
+/* 284 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72663,7 +72883,7 @@ function legendMixin(chart) {
 }
 
 /***/ }),
-/* 284 */
+/* 285 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72915,7 +73135,7 @@ function filterMixin(_chart) {
 }
 
 /***/ }),
-/* 285 */
+/* 286 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73059,7 +73279,7 @@ function labelMixin(chart) {
 }
 
 /***/ }),
-/* 286 */
+/* 287 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73071,7 +73291,7 @@ Object.defineProperty(exports, "__esModule", {
 var SPINNER_DELAY = exports.SPINNER_DELAY = 1000;
 
 /***/ }),
-/* 287 */
+/* 288 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73622,7 +73842,7 @@ var EXTRACT_UNIT_NUM_BUCKETS = {
 }
 
 /***/ }),
-/* 288 */
+/* 289 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //  Ramda v0.21.0
@@ -82412,7 +82632,7 @@ var EXTRACT_UNIT_NUM_BUCKETS = {
 
 
 /***/ }),
-/* 289 */
+/* 290 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -82613,7 +82833,7 @@ function binningMixin(chart) {
 }
 
 /***/ }),
-/* 290 */
+/* 291 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83085,7 +83305,7 @@ function bubbleChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 291 */
+/* 292 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83235,7 +83455,7 @@ function cloudChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 292 */
+/* 293 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83803,7 +84023,7 @@ function compositeChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 293 */
+/* 294 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -83972,7 +84192,7 @@ function dataCount(parent, chartGroup) {
 }
 
 /***/ }),
-/* 294 */
+/* 295 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -84227,7 +84447,7 @@ function dataGrid(parent, chartGroup) {
 }
 
 /***/ }),
-/* 295 */
+/* 296 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -84691,7 +84911,7 @@ function geoChoroplethChart(parent, useMap, chartGroup, mapbox) {
 }
 
 /***/ }),
-/* 296 */
+/* 297 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -84715,7 +84935,7 @@ var _draw = __webpack_require__(12);
 
 var Draw = _interopRequireWildcard(_draw);
 
-var _simplifyJs = __webpack_require__(297);
+var _simplifyJs = __webpack_require__(298);
 
 var _simplifyJs2 = _interopRequireDefault(_simplifyJs);
 
@@ -84729,7 +84949,7 @@ var _LatLonPoly = __webpack_require__(217);
 
 var _LatLonPoly2 = _interopRequireDefault(_LatLonPoly);
 
-var _LatLonPolyLine = __webpack_require__(302);
+var _LatLonPolyLine = __webpack_require__(218);
 
 var _LatLonPolyLine2 = _interopRequireDefault(_LatLonPolyLine);
 
@@ -84739,7 +84959,7 @@ var _assert2 = _interopRequireDefault(_assert);
 
 var _lassoEventConstants = __webpack_require__(303);
 
-var _lassoToolSetTypes = __webpack_require__(218);
+var _lassoToolSetTypes = __webpack_require__(219);
 
 var _lassoToolSetTypes2 = _interopRequireDefault(_lassoToolSetTypes);
 
@@ -86341,7 +86561,7 @@ var LassoButtonGroupController = function () {
 exports.default = LassoButtonGroupController;
 
 /***/ }),
-/* 297 */
+/* 298 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_RESULT__;/*
@@ -86471,7 +86691,7 @@ else window.simplify = simplify;
 
 
 /***/ }),
-/* 298 */
+/* 299 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -86568,7 +86788,7 @@ module.exports = shouldUseNative() ? Object.assign : function (target, source) {
 
 
 /***/ }),
-/* 299 */
+/* 300 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(process) {// Copyright Joyent, Inc. and other Node contributors.
@@ -87106,7 +87326,7 @@ function isPrimitive(arg) {
 }
 exports.isPrimitive = isPrimitive;
 
-exports.isBuffer = __webpack_require__(300);
+exports.isBuffer = __webpack_require__(301);
 
 function objectToString(o) {
   return Object.prototype.toString.call(o);
@@ -87150,7 +87370,7 @@ exports.log = function() {
  *     prototype.
  * @param {function} superCtor Constructor function to inherit prototype from.
  */
-exports.inherits = __webpack_require__(301);
+exports.inherits = __webpack_require__(302);
 
 exports._extend = function(origin, add) {
   // Don't do anything if add isn't an object
@@ -87278,7 +87498,7 @@ exports.callbackify = callbackify;
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(216)))
 
 /***/ }),
-/* 300 */
+/* 301 */
 /***/ (function(module, exports) {
 
 module.exports = function isBuffer(arg) {
@@ -87289,7 +87509,7 @@ module.exports = function isBuffer(arg) {
 }
 
 /***/ }),
-/* 301 */
+/* 302 */
 /***/ (function(module, exports) {
 
 if (typeof Object.create === 'function') {
@@ -87316,211 +87536,6 @@ if (typeof Object.create === 'function') {
   }
 }
 
-
-/***/ }),
-/* 302 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _get = function get(object, property, receiver) { if (object === null) object = Function.prototype; var desc = Object.getOwnPropertyDescriptor(object, property); if (desc === undefined) { var parent = Object.getPrototypeOf(object); if (parent === null) { return undefined; } else { return get(parent, property, receiver); } } else if ("value" in desc) { return desc.value; } else { var getter = desc.get; if (getter === undefined) { return undefined; } return getter.call(receiver); } };
-
-var _draw2 = __webpack_require__(12);
-
-var Draw = _interopRequireWildcard(_draw2);
-
-var _LatLonViewIntersectUtils = __webpack_require__(56);
-
-var _LatLonViewIntersectUtils2 = _interopRequireDefault(_LatLonViewIntersectUtils);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
-
-var AABox2d = Draw.AABox2d,
-    Mat2d = Draw.Mat2d,
-    Point2d = Draw.Point2d;
-
-var MathExt = Draw.Math;
-
-var LatLonPolyLine = function (_Draw$PolyLine) {
-  _inherits(LatLonPolyLine, _Draw$PolyLine);
-
-  function LatLonPolyLine(draw_engine, opts) {
-    _classCallCheck(this, LatLonPolyLine);
-
-    if (opts.debug === undefined) {
-      // if true, will activate the use of the _drawDebug method for drawing
-      // extra debug info on top of the original shape draw.
-      opts.debug = false;
-    }
-
-    var _this = _possibleConstructorReturn(this, (LatLonPolyLine.__proto__ || Object.getPrototypeOf(LatLonPolyLine)).call(this, opts));
-
-    _this._draw_engine = draw_engine;
-
-    _this._screenPts = [];
-    _this._geomDirty = true;
-    _this._viewDirty = true;
-
-    // set the viewDirty flag to force a rebuild of the drawn vertices when
-    // the camera changes. This is required because we are doing a screen-space-based
-    // line subdivision that is obviously dependent on the view.
-    var context = _this;
-    _this._draw_engine.camera.on("changed", function () {
-      context._viewDirty = true;
-    });
-
-    // maximum length of subdivided line segment in pixels
-    _this._max_segment_pixel_distance = 40;
-    return _this;
-  }
-
-  /**
-   * Updates the internal geometry representation of the polygon for drawing.
-   * This means auto-subdividing line segments that are in view and are larger
-   * than the max screen-space distance threshold.
-   * @param {Mat2d} world_to_screen_matrix web-mercator-to-pixel transformation matrix
-   */
-
-
-  _createClass(LatLonPolyLine, [{
-    key: "_updateGeom",
-    value: function _updateGeom(world_to_screen_matrix) {
-      if (this._viewDirty || this._geomDirty || this._boundsOutOfDate) {
-        this._screenPts = [];
-        if (this._verts.length === 0) {
-          return;
-        }
-
-        // calculate the bounds intersection between the current view bounds
-        // and the bounds of this shape
-        var world_bounds = this._draw_engine.camera.worldViewBounds;
-        var aabox = this.aabox;
-        AABox2d.intersection(world_bounds, aabox, world_bounds);
-        if (AABox2d.isEmpty(aabox)) {
-          // Early out. Shape is not in view
-          return;
-        }
-
-        // convert our intersection bounds to WGS84 lon/lat
-        _LatLonViewIntersectUtils2.default.boundsConv900913to4326(world_bounds, world_bounds);
-
-        // Work on 2 points at a time, swapping as we interate.
-        // Keep the first point around to close the polygon loop as the final iteration
-        var first_point_data = _LatLonViewIntersectUtils2.default.buildProjectedPointData();
-        var start_point_data = _LatLonViewIntersectUtils2.default.buildProjectedPointData();
-        var end_point_data = _LatLonViewIntersectUtils2.default.buildProjectedPointData();
-
-        var model_xform = this.globalXform;
-
-        // projected point data for the first vert. The point data includes the point in
-        // web-mercator, wgs84 lon/lat, and screen space coordinates
-        _LatLonViewIntersectUtils2.default.projectPoint(this._verts[0], first_point_data, model_xform, world_to_screen_matrix);
-
-        _LatLonViewIntersectUtils2.default.copyProjectedPoint(start_point_data, first_point_data);
-
-        this._screenPts.push(Point2d.clone(start_point_data.screen_point));
-
-        var swap_tmp = null;
-        for (var i = 1; i < this._verts.length; i += 1) {
-          _LatLonViewIntersectUtils2.default.projectPoint(this._verts[i], end_point_data, model_xform, world_to_screen_matrix);
-
-          // check if this line segment needs subdividing
-          _LatLonViewIntersectUtils2.default.subdivideLineSegment(start_point_data, end_point_data, world_bounds, world_to_screen_matrix, this._max_segment_pixel_distance, this._screenPts);
-          this._screenPts.push(Point2d.clone(end_point_data.screen_point));
-
-          // now swap the endpoints
-          swap_tmp = start_point_data;
-          start_point_data = end_point_data;
-          end_point_data = swap_tmp;
-        }
-
-        // check if the final line segment that closes the loop needs subdividing
-        _LatLonViewIntersectUtils2.default.subdivideLineSegment(start_point_data, first_point_data, world_bounds, world_to_screen_matrix, this._max_segment_pixel_distance, this._screenPts);
-
-        // NOTE: we are not re-adding the first point as the draw call will close the loop
-
-        this._geomDirty = false;
-        this._boundsOutOfDate = false;
-        this._viewDirty = false;
-      }
-    }
-  }, {
-    key: "_draw",
-    value: function _draw(ctx) {
-      // separate the model-view-matrix (this._fullXform) into the model matrix (globalXform)
-      // and the view-projection matrix for separable components and to minimize
-      // the amount of math applied.
-
-      // invert the model matrix
-      var xform = Mat2d.clone(this.globalXform);
-      Mat2d.invert(xform, xform);
-
-      // and multiply w/ model-view-projection matrix resulting in just the
-      // view-projection matrix, or, in other words, the world-space-to-screen-space
-      // transformation matrix
-      Mat2d.multiply(xform, this._fullXform, xform);
-      ctx.setTransform(1, 0, 0, 1, 0, 0);
-
-      this._updateGeom(xform);
-
-      if (this._screenPts.length) {
-        ctx.moveTo(this._screenPts[0][0], this._screenPts[0][1]);
-        for (var i = 1; i < this._screenPts.length; i += 1) {
-          ctx.lineTo(this._screenPts[i][0], this._screenPts[i][1]);
-        }
-      }
-    }
-
-    /**
-     * Debug draw routine that visualizes the subdivided verts that are auto-generated.
-     * Only works if the 'debug' option is set to true in the constructor
-     * @param {CanvasRenderingContext2D} ctx
-     */
-
-  }, {
-    key: "_drawDebug",
-    value: function _drawDebug(ctx) {
-      if (this._screenPts.length) {
-        ctx.save();
-
-        ctx.fillStyle = "orange";
-        this._screenPts.forEach(function (point) {
-          ctx.beginPath();
-          ctx.arc(point[0], point[1], 3, 0, MathExt.TWO_PI, false);
-          ctx.fill();
-        });
-
-        ctx.restore();
-      }
-    }
-  }, {
-    key: "toJSON",
-    value: function toJSON() {
-      return Object.assign(_get(LatLonPolyLine.prototype.__proto__ || Object.getPrototypeOf(LatLonPolyLine.prototype), "toJSON", this).call(this), {
-        type: "LatLonPolyLine" // this must match the name of the class
-      });
-    }
-  }]);
-
-  return LatLonPolyLine;
-}(Draw.PolyLine);
-
-exports.default = LatLonPolyLine;
 
 /***/ }),
 /* 303 */
@@ -91240,7 +91255,7 @@ var _d2 = _interopRequireDefault(_d);
 
 var _stackedLegend = __webpack_require__(313);
 
-var _coordinateGridRasterMixin = __webpack_require__(223);
+var _coordinateGridRasterMixin = __webpack_require__(224);
 
 var _coordinateGridRasterMixin2 = _interopRequireDefault(_coordinateGridRasterMixin);
 
@@ -91252,7 +91267,7 @@ var _baseMixin = __webpack_require__(8);
 
 var _baseMixin2 = _interopRequireDefault(_baseMixin);
 
-var _scatterMixin = __webpack_require__(232);
+var _scatterMixin = __webpack_require__(233);
 
 var _scatterMixin2 = _interopRequireDefault(_scatterMixin);
 
@@ -92113,7 +92128,7 @@ var _assert = __webpack_require__(5);
 
 var _assert2 = _interopRequireDefault(_assert);
 
-var _d3Format = __webpack_require__(219);
+var _d3Format = __webpack_require__(220);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -92902,7 +92917,7 @@ function stringify (gj) {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return format; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return formatPrefix; });
 /* harmony export (immutable) */ __webpack_exports__["a"] = defaultLocale;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__locale_js__ = __webpack_require__(220);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__locale_js__ = __webpack_require__(221);
 
 
 var locale;
@@ -92988,7 +93003,7 @@ function defaultLocale(definition) {
 
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(42);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatPrefixAuto_js__ = __webpack_require__(222);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatPrefixAuto_js__ = __webpack_require__(223);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatRounded_js__ = __webpack_require__(320);
 
 
@@ -94397,10 +94412,10 @@ module.exports = __webpack_require__(329);
 
 
 var utils = __webpack_require__(9);
-var bind = __webpack_require__(224);
+var bind = __webpack_require__(225);
 var Axios = __webpack_require__(330);
-var mergeConfig = __webpack_require__(230);
-var defaults = __webpack_require__(227);
+var mergeConfig = __webpack_require__(231);
+var defaults = __webpack_require__(228);
 
 /**
  * Create an instance of Axios
@@ -94433,9 +94448,9 @@ axios.create = function create(instanceConfig) {
 };
 
 // Expose Cancel & CancelToken
-axios.Cancel = __webpack_require__(231);
+axios.Cancel = __webpack_require__(232);
 axios.CancelToken = __webpack_require__(343);
-axios.isCancel = __webpack_require__(226);
+axios.isCancel = __webpack_require__(227);
 
 // Expose all/spread
 axios.all = function all(promises) {
@@ -94457,10 +94472,10 @@ module.exports.default = axios;
 
 
 var utils = __webpack_require__(9);
-var buildURL = __webpack_require__(225);
+var buildURL = __webpack_require__(226);
 var InterceptorManager = __webpack_require__(331);
 var dispatchRequest = __webpack_require__(332);
-var mergeConfig = __webpack_require__(230);
+var mergeConfig = __webpack_require__(231);
 
 /**
  * Create a new instance of Axios
@@ -94618,8 +94633,8 @@ module.exports = InterceptorManager;
 
 var utils = __webpack_require__(9);
 var transformData = __webpack_require__(333);
-var isCancel = __webpack_require__(226);
-var defaults = __webpack_require__(227);
+var isCancel = __webpack_require__(227);
+var defaults = __webpack_require__(228);
 
 /**
  * Throws a `Cancel` if cancellation has been requested.
@@ -94748,7 +94763,7 @@ module.exports = function normalizeHeaderName(headers, normalizedName) {
 "use strict";
 
 
-var createError = __webpack_require__(229);
+var createError = __webpack_require__(230);
 
 /**
  * Resolve or reject a Promise based on response status.
@@ -95093,7 +95108,7 @@ module.exports = (
 "use strict";
 
 
-var Cancel = __webpack_require__(231);
+var Cancel = __webpack_require__(232);
 
 /**
  * A `CancelToken` is an object that can be used to request cancellation of an operation.
@@ -95213,7 +95228,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 var h_1 = __webpack_require__(347);
 var vdom_1 = __webpack_require__(350);
 var d3_dispatch_1 = __webpack_require__(359);
-var d3_format_1 = __webpack_require__(219);
+var d3_format_1 = __webpack_require__(220);
 var commafy = function (d) { return typeof d === "number" ? d3_format_1.format(",")(parseFloat(d.toFixed(2))) : d; };
 var formatNumber = function (d) {
     if (String(d).length <= 4) {
@@ -95528,10 +95543,10 @@ exports.patch = snabbdom_1.init([
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["init"] = init;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(233);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(234);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(234);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(235);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__htmldomapi__ = __webpack_require__(352);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__h__ = __webpack_require__(235);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__h__ = __webpack_require__(236);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "h", function() { return __WEBPACK_IMPORTED_MODULE_3__h__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__thunk__ = __webpack_require__(353);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "thunk", function() { return __WEBPACK_IMPORTED_MODULE_4__thunk__["a"]; });
@@ -95917,7 +95932,7 @@ var htmlDomApi = {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return thunk; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__h__ = __webpack_require__(235);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__h__ = __webpack_require__(236);
 
 function copyToThunk(vnode, thunk) {
     thunk.elm = vnode.elm;
@@ -98889,15 +98904,15 @@ var _PropertiesDefinitionInterface = __webpack_require__(10);
 
 var _PropertiesDefinitionInterface2 = _interopRequireDefault(_PropertiesDefinitionInterface);
 
-var _MarkConfigDefinitionObject = __webpack_require__(241);
+var _MarkConfigDefinitionObject = __webpack_require__(242);
 
 var _MarkConfigDefinitionObject2 = _interopRequireDefault(_MarkConfigDefinitionObject);
 
-var _WindBarbConfigDefinitionObject = __webpack_require__(240);
+var _WindBarbConfigDefinitionObject = __webpack_require__(241);
 
 var _WindBarbConfigDefinitionObject2 = _interopRequireDefault(_WindBarbConfigDefinitionObject);
 
-var _Mesh2dConfigDefinitionObject = __webpack_require__(244);
+var _Mesh2dConfigDefinitionObject = __webpack_require__(245);
 
 var _Mesh2dConfigDefinitionObject2 = _interopRequireDefault(_Mesh2dConfigDefinitionObject);
 
@@ -100596,7 +100611,7 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _DiscreteScale2 = __webpack_require__(245);
+var _DiscreteScale2 = __webpack_require__(246);
 
 var _DiscreteScale3 = _interopRequireDefault(_DiscreteScale2);
 
@@ -100994,9 +101009,9 @@ exports.default = ValueDefinitionObject;
 /* unused harmony export buildBetweenProdsFollowPrefix */
 /* unused harmony export buildInProdFollowPrefix */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(62);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__first__ = __webpack_require__(253);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__first__ = __webpack_require__(254);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(254);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(255);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast_gast_public__ = __webpack_require__(7);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
@@ -101074,7 +101089,7 @@ function buildInProdFollowPrefix(terminal) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__reg_exp_parser__ = __webpack_require__(64);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lexer__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lexer__ = __webpack_require__(252);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -101834,7 +101849,7 @@ var TreeBuilder = /** @class */ (function () {
 /* unused harmony export validateMissingCstMethods */
 /* unused harmony export validateRedundantMethods */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lang_lang_extensions__ = __webpack_require__(257);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lang_lang_extensions__ = __webpack_require__(258);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_checks__ = __webpack_require__(46);
 
 
@@ -102406,10 +102421,10 @@ var RecognizerApi = /** @class */ (function () {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_lookahead__ = __webpack_require__(47);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_interpreter__ = __webpack_require__(48);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parser__ = __webpack_require__(13);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__recoverable__ = __webpack_require__(256);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__recoverable__ = __webpack_require__(257);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__scan_tokens_public__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__scan_tokens__ = __webpack_require__(35);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__lang_lang_extensions__ = __webpack_require__(257);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__lang_lang_extensions__ = __webpack_require__(258);
 
 
 
@@ -103577,7 +103592,7 @@ var PerformanceTracer = /** @class */ (function () {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createSyntaxDiagramsCode;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(250);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(251);
 
 function createSyntaxDiagramsCode(grammar, _a) {
     var _b = _a === void 0 ? {} : _a, _c = _b.resourceBase, resourceBase = _c === void 0 ? "https://unpkg.com/chevrotain@" + __WEBPACK_IMPORTED_MODULE_0__version__["a" /* VERSION */] + "/diagrams/" : _c, _d = _b.css, css = _d === void 0 ? "https://unpkg.com/chevrotain@" + __WEBPACK_IMPORTED_MODULE_0__version__["a" /* VERSION */] + "/diagrams/diagrams.css" : _d;
@@ -103609,7 +103624,7 @@ function generateParserFactory(options) {
     return function (config) {
         return constructorWrapper(options.tokenVocabulary, config, 
         // TODO: check how the require is transpiled/webpacked
-        __webpack_require__(249));
+        __webpack_require__(250));
     };
 }
 function generateParserModule(options) {
@@ -103790,11 +103805,11 @@ var _rasterLayerPointMixin = __webpack_require__(43);
 
 var _rasterLayerPointMixin2 = _interopRequireDefault(_rasterLayerPointMixin);
 
-var _rasterLayerPolyMixin = __webpack_require__(247);
+var _rasterLayerPolyMixin = __webpack_require__(248);
 
 var _rasterLayerPolyMixin2 = _interopRequireDefault(_rasterLayerPolyMixin);
 
-var _rasterLayerHeatmapMixin = __webpack_require__(236);
+var _rasterLayerHeatmapMixin = __webpack_require__(237);
 
 var _rasterLayerHeatmapMixin2 = _interopRequireDefault(_rasterLayerHeatmapMixin);
 
@@ -103802,11 +103817,11 @@ var _rasterLayerLineMixin = __webpack_require__(411);
 
 var _rasterLayerLineMixin2 = _interopRequireDefault(_rasterLayerLineMixin);
 
-var _rasterLayerWindbarbMixin = __webpack_require__(237);
+var _rasterLayerWindbarbMixin = __webpack_require__(238);
 
 var _rasterLayerWindbarbMixin2 = _interopRequireDefault(_rasterLayerWindbarbMixin);
 
-var _rasterLayerMesh2dMixin = __webpack_require__(246);
+var _rasterLayerMesh2dMixin = __webpack_require__(247);
 
 var _rasterLayerMesh2dMixin2 = _interopRequireDefault(_rasterLayerMesh2dMixin);
 
@@ -104435,7 +104450,7 @@ var _d = __webpack_require__(1);
 
 var d3 = _interopRequireWildcard(_d);
 
-var _utilsContour = __webpack_require__(258);
+var _utilsContour = __webpack_require__(259);
 
 function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
 

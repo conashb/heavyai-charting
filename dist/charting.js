@@ -85509,7 +85509,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
     _this5.lastVert = null;
     _this5.lineShape = null;
     _this5.prevVertPos = null;
-    // this.activeIdx = -1
     _this5.startPosAABox = AABox2d.create();
     _this5.timer = null;
 
@@ -85545,7 +85544,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
       this.activeShape = null;
       this.prevVertPos = null;
       AABox2d.initEmpty(this.startPosAABox);
-      // this.activeIdx = -1
     }
   }, {
     key: "isFilterableShape",
@@ -85561,11 +85559,9 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
       if (this.lineShape) {
         if (!this.prevVertPos || Math.abs(mousepos[0] - this.prevVertPos[0]) > 2 || Math.abs(mousepos[1] - this.prevVertPos[1]) > 2) {
           this.prevVertPos = mousepos;
-          // return this.lineShape.appendVert(mouseworldpos)
           this.lineShape.appendVert(mouseworldpos);
         }
       }
-      // return -1
     }
   }, {
     key: "finishShape",
@@ -85579,45 +85575,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
         this.destroy(true);
         this.enableBasemapEvents();
       }
-
-      // const verts = this.lineShape ? this.lineShape.vertsRef : []
-      // const removeLastVert =
-      //   verts.length > 1 &&
-      //   !Point2d.equals(verts[0], verts[verts.length - 1]) &&
-      //   this.lastVert &&
-      //   !Point2d.equals(verts[verts.length - 1], this.lastVert.getPositionRef())
-      // if (verts.length > 2 && (!removeLastVert || verts.length > 3)) {
-      //   // Check if there is a loop in the current verts, remove the last point
-      //   // if so
-      //   if (removeLastVert) {
-      //     verts.pop()
-      //   }
-
-      //   const args = []
-      //   let PolyClass = null
-      //   if (this.useLonLat) {
-      //     PolyClass = LatLonPoly
-      //     args.push(this.drawEngine)
-      //   } else {
-      //     PolyClass = Draw.Poly
-      //   }
-      //   args.push(
-      //     Object.assign(
-      //       {
-      //         verts
-      //       },
-      //       this.defaultStyle
-      //     )
-      //   )
-      //   const poly = new PolyClass(...args)
-      //   this.setupFinalShape(poly)
-
-      //   // clear out all other shapes using our destroy method
-      //   this.destroy()
-      // } else {
-      //   this.destroy()
-      //   this.enableBasemapEvents()
-      // }
     }
   }, {
     key: "mousedownCB",
@@ -85661,7 +85618,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
           this.addShape(this.startVert);
           this.activeShape = this.startVert;
           this.prevVertPos = mousepos;
-          // this.activeIdx = 0
         } else {
           var startpos = this.startVert.getPosition();
           this.drawEngine.unproject(startpos, startpos);
@@ -85671,29 +85627,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
             shapeBuilt = true;
           }
         }
-
-        // else if (!this.lastVert && this.lineShape.numVerts > 1) {
-        //   const verts = this.lineShape.vertsRef
-        //   this.lastVert = new Draw.Point({
-        //     position: verts[1],
-        //     size: 5
-        //   })
-        //   this.addShape(this.lastVert)
-        //   this.activeShape = this.lastVert
-        //   this.activeIdx = 1
-        // } else if (this.lastVert) {
-        //   const startpos = this.startVert.getPosition()
-        //   this.drawEngine.unproject(startpos, startpos)
-        //   AABox2d.initCenterExtents(this.startPosAABox, startpos, [10, 10])
-        //   if (AABox2d.containsPt(this.startPosAABox, mousepos)) {
-        //     this.finishShape()
-        //     shapeBuilt = true
-        //   } else {
-        //     const verts = this.lineShape.vertsRef
-        //     this.lastVert.setPosition(verts[verts.length - 1])
-        //     this.activeShape = this.lastVert
-        //   }
-        // }
 
         if (!shapeBuilt) {
           this.enableBasemapDebounceFunc();
@@ -85719,7 +85652,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
           this.drawEngine.project(_mouseworldpos2, _mousepos2);
 
           if (event.shiftKey) {
-            // if (this.activeIdx === 1) {
             var diff = Vec2d.create();
             var prevmousepos = Point2d.create();
             var verts = this.lineShape.vertsRef;
@@ -85731,32 +85663,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
             Vec2d.scale(diff, transformDir, Vec2d.dot(diff, transformDir));
             Point2d.addVec2(_mousepos2, prevmousepos, diff);
             this.drawEngine.project(_mouseworldpos2, _mousepos2);
-            // } else if (this.activeIdx > 1) {
-            //   const verts = this.lineShape.vertsRef
-            //   const pt1 = Point2d.create()
-            //   this.drawEngine.unproject(pt1, verts[this.activeIdx - 2])
-            //   const pt2 = Point2d.create()
-            //   this.drawEngine.unproject(pt2, verts[this.activeIdx - 1])
-            //   const dir1 = Vec2d.create()
-            //   Point2d.sub(dir1, pt2, pt1)
-            //   Vec2d.normalize(dir1, dir1)
-            //   const dir2 = [0, 0]
-            //   Point2d.sub(dir2, mousepos, pt2)
-            //   // Vec2d.normalize(dir2, dir2)
-            //   let angle = Vec2d.angle(dir1, dir2)
-            //   angle = MathExt.round(angle / MathExt.QUATER_PI) * MathExt.QUATER_PI
-            //   const matrix = Mat2.create()
-            //   Mat2.fromRotation(matrix, angle)
-            //   const transformDir = [0, 0]
-            //   Vec2d.transformMat2(transformDir, dir1, matrix)
-            //   Vec2d.scale(
-            //     transformDir,
-            //     transformDir,
-            //     Vec2d.dot(dir2, transformDir)
-            //   )
-            //   Point2d.addVec2(mousepos, pt2, transformDir)
-            //   this.drawEngine.project(mouseworldpos, mousepos)
-            // }
           }
 
           this.lineShape.setVertPosition(1, _mouseworldpos2);
@@ -99356,7 +99262,11 @@ var CrossSection2dDefinitionObject = function (_PropertiesDefinition) {
      * @type {Number[]}
      */
     _this.cross_section_line_ = [];
-    if (!Array.isArray(obj.crossSectionLine) || obj.crossSectionLine.length !== 2 || !Array.isArray(obj.crossSectionLine[0]) || obj.crossSectionLine[0].length !== 2 || typeof obj.crossSectionLine[0][0] !== "number" || typeof obj.crossSectionLine[0][1] !== "number" || !Array.isArray(obj.crossSectionLine[1]) || obj.crossSectionLine[1].length !== 2 || typeof obj.crossSectionLine[1][0] !== "number" || typeof obj.crossSectionLine[1][1] !== "number") {
+    if (!Array.isArray(obj.crossSectionLine) || obj.crossSectionLine.length !== 2 || !Array.isArray(obj.crossSectionLine[0]) || obj.crossSectionLine[0].length !== 2 || !obj.crossSectionLine[0].every(function (p) {
+      return ["number", "string"].includes(typeof p === "undefined" ? "undefined" : _typeof(p));
+    }) || !Array.isArray(obj.crossSectionLine[1]) || obj.crossSectionLine[1].length !== 2 || !obj.crossSectionLine[1].every(function (p) {
+      return ["number", "string"].includes(typeof p === "undefined" ? "undefined" : _typeof(p));
+    })) {
       throw new Error("Invalid '" + key + "' transform definition. The 'crossSectionLine' property must exist and be an array of two 2d points (i.e. [[0, 1], [1, 2]])");
     }
 

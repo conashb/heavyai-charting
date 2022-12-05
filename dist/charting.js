@@ -61800,9 +61800,12 @@ var LassoToolSetTypes = function () {
    */
   // eslint-disable-next-line no-undef
   function LassoToolSetTypes(value) {
+    var description = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+
     _classCallCheck(this, LassoToolSetTypes);
 
     this.value = value;
+    this.description = description;
   }
 
   // eslint-disable-next-line no-undef
@@ -61830,19 +61833,19 @@ var LassoToolSetTypes = function () {
   }, {
     key: "toString",
     value: function toString() {
-      return "" + this.value;
+      return "" + (this.description !== null ? this.description : this.value);
     }
   }]);
 
   return LassoToolSetTypes;
 }();
 
-LassoToolSetTypes.kCircle = new LassoToolSetTypes(1 << 0);
-LassoToolSetTypes.kPolyLine = new LassoToolSetTypes(1 << 1);
-LassoToolSetTypes.kLasso = new LassoToolSetTypes(1 << 2);
-LassoToolSetTypes.kCrossSection = new LassoToolSetTypes(1 << 3);
-LassoToolSetTypes.kAll = new LassoToolSetTypes(LassoToolSetTypes.kCircle | LassoToolSetTypes.kPolyLine | LassoToolSetTypes.kLasso | LassoToolSetTypes.kCrossSection);
-LassoToolSetTypes.kStandard = new LassoToolSetTypes(LassoToolSetTypes.kCircle | LassoToolSetTypes.kPolyLine | LassoToolSetTypes.kLasso);
+LassoToolSetTypes.kCircle = new LassoToolSetTypes(1 << 0, "circle");
+LassoToolSetTypes.kPolyLine = new LassoToolSetTypes(1 << 1, "polyline");
+LassoToolSetTypes.kLasso = new LassoToolSetTypes(1 << 2, "lasso");
+LassoToolSetTypes.kCrossSection = new LassoToolSetTypes(1 << 3, "cross section");
+LassoToolSetTypes.kAll = new LassoToolSetTypes(LassoToolSetTypes.kCircle | LassoToolSetTypes.kPolyLine | LassoToolSetTypes.kLasso | LassoToolSetTypes.kCrossSection, "all");
+LassoToolSetTypes.kStandard = new LassoToolSetTypes(LassoToolSetTypes.kCircle | LassoToolSetTypes.kPolyLine | LassoToolSetTypes.kLasso, "standard");
 exports.default = LassoToolSetTypes;
 
 /***/ }),
@@ -84698,6 +84701,10 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
+var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
+
+var _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; };
+
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
 var _utilsLatlon = __webpack_require__(40);
@@ -84755,7 +84762,112 @@ var MathExt = Draw.Math;
 var DragEpsilon = 0.1; // this is a screen-space epsilon to validate that drag events are doing something
 // this can be relatively big since we're talking about screen coords
 
+/**
+ * Enum class that defines the different contexts in which a shape handler's destroy() method
+ * might be called. The enum context can be used in ShapeHandler-derived detroy() method to
+ * destroy the appropriate shapes that may have been created by the handler. For example,
+ * temporary shapes may be created while creating a new shape (i.e. a simple circle for each
+ * vertex for visual emphasis). The shape handler may want to only delete the temporary shapes
+ * in its destroy() method and not its primary shape.
+ */
+
+var DestroyType = function () {
+  _createClass(DestroyType, null, [{
+    key: "isCancellableDestroyType",
+
+
+    /**
+     * Returns true if the destroy type is a cancellable type (i.e. cancelled or reset)
+     * @param {*} destroy_type
+     * @return {Boolean}
+     */
+
+
+    /**
+     * Signifies that destroy was called as a result of
+     * the shape handler's parent tool control being
+     * deactivated
+     * @enum
+     */
+    // eslint-disable-next-line no-undef
+
+
+    /**
+     * Signifies that destroy was called as a result of
+     * the shape handler successfully completing a shape
+     * @enum
+     */
+    // eslint-disable-next-line no-undef
+    value: function isCancellableDestroyType(destroy_type) {
+      return destroy_type === DestroyType.kCancelled || destroy_type === DestroyType.kReset;
+    }
+
+    /**
+     * Constructs a new DestroyType enum. Should only be called to instantiate static
+     * items.
+     * @param {Number} value
+     * @param {String} description
+     */
+
+
+    /**
+     * Signifies that destroy was called as the tool being reset
+     * for some reason
+     * @enum
+     */
+    // eslint-disable-next-line no-undef
+
+
+    /**
+     * Signifies that destroy was called as a result of
+     * the shape handler creation being cancelled for some
+     * reason
+     * @enum
+     */
+    // eslint-disable-next-line no-undef
+
+    // NOTE: the below no-undef disabling is due to the outdated nature of
+    // the babel-eslint package and its apparent inappropriate handling of.
+    // static member variables
+
+    /**
+     * Signifies that the DestroyType is undefined.
+     * @enum
+     */
+    // eslint-disable-next-line no-undef
+
+  }]);
+
+  function DestroyType(value, description) {
+    _classCallCheck(this, DestroyType);
+
+    this.value = value;
+    this.description_str = description;
+  }
+
+  _createClass(DestroyType, [{
+    key: "valueOf",
+    value: function valueOf() {
+      return this.value;
+    }
+  }, {
+    key: "toString",
+    value: function toString() {
+      return this.description_str;
+    }
+  }]);
+
+  return DestroyType;
+}();
+
 /* istanbul ignore next */
+
+
+DestroyType.kUndefined = new DestroyType(0, "unefined");
+DestroyType.kCompleted = new DestroyType(1, "completed");
+DestroyType.kCancelled = new DestroyType(2, "cancelled");
+DestroyType.kDeactivated = new DestroyType(3, "deactivated");
+DestroyType.kReset = new DestroyType(4, "reset");
 
 var ShapeHandler = function () {
   function ShapeHandler(parent, drawEngine, chart, buttonGroup, buttonId, defaultStyle, defaultSelectStyle) {
@@ -84782,7 +84894,26 @@ var ShapeHandler = function () {
     this.useLonLat = typeof this.chart.useLonLat === "function" && this.chart.useLonLat();
   }
 
+  /**
+   * @returns {LassoToolSetTypes}
+   */
+
+
   _createClass(ShapeHandler, [{
+    key: "getLassoToolType",
+    value: function getLassoToolType() {
+      (0, _assert2.default)(false, ShapeHandler.name + "::getLassoToolType() needs to be overridden by derived class");
+    }
+  }, {
+    key: "fireEvent",
+    value: function fireEvent(event_signal) {
+      var event_obj = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+
+      this.drawEngine.fire(event_signal, _extends({}, event_obj, {
+        lasso_tool_type: this.getLassoToolType()
+      }));
+    }
+  }, {
     key: "disableBasemapEvents",
     value: function disableBasemapEvents() {
       var options = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
@@ -84805,6 +84936,10 @@ var ShapeHandler = function () {
       shape.registerEvents(Object.values(_lassoEventConstants.LassoShapeEventConstants));
       this.drawEngine.addShape(shape, selectOpts);
       this.drawEngine.moveShapeToTop(shape);
+
+      // now tag the shape to the originating tool, which may be useful
+      // for callback handlers to know
+      shape.lasso_tool_type = this.getLassoToolType();
     }
 
     /**
@@ -84833,6 +84968,10 @@ var ShapeHandler = function () {
       // handler is only run when all the button are deactivated,
       // so need to deactivate the button first, and the select
       // the new shape
+
+      // destroying other, temp shapes first, then notifying
+      // the stop event later
+      this.destroy(DestroyType.kCompleted);
       this.buttonGroup.deactivateButton(this.buttonId);
       if (this.drawEngine.hasShape(shape)) {
         this.drawEngine.selectShape(shape);
@@ -84845,9 +84984,11 @@ var ShapeHandler = function () {
         this.chart.addFilterShape(shape);
       }
 
-      this.drawEngine.fire(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_CREATE, {
+      this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_CREATE, {
         shape: shape
       });
+
+      this.notifyDrawStop(DestroyType.kCompleted);
 
       this.canvas.focus();
     }
@@ -84918,13 +85059,17 @@ var ShapeHandler = function () {
         this.canvas.focus();
 
         this.active = true;
+
+        this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_TOOL_TYPE_ACTIVATED);
       }
     }
   }, {
     key: "deactivate",
     value: function deactivate() {
       if (this.active) {
-        this.destroy();
+        if (this.destroy(DestroyType.kDeactivated)) {
+          this.notifyDrawStop(DestroyType.kDeactivated);
+        }
         document.removeEventListener("mousedown", this.mousedownCB);
         document.removeEventListener("mouseup", this.mouseupCB);
         document.removeEventListener("mousemove", this.mousemoveCB);
@@ -84936,12 +85081,50 @@ var ShapeHandler = function () {
         this.canvas.blur();
 
         this.active = false;
+
+        this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_TOOL_TYPE_DEACTIVATED);
       }
     }
+
+    /**
+     * Called under various contexts to destroy either temporary shapes that might have
+     * been created during the shape draw and optionally destroy the primary shape that
+     * may have been drawn
+     * @param {DestroyType} destroy_type Enum describing the context under which destroy()
+     *                                   was called.
+     */
+    // eslint-disable-next-line no-unused-vars
+
   }, {
     key: "destroy",
-    value: function destroy() {
+    value: function destroy(destroy_type) {
       (0, _assert2.default)(false, ShapeHandler.name + "::destroy() needs to be overridden by derived class");
+    }
+
+    /**
+     * Called to fire a tool-create-ended event signal, using a destroy type to provide
+     * some extra metadata as to why the draw stopped.
+     * @param {DestroyType} destroy_type Enum describing the context under why the draw stopped
+     */
+
+  }, {
+    key: "notifyDrawStop",
+    value: function notifyDrawStop(destroy_type) {
+      this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_TOOL_DRAW_ENDED, {
+        ended_reason: destroy_type.toString()
+      });
+    }
+
+    /**
+     * Should be called when a shape draw is cancelled for some reason
+     */
+
+  }, {
+    key: "cancelDraw",
+    value: function cancelDraw() {
+      if (this.destroy(DestroyType.kCancelled)) {
+        this.notifyDrawStop(DestroyType.kCancelled);
+      }
     }
   }]);
 
@@ -84968,8 +85151,15 @@ var CircleShapeHandler = function (_ShapeHandler) {
     _this.timer = null;
     return _this;
   }
+  // eslint-disable-next-line no-undef
+
 
   _createClass(CircleShapeHandler, [{
+    key: "getLassoToolType",
+    value: function getLassoToolType() {
+      return CircleShapeHandler.lasso_tool_type;
+    }
+  }, {
     key: "deactivateShape",
     value: function deactivateShape() {
       if (this.activeShape) {
@@ -84992,24 +85182,35 @@ var CircleShapeHandler = function (_ShapeHandler) {
             shape.radius = Math.min(projDims[0], projDims[1]);
           }
         }
-        // need to unset the active shape here first
-        // before calling setupFinalShape, because
-        // inside that call it's going to call destroy()
-        this.activeShape = null;
         shape.setStyle(this.defaultStyle);
         this.setupFinalShape(shape);
       }
     }
+
+    /**
+     * Called under various contexts to destroy either temporary shapes that might have
+     * been created during the shape draw and optionally destroy the primary shape that
+     * may have been drawn
+     * @param {DestroyType} destroy_type Enum describing the context under which destroy()
+     *                                   was called.
+     * @returns {Boolean} returrns true if one or more shapes were deleted as part of the destroy
+     */
+
   }, {
     key: "destroy",
-    value: function destroy() {
-      if (this.activeShape) {
-        this.drawEngine.deleteShape(this.activeShape);
-        this.drawEngine.fire(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
-          shape: this.activeShape
-        });
-        this.activeShape = null;
+    value: function destroy(destroy_type) {
+      var is_shape_deleted = false;
+      if (DestroyType.isCancellableDestroyType(destroy_type)) {
+        if (this.activeShape) {
+          this.drawEngine.deleteShape(this.activeShape);
+          this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
+            shape: this.activeShape
+          });
+          this.activeShape = null;
+          is_shape_deleted = true;
+        }
       }
+      return is_shape_deleted;
     }
   }, {
     key: "mousedownCB",
@@ -85044,6 +85245,7 @@ var CircleShapeHandler = function (_ShapeHandler) {
       }
       this.canvas.focus();
       this.addShape(this.activeShape, selectOpts);
+      this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_TOOL_DRAW_STARTED);
       event.stopImmediatePropagation();
       event.preventDefault();
     }
@@ -85084,7 +85286,7 @@ var CircleShapeHandler = function (_ShapeHandler) {
     key: "keydownCB",
     value: function keydownCB(event) {
       if (event.key === "Escape" || event.code === "Escape" || event.keyCode === 27) {
-        this.destroy();
+        this.cancelDraw();
         this.enableBasemapEvents();
       }
     }
@@ -85095,6 +85297,8 @@ var CircleShapeHandler = function (_ShapeHandler) {
 
 /* istanbul ignore next */
 
+
+CircleShapeHandler.lasso_tool_type = _lassoToolSetTypes2.default.kCircle;
 
 var PolylineShapeHandler = function (_ShapeHandler2) {
   _inherits(PolylineShapeHandler, _ShapeHandler2);
@@ -85121,31 +85325,61 @@ var PolylineShapeHandler = function (_ShapeHandler2) {
     }, 100);
     return _this2;
   }
+  // eslint-disable-next-line no-undef
+
 
   _createClass(PolylineShapeHandler, [{
+    key: "getLassoToolType",
+    value: function getLassoToolType() {
+      return PolylineShapeHandler.lasso_tool_type;
+    }
+
+    /**
+     * Called under various contexts to destroy either temporary shapes that might have
+     * been created during the shape draw and optionally destroy the primary shape that
+     * may have been drawn
+     * @param {DestroyType} destroy_type Enum describing the context under which destroy()
+     *                                   was called.
+     * @returns {Boolean} returns true if one or more shapes were deleted as part of the destroy
+     */
+
+  }, {
     key: "destroy",
-    value: function destroy() {
+    value: function destroy(destroy_type) {
+      var is_shape_deleted = false;
       if (this.startVert) {
         this.drawEngine.deleteShape(this.startVert);
+        this.startVert = null;
+        is_shape_deleted = true;
       }
       if (this.lastVert) {
         this.drawEngine.deleteShape(this.lastVert);
+        this.lastVert = null;
+        is_shape_deleted = true;
       }
       if (this.lineShape) {
         this.drawEngine.deleteShape(this.lineShape);
+        this.lineShape = null;
+        is_shape_deleted = true;
       }
 
-      if (this.polyShape) {
-        this.drawEngine.deleteShape(this.polyShape);
-        this.drawEngine.fire(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
-          shape: this.polyShape
-        });
+      if (DestroyType.isCancellableDestroyType(destroy_type)) {
+        if (this.polyShape) {
+          this.drawEngine.deleteShape(this.polyShape);
+          this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
+            shape: this.polyShape
+          });
+          this.polyShape = null;
+          is_shape_deleted = true;
+        }
       }
 
-      this.startVert = this.lastVert = this.lineShape = this.activeShape = this.prevVertPos = this.polyShape = null;
       AABox2d.initEmpty(this.startPosAABox);
+      this.prevVertPos = null;
       this.activeShape = null;
       this.activeIdx = -1;
+
+      return is_shape_deleted;
     }
   }, {
     key: "appendVertex",
@@ -85182,18 +85416,10 @@ var PolylineShapeHandler = function (_ShapeHandler2) {
           verts: verts
         }, this.defaultStyle));
 
-        // NOTE: we're intentionally avoiding setting this.polyShape
-        // here and instead doing it at the end of this if clause because
-        // this.polyShape is checked to be deleted in the destroy() call
-        var poly = new (Function.prototype.bind.apply(PolyClass, [null].concat(args)))();
-        this.setupFinalShape(poly);
-
-        // clear out all other shapes using our destroy method
-        this.destroy();
-
-        this.polyShape = poly;
+        this.polyShape = new (Function.prototype.bind.apply(PolyClass, [null].concat(args)))();
+        this.setupFinalShape(this.polyShape);
       } else {
-        this.destroy();
+        this.cancelDraw();
         this.enableBasemapEvents();
       }
     }
@@ -85231,6 +85457,8 @@ var PolylineShapeHandler = function (_ShapeHandler2) {
           this.activeShape = this.startVert;
           this.prevVertPos = mousepos;
           this.activeIdx = 0;
+
+          this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_TOOL_DRAW_STARTED);
         } else if (!this.lastVert && this.lineShape.numVerts > 1) {
           var verts = this.lineShape.vertsRef;
           this.lastVert = new Draw.Point({
@@ -85339,7 +85567,7 @@ var PolylineShapeHandler = function (_ShapeHandler2) {
     key: "keydownCB",
     value: function keydownCB(event) {
       if (event.key === "Escape" || event.code === "Escape" || event.keyCode === 27) {
-        this.destroy();
+        this.cancelDraw();
         this.enableBasemapEvents();
       } else if (event.key === "Enter" || event.code === "Enter" || event.code === "NumpadEnter" || event.keyCode === 13) {
         this.finishShape();
@@ -85352,6 +85580,8 @@ var PolylineShapeHandler = function (_ShapeHandler2) {
 
 /* istanbul ignore next */
 
+
+PolylineShapeHandler.lasso_tool_type = _lassoToolSetTypes2.default.kPolyLine;
 
 var LassoShapeHandler = function (_ShapeHandler3) {
   _inherits(LassoShapeHandler, _ShapeHandler3);
@@ -85367,24 +85597,47 @@ var LassoShapeHandler = function (_ShapeHandler3) {
     _this3.lastWorldPos = null;
     return _this3;
   }
+  // eslint-disable-next-line no-undef
+
 
   _createClass(LassoShapeHandler, [{
+    key: "getLassoToolType",
+    value: function getLassoToolType() {
+      return LassoShapeHandler.lasso_tool_type;
+    }
+
+    /**
+     * Called under various contexts to destroy either temporary shapes that might have
+     * been created during the shape draw and optionally destroy the primary shape that
+     * may have been drawn
+     * @param {DestroyType} destroy_type Enum describing the context under which destroy()
+     *                                   was called.
+     * @returns {Boolean} returns true if one or more shapes were deleted as a result of the destroy call
+     */
+
+  }, {
     key: "destroy",
-    value: function destroy() {
+    value: function destroy(destroy_type) {
+      var is_shape_deleted = false;
       if (this.activeShape) {
         this.drawEngine.deleteShape(this.activeShape);
         this.activeShape = null;
+        is_shape_deleted = true;
       }
 
-      if (this.polyShape) {
-        this.drawEngine.deleteShape(this.polyShape);
-        this.drawEngine.fire(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
-          shape: this.polyShape
-        });
-        this.polyShape = null;
+      if (DestroyType.isCancellableDestroyType(destroy_type)) {
+        if (this.polyShape) {
+          this.drawEngine.deleteShape(this.polyShape);
+          this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
+            shape: this.polyShape
+          });
+          this.polyShape = null;
+          is_shape_deleted = true;
+        }
       }
 
       this.lastPos = this.lastWorldPos = null;
+      return is_shape_deleted;
     }
   }, {
     key: "mousedownCB",
@@ -85398,6 +85651,7 @@ var LassoShapeHandler = function (_ShapeHandler3) {
       this.lastPos = this.getRelativeMousePosFromEvent(event);
       this.lastWorldPos = Point2d.create(0, 0);
       this.drawEngine.project(this.lastWorldPos, this.lastPos);
+      this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_TOOL_DRAW_STARTED);
       event.preventDefault();
     }
   }, {
@@ -85405,10 +85659,7 @@ var LassoShapeHandler = function (_ShapeHandler3) {
     value: function mousemoveCB(event) {
       if (!this.isMouseEventInCanvas(event)) {
         if (this.activeShape) {
-          this.drawEngine.deleteShape(this.activeShape);
-          this.activeShape = null;
-          this.lastPos = null;
-          this.lastWorldPos = null;
+          this.cancelDraw();
           this.enableBasemapEvents();
         }
         return;
@@ -85459,8 +85710,9 @@ var LassoShapeHandler = function (_ShapeHandler3) {
 
         if (newverts.length < 3) {
           _logger.logger.warn("The resulting lasso shape is a point or a straight line. Cannot build a polygon from it. Please try again");
-          this.drawEngine.deleteShape(this.activeShape);
-          this.activeShape = null;
+          if (this.destroy(DestroyType.kReset)) {
+            this.notifyDrawStop(DestroyType.kReset);
+          }
         } else {
           var args = [];
           var PolyClass = null;
@@ -85473,10 +85725,8 @@ var LassoShapeHandler = function (_ShapeHandler3) {
           args.push(Object.assign({
             verts: newverts
           }, this.defaultStyle));
-          var poly = new (Function.prototype.bind.apply(PolyClass, [null].concat(args)))();
-          this.drawEngine.deleteShape(this.activeShape);
-          this.setupFinalShape(poly);
-          this.polyShape = poly;
+          this.polyShape = new (Function.prototype.bind.apply(PolyClass, [null].concat(args)))();
+          this.setupFinalShape(this.polyShape);
           event.preventDefault();
         }
       }
@@ -85487,7 +85737,7 @@ var LassoShapeHandler = function (_ShapeHandler3) {
     key: "keydownCB",
     value: function keydownCB(event) {
       if (event.key === "Escape" || event.code === "Escape" || event.keyCode === 27) {
-        this.destroy();
+        this.cancelDraw();
         this.enableBasemapEvents();
       }
     }
@@ -85495,6 +85745,8 @@ var LassoShapeHandler = function (_ShapeHandler3) {
 
   return LassoShapeHandler;
 }(ShapeHandler);
+
+LassoShapeHandler.lasso_tool_type = _lassoToolSetTypes2.default.kLasso;
 
 var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
   _inherits(CrossSectionLineShapeHandler, _ShapeHandler4);
@@ -85519,31 +85771,55 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
     }, 100);
     return _this5;
   }
+  // eslint-disable-next-line no-undef
+
 
   _createClass(CrossSectionLineShapeHandler, [{
-    key: "destroy",
-    value: function destroy() {
-      var destroy_line = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
+    key: "getLassoToolType",
+    value: function getLassoToolType() {
+      return CrossSectionLineShapeHandler.lasso_tool_type;
+    }
 
+    /**
+     * Called under various contexts to destroy either temporary shapes that might have
+     * been created during the shape draw and optionally destroy the primary shape that
+     * may have been drawn
+     * @param {DestroyType} destroy_type Enum describing the context under which destroy()
+     *                                   was called.
+     * @returns {Boolean} returns true if one or more shapes were deleted as part of the destroy
+     */
+
+  }, {
+    key: "destroy",
+    value: function destroy(destroy_type) {
+      var is_shape_deleted = false;
       if (this.startVert) {
         this.drawEngine.deleteShape(this.startVert);
+        this.startVert = null;
+        is_shape_deleted = true;
       }
       if (this.lastVert) {
         this.drawEngine.deleteShape(this.lastVert);
-      }
-      if (this.lineShape && destroy_line) {
-        this.drawEngine.deleteShape(this.lineShape);
-        this.drawEngine.fire(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
-          shape: this.lineShape
-        });
-        this.lineShape = null;
+        this.lastVert = null;
+        is_shape_deleted = true;
       }
 
-      this.startVert = null;
-      this.lastVert = null;
+      if (DestroyType.isCancellableDestroyType(destroy_type)) {
+        if (this.lineShape) {
+          this.drawEngine.deleteShape(this.lineShape);
+          this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_SHAPE_DESTROY, {
+            shape: this.lineShape
+          });
+          this.lineShape = null;
+          is_shape_deleted = true;
+        }
+      }
+
       this.activeShape = null;
       this.prevVertPos = null;
       AABox2d.initEmpty(this.startPosAABox);
+
+      return is_shape_deleted;
     }
   }, {
     key: "isFilterableShape",
@@ -85568,11 +85844,12 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
     value: function finishShape() {
       if (this.lineShape.numVerts > 1) {
         this.lineShape.setStyle(this.defaultStyle);
+        // tag the line shape as finished useful for
+        // logic elsewhere
+        this.lineShape.is_create_finished = true;
         this.setupFinalShape(this.lineShape);
-        // clear out all other shapes using our destroy method
-        this.destroy(false);
       } else {
-        this.destroy(true);
+        this.cancelDraw();
         this.enableBasemapEvents();
       }
     }
@@ -85598,6 +85875,18 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
         this.drawEngine.project(mouseworldpos, mousepos);
 
         if (!this.startVert) {
+          // fire tool start event signal. This should be done
+          // before the destroy below to allow users the ability
+          // to check whether a shape-destroy signal is the result
+          // of a new shape create, if they need that level of control
+          this.fireEvent(_lassoEventConstants.LassoGlobalEventConstants.LASSO_TOOL_DRAW_STARTED);
+
+          // call destroy to clear out any previously existing
+          // lines as there can only be one cross-section line
+          // at a time.
+          // NOTE: not firing a LASSO_TOOL_DRAW_ENDED event signal here
+          this.destroy(DestroyType.kReset);
+
           var args = [];
           var PolyLineClass = null;
           if (this.useLonLat) {
@@ -85610,6 +85899,11 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
             verts: [mouseworldpos]
           }, this.defaultSelectStyle));
           this.lineShape = new (Function.prototype.bind.apply(PolyLineClass, [null].concat(args)))();
+          // add a tag to the lineShape to determine if it is complete
+          // or incomplete (still being created)
+          // This will be set to true in the finishShape() method
+          this.lineShape.is_create_finished = false;
+
           this.addShape(this.lineShape);
           this.startVert = new Draw.Point({
             position: mouseworldpos,
@@ -85632,7 +85926,6 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
           this.enableBasemapDebounceFunc();
           this.canvas.focus();
           this.activeShape = null;
-          // this.activeIdx = -1
         }
         event.preventDefault();
       }
@@ -85640,7 +85933,7 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
   }, {
     key: "mousemoveCB",
     value: function mousemoveCB(event) {
-      if (this.lineShape) {
+      if (this.lineShape && !this.lineShape.is_create_finished) {
         if (this.lineShape.numVerts === 1) {
           var mousepos = this.getRelativeMousePosFromEvent(event);
           var mouseworldpos = Point2d.create(0, 0);
@@ -85684,7 +85977,7 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
     key: "keydownCB",
     value: function keydownCB(event) {
       if (event.key === "Escape" || event.code === "Escape" || event.keyCode === 27) {
-        this.destroy(true);
+        this.cancelDraw();
         this.enableBasemapEvents();
       } else if (event.key === "Enter" || event.code === "Enter" || event.code === "NumpadEnter" || event.keyCode === 13) {
         this.finishShape();
@@ -85697,6 +85990,8 @@ var CrossSectionLineShapeHandler = function (_ShapeHandler4) {
 
 /* istanbul ignore next */
 
+
+CrossSectionLineShapeHandler.lasso_tool_type = _lassoToolSetTypes2.default.kCrossSection;
 
 var LassoButtonGroupController = function () {
   function LassoButtonGroupController(parentContainer, parentChart, parentDrawEngine, defaultStyle, defaultSelectStyle) {
@@ -85994,22 +86289,46 @@ var LassoButtonGroupController = function () {
         context._handlers.push(context._createButtonControl(handler_id_string, handler_class, defaultStyle, defaultSelectStyle));
       };
 
-      if (lassoToolSetTypes & _lassoToolSetTypes2.default.kCircle) {
-        add_handler("circle", CircleShapeHandler);
-      }
-      if (lassoToolSetTypes & _lassoToolSetTypes2.default.kPolyLine) {
-        add_handler("polyline", PolylineShapeHandler);
-      }
-      if (lassoToolSetTypes & _lassoToolSetTypes2.default.kLasso) {
-        add_handler("lasso", LassoShapeHandler);
-      }
-      if (lassoToolSetTypes & _lassoToolSetTypes2.default.kCrossSection) {
-        add_handler("CrossSection", CrossSectionLineShapeHandler);
+      var available_lasso_tools = {
+        circle: CircleShapeHandler,
+        polyline: PolylineShapeHandler,
+        lasso: LassoShapeHandler,
+        CrossSection: CrossSectionLineShapeHandler
+      };
+
+      var _iteratorNormalCompletion = true;
+      var _didIteratorError = false;
+      var _iteratorError = undefined;
+
+      try {
+        for (var _iterator = Object.entries(available_lasso_tools)[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
+          var _step$value = _slicedToArray(_step.value, 2),
+              lasso_tool_name = _step$value[0],
+              lasso_tool_class = _step$value[1];
+
+          if (lassoToolSetTypes & lasso_tool_class.lasso_tool_type) {
+            add_handler(lasso_tool_name, lasso_tool_class);
+          }
+        }
+
+        // NOTE: the canvas dom element needs to have a "tabindex" set to have
+        // focusability, and best to have "outline: none" as part
+        // of its style so an outline isn't shown when focused
+      } catch (err) {
+        _didIteratorError = true;
+        _iteratorError = err;
+      } finally {
+        try {
+          if (!_iteratorNormalCompletion && _iterator.return) {
+            _iterator.return();
+          }
+        } finally {
+          if (_didIteratorError) {
+            throw _iteratorError;
+          }
+        }
       }
 
-      // NOTE: the canvas dom element needs to have a "tabindex" set to have
-      // focusability, and best to have "outline: none" as part
-      // of its style so an outline isn't shown when focused
       canvas.addEventListener("keydown", this._keyboardCB);
 
       this._controlsInitted = true;
@@ -87228,6 +87547,31 @@ var LassoShapeEventConstants = exports.LassoShapeEventConstants = {
 };
 
 var LassoGlobalEventConstants = exports.LassoGlobalEventConstants = {
+  /**
+   * triggered when a new lasso tool is activated by pressing its
+   * corresponding button in the lasso tool set ui
+   */
+  LASSO_TOOL_TYPE_ACTIVATED: "lasso:tool:activated",
+
+  /**
+   * triggered when a lasso tool is deactivated. This can happen
+   * when a shape finishes drawing, when a user cancels a drawing
+   * (via esc key) or when the user clicks on its corresponding button
+   * in the lasso tool set ui to manually deactivate it.
+   */
+  LASSO_TOOL_TYPE_DEACTIVATED: "lasso:tool:deactivated",
+
+  /**
+   * triggered when a new shape is being drawn via a lasso tool
+   */
+  LASSO_TOOL_DRAW_STARTED: "lasso:tool:draw:started",
+
+  /**
+   * triggered when a new shape draw ends for some reason,
+   * either the shape is successfully completed, or cancelled
+   */
+  LASSO_TOOL_DRAW_ENDED: "lasso:tool:draw:ended",
+
   /**
    * triggered when a new lasso shape is created
    */

@@ -67201,12 +67201,9 @@ function rasterLayerPolyMixin(_layer) {
 
     var state = _layer.getState();
     var data = state && state.data && state.data.length ? state.data[0] : null;
-    if ((0, _utilsContour.isContourType)(state) && data) {
-      var table = data.table;
-      var isGeoPoint = data.is_geo_point_type;
-      var latField = isGeoPoint ? "ST_Y(" + table + "." + data.lat_field + ")" : table + "." + data.lat_field;
-      var lonField = isGeoPoint ? "ST_X" + data.lon_field : table + "." + data.lon_field;
-      bboxFilter = lonField + " >= " + mapBounds._sw.lng + " AND " + lonField + " <= " + mapBounds._ne.lng + " AND " + latField + " >= " + mapBounds._sw.lat + " AND " + latField + " <= " + mapBounds._ne.lat;
+    if ((0, _utilsContour.isContourType)(state)) {
+      (0, _utilsContour.validateContourState)(state);
+      bboxFilter = (0, _utilsContour.getContourBoundingBox)(data, mapBounds);
     } else {
       var columnExpr = state.encoding.geoTable + "." + state.encoding.geocol;
       bboxFilter = "ST_XMax(" + columnExpr + ") >= " + mapBounds._sw.lng + " AND ST_XMin(" + columnExpr + ") <= " + mapBounds._ne.lng + " AND ST_YMax(" + columnExpr + ") >= " + mapBounds._sw.lat + " AND ST_YMin(" + columnExpr + ") <= " + mapBounds._ne.lat;
@@ -70176,7 +70173,7 @@ function defineNameProp(obj, nameValue) {
 Object.defineProperty(exports, "__esModule", {
   value: true
 });
-exports.validateContourState = exports.getContourScales = exports.getContourMarks = exports.buildContourSQL = exports.isContourType = exports.CONTOUR_STROKE_WIDTH_SCALE = exports.CONTOUR_COLOR_SCALE = exports.CONTOUR_TYPE = undefined;
+exports.getContourBoundingBox = exports.validateContourState = exports.getContourScales = exports.getContourMarks = exports.buildContourSQL = exports.isContourType = exports.CONTOUR_STROKE_WIDTH_SCALE = exports.CONTOUR_COLOR_SCALE = exports.CONTOUR_TYPE = undefined;
 
 var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
 
@@ -70350,6 +70347,18 @@ var validateContourState = exports.validateContourState = function validateConto
   if (intervals.major % intervals.minor !== 0) {
     throw new Error("Minor interval must be a proper divisor of the major interval");
   }
+  if (!data.hasOwnProperty("lat_field") || !data.hasOwnProperty("lon_field")) {
+    throw new Error("Latitude and Longitude fields must be provided in data array");
+  }
+};
+
+var getContourBoundingBox = exports.getContourBoundingBox = function getContourBoundingBox(data, mapBounds) {
+  var table = data.table;
+  var isGeoPoint = data.is_geo_point_type;
+  var latField = isGeoPoint ? "(ST_Y(" + table + "." + data.lat_field + "))" : "(" + table + "." + data.lat_field + ")";
+  var lonField = isGeoPoint ? "(ST_X(" + table + "." + data.lon_field + "))" : "(" + table + "." + data.lon_field + ")";
+  var bboxFilter = lonField + " >= " + mapBounds._sw.lng + " AND " + lonField + " <= " + mapBounds._ne.lng + " AND " + latField + " >= " + mapBounds._sw.lat + " AND " + latField + " <= " + mapBounds._ne.lat;
+  return bboxFilter;
 };
 
 /***/ }),
@@ -104751,7 +104760,8 @@ function rasterLayerLineMixin(_layer) {
   };
 
   _layer.__genVega = function (_ref) {
-    var table = _ref.table,
+    var chart = _ref.chart,
+        table = _ref.table,
         filter = _ref.filter,
         lastFilteredSize = _ref.lastFilteredSize,
         globalFilter = _ref.globalFilter,
@@ -104772,6 +104782,11 @@ function rasterLayerLineMixin(_layer) {
       (0, _utilsContour.validateContourState)(state);
       var filterTransforms = _layer.getTransforms(table, filter, globalFilter, state, lastFilteredSize).filter(function (f) {
         return f.type === "filter";
+      });
+      var bboxFilter = (0, _utilsContour.getContourBoundingBox)(state.data[0], chart.map().getBounds());
+      filterTransforms.push({
+        type: "filter",
+        expr: bboxFilter
       });
       sql = (0, _utilsContour.buildContourSQL)({
         state: state,
@@ -104881,6 +104896,7 @@ function rasterLayerLineMixin(_layer) {
     }
 
     _vega = _layer.__genVega({
+      chart: chart,
       layerName: layerName,
       table: _layer.crossfilter().getTable()[0],
       filter: _layer.crossfilter().getFilterString(layerName),

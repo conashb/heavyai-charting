@@ -91842,8 +91842,9 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
           var scale_idx = _materializedVegaSpec.scales.findIndex(function (scale) {
             return scale.name === name;
           });
-          (0, _assert2.default)(scale_idx >= 0);
-          _materializedVegaSpec.scales[scale_idx] = scale_definition;
+          if (scale_idx >= 0) {
+            _materializedVegaSpec.scales[scale_idx] = scale_definition;
+          }
         });
       }
     }

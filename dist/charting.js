@@ -67031,7 +67031,7 @@ function rasterLayerPolyMixin(_layer) {
       }).filter(function (f) {
         return f.type === "filter";
       });
-      var sql = (0, _utilsContour.buildContourSQL)({
+      var sql = (0, _utilsContour.buildOptimizedContourSQL)({
         state: state,
         filterTransforms: filterTransforms,
         isPolygons: true
@@ -70174,7 +70174,7 @@ function defineNameProp(obj, nameValue) {
 Object.defineProperty(exports, "__esModule", {
   value: true
 });
-exports.getContourBoundingBox = exports.validateContourState = exports.getContourScales = exports.getContourMarks = exports.buildContourSQL = exports.isContourType = exports.CONTOUR_STROKE_WIDTH_SCALE = exports.CONTOUR_COLOR_SCALE = exports.CONTOUR_TYPE = undefined;
+exports.getContourBoundingBox = exports.validateContourState = exports.getContourScales = exports.getContourMarks = exports.buildContourSQL = exports.buildOptimizedContourSQL = exports.isContourType = exports.CONTOUR_STROKE_WIDTH_SCALE = exports.CONTOUR_COLOR_SCALE = exports.CONTOUR_TYPE = undefined;
 
 var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
 
@@ -70211,7 +70211,7 @@ var buildParamsSQL = function buildParamsSQL() {
   }, []).join(", ");
 };
 
-var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3) {
+var buildOptimizedContourSQL = exports.buildOptimizedContourSQL = function buildOptimizedContourSQL(_ref3) {
   var state = _ref3.state,
       _ref3$filterTransform = _ref3.filterTransforms,
       filterTransforms = _ref3$filterTransform === undefined ? [] : _ref3$filterTransform,
@@ -70269,6 +70269,87 @@ var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3) 
   var rasterSelectFilter = validRasterTransforms.length ? "where " + validRasterTransforms.map(function (ft) {
     return ft.expr;
   }).join(" AND ") : "";
+
+  var BASE_MULTIPLIER = 100000.0;
+  var multiplier = Number.parseFloat(1 / Math.round(BASE_MULTIPLIER * 2.0 / bin_dim_meters)).toFixed(10);
+
+  var latFieldParsed = is_geo_point_type ? "ST_Y(" + lat_field + ")" : lat_field;
+  var lonFieldParsed = is_geo_point_type ? "ST_X(" + lon_field + ")" : lon_field;
+  // Aggregates rounded lat/lng
+  var groupedQuery = "select\n    cast((" + lonFieldParsed + ") / " + multiplier + " as int) as lon_int,\n    cast((" + latFieldParsed + ") / " + multiplier + " as int) as lat_int,\n    avg(" + contour_value_field + ") as " + contour_value_field + "\n  from\n    " + table + "\n    " + rasterSelectFilter + "\n  group by lon_int, lat_int\n  ";
+
+  // Converts rounded and grouped lat/lngs back to double values
+  var rasterSelect = "select cast(lon_int * " + multiplier + " as double) as " + lon_field + ", cast(lat_int * " + multiplier + " as double) as " + lat_field + ",  " + contour_value_field + " from (" + groupedQuery + ")";
+
+  // Transform params object into 'param_name' => 'param_value', ... for sql query
+  var contourParamsSQL = buildParamsSQL(contourParams);
+
+  var geometryColumn = isPolygons ? "contour_polygons" : "contour_lines";
+  var contourLineCase = "CASE mod(cast(contour_values as int), " + majorInterval + ") WHEN 0 THEN 1 ELSE 0 END as " + isMajorFieldName + " ";
+  var contourTableFunction = isPolygons ? "tf_raster_contour_polygons" : "tf_raster_contour_lines";
+
+  var sql = "select \n    " + geometryColumn + ", \n    contour_values" + (isPolygons ? "" : ",") + "\n    " + (isPolygons ? "" : contourLineCase) + "\n  from table(\n    " + contourTableFunction + "(\n      raster => cursor(" + rasterSelect + "), " + contourParamsSQL + "\n    )\n  )";
+  return sql;
+};
+
+var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref4) {
+  var state = _ref4.state,
+      _ref4$filterTransform = _ref4.filterTransforms,
+      filterTransforms = _ref4$filterTransform === undefined ? [] : _ref4$filterTransform,
+      _ref4$isPolygons = _ref4.isPolygons,
+      isPolygons = _ref4$isPolygons === undefined ? false : _ref4$isPolygons;
+
+  if (!isContourType(state)) {
+    throw new Error("Error generating SQL, attempting to generate contour layer sql for a non contour layer");
+  }
+  var data = state.data[0];
+  var table = data.table,
+      _data$agg_type2 = data.agg_type,
+      agg_type = _data$agg_type2 === undefined ? "AVG" : _data$agg_type2,
+      _data$fill_agg_type2 = data.fill_agg_type,
+      fill_agg_type = _data$fill_agg_type2 === undefined ? "AVG" : _data$fill_agg_type2,
+      _data$bin_dim_meters2 = data.bin_dim_meters,
+      bin_dim_meters = _data$bin_dim_meters2 === undefined ? 180 : _data$bin_dim_meters2,
+      _data$contour_offset2 = data.contour_offset,
+      contour_offset = _data$contour_offset2 === undefined ? 0.0 : _data$contour_offset2,
+      _data$neighborhood_fi2 = data.neighborhood_fill_radius,
+      neighborhood_fill_radius = _data$neighborhood_fi2 === undefined ? 0.0 : _data$neighborhood_fi2,
+      _data$fill_only_nulls2 = data.fill_only_nulls,
+      fill_only_nulls = _data$fill_only_nulls2 === undefined ? false : _data$fill_only_nulls2,
+      _data$flip_latitude2 = data.flip_latitude,
+      flip_latitude = _data$flip_latitude2 === undefined ? false : _data$flip_latitude2,
+      _data$contour_value_f2 = data.contour_value_field,
+      contour_value_field = _data$contour_value_f2 === undefined ? "z" : _data$contour_value_f2,
+      _data$lat_field2 = data.lat_field,
+      lat_field = _data$lat_field2 === undefined ? "raster_lat" : _data$lat_field2,
+      _data$lon_field2 = data.lon_field,
+      lon_field = _data$lon_field2 === undefined ? "raster_lon" : _data$lon_field2,
+      _data$is_geo_point_ty2 = data.is_geo_point_type,
+      is_geo_point_type = _data$is_geo_point_ty2 === undefined ? false : _data$is_geo_point_ty2,
+      intervals = data.intervals;
+  var _intervals$isMajorFie2 = intervals.isMajorFieldName,
+      isMajorFieldName = _intervals$isMajorFie2 === undefined ? "is_major" : _intervals$isMajorFie2,
+      minorInterval = intervals.minor,
+      majorInterval = intervals.major;
+
+
+  var contourParams = {
+    contour_interval: minorInterval,
+    agg_type: agg_type,
+    fill_agg_type: fill_agg_type,
+    bin_dim_meters: bin_dim_meters,
+    contour_offset: contour_offset,
+    neighborhood_fill_radius: neighborhood_fill_radius,
+    fill_only_nulls: fill_only_nulls,
+    flip_latitude: flip_latitude
+  };
+
+  var validRasterTransforms = filterTransforms.filter(function (ft) {
+    return ft && ft.expr;
+  });
+  var rasterSelectFilter = validRasterTransforms.length ? "where " + validRasterTransforms.map(function (ft) {
+    return ft.expr;
+  }).join(" AND ") : "";
   var rasterSelect = is_geo_point_type ? "select ST_X(" + lon_field + "), ST_Y(" + lat_field + "),  " + contour_value_field + " from " + table + " " + rasterSelectFilter : "select " + lon_field + ", " + lat_field + ",  " + contour_value_field + " from " + table + " " + rasterSelectFilter;
 
   // Transform params object into 'param_name' => 'param_value', ... for sql query
@@ -70279,6 +70360,7 @@ var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref3) 
   var contourLineCase = "CASE mod(cast(contour_values as int), " + majorInterval + ") WHEN 0 THEN 1 ELSE 0 END as " + isMajorFieldName + " ";
   var contourTableFunction = isPolygons ? "tf_raster_contour_polygons" : "tf_raster_contour_lines";
   var sql = "select \n    " + geometryColumn + ", \n    contour_values" + (isPolygons ? "" : ",") + "\n    " + (isPolygons ? "" : contourLineCase) + "\n  from table(\n    " + contourTableFunction + "(\n      raster => cursor(" + rasterSelect + "), " + contourParamsSQL + "\n    )\n  )";
+
   return sql;
 };
 
@@ -70308,10 +70390,10 @@ var getContourMarks = exports.getContourMarks = function getContourMarks(layerNa
   }];
 };
 
-var getContourScales = exports.getContourScales = function getContourScales(_ref4) {
-  var strokeWidth = _ref4.strokeWidth,
-      opacity = _ref4.opacity,
-      color = _ref4.color;
+var getContourScales = exports.getContourScales = function getContourScales(_ref5) {
+  var strokeWidth = _ref5.strokeWidth,
+      opacity = _ref5.opacity,
+      color = _ref5.color;
 
   var _opacity$scale$range = _slicedToArray(opacity.scale.range, 2),
       minorOpacity = _opacity$scale$range[0],
@@ -104789,7 +104871,7 @@ function rasterLayerLineMixin(_layer) {
         type: "filter",
         expr: bboxFilter
       });
-      sql = (0, _utilsContour.buildContourSQL)({
+      sql = (0, _utilsContour.buildOptimizedContourSQL)({
         state: state,
         filterTransforms: filterTransforms
       });

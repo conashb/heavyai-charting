@@ -67093,7 +67093,8 @@ function rasterLayerPolyMixin(_layer) {
         domain: state.encoding.color.domain,
         range: state.encoding.color.range.map(function (c) {
           return (0, _utilsVega.adjustOpacity)(c, state.encoding.color.opacity);
-        })
+        }),
+        clamp: Boolean(state.encoding.color.clamp)
       });
     } else {
       var _getPolygonScale = getPolygonScale({

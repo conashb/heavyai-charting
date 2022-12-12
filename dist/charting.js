@@ -70237,12 +70237,9 @@ var buildOptimizedContourSQL = exports.buildOptimizedContourSQL = function build
       fill_only_nulls = _data$fill_only_nulls === undefined ? false : _data$fill_only_nulls,
       _data$flip_latitude = data.flip_latitude,
       flip_latitude = _data$flip_latitude === undefined ? false : _data$flip_latitude,
-      _data$contour_value_f = data.contour_value_field,
-      contour_value_field = _data$contour_value_f === undefined ? "z" : _data$contour_value_f,
-      _data$lat_field = data.lat_field,
-      lat_field = _data$lat_field === undefined ? "raster_lat" : _data$lat_field,
-      _data$lon_field = data.lon_field,
-      lon_field = _data$lon_field === undefined ? "raster_lon" : _data$lon_field,
+      contour_value_field = data.contour_value_field,
+      lat_field = data.lat_field,
+      lon_field = data.lon_field,
       _data$is_geo_point_ty = data.is_geo_point_type,
       is_geo_point_type = _data$is_geo_point_ty === undefined ? false : _data$is_geo_point_ty,
       intervals = data.intervals;
@@ -70276,10 +70273,11 @@ var buildOptimizedContourSQL = exports.buildOptimizedContourSQL = function build
   var latFieldParsed = is_geo_point_type ? "ST_Y(" + lat_field + ")" : lat_field;
   var lonFieldParsed = is_geo_point_type ? "ST_X(" + lon_field + ")" : lon_field;
   // Aggregates rounded lat/lng
-  var groupedQuery = "select\n    cast((" + lonFieldParsed + ") / " + multiplier + " as int) as lon_int,\n    cast((" + latFieldParsed + ") / " + multiplier + " as int) as lat_int,\n    avg(" + contour_value_field + ") as " + contour_value_field + "\n  from\n    " + table + "\n    " + rasterSelectFilter + "\n  group by lon_int, lat_int\n  ";
+  var contourValueName = "agg_contour_value";
+  var groupedQuery = "select\n    cast((" + lonFieldParsed + ") / " + multiplier + " as int) as lon_int,\n    cast((" + latFieldParsed + ") / " + multiplier + " as int) as lat_int,\n    avg(" + contour_value_field + ") as " + contourValueName + "\n  from\n    " + table + "\n    " + rasterSelectFilter + "\n  group by lon_int, lat_int\n  ";
 
   // Converts rounded and grouped lat/lngs back to double values
-  var rasterSelect = "select cast(lon_int * " + multiplier + " as double) as " + lon_field + ", cast(lat_int * " + multiplier + " as double) as " + lat_field + ",  " + contour_value_field + " from (" + groupedQuery + ")";
+  var rasterSelect = "select cast(lon_int * " + multiplier + " as double) as " + lon_field + ", cast(lat_int * " + multiplier + " as double) as " + lat_field + ",  " + contourValueName + " from (" + groupedQuery + ")";
 
   // Transform params object into 'param_name' => 'param_value', ... for sql query
   var contourParamsSQL = buildParamsSQL(contourParams);
@@ -70318,12 +70316,11 @@ var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref4) 
       fill_only_nulls = _data$fill_only_nulls2 === undefined ? false : _data$fill_only_nulls2,
       _data$flip_latitude2 = data.flip_latitude,
       flip_latitude = _data$flip_latitude2 === undefined ? false : _data$flip_latitude2,
-      _data$contour_value_f2 = data.contour_value_field,
-      contour_value_field = _data$contour_value_f2 === undefined ? "z" : _data$contour_value_f2,
-      _data$lat_field2 = data.lat_field,
-      lat_field = _data$lat_field2 === undefined ? "raster_lat" : _data$lat_field2,
-      _data$lon_field2 = data.lon_field,
-      lon_field = _data$lon_field2 === undefined ? "raster_lon" : _data$lon_field2,
+      contour_value_field = data.contour_value_field,
+      _data$lat_field = data.lat_field,
+      lat_field = _data$lat_field === undefined ? "raster_lat" : _data$lat_field,
+      _data$lon_field = data.lon_field,
+      lon_field = _data$lon_field === undefined ? "raster_lon" : _data$lon_field,
       _data$is_geo_point_ty2 = data.is_geo_point_type,
       is_geo_point_type = _data$is_geo_point_ty2 === undefined ? false : _data$is_geo_point_ty2,
       intervals = data.intervals;
@@ -70355,7 +70352,6 @@ var buildContourSQL = exports.buildContourSQL = function buildContourSQL(_ref4) 
   // Transform params object into 'param_name' => 'param_value', ... for sql query
   var contourParamsSQL = buildParamsSQL(contourParams);
 
-  // TODO: Use geocol here
   var geometryColumn = isPolygons ? "contour_polygons" : "contour_lines";
   var contourLineCase = "CASE mod(cast(contour_values as int), " + majorInterval + ") WHEN 0 THEN 1 ELSE 0 END as " + isMajorFieldName + " ";
   var contourTableFunction = isPolygons ? "tf_raster_contour_polygons" : "tf_raster_contour_lines";

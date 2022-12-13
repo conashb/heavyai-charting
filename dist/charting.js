@@ -70274,7 +70274,7 @@ var buildOptimizedContourSQL = exports.buildOptimizedContourSQL = function build
   var lonFieldParsed = is_geo_point_type ? "ST_X(" + lon_field + ")" : lon_field;
   // Aggregates rounded lat/lng
   var contourValueName = "agg_contour_value";
-  var groupedQuery = "select\n    cast((" + lonFieldParsed + ") / " + multiplier + " as int) as lon_int,\n    cast((" + latFieldParsed + ") / " + multiplier + " as int) as lat_int,\n    avg(" + contour_value_field + ") as " + contourValueName + "\n  from\n    " + table + "\n    " + rasterSelectFilter + "\n  group by lon_int, lat_int\n  ";
+  var groupedQuery = "select\n    cast((" + lonFieldParsed + ") / " + multiplier + " as int) as lon_int,\n    cast((" + latFieldParsed + ") / " + multiplier + " as int) as lat_int,\n    " + agg_type + "(" + contour_value_field + ") as " + contourValueName + "\n  from\n    " + table + "\n    " + rasterSelectFilter + "\n  group by lon_int, lat_int\n  ";
 
   // Converts rounded and grouped lat/lngs back to double values
   var rasterSelect = "select cast(lon_int * " + multiplier + " as double) as " + lon_field + ", cast(lat_int * " + multiplier + " as double) as " + lat_field + ",  " + contourValueName + " from (" + groupedQuery + ")";

@@ -67194,6 +67194,8 @@ function rasterLayerPolyMixin(_layer) {
   };
 
   _layer.viewBoxDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+  _layer.xDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+  _layer.yDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
 
   _layer._genVega = function (chart, layerName) {
     var polyFilterString = "";
@@ -104947,6 +104949,8 @@ function rasterLayerLineMixin(_layer) {
   };
 
   _layer.viewBoxDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+  _layer.xDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
+  _layer.yDim = (0, _utilsVega.createRasterLayerGetterSetter)(_layer, null);
 
   (0, _utilsVega.createVegaAttrMixin)(_layer, "size", 3, 1, true);
 
@@ -104973,7 +104977,6 @@ function rasterLayerLineMixin(_layer) {
         (0, _coreAsync.setLastFilteredSize)(_layer.crossfilter().getId(), value);
       });
     }
-
     _vega = _layer.__genVega({
       chart: chart,
       layerName: layerName,

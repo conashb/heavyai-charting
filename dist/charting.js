@@ -11097,7 +11097,9 @@ var quantScale = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.quantize();
 var linearScale = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
 var capAttrMap = {
   FillColor: "color",
-  Size: "size"
+  Size: "size",
+  StrokeColor: "color",
+  StrokeWidth: "strokeWidth"
 };
 function createVegaAttrMixin(layerObj, attrName, defaultVal, nullVal, useScale, prePostFuncs) {
   var scaleFunc = "",
@@ -11161,29 +11163,45 @@ function createVegaAttrMixin(layerObj, attrName, defaultVal, nullVal, useScale, 
     if (input === null) {
       rtnVal = layerObj[nullFunc]();
     } else if (input !== undefined && useScale) {
+      var _capAttrObj, _capAttrObj2, _capAttrObj2$domain, _capAttrObj3, _capAttrObj3$range, _capAttrObj4;
       var encodingAttrName = capAttrMap[capAttrName];
       var capAttrObj = layerObj.getState().encoding[encodingAttrName];
-      if (capAttrObj && capAttrObj.domain && capAttrObj.domain.length && capAttrObj.range.length) {
-        var domainVals = capAttrObj.domain;
-        if (domainVals === "auto") {
-          var domainGetterFunc = encodingAttrName + "Domain";
-          if (typeof layerObj[domainGetterFunc] !== "function") {
-            throw new Error("Looking for a ".concat(domainGetterFunc, " function on for attr ").concat(attrName));
-          }
-          domainVals = layerObj[domainGetterFunc]();
+      if ((_capAttrObj = capAttrObj) !== null && _capAttrObj !== void 0 && _capAttrObj.scale) {
+        capAttrObj = capAttrObj.scale;
+      }
+      if (!((_capAttrObj2 = capAttrObj) !== null && _capAttrObj2 !== void 0 && (_capAttrObj2$domain = _capAttrObj2.domain) !== null && _capAttrObj2$domain !== void 0 && _capAttrObj2$domain.length) || !((_capAttrObj3 = capAttrObj) !== null && _capAttrObj3 !== void 0 && (_capAttrObj3$range = _capAttrObj3.range) !== null && _capAttrObj3$range !== void 0 && _capAttrObj3$range.length)) {
+        return rtnVal;
+      }
+      var scaleType = (_capAttrObj4 = capAttrObj) === null || _capAttrObj4 === void 0 ? void 0 : _capAttrObj4.type;
+      var domainVals = capAttrObj.domain;
+      if (domainVals === "auto") {
+        var domainGetterFunc = encodingAttrName + "Domain";
+        if (typeof layerObj[domainGetterFunc] !== "function") {
+          throw new Error("Looking for a ".concat(domainGetterFunc, " function on for attr ").concat(attrName));
         }
-        if (capAttrObj.type === "ordinal") {
-          ordScale.domain(domainVals).range(capAttrObj.range);
-          // if color range is not in domain, it's an Other item
-          rtnVal = domainVals.indexOf(input) === -1 ? ordScale("Other") : ordScale(input);
-        } else if (Array.isArray(domainVals) && domainVals[0] === domainVals[1]) {
-          // handling case where domain min/max are the same (FE-7408)
-          linearScale.domain(domainVals).range(capAttrObj.range);
-          rtnVal = Math.round(linearScale(input));
-        } else {
-          quantScale.domain(domainVals).range(capAttrObj.range);
-          rtnVal = quantScale(input);
+        domainVals = layerObj[domainGetterFunc]();
+      }
+      if (scaleType === "ordinal") {
+        ordScale.domain(domainVals).range(capAttrObj.range);
+        rtnVal = domainVals.indexOf(input) === -1 ? ordScale("Other") : ordScale(input);
+      } else if (scaleType === "nominal") {
+        ordScale.domain(domainVals).range(capAttrObj.range);
+        var formattedInput = input;
+        // Newer versions of d3 will work with boolean domain and 0/1 values
+        // but ours is too old. Manually convert 0/1s to false/true here
+        if (domainVals.every(function (v) {
+          return typeof v === "boolean";
+        })) {
+          formattedInput = Boolean(input);
         }
+        rtnVal = ordScale(formattedInput);
+      } else if (Array.isArray(domainVals) && domainVals[0] === domainVals[1]) {
+        // handling case where domain min/max are the same (FE-7408)
+        linearScale.domain(domainVals).range(capAttrObj.range);
+        rtnVal = Math.round(linearScale(input));
+      } else {
+        quantScale.domain(domainVals).range(capAttrObj.range);
+        rtnVal = quantScale(input);
       }
     }
     return rtnVal;
@@ -11489,11 +11507,11 @@ function __displayPopup(svgProps) {
   var popupStyle = _layer.popupStyle();
   var fillColor = _layer.getFillColorVal(data[rndrProps.fillColor]);
   var strokeColor = _layer.getStrokeColorVal(data[rndrProps.strokeColor]);
-  var strokeWidth = 1;
+  var strokeWidth = _layer.getStrokeWidthVal(data[rndrProps.strokeWidth]);
   if (_typeof(popupStyle) === "object" && !isScaled) {
     fillColor = popupStyle.fillColor || fillColor;
     strokeColor = popupStyle.strokeColor || strokeColor;
-    strokeWidth = popupStyle.strokeWidth;
+    strokeWidth = popupStyle.strokeWidth || strokeWidth;
   }
 
   // build out the svg

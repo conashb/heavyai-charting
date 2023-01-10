@@ -64957,6 +64957,10 @@ function rasterLayerPolyMixin(_layer) {
     // polys don't require a cap
     return false;
   };
+  var _onClickFiltering = true;
+  _layer.setOnClickFiltering = function (value) {
+    _onClickFiltering = value;
+  };
   _layer.viewBoxDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
   _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
   _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
@@ -65108,7 +65112,7 @@ function rasterLayerPolyMixin(_layer) {
   _layer.onClick = function (chart, data, event) {
     if (!data) {
       return;
-    } else if (_layer.getState().currentLayer === "master" && chartHasMoreThanOnePolyLayers(chart)) {
+    } else if (_layer.getState().currentLayer === "master" && chartHasMoreThanOnePolyLayers(chart) || !_onClickFiltering) {
       // don't filter from Master, FE-8685
       return;
     }

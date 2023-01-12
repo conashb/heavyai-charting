@@ -64859,7 +64859,7 @@ function rasterLayerPolyMixin(_layer) {
     var fillColor = "#AAAAAA";
     if (Object(__WEBPACK_IMPORTED_MODULE_6__utils_utils_contour__["e" /* isContourType */])(state)) {
       scales.push({
-        name: "contour_fill",
+        name: "".concat(layerName, "_contour_fill"),
         type: state.encoding.color.type,
         domain: state.encoding.color.domain,
         range: state.encoding.color.range.map(function (c) {
@@ -64897,7 +64897,7 @@ function rasterLayerPolyMixin(_layer) {
           },
           fillColor: {
             field: "contour_values",
-            scale: "contour_fill"
+            scale: "".concat(layerName, "_contour_fill")
           },
           strokeColor: "white",
           strokeWidth: 0,
@@ -68141,18 +68141,18 @@ var getContourMarks = function getContourMarks(layerName, state) {
         field: "y"
       },
       strokeColor: {
-        scale: CONTOUR_COLOR_SCALE,
+        scale: "".concat(layerName, "_").concat(CONTOUR_COLOR_SCALE),
         field: state.encoding.color.field
       },
       strokeWidth: {
-        scale: CONTOUR_STROKE_WIDTH_SCALE,
+        scale: "".concat(layerName, "_").concat(CONTOUR_STROKE_WIDTH_SCALE),
         field: state.encoding.strokeWidth.field
       },
       lineJoin: state.mark.lineJoin
     }
   }];
 };
-var getContourScales = function getContourScales(_ref5) {
+var getContourScales = function getContourScales(layerName, _ref5) {
   var strokeWidth = _ref5.strokeWidth,
     opacity = _ref5.opacity,
     color = _ref5.color;
@@ -68163,12 +68163,12 @@ var getContourScales = function getContourScales(_ref5) {
     minorColor = _color$scale$range[0],
     majorColor = _color$scale$range[1];
   return [{
-    name: CONTOUR_STROKE_WIDTH_SCALE,
+    name: "".concat(layerName, "_").concat(CONTOUR_STROKE_WIDTH_SCALE),
     type: "ordinal",
     domain: strokeWidth.scale.domain,
     range: strokeWidth.scale.range
   }, {
-    name: CONTOUR_COLOR_SCALE,
+    name: "".concat(layerName, "_").concat(CONTOUR_COLOR_SCALE),
     type: "ordinal",
     domain: color.scale.domain,
     range: [Object(__WEBPACK_IMPORTED_MODULE_0__utils_vega__["b" /* adjustOpacity */])(minorColor, minorOpacity), Object(__WEBPACK_IMPORTED_MODULE_0__utils_vega__["b" /* adjustOpacity */])(majorColor, majorOpacity)]
@@ -89374,11 +89374,13 @@ function toLegendState() {
     return {};
   }
 }
-function isNullLegend(domain) {
+function isNullLegend() {
+  var _domain$filter;
+  var domain = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
   // only return true if there is more than one "NULL" value
-  return domain.reduce(function (cnt, d) {
-    return d === "NULL" ? cnt + 1 : cnt;
-  }, 0) > 1;
+  return Array.isArray(domain) && (domain === null || domain === void 0 ? void 0 : (_domain$filter = domain.filter(function (d) {
+    return d === "NULL";
+  })) === null || _domain$filter === void 0 ? void 0 : _domain$filter.length) > 1;
 }
 
 /***/ }),
@@ -100580,7 +100582,7 @@ function rasterLayerLineMixin(_layer) {
     }
     var scales;
     if (Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["e" /* isContourType */])(state)) {
-      scales = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["d" /* getContourScales */])(state.encoding);
+      scales = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["d" /* getContourScales */])(layerName, state.encoding);
     } else {
       scales = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["g" /* getScales */])(state.encoding, layerName, scaledomainfields, getStatsLayerName());
     }

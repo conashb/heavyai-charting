@@ -68051,12 +68051,15 @@ var buildOptimizedContourSQL = function buildOptimizedContourSQL(_ref3) {
   var multiplier = Number.parseFloat(1 / Math.round(BASE_MULTIPLIER * 2.0 / bin_dim_meters)).toFixed(10);
   var latFieldParsed = is_geo_point_type ? "ST_Y(".concat(lat_field, ")") : lat_field;
   var lonFieldParsed = is_geo_point_type ? "ST_X(".concat(lon_field, ")") : lon_field;
+  var latFieldName = lat_field.replace(".", "_");
+  var lonFieldName = lon_field.replace(".", "_");
+
   // Aggregates rounded lat/lng
   var contourValueName = "agg_contour_value";
   var groupedQuery = "select\n    cast((".concat(lonFieldParsed, ") / ").concat(multiplier, " as int) as lon_int,\n    cast((").concat(latFieldParsed, ") / ").concat(multiplier, " as int) as lat_int,\n    ").concat(agg_type, "(").concat(contour_value_field, ") as ").concat(contourValueName, "\n  from\n    ").concat(table, "\n    ").concat(rasterSelectFilter, "\n  group by lon_int, lat_int\n  ");
 
   // Converts rounded and grouped lat/lngs back to double values
-  var rasterSelect = "select cast(lon_int * ".concat(multiplier, " as double) as ").concat(lon_field, ", cast(lat_int * ").concat(multiplier, " as double) as ").concat(lat_field, ",  ").concat(contourValueName, " from (").concat(groupedQuery, ")");
+  var rasterSelect = "select cast(lon_int * ".concat(multiplier, " as double) as ").concat(lonFieldName, ", cast(lat_int * ").concat(multiplier, " as double) as ").concat(latFieldName, ",  ").concat(contourValueName, " from (").concat(groupedQuery, ")");
 
   // Transform params object into 'param_name' => 'param_value', ... for sql query
   var contourParamsSQL = buildParamsSQL(contourParams);
@@ -68198,10 +68201,9 @@ var validateContourState = function validateContourState(state) {
   }
 };
 var getContourBoundingBox = function getContourBoundingBox(data, mapBounds) {
-  var table = data.table;
   var isGeoPoint = data.is_geo_point_type;
-  var latField = isGeoPoint ? "(ST_Y(".concat(table, ".").concat(data.lat_field, "))") : "(".concat(table, ".").concat(data.lat_field, ")");
-  var lonField = isGeoPoint ? "(ST_X(".concat(table, ".").concat(data.lon_field, "))") : "(".concat(table, ".").concat(data.lon_field, ")");
+  var latField = isGeoPoint ? "(ST_Y(".concat(data.lat_field, "))") : "(".concat(data.lat_field, ")");
+  var lonField = isGeoPoint ? "(ST_X(".concat(data.lon_field, "))") : "(".concat(data.lon_field, ")");
   var bboxFilter = "".concat(lonField, " >= ").concat(mapBounds._sw.lng, " AND ").concat(lonField, " <= ").concat(mapBounds._ne.lng, " AND ").concat(latField, " >= ").concat(mapBounds._sw.lat, " AND ").concat(latField, " <= ").concat(mapBounds._ne.lat);
   return bboxFilter;
 };

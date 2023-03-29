@@ -100647,8 +100647,14 @@ function rasterLayerLineMixin(_layer) {
     };
   };
   _layer.viewBoxDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+
+  // linemap bbox filter gets broken if these are set for its layer, but contour
+  // needs them to be set for its bbox filter; therefore wrap in a method that
+  // can be called from contour setup prior to setting vals
+  _layer.setContourXYDims = function () {
+    _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+    _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  };
   Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "size", 3, 1, true);
   var _vega = null;
   var _minMaxCache = {};

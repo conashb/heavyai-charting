@@ -89328,6 +89328,10 @@ function legendState_v2(state, useMap) {
       scale = _state$scale === void 0 ? {} : _state$scale;
     var domain = scale.domain || state.domain;
     var range = scale.range || state.range;
+    // Safety valve
+    if (!Array.isArray(domain)) {
+      return {};
+    }
     var min_size = Math.min(domain.length, range.length);
     // TODO(croot): may want to consider filling out the auto-gradient here
     // using a max-number of stops. The best way to do this will most likely
@@ -100651,7 +100655,7 @@ function rasterLayerLineMixin(_layer) {
   // linemap bbox filter gets broken if these are set for its layer, but contour
   // needs them to be set for its bbox filter; therefore wrap in a method that
   // can be called from contour setup prior to setting vals
-  _layer.setContourXYDims = function () {
+  _layer.initializeXYDims = function () {
     _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
     _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
   };

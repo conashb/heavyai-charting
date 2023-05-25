@@ -9854,7 +9854,7 @@ function baseMixin(_chart) {
    * @return {dc.baseMixin}
    */
   _chart.options = function (opts) {
-    var applyOptions = ["anchor", "group", "xAxisLabel", "yAxisLabel", "stack", "title", "point", "getColor", "overlayGeoJson"];
+    var applyOptions = ["anchor", "group", "xAxisLabel", "yAxisLabel", "y2AxisLabel", "stack", "title", "point", "getColor", "overlayGeoJson"];
     for (var o in opts) {
       if (typeof _chart[o] === "function") {
         if (opts[o] instanceof Array && applyOptions.indexOf(o) !== -1) {
@@ -60966,6 +60966,10 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
   var _yElasticity = false;
   var _yAxisLabel;
   var _yAxisLabelPadding = 0;
+  var _y2Axis = __WEBPACK_IMPORTED_MODULE_4_d3___default.a.svg.axis().orient("right");
+  var _y2AxisPadding = 0;
+  var _y2AxisLabel;
+  var _y2AxisLabelPadding = 0;
   var _renderHorizontalGridLine = false;
   var _renderVerticalGridLine = false;
   var _resizing = false;
@@ -60973,6 +60977,7 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
   var _outerRangeBandPadding = 0.5;
   var _rangeBandPadding = 0;
   var _useRightYAxis = false;
+  var _useTwoYAxes = false;
   var _maxBounds = [[-Infinity, -Infinity], [Infinity, Infinity]];
   _chart._fitToMaxBounds = function (currBounds, resizeToScale) {
     var xmin = currBounds[0][0];
@@ -61401,6 +61406,23 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
   };
 
   /**
+   * Gets or sets whether the chart should be drawn with two y axes, one on the right and one on the left.
+   * @name useTwoYAxes
+   * @memberof dc.coordinateGridRasterMixin
+   * @instance
+   * @param {Boolean} [useTwoYAxes=false]
+   * @return {Boolean}
+   * @return {dc.coordinateGridRasterMixin}
+   */
+  _chart.useTwoYAxes = function (useTwoYAxes) {
+    if (!arguments.length) {
+      return _useTwoYAxes;
+    }
+    _useTwoYAxes = useTwoYAxes;
+    return _chart;
+  };
+
+  /**
    * Returns true if the chart is using ordinal xUnits ({@link #units.ordinal units.ordinal}, or false
    * otherwise. Most charts behave differently with ordinal data and use the result of this method to
    * trigger the appropriate logic.
@@ -61437,6 +61459,9 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
 
     // set the actual canvas size, taking pixel ratio into account
     _chartBody.style("width", width + "px").style("height", height + "px").style("left", left + "px").style("top", top + "px").attr("width", width * pixelRatio).attr("height", height * pixelRatio);
+    if (_chart.useTwoYAxes()) {
+      _chartBody.style("right", right + "px");
+    }
     _parent.style("width", width + (right + left) + "px").style("height", height + (top + bottom) + "px").attr("width", (width + (right + left)) * pixelRatio).attr("height", (height + (top + bottom)) * pixelRatio);
     if (prevWidth !== _chartBody.style("width") || prevHeight !== _chartBody.style("height")) {
       // TODO(croot): What about when the margins change?
@@ -61729,16 +61754,29 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
     _chart.prepareLabelEdit("y");
     _chart.prepareLockAxis("y");
   };
+  _chart._prepareY2Axis = function (g, y, transitionDuration) {
+    y.range([Math.round(_chart.yAxisHeight()), 0]);
+    _y2Axis = _y2Axis.scale(y);
+    _y2Axis.ticks(_chart.effectiveHeight() / _y2Axis.scale().ticks().length < 16 ? Math.ceil(_chart.effectiveHeight() / 16) : 10);
+    _y2Axis.orient("right");
+    setYAxisFormat();
+    _chart._renderHorizontalGridLinesForAxis(g, y, _y2Axis, transitionDuration);
+    _chart.prepareLabelEdit("y2");
+    _chart.prepareLockAxis("y");
+  };
   _chart.renderYAxisLabel = function (axisClass, text, rotation, labelXPosition) {
     var root = _chart.root();
-    var yLabel = root.selectAll(".y-axis-label");
+    var yLabel = root.selectAll(".".concat(axisClass, "-axis-label"));
     if (yLabel.empty()) {
-      yLabel = root.append("div").attr("class", "y-axis-label");
+      yLabel = root.append("div").attr("class", "".concat(axisClass, "-axis-label"));
     }
     if (text !== "") {
       // TODO(croot): should add the rotation and labelXPosition here
       // As of now (09/02/2016) the chart.css is breaking this.
 
+      if (axisClass === "y2") {
+        yLabel.style("right", 0);
+      }
       yLabel.style("top", _chart.effectiveHeight() / 2 + _chart.margins().top + "px").text(text);
     }
   };
@@ -61758,6 +61796,13 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
     var labelPosition = _useRightYAxis ? _chart.width() - _yAxisLabelPadding : _yAxisLabelPadding;
     var rotation = _useRightYAxis ? 90 : -90;
     _chart.renderYAxisLabel("y", _chart.yAxisLabel(), rotation, labelPosition);
+  };
+  _chart.renderY2Axis = function (g, transitionDuration) {
+    var axisPosition = _chart.width() - _chart.margins().right;
+    _chart.renderYAxisAt("y2", _y2Axis, axisPosition, transitionDuration);
+    var labelPosition = _chart.width() + _yAxisLabelPadding;
+    var rotation = 90;
+    _chart.renderYAxisLabel("y2", _chart.y2AxisLabel(), rotation, labelPosition);
   };
   _chart._renderHorizontalGridLinesForAxis = function (g, scale, axis, transitionDuration) {
     var gridLineG = g.selectAll("g." + HORIZONTAL_CLASS);
@@ -61820,8 +61865,32 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
   };
 
   /**
+   * Set or get the y2 axis label. If setting the label, you may optionally include additional padding
+   * to the margin to make room for the label. By default the padded is set to 12 to accomodate the
+   * text height.
+   * @name y2AxisLabel
+   * @memberof dc.coordinateGridRasterMixin
+   * @instance
+   * @param {String} [labelText]
+   * @param {Number} [padding=12]
+   * @return {String}
+   * @return {dc.coordinateGridRasterMixin}
+   */
+  _chart.y2AxisLabel = function (labelText, padding) {
+    if (!arguments.length) {
+      return _y2AxisLabel;
+    }
+    _y2AxisLabel = labelText;
+    _chart.margins().left -= _y2AxisLabelPadding;
+    _y2AxisLabelPadding = padding === undefined ? DEFAULT_AXIS_LABEL_PADDING : padding;
+    _chart.margins().left += _y2AxisLabelPadding;
+    return _chart;
+  };
+
+  /**
    * Set or get the y axis used by the coordinate grid chart instance. This function is most useful
-   * when y axis customization is required. The y axis in dc.js is simply an instance of a [d3 axis
+   * when y axis customization is required. The y   let _yAxisLabelPadding = 0
+  axis in dc.js is simply an instance of a [d3 axis
    * object](https://github.com/mbostock/d3/wiki/SVG-Axes#wiki-_axis); therefore it supports any
    * valid d3 axis manipulation. **Caution**: The y axis is usually generated internally by dc
    * resetting it may cause unexpected results.
@@ -61917,6 +61986,28 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
       return _yAxisPadding;
     }
     _yAxisPadding = padding;
+    return _chart;
+  };
+
+  /**
+   * Set or get y2 axis padding for the elastic y2 axis. The padding will be added to the top of the y2
+   * axis if elasticY is turned on; otherwise it is ignored.
+   *
+   * padding can be an integer or percentage in string (e.g. "10%"). Padding can be applied to
+   * number or date axes. When padding a date axis, an integer represents number of days being padded
+   * and a percentage string will be treated the same as an integer.
+   * @name y2AxisPadding
+   * @memberof dc.coordinateGridRasterMixin
+   * @instance
+   * @param {Number|String} [padding=0]
+   * @return {Number}
+   * @return {dc.coordinateGridRasterMixin}
+   */
+  _chart.y2AxisPadding = function (padding) {
+    if (!arguments.length) {
+      return _y2AxisPadding;
+    }
+    _y2AxisPadding = padding;
     return _chart;
   };
   _chart.yAxisHeight = function () {
@@ -62036,11 +62127,18 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
     var transitionDuration = render ? _chart.transitionDuration() : 10;
     prepareXAxis(_chart.g(), _chart.x(), render, transitionDuration);
     _chart._prepareYAxis(_chart.g(), _chart.y(), transitionDuration);
+    if (_chart.useTwoYAxes()) {
+      _chart._prepareY2Axis(_chart.g(), _chart.y2(), transitionDuration);
+    }
     if (_chart.elasticX() || _resizing || render) {
       _chart.renderXAxis(_chart.g(), transitionDuration);
     }
     if (_chart.elasticY() || _resizing || render) {
       _chart.renderYAxis(_chart.g(), transitionDuration);
+      if (_chart.useTwoYAxes()) {
+        _chart.margins().right = 60;
+        _chart.renderY2Axis(_chart.g(), transitionDuration);
+      }
     }
     _chart.fadeDeselectedArea();
     _resizing = false;
@@ -62610,10 +62708,13 @@ function scatterMixin(_chart, _mapboxgl) {
     var _mapboxgl = typeof mapboxgl === "undefined" ? _mapboxgl : mapboxgl;
     _chart._xDimName = null;
     _chart._yDimName = null;
+    _chart._y2DimName = null;
     var _xDim = null;
     var _yDim = null;
+    var _y2Dim = null;
     var _xRange = null;
     var _yRange = null;
+    var _y2Range = null;
     var _map = {
       remove: function remove() {
         _chart._destroyScatterPlot();
@@ -62647,16 +62748,21 @@ function scatterMixin(_chart, _mapboxgl) {
     function initializeXYDimsAndRanges(chart) {
       var xDims = [];
       var yDims = [];
+      var y2Dims = [];
       var xRanges = [];
       var yRanges = [];
+      var y2Ranges = [];
       addDimAndRange(chart.xDim(), xDims, xRanges);
       addDimAndRange(chart.yDim(), yDims, yRanges);
+      addDimAndRange(chart.y2Dim(), y2Dims, y2Ranges);
       if (typeof chart.getLayers === "function") {
         _chart.getLayers().forEach(function (layer) {
           if (typeof layer.xDim === "function") {
             addDimAndRange(layer.xDim(), xDims, xRanges);
           }
-          if (typeof layer.yDim === "function") {
+          if (typeof layer.yDim === "function" && _chart.useTwoYAxes() && layer.layerType() === "crossSectionTerrain") {
+            addDimAndRange(layer.yDim(), y2Dims, y2Ranges);
+          } else if (typeof layer.yDim === "function") {
             addDimAndRange(layer.yDim(), yDims, yRanges);
           }
         });
@@ -62735,6 +62841,9 @@ function scatterMixin(_chart, _mapboxgl) {
     _chart.yRange = function () {
       return _yRange;
     };
+    _chart.y2Range = function () {
+      return _y2Range;
+    };
     _chart.xDim = function (xDim) {
       if (!arguments.length) {
         return _xDim;
@@ -62767,6 +62876,23 @@ function scatterMixin(_chart, _mapboxgl) {
       // query during the getDataRenderBounds()
       // function
       _yRange = null;
+      return _chart;
+    };
+    _chart.y2Dim = function (y2Dim) {
+      if (!arguments.length) {
+        return _y2Dim;
+      }
+      _y2Dim = y2Dim;
+      if (_y2Dim) {
+        _chart._y2DimName = _y2Dim.value()[0];
+      }
+
+      // force a refresh of the render bounds
+      // this currently doesn't improve anything.
+      // We'd want to do this if we do a min/max
+      // query during the getDataRenderBounds()
+      // function
+      _y2Range = null;
       return _chart;
     };
     _chart._setOverlay = function (_ref) {
@@ -71073,11 +71199,14 @@ function labelMixin(chart) {
     }
     var hasLegend = type === "x" && chart.legend() && chart.legend().legendType && chart.legend().legendType() === "quantitative";
     var iconPosition = {
-      left: type === "y" ? "" : "".concat(getXaxisLeftPosition(hasLegend), "px"),
-      top: type === "y" ? "".concat(getYaxisTopPosition(), "px") : ""
+      left: ["y", "y2"].includes(type) ? "" : "".concat(getXaxisLeftPosition(hasLegend), "px"),
+      top: ["y", "y2"].includes(type) ? "".concat(getYaxisTopPosition(), "px") : ""
     };
+    if (type === "y2") {
+      iconPosition.left = "".concat(chart.width() - chart.margins().right / 2.5, "px");
+    }
     chart.root().selectAll(".axis-label-edit.type-".concat(type)).remove();
-    chart.root().selectAll(".y-axis-label, .x-axis-label").style("display", "none");
+    chart.root().selectAll(".y-axis-label, .x-axis-label, .y2-axis-label").style("display", "none");
     var editorWrapper = chart.root().append("div").attr("class", "axis-label-edit type-".concat(type)).style("width", "".concat(chart.getAxisLabelContainerWidth(type, hasLegend), "px")).classed("has-legend", hasLegend).style("top", iconPosition.top).style("left", iconPosition.left).append("div").attr("class", "input-wrapper").style("max-width", "".concat(getMaxLabelWidth(type, hasLegend), "px")).style("width", isIE11() ? "".concat(getMaxLabelWidth(type, hasLegend), "px") : "auto");
     editorWrapper.append("span").text(chart["".concat(type, "AxisLabel")]());
     editorWrapper.append("input").attr("value", chart["".concat(type, "AxisLabel")]()).attr("title", chart["".concat(type, "AxisLabel")]()).on("focus", function () {
@@ -88249,9 +88378,10 @@ function numberChart(parent, chartGroup) {
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
 function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
 function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
 function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
@@ -88321,8 +88451,10 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   var _on = _chart.on.bind(_chart);
   var _x = null;
   var _y = null;
+  var _y2 = null;
   var _xScaleName = "x";
   var _yScaleName = "y";
+  var _y2ScaleName = "y2";
   var _xLatLngBnds = null;
   var _yLatLngBnds = null;
   var _useGeoTypes = false;
@@ -88373,6 +88505,13 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
       return _y;
     }
     _y = _;
+    return _chart;
+  };
+  _chart.y2 = function (_) {
+    if (!arguments.length) {
+      return _y2;
+    }
+    _y2 = _;
     return _chart;
   };
   _chart.xLatLngBnds = function (_) {
@@ -88444,6 +88583,10 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
       _layers.push(layerName);
       _layerNames[layerName] = layer;
     }
+    var currentLayerTypes = _chart.getAllLayerTypes();
+    if (currentLayerTypes.includes("mesh2d") && currentLayerTypes.includes("crossSectionTerrain")) {
+      _chart.useTwoYAxes(true);
+    }
     return _chart;
   };
   _chart.popLayer = function () {
@@ -88480,6 +88623,11 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   };
   _chart.getLayerNames = function () {
     return _layers;
+  };
+  _chart.getAllLayerTypes = function () {
+    return _chart.getAllLayers().map(function (l) {
+      return l === null || l === void 0 ? void 0 : l.layerType();
+    });
   };
   _chart.xRangeFilter = function (filter) {
     for (var layerName in _layerNames) {
@@ -88632,14 +88780,20 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   _chart._getYScaleName = function () {
     return _yScaleName;
   };
+  _chart._getY2ScaleName = function () {
+    return _y2ScaleName;
+  };
   _chart._updateXAndYScales = function (renderBounds) {
     // renderBounds should be in this order - top left, top-right, bottom-right, bottom-left
-    var useRenderBounds = renderBounds && renderBounds.length === 4 && renderBounds[0] instanceof Array && renderBounds[0].length === 2;
+    var useRenderBounds = renderBounds && renderBounds.length === 4 && renderBounds[0] instanceof Array && renderBounds[0].length === 2 && !_chart.useTwoYAxes();
     if (_x === null) {
       _x = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
     }
     if (_y === null) {
       _y = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
+    }
+    if (_y2 === null && _chart.useTwoYAxes()) {
+      _y2 = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
     }
 
     // if _chart.useLonLat() is not true, the chart bounds have already been projected into mercator space
@@ -88656,26 +88810,48 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
         _x.domain([renderBounds[0][0], renderBounds[1][0]]);
         _y.domain([renderBounds[2][1], renderBounds[0][1]]);
       }
-    } else {
-      var layers = getLayers();
+    } else if (_chart.useTwoYAxes()) {
+      var layers = _chart.getLayers();
       var xRanges = [];
       var yRanges = [];
-      for (layer in layers) {
-        var xDim = layer.xDim(),
-          yDim = layer.yDim(),
-          viewBoxDim = layer.viewBoxDim();
-        if (xDim) {
-          var range = xDim.getFilter();
-          if (range !== null) {
-            xRanges.push(range);
+      var y2Ranges = [];
+      var _iterator = _createForOfIteratorHelper(layers),
+        _step;
+      try {
+        for (_iterator.s(); !(_step = _iterator.n()).done;) {
+          var _layer6 = _step.value;
+          var xDim = _layer6.xDim(),
+            yDim = _layer6.yDim();
+          if (xDim) {
+            var range = xDim.getFilter();
+            if (range !== null) {
+              // value coming back is an unnecessarily nested array - [[0, 1]]
+              if (range[0] && Array.isArray(range[0])) {
+                xRanges.push(range.flatMap(function (r) {
+                  return r;
+                }));
+              } else {
+                xRanges.push(range);
+              }
+            }
+          }
+          if (yDim) {
+            var _range = yDim.getFilter();
+            if (_range !== null) {
+              // value coming back is an unnecessarily nested array - [[0, 1]]
+              if (_range[0] && Array.isArray(_range[0])) {
+                _range = _range.flatMap(function (r) {
+                  return r;
+                });
+              }
+              _layer6.layerType() === "crossSectionTerrain" ? y2Ranges.push(_range) : yRanges.push(_range);
+            }
           }
         }
-        if (yDim) {
-          var range = yDim.getFilter();
-          if (range !== null) {
-            yRanges.push(range);
-          }
-        }
+      } catch (err) {
+        _iterator.e(err);
+      } finally {
+        _iterator.f();
       }
       if (xRanges.length) {
         var xRange = xRanges.reduce(function (prevVal, currVal) {
@@ -88693,10 +88869,73 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
         var yRange = yRanges.reduce(function (prevVal, currVal) {
           return [Math.min(prevVal[0], currVal[0]), Math.max(prevVal[1], currVal[1])];
         }, [Number.MAX_VALUE, -Number.MAX_VALUE]);
+
+        // This might be pointless
         if (typeof _chart.useLonLat === "function" && _chart.useLonLat()) {
           _y.domain([_chart.conv4326To900913X(yRange[0]), _chart.conv4326To900913X(yRange[1])]);
         } else {
           _y.domain(yRange);
+        }
+      } else {
+        _y.domain([0.001, 0.999]);
+      }
+      if (y2Ranges.length) {
+        var y2Range = y2Ranges.reduce(function (prevVal, currVal) {
+          return [Math.min(prevVal[0], currVal[0]), Math.max(prevVal[1], currVal[1])];
+        }, [Number.MAX_VALUE, -Number.MAX_VALUE]);
+
+        // This might be pointless
+        if (typeof _chart.useLonLat === "function" && _chart.useLonLat()) {
+          _y2.domain([_chart.conv4326To900913X(y2Range[0]), _chart.conv4326To900913X(y2Range[1])]);
+        } else {
+          _y2.domain(y2Range);
+        }
+      } else if (y2Ranges.length === 1) {
+        _y2.domain(y2Ranges[0]);
+      } else {
+        _y2.domain([0.001, 0.999]);
+      }
+    } else {
+      var _layers2 = getLayers();
+      var _xRanges = [];
+      var _yRanges = [];
+      for (layer in _layers2) {
+        var _xDim = layer.xDim(),
+          _yDim = layer.yDim(),
+          viewBoxDim = layer.viewBoxDim();
+        if (_xDim) {
+          var _range2 = _xDim.getFilter();
+          if (_range2 !== null) {
+            _xRanges.push(_range2);
+          }
+        }
+        if (_yDim) {
+          var _range3 = _yDim.getFilter();
+          if (_range3 !== null) {
+            _yRanges.push(_range3);
+          }
+        }
+      }
+      if (_xRanges.length) {
+        var _xRange = _xRanges.reduce(function (prevVal, currVal) {
+          return [Math.min(prevVal[0], currVal[0]), Math.max(prevVal[1], currVal[1])];
+        }, [Number.MAX_VALUE, -Number.MAX_VALUE]);
+        if (typeof _chart.useLonLat === "function" && _chart.useLonLat()) {
+          _x.domain([_chart.conv4326To900913X(_xRange[0]), _chart.conv4326To900913X(_xRange[1])]);
+        } else {
+          _x.domain(_xRange);
+        }
+      } else {
+        _x.domain([0.001, 0.999]);
+      }
+      if (_yRanges.length) {
+        var _yRange = _yRanges.reduce(function (prevVal, currVal) {
+          return [Math.min(prevVal[0], currVal[0]), Math.max(prevVal[1], currVal[1])];
+        }, [Number.MAX_VALUE, -Number.MAX_VALUE]);
+        if (typeof _chart.useLonLat === "function" && _chart.useLonLat()) {
+          _y.domain([_chart.conv4326To900913X(_yRange[0]), _chart.conv4326To900913X(_yRange[1])]);
+        } else {
+          _y.domain(_yRange);
         }
       } else {
         _y.domain([0.001, 0.999]);
@@ -88852,10 +89091,10 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
     }
     if (_chart.select("." + _popupDivClassName).empty()) {
       // only one popup at a time
-      var _layer6 = _layerNames[result.vega_table_name];
-      if (_layer6 && _layer6.areResultsValidForPopup(result.row_set)) {
+      var _layer7 = _layerNames[result.vega_table_name];
+      if (_layer7 && _layer7.areResultsValidForPopup(result.row_set)) {
         var mapPopup = _chart.root().append("div").attr("class", _popupDivClassName);
-        _layer6.displayPopup(_chart, mapPopup, result, _minPopupShapeBoundsArea, animate);
+        _layer7.displayPopup(_chart, mapPopup, result, _minPopupShapeBoundsArea, animate);
       }
     }
   };
@@ -88864,12 +89103,12 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
     if (!popupElem.empty()) {
       for (var i = 0; i < _layers.length; ++i) {
         var layerName = _layers[i];
-        var _layer7 = _layerNames[layerName];
-        if (_layer7) {
+        var _layer8 = _layerNames[layerName];
+        if (_layer8) {
           // TODO(croot): can this be improved? I presume only
           // one popup can be shown at a time
           if (animate) {
-            _layer7.hidePopup(_chart, function () {
+            _layer8.hidePopup(_chart, function () {
               _chart.select("." + _popupDivClassName).remove();
             });
           } else {
@@ -88918,9 +89157,7 @@ function valuesOb(obj) {
 }
 function checkMultiYScaleLayers(chart, scales) {
   var layers = chart.getAllLayers();
-  var layerTypes = layers.map(function (l) {
-    return l === null || l === void 0 ? void 0 : l.layerType();
-  });
+  var layerTypes = chart.getAllLayerTypes();
   var terrainLayer = layers.filter(function (l) {
     return (l === null || l === void 0 ? void 0 : l.layerType()) === "crossSectionTerrain";
   });
@@ -88963,6 +89200,7 @@ function genLayeredVega(chart) {
     range: "height",
     nullValue: -100
   }];
+  // TODO(matzy): This can probably be cleaned up now that chart.y2() exists
   checkMultiYScaleLayers(chart, scales);
 
   // NOTE(adb): When geo types are enabled, vega spatial projections are applied and the scales for the x and y properties are not being used. However, we still need the legacy scaling terms to properly size poly popups on hover, which is why _xLatLngBnds, etc are separate scales

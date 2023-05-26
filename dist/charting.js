@@ -61443,6 +61443,7 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
     });
   }
   function prepareChartBody() {
+    var _chart2;
     if (_destroyed) {
       return;
     }
@@ -61459,7 +61460,7 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
 
     // set the actual canvas size, taking pixel ratio into account
     _chartBody.style("width", width + "px").style("height", height + "px").style("left", left + "px").style("top", top + "px").attr("width", width * pixelRatio).attr("height", height * pixelRatio);
-    if (_chart.useTwoYAxes()) {
+    if (typeof _chart.useTwoYAxes === "function" && (_chart2 = _chart) !== null && _chart2 !== void 0 && _chart2.useTwoYAxes()) {
       _chartBody.style("right", right + "px");
     }
     _parent.style("width", width + (right + left) + "px").style("height", height + (top + bottom) + "px").attr("width", (width + (right + left)) * pixelRatio).attr("height", (height + (top + bottom)) * pixelRatio);
@@ -62120,6 +62121,7 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
     destroy();
   };
   function drawChart(render, imgUrl, renderBounds, queryId) {
+    var _chart3;
     // prepare and render the chart first so the grid lines/axes
     // are drawn on top
     prepareChartBody();
@@ -62127,15 +62129,16 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
     var transitionDuration = render ? _chart.transitionDuration() : 10;
     prepareXAxis(_chart.g(), _chart.x(), render, transitionDuration);
     _chart._prepareYAxis(_chart.g(), _chart.y(), transitionDuration);
-    if (_chart.useTwoYAxes()) {
+    if (typeof _chart.useTwoYAxes === "function" && (_chart3 = _chart) !== null && _chart3 !== void 0 && _chart3.useTwoYAxes()) {
       _chart._prepareY2Axis(_chart.g(), _chart.y2(), transitionDuration);
     }
     if (_chart.elasticX() || _resizing || render) {
       _chart.renderXAxis(_chart.g(), transitionDuration);
     }
     if (_chart.elasticY() || _resizing || render) {
+      var _chart4;
       _chart.renderYAxis(_chart.g(), transitionDuration);
-      if (_chart.useTwoYAxes()) {
+      if (typeof _chart.useTwoYAxes === "function" && (_chart4 = _chart) !== null && _chart4 !== void 0 && _chart4.useTwoYAxes()) {
         _chart.margins().right = 60;
         _chart.renderY2Axis(_chart.g(), transitionDuration);
       }
@@ -62757,10 +62760,11 @@ function scatterMixin(_chart, _mapboxgl) {
       addDimAndRange(chart.y2Dim(), y2Dims, y2Ranges);
       if (typeof chart.getLayers === "function") {
         _chart.getLayers().forEach(function (layer) {
+          var _chart2;
           if (typeof layer.xDim === "function") {
             addDimAndRange(layer.xDim(), xDims, xRanges);
           }
-          if (typeof layer.yDim === "function" && _chart.useTwoYAxes() && layer.layerType() === "crossSectionTerrain") {
+          if (typeof layer.yDim === "function" && typeof _chart.useTwoYAxes === "function" && (_chart2 = _chart) !== null && _chart2 !== void 0 && _chart2.useTwoYAxes() && layer.layerType() === "crossSectionTerrain") {
             addDimAndRange(layer.yDim(), y2Dims, y2Ranges);
           } else if (typeof layer.yDim === "function") {
             addDimAndRange(layer.yDim(), yDims, yRanges);
@@ -88784,15 +88788,16 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
     return _y2ScaleName;
   };
   _chart._updateXAndYScales = function (renderBounds) {
+    var _chart2, _chart3, _chart4;
     // renderBounds should be in this order - top left, top-right, bottom-right, bottom-left
-    var useRenderBounds = renderBounds && renderBounds.length === 4 && renderBounds[0] instanceof Array && renderBounds[0].length === 2 && !_chart.useTwoYAxes();
+    var useRenderBounds = renderBounds && renderBounds.length === 4 && renderBounds[0] instanceof Array && renderBounds[0].length === 2 && (typeof _chart.useTwoYAxes !== "function" || !((_chart2 = _chart) !== null && _chart2 !== void 0 && _chart2.useTwoYAxes()));
     if (_x === null) {
       _x = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
     }
     if (_y === null) {
       _y = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
     }
-    if (_y2 === null && _chart.useTwoYAxes()) {
+    if (_y2 === null && typeof _chart.useTwoYAxes === "function" && (_chart3 = _chart) !== null && _chart3 !== void 0 && _chart3.useTwoYAxes()) {
       _y2 = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
     }
 
@@ -88810,7 +88815,7 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
         _x.domain([renderBounds[0][0], renderBounds[1][0]]);
         _y.domain([renderBounds[2][1], renderBounds[0][1]]);
       }
-    } else if (_chart.useTwoYAxes()) {
+    } else if (typeof _chart.useTwoYAxes === "function" && (_chart4 = _chart) !== null && _chart4 !== void 0 && _chart4.useTwoYAxes()) {
       var layers = _chart.getLayers();
       var xRanges = [];
       var yRanges = [];

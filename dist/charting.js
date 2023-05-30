@@ -101498,6 +101498,7 @@ function rasterLayerCrossSectionTerrainMixin(_layer) {
   prop_descriptors.set("strokeWidth", new __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_PropDescriptor_BaseTypes_NumericPropDescriptor__["b" /* default */]("strokeWidth", null, __WEBPACK_IMPORTED_MODULE_7__render_vega_lite_PropDescriptor_CommonChannelDescriptors__["f" /* PropLocation */].kMarkDefOnly, null, false, __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_PropDescriptor_BaseTypes_NumericPropValidators__["b" /* is_zero_to_one */]));
   prop_descriptors.set("fillBelowLine", new __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_PropDescriptor_BaseTypes_NumericPropDescriptor__["b" /* default */]("fillBelowLine", null, __WEBPACK_IMPORTED_MODULE_7__render_vega_lite_PropDescriptor_CommonChannelDescriptors__["f" /* PropLocation */].kMarkDefOnly, null, false, __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_PropDescriptor_BaseTypes_NumericPropValidators__["b" /* is_zero_to_one */]));
   _layer.__genVega = function (_ref) {
+    var _vega_data_formats$;
     var chart = _ref.chart,
       table = _ref.table,
       filter = _ref.filter,
@@ -101531,7 +101532,7 @@ function rasterLayerCrossSectionTerrainMixin(_layer) {
     }
     var data = [_objectSpread(_objectSpread({
       name: layerName
-    }, vega_data_formats.length ? vega_data_formats[0] : {}), {}, {
+    }, (_vega_data_formats$ = vega_data_formats === null || vega_data_formats === void 0 ? void 0 : vega_data_formats[0]) !== null && _vega_data_formats$ !== void 0 ? _vega_data_formats$ : {}), {}, {
       sql: __WEBPACK_IMPORTED_MODULE_1__utils_utils__["i" /* parser */].writeSQL({
         type: "root",
         source: table,

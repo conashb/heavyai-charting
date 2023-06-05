@@ -88458,7 +88458,9 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   var _y2 = null;
   var _xScaleName = "x";
   var _yScaleName = "y";
+  var _yScaleType = "linear";
   var _y2ScaleName = "y2";
+  var _y2ScaleType = "linear";
   var _xLatLngBnds = null;
   var _yLatLngBnds = null;
   var _useGeoTypes = false;
@@ -88511,11 +88513,25 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
     _y = _;
     return _chart;
   };
+  _chart.yScaleType = function (_) {
+    if (!arguments.length) {
+      return _yScaleType;
+    }
+    _yScaleType = _;
+    return _chart;
+  };
   _chart.y2 = function (_) {
     if (!arguments.length) {
       return _y2;
     }
     _y2 = _;
+    return _chart;
+  };
+  _chart.y2ScaleType = function (_) {
+    if (!arguments.length) {
+      return _y2ScaleType;
+    }
+    _y2ScaleType = _;
     return _chart;
   };
   _chart.xLatLngBnds = function (_) {
@@ -88795,10 +88811,18 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
       _x = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
     }
     if (_y === null) {
-      _y = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
+      if (_yScaleType === "log") {
+        _y = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.log();
+      } else {
+        _y = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
+      }
     }
     if (_y2 === null && typeof _chart.useTwoYAxes === "function" && (_chart3 = _chart) !== null && _chart3 !== void 0 && _chart3.useTwoYAxes()) {
-      _y2 = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
+      if (_y2ScaleType === "log") {
+        _y2 = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.log();
+      } else {
+        _y2 = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
+      }
     }
 
     // if _chart.useLonLat() is not true, the chart bounds have already been projected into mercator space

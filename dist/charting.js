@@ -96191,6 +96191,39 @@ var CrossSection2dDefinitionObject = /*#__PURE__*/function (_PropertiesDefinitio
     _this.cross_section_line_ = [_toConsumableArray(obj.crossSectionLine[0]), _toConsumableArray(obj.crossSectionLine[1])];
 
     /**
+     * @type {number}
+     */
+    _this.num_points_x_ = 0;
+    if (Object.hasOwn(obj, "numPointsX")) {
+      if (typeof obj.numPointsX !== "number") {
+        throw new Error("Invalid '".concat(key, "' transform definition. The 'numPointsX' property must be a number"));
+      }
+      _this.num_points_x_ = obj.numPointsX;
+    }
+
+    /**
+     * @type {number}
+     */
+    _this.num_points_y_ = 0;
+    if (Object.hasOwn(obj, "numPointsY")) {
+      if (typeof obj.numPointsY !== "number") {
+        throw new Error("Invalid '".concat(key, "' transform definition. The 'numPointsY' property must be a number"));
+      }
+      _this.num_points_y_ = obj.numPointsY;
+    }
+
+    /**
+     * @type {number}
+     */
+    _this.dwithin_distance_ = 0;
+    if (Object.hasOwn(obj, "dwithinDistance")) {
+      if (typeof obj.numPointsY !== "number") {
+        throw new Error("Invalid '".concat(key, "' transform definition. The 'dwithinDistance' property must be a number"));
+      }
+      _this.dwithin_distance_ = obj.dwithinDistance;
+    }
+
+    /**
      * @type {string}
      */
     _this.cross_section_dimension_name_ = "distance";
@@ -96244,6 +96277,36 @@ var CrossSection2dDefinitionObject = /*#__PURE__*/function (_PropertiesDefinitio
     }
 
     /**
+     * Required by the renderer for the line generation. Should be half of chart width
+     * @type {number}
+     */
+  }, {
+    key: "numPointsX",
+    get: function get() {
+      return this.num_points_x_;
+    }
+
+    /**
+     * Required by the renderer for the line generation. Should be half of chart width
+     * @type {number}
+     */
+  }, {
+    key: "numPointsY",
+    get: function get() {
+      return this.num_points_y_;
+    }
+
+    /**
+     * Required by the renderer for the line generation. Should be half of chart width
+     * @type {number}
+     */
+  }, {
+    key: "dwithinDistance",
+    get: function get() {
+      return this.dwithin_distance_;
+    }
+
+    /**
      * The name of the new xy dimension created by the cross-section cut
      * @type {string}
      */
@@ -96290,11 +96353,12 @@ var CrossSection2dDefinitionObject = /*#__PURE__*/function (_PropertiesDefinitio
           type: "cross_section2d",
           coords: {
             x: this.x,
-            y: this.y,
-            z: this.z
+            y: this.y
           },
-          xy_cross_section: this.crossSectionLine,
-          cross_section_dimension: this.crossSectionDimensionName
+          xyCrossSection: this.crossSectionLine,
+          numPointsX: this.numPointsX,
+          numPointsY: this.numPointsY,
+          dWithinDistance: this.dwithinDistance
         }
       });
       vega_property_output_state.addRealignmentDefinition(this);
@@ -96307,19 +96371,6 @@ var CrossSection2dDefinitionObject = /*#__PURE__*/function (_PropertiesDefinitio
   }, {
     key: "realign",
     value: function realign(prop_descriptors, vega_property_output_state) {
-      var transform_name = CrossSection2dDefinitionObject.key;
-      // const format_obj = vega_property_output_state.vega_data_formats.get(
-      //   this.key
-      // )
-      // assert(
-      //   typeof format_obj === "object" &&
-      //     Object.hasOwn(format_obj, "format") &&
-      //     Object.hasOwn(format_obj.format, "coords") &&
-      //     typeof format_obj.format.coords === "object" &&
-      //     Object.hasOwn(format_obj.format.coords, "x") &&
-      //     Object.hasOwn(format_obj.format.coords, "y"),
-      //   `${format_obj}`
-      // )
       /* eslint-disable max-depth */
       var _iterator = _createForOfIteratorHelper(prop_descriptors.values()),
         _step;
@@ -96332,18 +96383,7 @@ var CrossSection2dDefinitionObject = /*#__PURE__*/function (_PropertiesDefinitio
               __WEBPACK_IMPORTED_MODULE_0_assert___default()(prop_descriptor.vega_mark_prop_names.length === 1, "".concat(prop_descriptor.vega_mark_prop_names.length));
               var vega_prop_name = prop_descriptor.vega_mark_prop_names[0];
               __WEBPACK_IMPORTED_MODULE_0_assert___default()(vega_prop_name === "x" || vega_prop_name === "y", "".concat(vega_prop_name));
-              var new_field_name = "";
-              var cross_prop_name = "";
-              if (vega_prop_name === "x") {
-                new_field_name = this.crossSectionDimensionName;
-                cross_prop_name = "crossSectionDimensionName";
-              } else {
-                new_field_name = this.z;
-                cross_prop_name = "z";
-              }
-              if (sql_obj.expr !== new_field_name) {
-                throw new Error("Invalid '".concat(transform_name, "' transform definition. The '").concat(vega_prop_name, "' mark position property must be linked with the '").concat(cross_prop_name, "' property. It is linked to '").concat(sql_obj.expr, "'"));
-              }
+              var new_field_name = vega_prop_name === "x" ? "x" : "y";
 
               // drop any mention of the dynamically-created columns from the sql list
               vega_property_output_state.sql_parser_transforms["delete"](prop_descriptor.prop_name);
@@ -96601,8 +96641,8 @@ var CrossSectionTerrainDefinitionObject = /*#__PURE__*/function (_PropertiesDefi
             y: this.y,
             z: this.z
           },
-          xy_cross_section: this.crossSectionLine,
-          num_points: this.numPoints
+          xyCrossSection: this.crossSectionLine,
+          numPoints: this.numPoints
         }
       });
       vega_property_output_state.addRealignmentDefinition(this);

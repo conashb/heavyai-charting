@@ -64314,6 +64314,7 @@ var DiscreteScale = /*#__PURE__*/function (_ScaleDefinitionObjec) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_Definitions_Mark_Mesh2dConfigDefinitionObject__ = __webpack_require__(245);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_RenderVegaLite__ = __webpack_require__(62);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_VegaPropertyOutputState__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__chart_addons_stacked_legend__ = __webpack_require__(320);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
@@ -64339,6 +64340,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
 
 // only used for jsdoc
 // eslint-disable-next-line no-unused-vars
+
 
 
 // eslint-disable-next-line no-warning-comments
@@ -64504,7 +64506,7 @@ function rasterLayerMesh2dMixin(_layer) {
     var prop_descriptor = prop_descriptors.get("fill");
     var scale_obj = _vega_property_output_state.getScaleForProp(prop_descriptor);
     var legend_obj = prop_descriptor ? _vega_property_output_state.getLegendForProperty(prop_descriptor) : null;
-    return [scale_obj, legend_obj];
+    return [scale_obj, legend_obj, __WEBPACK_IMPORTED_MODULE_11__chart_addons_stacked_legend__["a" /* LEGEND_POSITIONS */].BOTTOM_LEFT];
   };
   _layer.useProjection = function () {
     var geographic_props = [prop_descriptors.get("longitude"), prop_descriptors.get("latitude")];
@@ -88377,8 +88379,6 @@ function numberChart(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_8_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__constants_paused__ = __webpack_require__(368);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__utils_utils_vega__ = __webpack_require__(14);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11_assert__ = __webpack_require__(5);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_11_assert__);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -88392,7 +88392,6 @@ function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { va
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
 function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
 function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
-
 
 
 
@@ -89030,7 +89029,7 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
         });
       }
     }
-    var state = Object(__WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["a" /* getLegendStateFromChart */])(_chart, useMap, selectedLayer);
+    var state = Object(__WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["b" /* getLegendStateFromChart */])(_chart, useMap, selectedLayer);
     _legend.setState(state);
     if (_chart.isLoaded()) {
       if (Object.keys(data).length) {
@@ -89151,11 +89150,11 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   var anchored = _chart.anchor(parent, chartGroup);
   var legend = anchored.root().append("div").attr("class", "legend");
   _legend = new __WEBPACK_IMPORTED_MODULE_7_legendables__["Legend"](legend.node());
-  _legend.on("open", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["e" /* handleLegendOpen */].bind(_chart));
-  _legend.on("lock", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["d" /* handleLegendLock */].bind(_chart));
-  _legend.on("input", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["c" /* handleLegendInput */].bind(_chart));
-  _legend.on("toggle", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["f" /* handleLegendToggle */].bind(_chart));
-  _legend.on("doneRender", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["b" /* handleLegendDoneRender */].bind(_chart));
+  _legend.on("open", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["f" /* handleLegendOpen */].bind(_chart));
+  _legend.on("lock", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["e" /* handleLegendLock */].bind(_chart));
+  _legend.on("input", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["d" /* handleLegendInput */].bind(_chart));
+  _legend.on("toggle", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["g" /* handleLegendToggle */].bind(_chart));
+  _legend.on("doneRender", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["c" /* handleLegendDoneRender */].bind(_chart));
   _legend.on("doneRender", function (state) {
     // Sometimes the legend gets disconnected from the DOM?
     if (this.node.elm && !this.node.elm.isConnected) {
@@ -89281,12 +89280,13 @@ function genLayeredVega(chart) {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony export (immutable) */ __webpack_exports__["a"] = getLegendStateFromChart;
-/* harmony export (immutable) */ __webpack_exports__["f"] = handleLegendToggle;
-/* harmony export (immutable) */ __webpack_exports__["b"] = handleLegendDoneRender;
-/* harmony export (immutable) */ __webpack_exports__["e"] = handleLegendOpen;
-/* harmony export (immutable) */ __webpack_exports__["d"] = handleLegendLock;
-/* harmony export (immutable) */ __webpack_exports__["c"] = handleLegendInput;
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return LEGEND_POSITIONS; });
+/* harmony export (immutable) */ __webpack_exports__["b"] = getLegendStateFromChart;
+/* harmony export (immutable) */ __webpack_exports__["g"] = handleLegendToggle;
+/* harmony export (immutable) */ __webpack_exports__["c"] = handleLegendDoneRender;
+/* harmony export (immutable) */ __webpack_exports__["f"] = handleLegendOpen;
+/* harmony export (immutable) */ __webpack_exports__["e"] = handleLegendLock;
+/* harmony export (immutable) */ __webpack_exports__["d"] = handleLegendInput;
 /* unused harmony export toLegendState */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash__ = __webpack_require__(31);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_lodash__);
@@ -89316,6 +89316,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
 
 
 
+var LEGEND_POSITIONS = {
+  TOP_RIGHT: "top-right",
+  BOTTOM_LEFT: "bottom-left"
+};
 var hasLegendOpenProp = function hasLegendOpenProp(color) {
   return _typeof(color.legend) === "object" && color.legend.hasOwnProperty("open");
 };
@@ -89405,9 +89409,10 @@ function getLegendStateFromChart(chart, useMap, selectedLayer) {
     if (typeof layer.getPrimaryColorScaleAndLegend === "function") {
       var vega = chart.getMaterializedVegaSpec();
       var _layer$getPrimaryColo = layer.getPrimaryColorScaleAndLegend(),
-        _layer$getPrimaryColo2 = _slicedToArray(_layer$getPrimaryColo, 2),
+        _layer$getPrimaryColo2 = _slicedToArray(_layer$getPrimaryColo, 3),
         color_scale = _layer$getPrimaryColo2[0],
-        color_legend = _layer$getPrimaryColo2[1];
+        color_legend = _layer$getPrimaryColo2[1],
+        legend_position = _layer$getPrimaryColo2[2];
       if (color_scale === null) {
         return {};
       }
@@ -89420,6 +89425,7 @@ function getLegendStateFromChart(chart, useMap, selectedLayer) {
       }
       return _objectSpread(_objectSpread({}, materialized_color_scale), {}, {
         legend: color_legend,
+        legend_position: legend_position,
         version: 2.0
       });
     } else {
@@ -89562,6 +89568,7 @@ var color_literal_alpha_regex = /^\s*[a-z,A-Z]{3}[aA]\s*\([\d.]+,[\d.]+,[\d.]+,(
 
 // eslint-disable-next-line complexity
 function legendState_v1(state, useMap) {
+  var position = useMap ? LEGEND_POSITIONS.BOTTOM_LEFT : LEGEND_POSITIONS.TOP_RIGHT;
   if (state.type === "ordinal") {
     return {
       type: "nominal",
@@ -89576,7 +89583,7 @@ function legendState_v1(state, useMap) {
       range: !state.hideOther && state.hasOwnProperty("showOther") && state.showOther === true ? state.range.concat([state.defaultOtherRange]) // When Other is toggled OFF, don't show color swatch in legend
       : state.range,
       domain: state.hideOther ? state.domain : state.domain.concat(["Other"]),
-      position: useMap ? "bottom-left" : "top-right"
+      position: position
     };
   } else if (state.type === "quantitative" && state.domain && isNullLegend(state.domain)) {
     // handles quantitative legend for all null color measure column, ["NULL", "NULL"] domain
@@ -89587,7 +89594,7 @@ function legendState_v1(state, useMap) {
       open: hasLegendOpenProp(state) ? state.legend.open : true,
       range: state.range,
       domain: state.domain.slice(1),
-      position: useMap ? "bottom-left" : "top-right"
+      position: position
     };
   } else if (state.type === "quantitative") {
     return {
@@ -89597,7 +89604,7 @@ function legendState_v1(state, useMap) {
       open: hasLegendOpenProp(state) ? state.legend.open : true,
       range: state.range,
       domain: state.domain,
-      position: "bottom-left"
+      position: LEGEND_POSITIONS.BOTTOM_LEFT
     };
   } else if (state.type === "quantize") {
     var scale = state.scale;
@@ -89608,7 +89615,7 @@ function legendState_v1(state, useMap) {
       open: hasLegendOpenProp(state) ? state.legend.open : true,
       range: scale.range,
       domain: scale.domain,
-      position: "bottom-left"
+      position: LEGEND_POSITIONS.BOTTOM_LEFT
     };
   } else {
     return {};
@@ -89627,7 +89634,12 @@ function legendState_v2(state, useMap) {
     open = _legend$open === void 0 ? true : _legend$open,
     _legend$locked = legend.locked,
     locked = _legend$locked === void 0 ? false : _legend$locked;
-  var position = useMap ? "bottom-left" : "top-right";
+
+  // Try to default legend position, but take explicit legend_position if it exists
+  var position = useMap ? LEGEND_POSITIONS.BOTTOM_LEFT : LEGEND_POSITIONS.TOP_RIGHT;
+  if (state.legend_position) {
+    position = state.legend_position;
+  }
   if (state_type === "ordinal") {
     var extra_domain = [];
     var extra_range = [];
@@ -89738,7 +89750,7 @@ function legendState_v2(state, useMap) {
       open: open,
       position: position,
       range: range.slice(0, min_size),
-      domain: domain.slice(0, min_size)
+      domain: domain.slice(0, min_size).map(formatNumber)
     };
   } else {
     return {};

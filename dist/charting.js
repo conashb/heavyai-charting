@@ -70,7 +70,7 @@ return /******/ (function(modules) { // webpackBootstrap
 /******/ 	__webpack_require__.p = "";
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 261);
+/******/ 	return __webpack_require__(__webpack_require__.s = 263);
 /******/ })
 /************************************************************************/
 /******/ ([
@@ -2178,7 +2178,7 @@ return /******/ (function(modules) { // webpackBootstrap
             try {
                 oldLocale = globalLocale._abbr;
                 aliasedRequire = require;
-                __webpack_require__(289)("./" + name);
+                __webpack_require__(291)("./" + name);
                 getSetGlobalLocale(oldLocale);
             } catch (e) {
                 // mark as not found to avoid repeating expensive file require call causing high CPU
@@ -6647,7 +6647,7 @@ function instanceOfChart(o) {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "g", function() { return maxVal; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "j", function() { return pluck; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "l", function() { return utils; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__heavyai_data_layer__ = __webpack_require__(270);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__heavyai_data_layer__ = __webpack_require__(272);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatting_helpers__ = __webpack_require__(15);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__constants_dates_and_times__ = __webpack_require__(40);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_fast_deep_equal__ = __webpack_require__(209);
@@ -6657,6 +6657,10 @@ function instanceOfChart(o) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_5_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__core_core__ = __webpack_require__(3);
+function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return exports; }; var exports = {}, Op = Object.prototype, hasOwn = Op.hasOwnProperty, defineProperty = Object.defineProperty || function (obj, key, desc) { obj[key] = desc.value; }, $Symbol = "function" == typeof Symbol ? Symbol : {}, iteratorSymbol = $Symbol.iterator || "@@iterator", asyncIteratorSymbol = $Symbol.asyncIterator || "@@asyncIterator", toStringTagSymbol = $Symbol.toStringTag || "@@toStringTag"; function define(obj, key, value) { return Object.defineProperty(obj, key, { value: value, enumerable: !0, configurable: !0, writable: !0 }), obj[key]; } try { define({}, ""); } catch (err) { define = function define(obj, key, value) { return obj[key] = value; }; } function wrap(innerFn, outerFn, self, tryLocsList) { var protoGenerator = outerFn && outerFn.prototype instanceof Generator ? outerFn : Generator, generator = Object.create(protoGenerator.prototype), context = new Context(tryLocsList || []); return defineProperty(generator, "_invoke", { value: makeInvokeMethod(innerFn, self, context) }), generator; } function tryCatch(fn, obj, arg) { try { return { type: "normal", arg: fn.call(obj, arg) }; } catch (err) { return { type: "throw", arg: err }; } } exports.wrap = wrap; var ContinueSentinel = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var IteratorPrototype = {}; define(IteratorPrototype, iteratorSymbol, function () { return this; }); var getProto = Object.getPrototypeOf, NativeIteratorPrototype = getProto && getProto(getProto(values([]))); NativeIteratorPrototype && NativeIteratorPrototype !== Op && hasOwn.call(NativeIteratorPrototype, iteratorSymbol) && (IteratorPrototype = NativeIteratorPrototype); var Gp = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(IteratorPrototype); function defineIteratorMethods(prototype) { ["next", "throw", "return"].forEach(function (method) { define(prototype, method, function (arg) { return this._invoke(method, arg); }); }); } function AsyncIterator(generator, PromiseImpl) { function invoke(method, arg, resolve, reject) { var record = tryCatch(generator[method], generator, arg); if ("throw" !== record.type) { var result = record.arg, value = result.value; return value && "object" == _typeof(value) && hasOwn.call(value, "__await") ? PromiseImpl.resolve(value.__await).then(function (value) { invoke("next", value, resolve, reject); }, function (err) { invoke("throw", err, resolve, reject); }) : PromiseImpl.resolve(value).then(function (unwrapped) { result.value = unwrapped, resolve(result); }, function (error) { return invoke("throw", error, resolve, reject); }); } reject(record.arg); } var previousPromise; defineProperty(this, "_invoke", { value: function value(method, arg) { function callInvokeWithMethodAndArg() { return new PromiseImpl(function (resolve, reject) { invoke(method, arg, resolve, reject); }); } return previousPromise = previousPromise ? previousPromise.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(innerFn, self, context) { var state = "suspendedStart"; return function (method, arg) { if ("executing" === state) throw new Error("Generator is already running"); if ("completed" === state) { if ("throw" === method) throw arg; return doneResult(); } for (context.method = method, context.arg = arg;;) { var delegate = context.delegate; if (delegate) { var delegateResult = maybeInvokeDelegate(delegate, context); if (delegateResult) { if (delegateResult === ContinueSentinel) continue; return delegateResult; } } if ("next" === context.method) context.sent = context._sent = context.arg;else if ("throw" === context.method) { if ("suspendedStart" === state) throw state = "completed", context.arg; context.dispatchException(context.arg); } else "return" === context.method && context.abrupt("return", context.arg); state = "executing"; var record = tryCatch(innerFn, self, context); if ("normal" === record.type) { if (state = context.done ? "completed" : "suspendedYield", record.arg === ContinueSentinel) continue; return { value: record.arg, done: context.done }; } "throw" === record.type && (state = "completed", context.method = "throw", context.arg = record.arg); } }; } function maybeInvokeDelegate(delegate, context) { var methodName = context.method, method = delegate.iterator[methodName]; if (undefined === method) return context.delegate = null, "throw" === methodName && delegate.iterator["return"] && (context.method = "return", context.arg = undefined, maybeInvokeDelegate(delegate, context), "throw" === context.method) || "return" !== methodName && (context.method = "throw", context.arg = new TypeError("The iterator does not provide a '" + methodName + "' method")), ContinueSentinel; var record = tryCatch(method, delegate.iterator, context.arg); if ("throw" === record.type) return context.method = "throw", context.arg = record.arg, context.delegate = null, ContinueSentinel; var info = record.arg; return info ? info.done ? (context[delegate.resultName] = info.value, context.next = delegate.nextLoc, "return" !== context.method && (context.method = "next", context.arg = undefined), context.delegate = null, ContinueSentinel) : info : (context.method = "throw", context.arg = new TypeError("iterator result is not an object"), context.delegate = null, ContinueSentinel); } function pushTryEntry(locs) { var entry = { tryLoc: locs[0] }; 1 in locs && (entry.catchLoc = locs[1]), 2 in locs && (entry.finallyLoc = locs[2], entry.afterLoc = locs[3]), this.tryEntries.push(entry); } function resetTryEntry(entry) { var record = entry.completion || {}; record.type = "normal", delete record.arg, entry.completion = record; } function Context(tryLocsList) { this.tryEntries = [{ tryLoc: "root" }], tryLocsList.forEach(pushTryEntry, this), this.reset(!0); } function values(iterable) { if (iterable) { var iteratorMethod = iterable[iteratorSymbol]; if (iteratorMethod) return iteratorMethod.call(iterable); if ("function" == typeof iterable.next) return iterable; if (!isNaN(iterable.length)) { var i = -1, next = function next() { for (; ++i < iterable.length;) { if (hasOwn.call(iterable, i)) return next.value = iterable[i], next.done = !1, next; } return next.value = undefined, next.done = !0, next; }; return next.next = next; } } return { next: doneResult }; } function doneResult() { return { value: undefined, done: !0 }; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, defineProperty(Gp, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), defineProperty(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, toStringTagSymbol, "GeneratorFunction"), exports.isGeneratorFunction = function (genFun) { var ctor = "function" == typeof genFun && genFun.constructor; return !!ctor && (ctor === GeneratorFunction || "GeneratorFunction" === (ctor.displayName || ctor.name)); }, exports.mark = function (genFun) { return Object.setPrototypeOf ? Object.setPrototypeOf(genFun, GeneratorFunctionPrototype) : (genFun.__proto__ = GeneratorFunctionPrototype, define(genFun, toStringTagSymbol, "GeneratorFunction")), genFun.prototype = Object.create(Gp), genFun; }, exports.awrap = function (arg) { return { __await: arg }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, asyncIteratorSymbol, function () { return this; }), exports.AsyncIterator = AsyncIterator, exports.async = function (innerFn, outerFn, self, tryLocsList, PromiseImpl) { void 0 === PromiseImpl && (PromiseImpl = Promise); var iter = new AsyncIterator(wrap(innerFn, outerFn, self, tryLocsList), PromiseImpl); return exports.isGeneratorFunction(outerFn) ? iter : iter.next().then(function (result) { return result.done ? result.value : iter.next(); }); }, defineIteratorMethods(Gp), define(Gp, toStringTagSymbol, "Generator"), define(Gp, iteratorSymbol, function () { return this; }), define(Gp, "toString", function () { return "[object Generator]"; }), exports.keys = function (val) { var object = Object(val), keys = []; for (var key in object) { keys.push(key); } return keys.reverse(), function next() { for (; keys.length;) { var key = keys.pop(); if (key in object) return next.value = key, next.done = !1, next; } return next.done = !0, next; }; }, exports.values = values, Context.prototype = { constructor: Context, reset: function reset(skipTempReset) { if (this.prev = 0, this.next = 0, this.sent = this._sent = undefined, this.done = !1, this.delegate = null, this.method = "next", this.arg = undefined, this.tryEntries.forEach(resetTryEntry), !skipTempReset) for (var name in this) { "t" === name.charAt(0) && hasOwn.call(this, name) && !isNaN(+name.slice(1)) && (this[name] = undefined); } }, stop: function stop() { this.done = !0; var rootRecord = this.tryEntries[0].completion; if ("throw" === rootRecord.type) throw rootRecord.arg; return this.rval; }, dispatchException: function dispatchException(exception) { if (this.done) throw exception; var context = this; function handle(loc, caught) { return record.type = "throw", record.arg = exception, context.next = loc, caught && (context.method = "next", context.arg = undefined), !!caught; } for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i], record = entry.completion; if ("root" === entry.tryLoc) return handle("end"); if (entry.tryLoc <= this.prev) { var hasCatch = hasOwn.call(entry, "catchLoc"), hasFinally = hasOwn.call(entry, "finallyLoc"); if (hasCatch && hasFinally) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } else if (hasCatch) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); } else { if (!hasFinally) throw new Error("try statement without catch or finally"); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } } } }, abrupt: function abrupt(type, arg) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc <= this.prev && hasOwn.call(entry, "finallyLoc") && this.prev < entry.finallyLoc) { var finallyEntry = entry; break; } } finallyEntry && ("break" === type || "continue" === type) && finallyEntry.tryLoc <= arg && arg <= finallyEntry.finallyLoc && (finallyEntry = null); var record = finallyEntry ? finallyEntry.completion : {}; return record.type = type, record.arg = arg, finallyEntry ? (this.method = "next", this.next = finallyEntry.finallyLoc, ContinueSentinel) : this.complete(record); }, complete: function complete(record, afterLoc) { if ("throw" === record.type) throw record.arg; return "break" === record.type || "continue" === record.type ? this.next = record.arg : "return" === record.type ? (this.rval = this.arg = record.arg, this.method = "return", this.next = "end") : "normal" === record.type && afterLoc && (this.next = afterLoc), ContinueSentinel; }, finish: function finish(finallyLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.finallyLoc === finallyLoc) return this.complete(entry.completion, entry.afterLoc), resetTryEntry(entry), ContinueSentinel; } }, "catch": function _catch(tryLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc === tryLoc) { var record = entry.completion; if ("throw" === record.type) { var thrown = record.arg; resetTryEntry(entry); } return thrown; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(iterable, resultName, nextLoc) { return this.delegate = { iterator: values(iterable), resultName: resultName, nextLoc: nextLoc }, "next" === this.method && (this.arg = undefined), ContinueSentinel; } }, exports; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 
 
 
@@ -7084,6 +7088,91 @@ utils.compareDates = function (sorting) {
   };
 };
 
+/**
+ * Uses a HEAD request to get headers and check the content size
+ *
+ * @param {string} url - Url to check the response size of
+ * @returns Number of bytes returned in the header or 0 if not present
+ */
+utils.getImageSize = function (url) {
+  return fetch(url, {
+    method: "HEAD"
+  }).then(function (resp) {
+    var _resp$headers$get, _resp$headers;
+    return (_resp$headers$get = resp === null || resp === void 0 ? void 0 : (_resp$headers = resp.headers) === null || _resp$headers === void 0 ? void 0 : _resp$headers.get("Content-Length")) !== null && _resp$headers$get !== void 0 ? _resp$headers$get : 0;
+  });
+};
+
+/**
+ * An async wrapper around string replace method
+ * Ripped from: https://stackoverflow.com/questions/33631041/javascript-async-await-in-replace
+ *
+ * @param {string} str - String to call replace on
+ * @param {RegExp} regex - Regular expression to match for replace
+ * @param {Function} asyncFn - Function to run for each match
+ * @returns Promise returning a string with replacements made
+ */
+utils.replaceAsync = /*#__PURE__*/function () {
+  var _ref6 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(str, regex, asyncFn) {
+    var promises, data;
+    return _regeneratorRuntime().wrap(function _callee$(_context) {
+      while (1) {
+        switch (_context.prev = _context.next) {
+          case 0:
+            promises = [];
+            str.replace(regex, function (match) {
+              for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+                args[_key - 1] = arguments[_key];
+              }
+              var promise = asyncFn.apply(void 0, [match].concat(args));
+              promises.push(promise);
+            });
+            _context.next = 4;
+            return Promise.all(promises);
+          case 4:
+            data = _context.sent;
+            return _context.abrupt("return", str.replace(regex, function () {
+              return data.shift();
+            }));
+          case 6:
+          case "end":
+            return _context.stop();
+        }
+      }
+    }, _callee);
+  }));
+  return function (_x, _x2, _x3) {
+    return _ref6.apply(this, arguments);
+  };
+}();
+
+/**
+ * Parses the major url parts from a string based on
+ * https://www.rfc-editor.org/rfc/rfc3986#appendix-B
+ *
+ * eg.
+ * "https://localhost:8002/things/image.png?with=query&string=params#plusoneofthese"
+ * [
+ *   'https://localhost:8002/things/image.png?with=query&string=params#plusoneofthese',  [0] Full url param
+ *   'https:', [1] protocol raw
+ *   'https', [2] protocol
+ *   '//localhost:8002',  [3] host+port raw
+ *   'localhost:8002',    [4] host + port
+ *   '/things/image.png', [5] path
+ *   '?with=query&string=params', [6] query string params raw
+ *   'with=query&string=params',  [7] query string params
+ *   '#plusoneofthese',   [8] anchor link raw
+ *   'plusoneofthese'  [8] anchor link
+ * ]
+ *
+ * @param {*} url
+ * @returns Array of url parts (regex groups), see above
+ */
+utils.parseUrlParts = function (url) {
+  var urlParser = /^(([^:/?#]+):)?(\/\/([^/?#]*))?([^?#]*)(\?([^#]*))?(#(.*))?/;
+  return url.match(urlParser);
+};
+
 /***/ }),
 /* 5 */
 /***/ (function(module, exports, __webpack_require__) {
@@ -7091,7 +7180,7 @@ utils.compareDates = function (sorting) {
 "use strict";
 /* WEBPACK VAR INJECTION */(function(global) {
 
-var objectAssign = __webpack_require__(306);
+var objectAssign = __webpack_require__(307);
 
 // compare and isBuffer taken from https://github.com/feross/buffer/blob/680e9e5e488f22aac27599a57dc844a6315928dd/index.js
 // original notice:
@@ -7161,7 +7250,7 @@ function isBuffer(b) {
 // ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 // WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-var util = __webpack_require__(307);
+var util = __webpack_require__(308);
 var hasOwn = Object.prototype.hasOwnProperty;
 var pSlice = Array.prototype.slice;
 var functionsHaveNames = (function () {
@@ -8238,13 +8327,13 @@ function serializeProduction(node) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_core_async__ = __webpack_require__(6);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_async_mixin__ = __webpack_require__(210);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_legend_mixin__ = __webpack_require__(291);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_legend_mixin__ = __webpack_require__(293);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_binning_helpers__ = __webpack_require__(30);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_6_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__core_errors__ = __webpack_require__(53);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__mixins_filter_mixin__ = __webpack_require__(292);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__mixins_label_mixin__ = __webpack_require__(293);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__mixins_filter_mixin__ = __webpack_require__(294);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__mixins_label_mixin__ = __webpack_require__(295);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__utils_logger__ = __webpack_require__(41);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__utils_multiple_key_accessors__ = __webpack_require__(211);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__mixins_multiple_key_label_mixin__ = __webpack_require__(212);
@@ -10121,7 +10210,7 @@ var PropertiesDefinitionInterface = /*#__PURE__*/function () {
 "use strict";
 
 
-var bind = __webpack_require__(227);
+var bind = __webpack_require__(229);
 
 /*global toString:true*/
 
@@ -10548,8 +10637,8 @@ _defineProperty(ScaleType, "kInternalPassthru_", new ScaleType("internal-passthr
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__scan_tokens_public__ = __webpack_require__(25);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__cst_cst__ = __webpack_require__(68);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__errors_public__ = __webpack_require__(48);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_resolver_public__ = __webpack_require__(257);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__traits_recoverable__ = __webpack_require__(258);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__grammar_gast_gast_resolver_public__ = __webpack_require__(259);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__traits_recoverable__ = __webpack_require__(260);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__traits_looksahead__ = __webpack_require__(405);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__traits_tree_builder__ = __webpack_require__(406);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__traits_lexer_adapter__ = __webpack_require__(408);
@@ -11685,11 +11774,11 @@ function formatCache(_axis) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createParser;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(271);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(272);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(273);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_expression__ = __webpack_require__(273);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_datastate__ = __webpack_require__(274);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_transform__ = __webpack_require__(275);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_source__ = __webpack_require__(71);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(284);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__write_sql__ = __webpack_require__(286);
 
 
 
@@ -11986,7 +12075,7 @@ function colorMixin(_chart) {
 /* harmony export (immutable) */ __webpack_exports__["a"] = coordinateGridMixin;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__base_mixin__ = __webpack_require__(8);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_binning_mixin__ = __webpack_require__(297);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_binning_mixin__ = __webpack_require__(298);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__color_mixin__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_4_d3__);
@@ -13533,7 +13622,7 @@ function coordinateGridMixin(_chart) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return PropDescriptor; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__Enums_PropLocation__ = __webpack_require__(242);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__Enums_PropLocation__ = __webpack_require__(244);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__Enums_MeasurementType__ = __webpack_require__(33);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__RasterLayerContext__ = __webpack_require__(27);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return __WEBPACK_IMPORTED_MODULE_0__Enums_PropLocation__["a"]; });
@@ -14004,7 +14093,7 @@ function capMixin(_chart) {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__CommonChannels_ColorChannelDescriptor__ = __webpack_require__(241);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__CommonChannels_ColorChannelDescriptor__ = __webpack_require__(243);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return __WEBPACK_IMPORTED_MODULE_0__CommonChannels_ColorChannelDescriptor__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__CommonChannels_GeographicChannelDescriptor__ = __webpack_require__(374);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return __WEBPACK_IMPORTED_MODULE_1__CommonChannels_GeographicChannelDescriptor__["a"]; });
@@ -14268,7 +14357,7 @@ var VegaPropertyOutputState = /*#__PURE__*/function () {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__Enums_InterpolateType__ = __webpack_require__(389);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__Enums_ExtentFlags__ = __webpack_require__(63);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__Enums_AccumulatorType__ = __webpack_require__(390);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__PropDescriptor_CommonChannels_ColorChannelDescriptor__ = __webpack_require__(241);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__PropDescriptor_CommonChannels_ColorChannelDescriptor__ = __webpack_require__(243);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
@@ -33087,7 +33176,7 @@ _defineProperty(MeasurementType, "kNominal", new MeasurementType("nominal"));
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__PropDescriptor_Enums_MeasurementType__ = __webpack_require__(33);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__Scale_Enums_ScaleType__ = __webpack_require__(12);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__Scale_Continuous_ContinuousScale__ = __webpack_require__(24);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__Scale_Discrete_DiscreteScale__ = __webpack_require__(247);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__Scale_Discrete_DiscreteScale__ = __webpack_require__(249);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__Scale_Discretizing_DiscretizingScale__ = __webpack_require__(64);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__Legend_LegendDefinitionObject__ = __webpack_require__(391);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__Scale_Utils__ = __webpack_require__(392);
@@ -34262,10 +34351,10 @@ var is_zero_to_one = function is_zero_to_one(value) {
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return LexerDefinitionErrorType; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return Lexer; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__lexer__ = __webpack_require__(253);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__lexer__ = __webpack_require__(255);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__tokens__ = __webpack_require__(36);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_lexer_errors_public__ = __webpack_require__(254);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_lexer_errors_public__ = __webpack_require__(256);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__reg_exp_parser__ = __webpack_require__(67);
 
 
@@ -36292,7 +36381,7 @@ function areTokenCategoriesNotUsed(lookAheadPaths) {
 /* harmony export (immutable) */ __webpack_exports__["f"] = nextPossibleTokensAfter;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(65);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__first__ = __webpack_require__(255);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__first__ = __webpack_require__(257);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__gast_gast_public__ = __webpack_require__(7);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
@@ -37600,7 +37689,7 @@ function stackMixin(_chart) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_moment__ = __webpack_require__(0);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_moment___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_moment__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_utils__ = __webpack_require__(4);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__charts_heatmap__ = __webpack_require__(215);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__charts_heatmap__ = __webpack_require__(216);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_binning_helpers__ = __webpack_require__(30);
 
 
@@ -37861,7 +37950,7 @@ function lockAxisMixin(chart) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_core_async__ = __webpack_require__(6);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_utils__ = __webpack_require__(4);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__raster_draw_mixin__ = __webpack_require__(217);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__raster_draw_mixin__ = __webpack_require__(218);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
@@ -40059,7 +40148,7 @@ var ConfigDefinitionInterface = /*#__PURE__*/function (_PropertiesDefinition) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__Definitions_Transform_TransformDefinitionObject__ = __webpack_require__(381);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__Definitions_Mark_MarkDefinitionObject__ = __webpack_require__(387);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__Definitions_Encoding_EncodingDefinitionObject__ = __webpack_require__(388);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__PropDescriptor_Enums_PropLocation__ = __webpack_require__(242);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__PropDescriptor_Enums_PropLocation__ = __webpack_require__(244);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__PropDescriptor_PropDescriptor__ = __webpack_require__(19);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__RasterLayerContext__ = __webpack_require__(27);
 function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
@@ -57539,7 +57628,7 @@ function multipleKeysLabelMixin(_chart) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_d3__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__constants_dc_constants__ = __webpack_require__(294);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__constants_dc_constants__ = __webpack_require__(214);
 function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
@@ -57558,7 +57647,7 @@ var setCursorSpinner = function setCursorSpinner() {
   return __WEBPACK_IMPORTED_MODULE_1_d3___default.a.select("body").classed("waiting", areAnySpinnersShowing());
 };
 function spinnerMixin(_chart) {
-  var _spinnerDelay = __WEBPACK_IMPORTED_MODULE_2__constants_dc_constants__["a" /* SPINNER_DELAY */];
+  var _spinnerDelay = __WEBPACK_IMPORTED_MODULE_2__constants_dc_constants__["b" /* SPINNER_DELAY */];
   var _spinnerTimeout = null;
   var _spinnerIsVisible = false;
   _chart.isSpinnerShowing = function () {
@@ -57636,8 +57725,18 @@ function spinnerMixin(_chart) {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return SPINNER_DELAY; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return IMAGE_SIZE_LIMIT; });
+var SPINNER_DELAY = 1000;
+var IMAGE_SIZE_LIMIT = 5242880; // 5MB
+
+/***/ }),
+/* 215 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = elasticDimensionMixin;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_ramda__ = __webpack_require__(296);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_ramda__ = __webpack_require__(297);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_ramda___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_ramda__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_d3__);
@@ -57692,7 +57791,7 @@ function elasticDimensionMixin(_chart) {
 }
 
 /***/ }),
-/* 215 */
+/* 216 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -58432,7 +58531,7 @@ function heatMap(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 216 */
+/* 217 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -58647,21 +58746,21 @@ function multiSeriesMixin(chart) {
 }
 
 /***/ }),
-/* 217 */
+/* 218 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = rasterDrawMixin;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils_latlon__ = __webpack_require__(42);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__ui_lasso_tool_ui__ = __webpack_require__(304);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__ui_lasso_tool_ui__ = __webpack_require__(305);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash__ = __webpack_require__(31);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__heavyai_draw_dist_draw__ = __webpack_require__(10);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__heavyai_draw_dist_draw___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3__heavyai_draw_dist_draw__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_core_async__ = __webpack_require__(6);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__ui_lasso_shapes_LatLonCircle__ = __webpack_require__(218);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__ui_lasso_shapes_LatLonPoly__ = __webpack_require__(220);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__ui_lasso_shapes_LatLonPolyLine__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__ui_lasso_shapes_LatLonCircle__ = __webpack_require__(219);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__ui_lasso_shapes_LatLonPoly__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__ui_lasso_shapes_LatLonPolyLine__ = __webpack_require__(222);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__ui_lasso_tool_set_types__ = __webpack_require__(59);
 function _construct(Parent, args, Class) { if (_isNativeReflectConstruct()) { _construct = Reflect.construct.bind(); } else { _construct = function _construct(Parent, args, Class) { var a = [null]; a.push.apply(a, args); var Constructor = Function.bind.apply(Parent, a); var instance = new Constructor(); if (Class) _setPrototypeOf(instance, Class.prototype); return instance; }; } return _construct.apply(null, arguments); }
 function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
@@ -59203,7 +59302,7 @@ function rasterDrawMixin(chart) {
 }
 
 /***/ }),
-/* 218 */
+/* 219 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -60008,7 +60107,7 @@ var LatLonCircle = /*#__PURE__*/function (_Draw$Circle) {
 
 
 /***/ }),
-/* 219 */
+/* 220 */
 /***/ (function(module, exports) {
 
 // shim for using process in browser
@@ -60198,7 +60297,7 @@ process.umask = function() { return 0; };
 
 
 /***/ }),
-/* 220 */
+/* 221 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -60381,7 +60480,7 @@ var LatLonPoly = /*#__PURE__*/function (_Draw$Poly) {
 
 
 /***/ }),
-/* 221 */
+/* 222 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -60561,7 +60660,546 @@ var LatLonPolyLine = /*#__PURE__*/function (_Draw$PolyLine) {
 
 
 /***/ }),
-/* 222 */
+/* 223 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return LEGEND_POSITIONS; });
+/* harmony export (immutable) */ __webpack_exports__["b"] = getLegendStateFromChart;
+/* harmony export (immutable) */ __webpack_exports__["g"] = handleLegendToggle;
+/* harmony export (immutable) */ __webpack_exports__["c"] = handleLegendDoneRender;
+/* harmony export (immutable) */ __webpack_exports__["f"] = handleLegendOpen;
+/* harmony export (immutable) */ __webpack_exports__["e"] = handleLegendLock;
+/* harmony export (immutable) */ __webpack_exports__["d"] = handleLegendInput;
+/* unused harmony export toLegendState */
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash__ = __webpack_require__(31);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_lodash__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__ = __webpack_require__(14);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_assert__ = __webpack_require__(5);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_assert__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3_format__ = __webpack_require__(224);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_logger__ = __webpack_require__(41);
+function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
+function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
+function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
+function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
+function _iterableToArrayLimit(arr, i) { var _i = null == arr ? null : "undefined" != typeof Symbol && arr[Symbol.iterator] || arr["@@iterator"]; if (null != _i) { var _s, _e, _x, _r, _arr = [], _n = !0, _d = !1; try { if (_x = (_i = _i.call(arr)).next, 0 === i) { if (Object(_i) !== _i) return; _n = !1; } else for (; !(_n = (_s = _x.call(_i)).done) && (_arr.push(_s.value), _arr.length !== i); _n = !0) { ; } } catch (err) { _d = !0, _e = err; } finally { try { if (!_n && null != _i["return"] && (_r = _i["return"](), Object(_r) !== _r)) return; } finally { if (_d) throw _e; } } return _arr; } }
+function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
+function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
+function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
+function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
+
+
+
+
+
+var LEGEND_POSITIONS = {
+  TOP_RIGHT: "top-right",
+  BOTTOM_LEFT: "bottom-left"
+};
+var hasLegendOpenProp = function hasLegendOpenProp(color) {
+  return _typeof(color.legend) === "object" && color.legend.hasOwnProperty("open");
+};
+var hasLegendLockedProp = function hasLegendLockedProp(color) {
+  return _typeof(color.legend) === "object" && color.legend.hasOwnProperty("locked");
+};
+var hasLegendTitleProp = function hasLegendTitleProp(color) {
+  return _typeof(color.legend) === "object" && color.legend.hasOwnProperty("title");
+};
+var handleColorLegendOpenUndefined = function handleColorLegendOpenUndefined(color) {
+  return typeof color.legend.open === "undefined" ? true : color.legend.open;
+};
+var handleNonStackedOpenState = function handleNonStackedOpenState(state) {
+  return state.type === "gradient" ? Object.assign({}, state, {
+    open: true
+  }) : state;
+};
+var handleNonStackedNullLegend = function handleNonStackedNullLegend(state // used for ["NULL", "NULL"} quantitative legend domain
+) {
+  return Object.assign({}, state, {
+    type: "nominal",
+    range: state.range,
+    domain: state.domain.slice(1),
+    open: true
+  });
+};
+var TOP_PADDING = 56;
+var LASSO_TOOL_VERTICAL_SPACE = 120;
+function setLegendState(setter) {
+  return function setState(state) {
+    return _objectSpread(_objectSpread({}, state), {}, {
+      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
+        color: _objectSpread(_objectSpread({}, state.encoding.color), {}, {
+          legend: _objectSpread(_objectSpread({}, state.encoding.color.legend), setter(state.encoding.color))
+        })
+      })
+    });
+  };
+}
+function setColorState(setter) {
+  return function setState(state) {
+    return _objectSpread(_objectSpread({}, state), {}, {
+      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
+        color: _objectSpread(_objectSpread({}, state.encoding.color), setter(state.encoding.color))
+      })
+    });
+  };
+}
+function setColorScaleDomain_v2(domain) {
+  return function setState(state) {
+    return _objectSpread(_objectSpread({}, state), {}, {
+      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
+        color: _objectSpread(_objectSpread({}, state.encoding.color), {}, {
+          scale: _objectSpread(_objectSpread({}, state.encoding.color.scale), {}, {
+            domain: domain
+          })
+        })
+      })
+    });
+  };
+}
+function setColorScaleDomain_v1(domain) {
+  return function setState(state) {
+    return _objectSpread(_objectSpread({}, state), {}, {
+      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
+        color: _objectSpread(_objectSpread({}, state.encoding.color), {}, {
+          domain: domain
+        })
+      })
+    });
+  };
+}
+function getLegendStateFromChart(chart, useMap, selectedLayer) {
+  // the getLegendStateFromChart in _doRender gets called from few different options
+  // and some of them are calling with all layers in chart.
+  // As a result, a legend for each layer is rendered.
+  // Thus, we need to remove extra legends here
+  var legends = chart.root().selectAll(".legend");
+  var layers = chart.getLayerNames();
+  if (legends.size() > layers.length && selectedLayer && selectedLayer.currentLayer !== "master") {
+    chart.root().selectAll(".legend").filter(function (d, i) {
+      return i !== selectedLayer.currentLayer;
+    }).remove();
+  }
+  return toLegendState(Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["f" /* getRealLayers */])(chart.getLayerNames()).map(function (layer_name) {
+    var layer = chart.getLayer(layer_name);
+    if (typeof layer.getPrimaryColorScaleAndLegend === "function") {
+      var vega = chart.getMaterializedVegaSpec();
+      var _layer$getPrimaryColo = layer.getPrimaryColorScaleAndLegend(),
+        _layer$getPrimaryColo2 = _slicedToArray(_layer$getPrimaryColo, 3),
+        color_scale = _layer$getPrimaryColo2[0],
+        color_legend = _layer$getPrimaryColo2[1],
+        legend_position = _layer$getPrimaryColo2[2];
+      if (color_scale === null) {
+        return {};
+      }
+      var color_scale_name = color_scale.name || "";
+      var materialized_color_scale = vega.scales.find(function (scale) {
+        return scale.name === color_scale_name;
+      });
+      if (!materialized_color_scale) {
+        return {};
+      }
+      return _objectSpread(_objectSpread({}, materialized_color_scale), {}, {
+        legend: color_legend,
+        legend_position: legend_position,
+        version: 2.0
+      });
+    } else {
+      // TODO(croot): this can be removed once all raster layer types are
+      // transitioned to the getPrimaryColorScaleName/getLegendDefinitionForProperty
+      // form above
+      var layerState = layer.getState();
+      var color = layer.getState().encoding.color;
+      var color_legend_descriptor = null;
+      if ((layers.length > 1 || __WEBPACK_IMPORTED_MODULE_0_lodash__["isEqual"](selectedLayer, layerState)) && typeof color !== "undefined") {
+        if (_typeof(color.scale) === "object" && color.scale.domain === "auto") {
+          color_legend_descriptor = _objectSpread(_objectSpread({}, color), {}, {
+            scale: _objectSpread(_objectSpread({}, color.scale), {}, {
+              domain: layer.colorDomain()
+            })
+          });
+        } else if (typeof color.scale === "undefined" && color.domain === "auto") {
+          color_legend_descriptor = _objectSpread(_objectSpread({}, color), {}, {
+            domain: layer.colorDomain()
+          });
+        } else {
+          color_legend_descriptor = _objectSpread({}, color);
+        }
+      } else {
+        color_legend_descriptor = _objectSpread({}, color);
+      }
+      return _objectSpread(_objectSpread({}, color_legend_descriptor), {}, {
+        version: 1.0
+      });
+    }
+  }), chart, useMap);
+}
+function handleLegendToggle() {
+  var _this = this;
+  // when chart legend is collapsed, also collapse layer legends
+  this.getLayers().forEach(function (l) {
+    var _l$state, _l$state$encoding;
+    if ((_l$state = l.state) !== null && _l$state !== void 0 && (_l$state$encoding = _l$state.encoding) !== null && _l$state$encoding !== void 0 && _l$state$encoding.color) {
+      l.setState(setLegendState(function (color) {
+        return {
+          open: !_this.legend().state.open
+        };
+      }));
+    }
+  });
+  this.legend().setState(_objectSpread(_objectSpread({}, this.legend().state), {}, {
+    open: !this.legend().state.open
+  }));
+}
+function handleLegendDoneRender() {
+  var _this2 = this;
+  this.root().classed("horizontal-lasso-tools", function () {
+    var legendNode = _this2.root().select(".legendables").node();
+    var isHorizontal = legendNode && legendNode.clientHeight > _this2.height() - LASSO_TOOL_VERTICAL_SPACE;
+    _this2.root().select(".heavyai-draw-button-control-group").style("width", isHorizontal ? legendNode.clientWidth + 2 + "px" : "auto");
+    return isHorizontal;
+  });
+}
+function handleLegendOpen() {
+  var index = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 0;
+  this.getLayers()[index].setState(setLegendState(function (color) {
+    return {
+      open: hasLegendOpenProp(color) ? !handleColorLegendOpenUndefined(color) : false
+    };
+  }));
+  this.legend().setState(getLegendStateFromChart(this));
+}
+function handleLegendLock(_ref) {
+  var _layer$getState, _layer$getState$encod;
+  var locked = _ref.locked,
+    _ref$index = _ref.index,
+    index = _ref$index === void 0 ? 0 : _ref$index;
+  var layer = this.getLayers()[index];
+  if (layer !== null && layer !== void 0 && (_layer$getState = layer.getState()) !== null && _layer$getState !== void 0 && (_layer$getState$encod = _layer$getState.encoding) !== null && _layer$getState$encod !== void 0 && _layer$getState$encod.color) {
+    var _color$scale;
+    layer.setState(setLegendState(function (color) {
+      return {
+        locked: typeof locked === "undefined" ? true : !locked
+      };
+    }));
+    var _layer$getState2 = layer.getState(),
+      color = _layer$getState2.encoding.color;
+    var redraw = false;
+    if (_typeof(color.scale) === "object" && (color !== null && color !== void 0 && (_color$scale = color.scale) !== null && _color$scale !== void 0 && _color$scale.domain || typeof layer.colorDomain === "function")) {
+      // this if or raster-layer-heatmap-mixin.js
+      if (color.legend.locked) {
+        var colorDomain = color.scale.domain || layer.colorDomain();
+        layer.setState(setColorScaleDomain_v2(colorDomain));
+      } else {
+        layer.setState(setColorScaleDomain_v2("auto"));
+        redraw = true;
+      }
+    } else if (typeof color.scale === "undefined" && typeof color.domain !== "undefined") {
+      if (color.legend.locked && color.domain === "auto") {
+        layer.setState(setColorScaleDomain_v1(layer.colorDomain()));
+      } else if (!color.legend.locked) {
+        layer.setState(setColorScaleDomain_v1("auto"));
+        redraw = true;
+      }
+    }
+    if (redraw) {
+      this.renderAsync(); // not setting the state for the legend here because it'll happen on the redraw
+    } else {
+      this.legend().setState(getLegendStateFromChart(this));
+    }
+  }
+}
+function handleLegendInput(_ref2) {
+  var domain = _ref2.domain,
+    _ref2$index = _ref2.index,
+    index = _ref2$index === void 0 ? 0 : _ref2$index;
+  var layer = this.getLayers()[index];
+  var scale = layer.getState().encoding.color.scale;
+  var legendDomain = this.legend().state.domain || this.legend().state.list[index].domain;
+  if (__WEBPACK_IMPORTED_MODULE_0_lodash__["difference"](domain, legendDomain).length > 0) {
+    // automatically lock color legend when min/max input changes
+    layer.setState(setLegendState(function (color) {
+      return {
+        locked: true
+      };
+    }));
+  }
+  if (_typeof(scale) === "object") {
+    layer.setState(setColorScaleDomain_v2(domain));
+  } else {
+    layer.setState(setColorState(function () {
+      return {
+        domain: domain
+      };
+    }));
+  }
+  this.legend().setState(getLegendStateFromChart(this));
+  this.renderAsync();
+}
+function isQuantitativeType(type_string) {
+  return type_string === "quantitative" || type_string === "linear" || type_string === "pow" || type_string === "sqrt" || type_string === "log" || type_string === "quantize";
+}
+
+// Taken from: https://github.com/mrblueblue/legendables/blob/master/src/legend.ts#L47
+var commafy = function commafy(d) {
+  return Object(__WEBPACK_IMPORTED_MODULE_3_d3_format__["format"])(",")(parseFloat(d.toFixed(2)));
+};
+var formatNumber = function formatNumber(d) {
+  return String(d).length > 4 ? Object(__WEBPACK_IMPORTED_MODULE_3_d3_format__["format"])(".2s")(d) : commafy(d);
+};
+var color_literal_alpha_regex = /^\s*[a-z,A-Z]{3}[aA]\s*\([\d.]+,[\d.]+,[\d.]+,([\d.]+)\)$/i;
+
+// eslint-disable-next-line complexity
+function legendState_v1(state, useMap) {
+  var position = useMap ? LEGEND_POSITIONS.BOTTOM_LEFT : LEGEND_POSITIONS.TOP_RIGHT;
+  if (state.type === "ordinal") {
+    return {
+      type: "nominal",
+      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
+      open: hasLegendOpenProp(state) ? state.legend.open : true,
+      // When there is Other category (categories besides topN), we show it in the Color Palette in chart editor.
+      // We also need to include the Other category in legend. Thus, when there is Other category exist in result
+      // where hideOther is false we include Other in domain.
+      // For it's color swatch, we have two options:
+      // 1. When the Other toggle is enabled, we show color swatch (color defined from color palette in chart editor) for the Other category range,
+      // 2. If the Other toggle is disabled, we don't include color swatch for the Other domain
+      range: !state.hideOther && state.hasOwnProperty("showOther") && state.showOther === true ? state.range.concat([state.defaultOtherRange]) // When Other is toggled OFF, don't show color swatch in legend
+      : state.range,
+      domain: state.hideOther ? state.domain : state.domain.concat(["Other"]),
+      position: position
+    };
+  } else if (state.type === "quantitative" && state.domain && isNullLegend(state.domain)) {
+    // handles quantitative legend for all null color measure column, ["NULL", "NULL"] domain
+    return {
+      type: "nominal",
+      // show nominal legend with one "NULL" value when all null quantitavie color measure is selected
+      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
+      open: hasLegendOpenProp(state) ? state.legend.open : true,
+      range: state.range,
+      domain: state.domain.slice(1),
+      position: position
+    };
+  } else if (state.type === "quantitative") {
+    return {
+      type: "gradient",
+      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
+      locked: hasLegendLockedProp(state) ? state.legend.locked : false,
+      open: hasLegendOpenProp(state) ? state.legend.open : true,
+      range: state.range,
+      domain: state.domain,
+      position: LEGEND_POSITIONS.BOTTOM_LEFT
+    };
+  } else if (state.type === "quantize") {
+    var scale = state.scale;
+    return {
+      type: "gradient",
+      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
+      locked: hasLegendLockedProp(state) ? state.legend.locked : false,
+      open: hasLegendOpenProp(state) ? state.legend.open : true,
+      range: scale.range,
+      domain: scale.domain,
+      position: LEGEND_POSITIONS.BOTTOM_LEFT
+    };
+  } else {
+    return {};
+  }
+}
+
+// eslint-disable-next-line complexity
+function legendState_v2(state, useMap) {
+  var state_type = typeof state.type === "string" ? state.type.toLowerCase() : "";
+  var _state$legend = state.legend,
+    legend = _state$legend === void 0 ? {} : _state$legend;
+  __WEBPACK_IMPORTED_MODULE_2_assert___default()(_typeof(legend) === "object");
+  var _legend$title = legend.title,
+    title = _legend$title === void 0 ? "Legend" : _legend$title,
+    _legend$open = legend.open,
+    open = _legend$open === void 0 ? true : _legend$open,
+    _legend$locked = legend.locked,
+    locked = _legend$locked === void 0 ? false : _legend$locked;
+
+  // Try to default legend position, but take explicit legend_position if it exists
+  var position = useMap ? LEGEND_POSITIONS.BOTTOM_LEFT : LEGEND_POSITIONS.TOP_RIGHT;
+  if (state.legend_position) {
+    position = state.legend_position;
+  }
+  if (state_type === "ordinal") {
+    var extra_domain = [];
+    var extra_range = [];
+    if (!state.hideOther && state.hasOwnProperty("showOther") && state.showOther) {
+      // When there is Other category (categories besides topN), we show it in the Color Palette in chart editor.
+      // We also need to include the Other category in legend. Thus, when there is Other category exist in result
+      // where hideOther is false we include Other in domain.
+      // For it's color swatch, we have two options:
+      // 1. When the Other toggle is enabled, we show color swatch (color defined from color palette in chart editor) for the Other category range,
+      // 2. If the Other toggle is disabled, we don't include color swatch for the Other domain
+      extra_domain.push("Other");
+      extra_range.push(state.defaultOtherRange);
+    } else if (state.hasOwnProperty("default")) {
+      var alpha_val = 1;
+      var match = state["default"].match(color_literal_alpha_regex);
+      if (match) {
+        alpha_val = Number(match[1]);
+      }
+      if (alpha_val > 0) {
+        extra_domain.push("Other");
+        extra_range.push(state["default"]);
+      }
+    }
+    return {
+      type: "nominal",
+      title: title,
+      open: open,
+      position: position,
+      domain: [].concat(_toConsumableArray(state.domain), extra_domain),
+      range: [].concat(_toConsumableArray(state.range), extra_range)
+    };
+  } else if (state_type === "threshold") {
+    var domain_labels = state.domain ? state.domain.map(function (item, index, range_array) {
+      if (index === 0) {
+        return "< ".concat(formatNumber(item));
+      } else {
+        return "[".concat(formatNumber(range_array[index - 1]), ", ").concat(formatNumber(item), ")");
+      }
+    }) : [];
+    if (state.domain && state.domain.length) {
+      domain_labels.push(">= ".concat(formatNumber(state.domain[state.domain.length - 1])));
+    }
+    return {
+      type: "nominal",
+      title: title,
+      open: open,
+      position: position,
+      domain: domain_labels,
+      range: state.range
+    };
+  }
+  var is_quantitative_type = isQuantitativeType(state_type);
+  if (is_quantitative_type && state.domain && isNullLegend(state.domain)) {
+    // handles quantitative legend for all null color measure column, ["NULL", "NULL"] domain
+    return {
+      type: "nominal",
+      // show nominal legend with one "NULL" value when all null quantitavie color measure is selected
+      title: title,
+      open: open,
+      position: position,
+      domain: state.domain.slice(1),
+      range: state.range
+    };
+  } else if (state_type === "quantize") {
+    var errors = validateQuantizeDomain(state);
+    // Failing domain validation, warn about problems and don't crash
+    if (errors.length > 0) {
+      errors.forEach(__WEBPACK_IMPORTED_MODULE_4__utils_logger__["a" /* logger */].warn);
+      return {};
+    }
+    return {
+      type: "gradient",
+      title: title,
+      locked: locked,
+      open: open,
+      position: position,
+      domain: state.domain,
+      range: state.range
+    };
+  } else if (is_quantitative_type) {
+    var _state$scale = state.scale,
+      scale = _state$scale === void 0 ? {} : _state$scale;
+    var domain = scale.domain || state.domain;
+    var range = scale.range || state.range;
+    // Safety valve
+    if (!Array.isArray(domain)) {
+      return {};
+    }
+    var min_size = Math.min(domain.length, range.length);
+    // TODO(croot): may want to consider filling out the auto-gradient here
+    // using a max-number of stops. The best way to do this will most likely
+    // be to create a d3 scale of similar type, and generate new ranges from
+    // it at auto-gradient stops. Unforunately the legendables library will only
+    // auto fill the domain as long as the domain is only of size 2 and the range
+    // has more than 2 values. Instead, we need to handle the case where there's
+    // an implied gradient between multiple values in domain/range where there is
+    // an equal number of domains as ranges. So if we have a domain of [0,100] and
+    // a range of ["blue", "red"], a domain value of 50 would produce purple.
+    // This is currently not accounted for in ledgendables gradient, and therefore
+    // can result in a loss of legend color mapping. So, we would need to auto fill
+    // in some more domain/range stops so the legendables library has data to
+    // display. Because of the varied nature of the quantitative code (linear, pow, log, etc),
+    // it would be best to generate a d3 scale to generate values at linear stops.
+    return {
+      type: "gradient",
+      title: title,
+      locked: locked,
+      open: open,
+      position: position,
+      range: range.slice(0, min_size),
+      domain: domain.slice(0, min_size).map(formatNumber)
+    };
+  } else {
+    return {};
+  }
+}
+function validateQuantizeDomain(state) {
+  var errors = [];
+  if (!Array.isArray(state.range)) {
+    errors.push("Range must be an array, but was ".concat(JSON.stringify(state.range)));
+  }
+  if (!Array.isArray(state.domain)) {
+    errors.push("Domain must be an Array, but was ".concat(JSON.stringify(state.domain)));
+  }
+  if (state.domain.length !== 2) {
+    errors.push("Domain must have length of exactly 2, but was ".concat(state.domain.length));
+  }
+  if (typeof state.domain[0] !== "number") {
+    errors.push("Domain must be array of numbers but was ".concat(JSON.stringify(state.domain)));
+  }
+  return errors;
+}
+function legendState(state) {
+  var useMap = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
+  var _state$version = state.version,
+    version = _state$version === void 0 ? 1.0 : _state$version;
+  return version >= 2.0 ? legendState_v2(state, useMap) : legendState_v1(state, useMap);
+}
+function toLegendState() {
+  var states = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+  var chart = arguments.length > 1 ? arguments[1] : undefined;
+  var useMap = arguments.length > 2 ? arguments[2] : undefined;
+  if (states.length === 1 && states[0].domain && isNullLegend(states[0].domain)) {
+    // handles legend for all null color measure column, ["NULL", "NULL"] domain
+    return handleNonStackedNullLegend(states[0], useMap);
+  } else if (states.length === 1) {
+    return handleNonStackedOpenState(legendState(states[0], useMap));
+  } else if (states.length) {
+    return {
+      type: "stacked",
+      list: states.map(legendState),
+      open: typeof chart.legendOpen() === "undefined" ? true : chart.legendOpen(),
+      maxHeight: chart.height() - TOP_PADDING
+    };
+  } else {
+    return {};
+  }
+}
+function isNullLegend() {
+  var _domain$filter;
+  var domain = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+  // only return true if there is more than one "NULL" value
+  return Array.isArray(domain) && (domain === null || domain === void 0 ? void 0 : (_domain$filter = domain.filter(function (d) {
+    return d === "NULL";
+  })) === null || _domain$filter === void 0 ? void 0 : _domain$filter.length) > 1;
+}
+
+/***/ }),
+/* 224 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -60570,9 +61208,9 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatDefaultLocale", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "format", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatPrefix", function() { return __WEBPACK_IMPORTED_MODULE_0__defaultLocale_js__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__locale_js__ = __webpack_require__(223);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__locale_js__ = __webpack_require__(225);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatLocale", function() { return __WEBPACK_IMPORTED_MODULE_1__locale_js__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__ = __webpack_require__(224);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__ = __webpack_require__(226);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "formatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "FormatSpecifier", function() { return __WEBPACK_IMPORTED_MODULE_2__formatSpecifier_js__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__precisionFixed_js__ = __webpack_require__(329);
@@ -60590,17 +61228,17 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 
 /***/ }),
-/* 223 */
+/* 225 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__exponent_js__ = __webpack_require__(43);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatGroup_js__ = __webpack_require__(323);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatNumerals_js__ = __webpack_require__(324);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__formatSpecifier_js__ = __webpack_require__(224);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__formatSpecifier_js__ = __webpack_require__(226);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__formatTrim_js__ = __webpack_require__(325);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__formatTypes_js__ = __webpack_require__(326);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__formatPrefixAuto_js__ = __webpack_require__(225);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__formatPrefixAuto_js__ = __webpack_require__(227);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__identity_js__ = __webpack_require__(328);
 
 
@@ -60753,7 +61391,7 @@ var map = Array.prototype.map,
 
 
 /***/ }),
-/* 224 */
+/* 226 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -60809,7 +61447,7 @@ FormatSpecifier.prototype.toString = function() {
 
 
 /***/ }),
-/* 225 */
+/* 227 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -60834,7 +61472,7 @@ var prefixExponent;
 
 
 /***/ }),
-/* 226 */
+/* 228 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -61882,9 +62520,9 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
       return _y2AxisLabel;
     }
     _y2AxisLabel = labelText;
-    _chart.margins().left -= _y2AxisLabelPadding;
+    _chart.margins().right -= _y2AxisLabelPadding;
     _y2AxisLabelPadding = padding === undefined ? DEFAULT_AXIS_LABEL_PADDING : padding;
-    _chart.margins().left += _y2AxisLabelPadding;
+    _chart.margins().right += _y2AxisLabelPadding;
     return _chart;
   };
 
@@ -62121,25 +62759,28 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
     destroy();
   };
   function drawChart(render, imgUrl, renderBounds, queryId) {
-    var _chart3;
+    var _chart3, _chart4;
+    if (typeof _chart.useTwoYAxes === "function" && (_chart3 = _chart) !== null && _chart3 !== void 0 && _chart3.useTwoYAxes()) {
+      _chart.margins().right = 60;
+    }
     // prepare and render the chart first so the grid lines/axes
     // are drawn on top
     prepareChartBody();
     renderChart(imgUrl, renderBounds, queryId);
     var transitionDuration = render ? _chart.transitionDuration() : 10;
+    if (typeof _chart.useTwoYAxes === "function" && (_chart4 = _chart) !== null && _chart4 !== void 0 && _chart4.useTwoYAxes()) {
+      _chart._prepareY2Axis(_chart.g(), _chart.y2(), transitionDuration);
+      _chart.renderY2Axis(_chart.g(), transitionDuration);
+    }
     prepareXAxis(_chart.g(), _chart.x(), render, transitionDuration);
     _chart._prepareYAxis(_chart.g(), _chart.y(), transitionDuration);
-    if (typeof _chart.useTwoYAxes === "function" && (_chart3 = _chart) !== null && _chart3 !== void 0 && _chart3.useTwoYAxes()) {
-      _chart._prepareY2Axis(_chart.g(), _chart.y2(), transitionDuration);
-    }
     if (_chart.elasticX() || _resizing || render) {
       _chart.renderXAxis(_chart.g(), transitionDuration);
     }
     if (_chart.elasticY() || _resizing || render) {
-      var _chart4;
+      var _chart5;
       _chart.renderYAxis(_chart.g(), transitionDuration);
-      if (typeof _chart.useTwoYAxes === "function" && (_chart4 = _chart) !== null && _chart4 !== void 0 && _chart4.useTwoYAxes()) {
-        _chart.margins().right = 60;
+      if (typeof _chart.useTwoYAxes === "function" && (_chart5 = _chart) !== null && _chart5 !== void 0 && _chart5.useTwoYAxes()) {
         _chart.renderY2Axis(_chart.g(), transitionDuration);
       }
     }
@@ -62157,7 +62798,7 @@ function coordinateGridRasterMixin(_chart, _mapboxgl, browser) {
 }
 
 /***/ }),
-/* 227 */
+/* 229 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62175,7 +62816,7 @@ module.exports = function bind(fn, thisArg) {
 
 
 /***/ }),
-/* 228 */
+/* 230 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62253,7 +62894,7 @@ module.exports = function buildURL(url, params, paramsSerializer) {
 
 
 /***/ }),
-/* 229 */
+/* 231 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62265,7 +62906,7 @@ module.exports = function isCancel(value) {
 
 
 /***/ }),
-/* 230 */
+/* 232 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62288,10 +62929,10 @@ function getDefaultAdapter() {
   var adapter;
   if (typeof XMLHttpRequest !== 'undefined') {
     // For browsers use XHR adapter
-    adapter = __webpack_require__(231);
+    adapter = __webpack_require__(233);
   } else if (typeof process !== 'undefined' && Object.prototype.toString.call(process) === '[object process]') {
     // For node use HTTP adapter
-    adapter = __webpack_require__(231);
+    adapter = __webpack_require__(233);
   }
   return adapter;
 }
@@ -62367,10 +63008,10 @@ utils.forEach(['post', 'put', 'patch'], function forEachMethodWithData(method) {
 
 module.exports = defaults;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(219)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(220)))
 
 /***/ }),
-/* 231 */
+/* 233 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62378,11 +63019,11 @@ module.exports = defaults;
 
 var utils = __webpack_require__(11);
 var settle = __webpack_require__(342);
-var buildURL = __webpack_require__(228);
+var buildURL = __webpack_require__(230);
 var buildFullPath = __webpack_require__(344);
 var parseHeaders = __webpack_require__(347);
 var isURLSameOrigin = __webpack_require__(348);
-var createError = __webpack_require__(232);
+var createError = __webpack_require__(234);
 
 module.exports = function xhrAdapter(config) {
   return new Promise(function dispatchXhrRequest(resolve, reject) {
@@ -62557,7 +63198,7 @@ module.exports = function xhrAdapter(config) {
 
 
 /***/ }),
-/* 232 */
+/* 234 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62582,7 +63223,7 @@ module.exports = function createError(message, config, code, request, response) 
 
 
 /***/ }),
-/* 233 */
+/* 235 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62662,7 +63303,7 @@ module.exports = function mergeConfig(config1, config2) {
 
 
 /***/ }),
-/* 234 */
+/* 236 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62688,13 +63329,13 @@ module.exports = Cancel;
 
 
 /***/ }),
-/* 235 */
+/* 237 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = scatterMixin;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(4);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__raster_draw_mixin__ = __webpack_require__(217);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__raster_draw_mixin__ = __webpack_require__(218);
 
 
 function extend(destination, source) {
@@ -62930,7 +63571,7 @@ function scatterMixin(_chart, _mapboxgl) {
 }
 
 /***/ }),
-/* 236 */
+/* 238 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -62944,7 +63585,7 @@ function vnode(sel, data, children, text, elm) {
 //# sourceMappingURL=vnode.js.map
 
 /***/ }),
-/* 237 */
+/* 239 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -62957,13 +63598,13 @@ function primitive(s) {
 //# sourceMappingURL=is.js.map
 
 /***/ }),
-/* 238 */
+/* 240 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = h;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(236);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(237);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(238);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(239);
 
 
 function addNS(data, children, sel) {
@@ -63022,7 +63663,7 @@ function h(sel, b, c) {
 //# sourceMappingURL=h.js.map
 
 /***/ }),
-/* 239 */
+/* 241 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -63281,7 +63922,7 @@ function rasterLayerHeatmapMixin(_layer) {
 }
 
 /***/ }),
-/* 240 */
+/* 242 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -63297,7 +63938,7 @@ function rasterLayerHeatmapMixin(_layer) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__render_vega_lite_PropDescriptor_BaseTypes_NumericPropDescriptor__ = __webpack_require__(45);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_PropDescriptor_BaseTypes_NumericPropValidators__ = __webpack_require__(46);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_RasterLayerContext__ = __webpack_require__(27);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_Definitions_Mark_WindBarbConfigDefinitionObject__ = __webpack_require__(243);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_Definitions_Mark_WindBarbConfigDefinitionObject__ = __webpack_require__(245);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__render_vega_lite_RenderVegaLite__ = __webpack_require__(62);
 function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -63627,7 +64268,7 @@ function rasterLayerWindBarbMixin(_layer) {
 }
 
 /***/ }),
-/* 241 */
+/* 243 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -63683,7 +64324,7 @@ var ColorChannelDescriptor = /*#__PURE__*/function (_PropDescriptor) {
 
 
 /***/ }),
-/* 242 */
+/* 244 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -63729,12 +64370,12 @@ _defineProperty(PropLocation, "kEncodingPlusMarkDef", new PropLocation(PropLocat
 
 
 /***/ }),
-/* 243 */
+/* 245 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return WindBarbConfigDefinitionObject; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__MarkConfigDefinitionObject__ = __webpack_require__(244);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__MarkConfigDefinitionObject__ = __webpack_require__(246);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
@@ -63804,7 +64445,7 @@ _defineProperty(WindBarbConfigDefinitionObject, "defaults", Object.assign({
 
 
 /***/ }),
-/* 244 */
+/* 246 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -63957,7 +64598,7 @@ _defineProperty(MarkConfigDefinitionObject, "defaults", {
 
 
 /***/ }),
-/* 245 */
+/* 247 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64043,7 +64684,7 @@ _defineProperty(Mesh2dConfigDefinitionObject, "defaults", {
 
 
 /***/ }),
-/* 246 */
+/* 248 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64130,7 +64771,7 @@ _defineProperty(CrossSectionTerrainConfigDefinitionObject, "defaults", {
 
 
 /***/ }),
-/* 247 */
+/* 249 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64296,7 +64937,7 @@ var DiscreteScale = /*#__PURE__*/function (_ScaleDefinitionObjec) {
 
 
 /***/ }),
-/* 248 */
+/* 250 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64311,10 +64952,10 @@ var DiscreteScale = /*#__PURE__*/function (_ScaleDefinitionObjec) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__raster_layer_point_mixin__ = __webpack_require__(32);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__render_vega_lite_RasterLayerContext__ = __webpack_require__(27);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__render_vega_lite_PropDescriptor_CommonChannelDescriptors__ = __webpack_require__(22);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_Definitions_Mark_Mesh2dConfigDefinitionObject__ = __webpack_require__(245);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_Definitions_Mark_Mesh2dConfigDefinitionObject__ = __webpack_require__(247);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_RenderVegaLite__ = __webpack_require__(62);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_VegaPropertyOutputState__ = __webpack_require__(23);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__chart_addons_stacked_legend__ = __webpack_require__(320);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__chart_addons_stacked_legend__ = __webpack_require__(223);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
@@ -64558,7 +65199,7 @@ function rasterLayerMesh2dMixin(_layer) {
 }
 
 /***/ }),
-/* 249 */
+/* 251 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64569,8 +65210,8 @@ function rasterLayerMesh2dMixin(_layer) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_events__ = __webpack_require__(20);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_utils__ = __webpack_require__(4);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_core_async__ = __webpack_require__(6);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_custom_sql_parser__ = __webpack_require__(250);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__utils_utils_contour__ = __webpack_require__(260);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_custom_sql_parser__ = __webpack_require__(252);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__utils_utils_contour__ = __webpack_require__(262);
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
@@ -65382,12 +66023,12 @@ function rasterLayerPolyMixin(_layer) {
 }
 
 /***/ }),
-/* 250 */
+/* 252 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseFactsFromCustomSQL;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_chevrotain__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_chevrotain__ = __webpack_require__(253);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
@@ -66634,13 +67275,13 @@ function parseFactsFromCustomSQL(factTable, withAlias, sql) {
 }
 
 /***/ }),
-/* 251 */
+/* 253 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["clearCache"] = clearCache;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(252);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(254);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "VERSION", function() { return __WEBPACK_IMPORTED_MODULE_0__version__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__ = __webpack_require__(13);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Parser", function() { return __WEBPACK_IMPORTED_MODULE_1__parse_parser_parser__["g"]; });
@@ -66668,7 +67309,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "MismatchedTokenException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "NotAllInputParsedException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["d"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "NoViableAltException", function() { return __WEBPACK_IMPORTED_MODULE_5__parse_exceptions_public__["c"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__ = __webpack_require__(254);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__ = __webpack_require__(256);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "defaultLexerErrorProvider", function() { return __WEBPACK_IMPORTED_MODULE_6__scan_lexer_errors_public__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__ = __webpack_require__(7);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Alternation", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["b"]; });
@@ -66685,7 +67326,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "serializeProduction", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["m"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__ = __webpack_require__(28);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "GAstVisitor", function() { return __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__ = __webpack_require__(257);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__ = __webpack_require__(259);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "assignOccurrenceIndices", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "resolveGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["b"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "validateGrammar", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["c"]; });
@@ -66721,7 +67362,7 @@ function clearCache() {
 //# sourceMappingURL=api.js.map
 
 /***/ }),
-/* 252 */
+/* 254 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -66733,7 +67374,7 @@ var VERSION = "6.5.0";
 //# sourceMappingURL=version.js.map
 
 /***/ }),
-/* 253 */
+/* 255 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67658,7 +68299,7 @@ function initCharCodeToOptimizedIndexMap() {
 //# sourceMappingURL=lexer.js.map
 
 /***/ }),
-/* 254 */
+/* 256 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67674,7 +68315,7 @@ var defaultLexerErrorProvider = {
 //# sourceMappingURL=lexer_errors_public.js.map
 
 /***/ }),
-/* 255 */
+/* 257 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67744,7 +68385,7 @@ function firstForTerminal(terminal) {
 //# sourceMappingURL=first.js.map
 
 /***/ }),
-/* 256 */
+/* 258 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67754,7 +68395,7 @@ var IN = "_~IN~_";
 //# sourceMappingURL=constants.js.map
 
 /***/ }),
-/* 257 */
+/* 259 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67802,7 +68443,7 @@ function assignOccurrenceIndices(options) {
 //# sourceMappingURL=gast_resolver_public.js.map
 
 /***/ }),
-/* 258 */
+/* 260 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -67814,7 +68455,7 @@ function assignOccurrenceIndices(options) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__scan_tokens_public__ = __webpack_require__(25);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__exceptions_public__ = __webpack_require__(39);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(256);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(258);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parser__ = __webpack_require__(13);
 
 
@@ -68123,7 +68764,7 @@ function attemptInRepetitionRecovery(prodFunc, args, lookaheadFunc, dslMethodIdx
 //# sourceMappingURL=recoverable.js.map
 
 /***/ }),
-/* 259 */
+/* 261 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68170,7 +68811,7 @@ function defineNameProp(obj, nameValue) {
 //# sourceMappingURL=lang_extensions.js.map
 
 /***/ }),
-/* 260 */
+/* 262 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68428,20 +69069,20 @@ var getContourBoundingBox = function getContourBoundingBox(data, mapBounds) {
 };
 
 /***/ }),
-/* 261 */
+/* 263 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(262);
+__webpack_require__(264);
 
 /***/ }),
-/* 262 */
+/* 264 */
 /***/ (function(module, exports, __webpack_require__) {
 
-/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(263);
+/* WEBPACK VAR INJECTION */(function(global) {module.exports = global["dc"] = __webpack_require__(265);
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(52)))
 
 /***/ }),
-/* 263 */
+/* 265 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68518,31 +69159,31 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__utils_logger__ = __webpack_require__(41);
 /* harmony namespace reexport (by provided) */ __webpack_require__.d(__webpack_exports__, "logger", function() { return __WEBPACK_IMPORTED_MODULE_6__utils_logger__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__core_errors__ = __webpack_require__(53);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__charts_bubble_overlay__ = __webpack_require__(290);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__charts_bubble_overlay__ = __webpack_require__(292);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "bubbleOverlay", function() { return __WEBPACK_IMPORTED_MODULE_8__charts_bubble_overlay__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__charts_bar_chart__ = __webpack_require__(295);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__charts_bar_chart__ = __webpack_require__(296);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "barChart", function() { return __WEBPACK_IMPORTED_MODULE_9__charts_bar_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__charts_bubble_chart__ = __webpack_require__(298);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__charts_bubble_chart__ = __webpack_require__(299);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "bubbleChart", function() { return __WEBPACK_IMPORTED_MODULE_10__charts_bubble_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__charts_cloud_chart__ = __webpack_require__(299);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__charts_cloud_chart__ = __webpack_require__(300);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "cloudChart", function() { return __WEBPACK_IMPORTED_MODULE_11__charts_cloud_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__charts_composite_chart__ = __webpack_require__(300);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__charts_composite_chart__ = __webpack_require__(301);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "compositeChart", function() { return __WEBPACK_IMPORTED_MODULE_12__charts_composite_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__charts_data_count__ = __webpack_require__(301);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__charts_data_count__ = __webpack_require__(302);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "dataCount", function() { return __WEBPACK_IMPORTED_MODULE_13__charts_data_count__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__charts_data_grid__ = __webpack_require__(302);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__charts_data_grid__ = __webpack_require__(303);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "dataGrid", function() { return __WEBPACK_IMPORTED_MODULE_14__charts_data_grid__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_15__charts_geo_choropleth_chart__ = __webpack_require__(303);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_15__charts_geo_choropleth_chart__ = __webpack_require__(304);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "geoChoroplethChart", function() { return __WEBPACK_IMPORTED_MODULE_15__charts_geo_choropleth_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_16__charts_heatmap__ = __webpack_require__(215);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_16__charts_heatmap__ = __webpack_require__(216);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "heatMap", function() { return __WEBPACK_IMPORTED_MODULE_16__charts_heatmap__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_17__charts_pie_chart__ = __webpack_require__(316);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_17__charts_pie_chart__ = __webpack_require__(317);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "pieChart", function() { return __WEBPACK_IMPORTED_MODULE_17__charts_pie_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_18__charts_line_chart__ = __webpack_require__(317);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_18__charts_line_chart__ = __webpack_require__(318);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "lineChart", function() { return __WEBPACK_IMPORTED_MODULE_18__charts_line_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_19__charts_number_chart__ = __webpack_require__(318);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_19__charts_number_chart__ = __webpack_require__(319);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "numberChart", function() { return __WEBPACK_IMPORTED_MODULE_19__charts_number_chart__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_20__charts_raster_chart__ = __webpack_require__(319);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_20__charts_raster_chart__ = __webpack_require__(320);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterChart", function() { return __WEBPACK_IMPORTED_MODULE_20__charts_raster_chart__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_21__charts_row_chart__ = __webpack_require__(369);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rowChart", function() { return __WEBPACK_IMPORTED_MODULE_21__charts_row_chart__["a"]; });
@@ -68566,7 +69207,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "colorMixin", function() { return __WEBPACK_IMPORTED_MODULE_30__mixins_color_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_31__mixins_coordinate_grid_mixin__ = __webpack_require__(18);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "coordinateGridMixin", function() { return __WEBPACK_IMPORTED_MODULE_31__mixins_coordinate_grid_mixin__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_32__mixins_coordinate_grid_raster_mixin__ = __webpack_require__(226);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_32__mixins_coordinate_grid_raster_mixin__ = __webpack_require__(228);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "coordinateGridRasterMixin", function() { return __WEBPACK_IMPORTED_MODULE_32__mixins_coordinate_grid_raster_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_33__mixins_stack_mixin__ = __webpack_require__(55);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "stackMixin", function() { return __WEBPACK_IMPORTED_MODULE_33__mixins_stack_mixin__["a"]; });
@@ -68574,41 +69215,41 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "marginMixin", function() { return __WEBPACK_IMPORTED_MODULE_34__mixins_margin_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_35__mixins_map_mixin__ = __webpack_require__(57);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "mapMixin", function() { return __WEBPACK_IMPORTED_MODULE_35__mixins_map_mixin__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_36__mixins_raster_layer_heatmap_mixin__ = __webpack_require__(239);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_36__mixins_raster_layer_heatmap_mixin__ = __webpack_require__(241);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterLayerHeatmapMixin", function() { return __WEBPACK_IMPORTED_MODULE_36__mixins_raster_layer_heatmap_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_37__mixins_raster_layer_point_mixin__ = __webpack_require__(32);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterLayerPointMixin", function() { return __WEBPACK_IMPORTED_MODULE_37__mixins_raster_layer_point_mixin__["b"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_38__mixins_raster_layer_windbarb_mixin__ = __webpack_require__(240);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_38__mixins_raster_layer_windbarb_mixin__ = __webpack_require__(242);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterLayerWindBarbMixin", function() { return __WEBPACK_IMPORTED_MODULE_38__mixins_raster_layer_windbarb_mixin__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_39__mixins_raster_layer_mesh2d_mixin__ = __webpack_require__(248);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_39__mixins_raster_layer_mesh2d_mixin__ = __webpack_require__(250);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterLayerMesh2dMixin", function() { return __WEBPACK_IMPORTED_MODULE_39__mixins_raster_layer_mesh2d_mixin__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_40__mixins_raster_layer_poly_mixin__ = __webpack_require__(249);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_40__mixins_raster_layer_poly_mixin__ = __webpack_require__(251);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterLayerPolyMixin", function() { return __WEBPACK_IMPORTED_MODULE_40__mixins_raster_layer_poly_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_41__mixins_raster_layer__ = __webpack_require__(418);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterLayer", function() { return __WEBPACK_IMPORTED_MODULE_41__mixins_raster_layer__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_42__mixins_raster_mixin__ = __webpack_require__(422);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_42__mixins_raster_mixin__ = __webpack_require__(423);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "rasterMixin", function() { return __WEBPACK_IMPORTED_MODULE_42__mixins_raster_mixin__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_43__mixins_scatter_mixin__ = __webpack_require__(235);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_43__mixins_scatter_mixin__ = __webpack_require__(237);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "scatterMixin", function() { return __WEBPACK_IMPORTED_MODULE_43__mixins_scatter_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_44__mixins_spinner_mixin__ = __webpack_require__(213);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "spinnerMixin", function() { return __WEBPACK_IMPORTED_MODULE_44__mixins_spinner_mixin__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_45__chart_addons_legend_continuous__ = __webpack_require__(423);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_45__chart_addons_legend_continuous__ = __webpack_require__(424);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "legendContinuous", function() { return __WEBPACK_IMPORTED_MODULE_45__chart_addons_legend_continuous__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_46__chart_addons_legend__ = __webpack_require__(424);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_46__chart_addons_legend__ = __webpack_require__(425);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "legend", function() { return __WEBPACK_IMPORTED_MODULE_46__chart_addons_legend__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_47__chart_addons_dc_legend_cont__ = __webpack_require__(426);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_47__chart_addons_dc_legend_cont__ = __webpack_require__(427);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "legendCont", function() { return __WEBPACK_IMPORTED_MODULE_47__chart_addons_dc_legend_cont__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_48__mixins_ui_lasso_tool_set_types__ = __webpack_require__(59);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "lassoToolSetTypes", function() { return __WEBPACK_IMPORTED_MODULE_48__mixins_ui_lasso_tool_set_types__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_49__utils_custom_sql_parser__ = __webpack_require__(250);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_49__utils_custom_sql_parser__ = __webpack_require__(252);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "parseFactsFromCustomSQL", function() { return __WEBPACK_IMPORTED_MODULE_49__utils_custom_sql_parser__["a"]; });
-__webpack_require__(264);
-__webpack_require__(265);
 __webpack_require__(266);
 __webpack_require__(267);
 __webpack_require__(268);
+__webpack_require__(269);
+__webpack_require__(270);
 if (Object({"NODE_ENV":"production"}).BABEL_ENV !== "test") {
-  window.mapboxgl = __webpack_require__(269);
+  window.mapboxgl = __webpack_require__(271);
 }
 
  // eslint-disable-line
@@ -68668,18 +69309,6 @@ var errors = {
 
 
 /***/ }),
-/* 264 */
-/***/ (function(module, exports) {
-
-// removed by extract-text-webpack-plugin
-
-/***/ }),
-/* 265 */
-/***/ (function(module, exports) {
-
-// removed by extract-text-webpack-plugin
-
-/***/ }),
 /* 266 */
 /***/ (function(module, exports) {
 
@@ -68693,6 +69322,18 @@ var errors = {
 
 /***/ }),
 /* 268 */
+/***/ (function(module, exports) {
+
+// removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 269 */
+/***/ (function(module, exports) {
+
+// removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 270 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -68903,7 +69544,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 })();
 
 /***/ }),
-/* 269 */
+/* 271 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* Mapbox GL JS is licensed under the 3-Clause BSD License. Full text of license: https://github.com/mapbox/mapbox-gl-js/blob/v1.9.1/LICENSE.txt */
@@ -68949,17 +69590,17 @@ return mapboxgl;
 
 
 /***/ }),
-/* 270 */
+/* 272 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__ = __webpack_require__(16);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return __WEBPACK_IMPORTED_MODULE_0__parser_create_parser__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(285);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__create_data_graph__ = __webpack_require__(287);
 /* unused harmony reexport createDataGraph */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(287);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__helpers_expression_builders__ = __webpack_require__(289);
 /* unused harmony reexport expr */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(288);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__helpers_transform_builders__ = __webpack_require__(290);
 /* unused harmony reexport rel */
 /**
  * The exported `mapd-data-layer` module. Consists of a graph constructor and
@@ -68976,7 +69617,7 @@ return mapboxgl;
 
 
 /***/ }),
-/* 271 */
+/* 273 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69077,7 +69718,7 @@ function parseExpression(expression) {
 }
 
 /***/ }),
-/* 272 */
+/* 274 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69115,23 +69756,23 @@ function parseDataState(state, parser) {
 }
 
 /***/ }),
-/* 273 */
+/* 275 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = parseTransform;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(274);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(275);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(276);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(277);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(278);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parse_aggregate__ = __webpack_require__(276);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parse_bin__ = __webpack_require__(277);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__parse_crossfilter__ = __webpack_require__(278);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__parse_sort__ = __webpack_require__(279);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__parse_limit__ = __webpack_require__(280);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parse_filter__ = __webpack_require__(70);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(279);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(280);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(281);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(282);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__parse_postFilter__ = __webpack_require__(281);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__parse_project__ = __webpack_require__(282);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_resolvefilter__ = __webpack_require__(283);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_sample__ = __webpack_require__(284);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__parse_source__ = __webpack_require__(71);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(283);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__parse_with__ = __webpack_require__(285);
 
 
 
@@ -69176,7 +69817,7 @@ function parseTransform(sql, t, parser) {
 }
 
 /***/ }),
-/* 274 */
+/* 276 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69241,7 +69882,7 @@ function parseGroupBy(sql, groupby, parser) {
 }
 
 /***/ }),
-/* 275 */
+/* 277 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69271,7 +69912,7 @@ function parseBin(sql, _ref) {
 }
 
 /***/ }),
-/* 276 */
+/* 278 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69308,7 +69949,7 @@ function parseCrossfilter(sql, transform) {
 }
 
 /***/ }),
-/* 277 */
+/* 279 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69329,7 +69970,7 @@ function parseSort(sql, transform) {
 }
 
 /***/ }),
-/* 278 */
+/* 280 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69343,7 +69984,7 @@ function parseLimit(sql, transform) {
 }
 
 /***/ }),
-/* 279 */
+/* 281 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69391,7 +70032,7 @@ function parsePostFilter(sql, transform) {
 }
 
 /***/ }),
-/* 280 */
+/* 282 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69408,7 +70049,7 @@ function parseProject(sql, transform) {
 }
 
 /***/ }),
-/* 281 */
+/* 283 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69431,7 +70072,7 @@ function parseResolvefilter(sql, transform) {
 }
 
 /***/ }),
-/* 282 */
+/* 284 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69461,7 +70102,7 @@ function sample(sql, transform) {
 }
 
 /***/ }),
-/* 283 */
+/* 285 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69481,7 +70122,7 @@ function parseWith(sql, transform) {
 }
 
 /***/ }),
-/* 284 */
+/* 286 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69536,12 +70177,12 @@ function writeWith(With) {
 }
 
 /***/ }),
-/* 285 */
+/* 287 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* unused harmony export default */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(286);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__create_data_node__ = __webpack_require__(288);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__parser_create_parser__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant__ = __webpack_require__(72);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_invariant___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_invariant__);
@@ -69615,7 +70256,7 @@ function createDataGraph(connector) {
 }
 
 /***/ }),
-/* 286 */
+/* 288 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69708,7 +70349,7 @@ function createDataNode(context) {
 }
 
 /***/ }),
-/* 287 */
+/* 289 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -69915,7 +70556,7 @@ function between(field, range) {
 }
 
 /***/ }),
-/* 288 */
+/* 290 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70142,7 +70783,7 @@ function bottom(field, limit, offset) {
 }
 
 /***/ }),
-/* 289 */
+/* 291 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var map = {
@@ -70431,10 +71072,10 @@ webpackContext.keys = function webpackContextKeys() {
 };
 webpackContext.resolve = webpackContextResolve;
 module.exports = webpackContext;
-webpackContext.id = 289;
+webpackContext.id = 291;
 
 /***/ }),
-/* 290 */
+/* 292 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70802,7 +71443,7 @@ function bubbleOverlay(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 291 */
+/* 293 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -70896,7 +71537,7 @@ function legendMixin(chart) {
 }
 
 /***/ }),
-/* 292 */
+/* 294 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71119,7 +71760,7 @@ function filterMixin(_chart) {
 }
 
 /***/ }),
-/* 293 */
+/* 295 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71234,15 +71875,7 @@ function labelMixin(chart) {
 }
 
 /***/ }),
-/* 294 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return SPINNER_DELAY; });
-var SPINNER_DELAY = 1000;
-
-/***/ }),
-/* 295 */
+/* 296 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -71253,9 +71886,9 @@ var SPINNER_DELAY = 1000;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_stack_mixin__ = __webpack_require__(55);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_elastic_dimension_mixin__ = __webpack_require__(214);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_elastic_dimension_mixin__ = __webpack_require__(215);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__mixins_coordinate_grid_mixin__ = __webpack_require__(18);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__mixins_multi_series_mixin__ = __webpack_require__(216);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__mixins_multi_series_mixin__ = __webpack_require__(217);
 
 
 
@@ -71702,7 +72335,7 @@ function barChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 296 */
+/* 297 */
 /***/ (function(module, exports, __webpack_require__) {
 
 //  Ramda v0.21.0
@@ -80492,7 +81125,7 @@ function barChart(parent, chartGroup) {
 
 
 /***/ }),
-/* 297 */
+/* 298 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -80657,7 +81290,7 @@ function binningMixin(chart) {
 }
 
 /***/ }),
-/* 298 */
+/* 299 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -81042,7 +81675,7 @@ function bubbleChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 299 */
+/* 300 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -81159,7 +81792,7 @@ function cloudChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 300 */
+/* 301 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -81651,7 +82284,7 @@ function compositeChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 301 */
+/* 302 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -81810,7 +82443,7 @@ function dataCount(parent, chartGroup) {
 }
 
 /***/ }),
-/* 302 */
+/* 303 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -82036,7 +82669,7 @@ function dataGrid(parent, chartGroup) {
 }
 
 /***/ }),
-/* 303 */
+/* 304 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -82048,8 +82681,8 @@ function dataGrid(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_map_mixin__ = __webpack_require__(57);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_utils__ = __webpack_require__(4);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__turf_bbox__ = __webpack_require__(311);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__turf_bbox_clip__ = __webpack_require__(313);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__turf_bbox__ = __webpack_require__(312);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__turf_bbox_clip__ = __webpack_require__(314);
 function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
@@ -82452,7 +83085,7 @@ function geoChoroplethChart(parent, useMap, chartGroup, mapbox) {
 }
 
 /***/ }),
-/* 304 */
+/* 305 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -82460,15 +83093,15 @@ function geoChoroplethChart(parent, useMap, chartGroup, mapbox) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils_latlon__ = __webpack_require__(42);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__heavyai_draw_dist_draw__ = __webpack_require__(10);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__heavyai_draw_dist_draw___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1__heavyai_draw_dist_draw__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_simplify_js__ = __webpack_require__(305);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_simplify_js__ = __webpack_require__(306);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_simplify_js___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_simplify_js__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_logger__ = __webpack_require__(41);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__lasso_shapes_LatLonCircle__ = __webpack_require__(218);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__lasso_shapes_LatLonPoly__ = __webpack_require__(220);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__lasso_shapes_LatLonPolyLine__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__lasso_shapes_LatLonCircle__ = __webpack_require__(219);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__lasso_shapes_LatLonPoly__ = __webpack_require__(221);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__lasso_shapes_LatLonPolyLine__ = __webpack_require__(222);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_assert__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_7_assert__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__lasso_event_constants__ = __webpack_require__(310);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__lasso_event_constants__ = __webpack_require__(311);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__lasso_tool_set_types__ = __webpack_require__(59);
 
 
@@ -83912,7 +84545,7 @@ var LassoButtonGroupController = /*#__PURE__*/function () {
 
 
 /***/ }),
-/* 305 */
+/* 306 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_RESULT__;/*
@@ -84042,7 +84675,7 @@ else window.simplify = simplify;
 
 
 /***/ }),
-/* 306 */
+/* 307 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -84139,7 +84772,7 @@ module.exports = shouldUseNative() ? Object.assign : function (target, source) {
 
 
 /***/ }),
-/* 307 */
+/* 308 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(process) {// Copyright Joyent, Inc. and other Node contributors.
@@ -84677,7 +85310,7 @@ function isPrimitive(arg) {
 }
 exports.isPrimitive = isPrimitive;
 
-exports.isBuffer = __webpack_require__(308);
+exports.isBuffer = __webpack_require__(309);
 
 function objectToString(o) {
   return Object.prototype.toString.call(o);
@@ -84721,7 +85354,7 @@ exports.log = function() {
  *     prototype.
  * @param {function} superCtor Constructor function to inherit prototype from.
  */
-exports.inherits = __webpack_require__(309);
+exports.inherits = __webpack_require__(310);
 
 exports._extend = function(origin, add) {
   // Don't do anything if add isn't an object
@@ -84846,10 +85479,10 @@ function callbackify(original) {
 }
 exports.callbackify = callbackify;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(219)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(220)))
 
 /***/ }),
-/* 308 */
+/* 309 */
 /***/ (function(module, exports) {
 
 module.exports = function isBuffer(arg) {
@@ -84860,7 +85493,7 @@ module.exports = function isBuffer(arg) {
 }
 
 /***/ }),
-/* 309 */
+/* 310 */
 /***/ (function(module, exports) {
 
 if (typeof Object.create === 'function') {
@@ -84889,7 +85522,7 @@ if (typeof Object.create === 'function') {
 
 
 /***/ }),
-/* 310 */
+/* 311 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -84952,11 +85585,11 @@ var LassoGlobalEventConstants = {
 };
 
 /***/ }),
-/* 311 */
+/* 312 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_meta__ = __webpack_require__(312);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_meta__ = __webpack_require__(313);
 
 /**
  * Takes a set of features, calculates the bbox of all input features, and returns a bounding box.
@@ -84995,7 +85628,7 @@ bbox["default"] = bbox;
 
 
 /***/ }),
-/* 312 */
+/* 313 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -86421,14 +87054,14 @@ function findPoint(geojson, options) {
 
 
 /***/ }),
-/* 313 */
+/* 314 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = bboxClip;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__turf_helpers__ = __webpack_require__(60);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__turf_invariant__ = __webpack_require__(314);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__lib_lineclip_js__ = __webpack_require__(315);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__turf_invariant__ = __webpack_require__(315);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__lib_lineclip_js__ = __webpack_require__(316);
 
 
 
@@ -86500,7 +87133,7 @@ function clipPolygon(rings, bbox) {
 
 
 /***/ }),
-/* 314 */
+/* 315 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -86739,7 +87372,7 @@ function getType(geojson, _name) {
 
 
 /***/ }),
-/* 315 */
+/* 316 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -86855,7 +87488,7 @@ function bitCode(p, bbox) {
 
 
 /***/ }),
-/* 316 */
+/* 317 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -87748,7 +88381,7 @@ function pieChart(parent, chartGroup) {
  * ***************************************************************************/
 
 /***/ }),
-/* 317 */
+/* 318 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -87758,9 +88391,9 @@ function pieChart(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_coordinate_grid_mixin__ = __webpack_require__(18);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3_d3__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_elastic_dimension_mixin__ = __webpack_require__(214);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_elastic_dimension_mixin__ = __webpack_require__(215);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_stack_mixin__ = __webpack_require__(55);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__mixins_multi_series_mixin__ = __webpack_require__(216);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__mixins_multi_series_mixin__ = __webpack_require__(217);
 
 
 
@@ -88296,7 +88929,7 @@ function lineChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 318 */
+/* 319 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -88360,18 +88993,18 @@ function numberChart(parent, chartGroup) {
 }
 
 /***/ }),
-/* 319 */
+/* 320 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = rasterChart;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_d3__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__ = __webpack_require__(320);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_coordinate_grid_raster_mixin__ = __webpack_require__(226);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__ = __webpack_require__(223);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_coordinate_grid_raster_mixin__ = __webpack_require__(228);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_map_mixin__ = __webpack_require__(57);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_base_mixin__ = __webpack_require__(8);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_scatter_mixin__ = __webpack_require__(235);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_scatter_mixin__ = __webpack_require__(237);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__core_core_async__ = __webpack_require__(6);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_legendables__ = __webpack_require__(352);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_legendables___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_7_legendables__);
@@ -88468,8 +89101,10 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   var _minPopupShapeBoundsArea = 16 * 16;
   var _popupSearchRadius = 2;
   var _popupDivClassName = "map-popup";
+  var _popupLoadingClassName = "popup-loading";
   var _popupDisplayable = true;
   var _legendOpen = true;
+  var _popupImageEnabled = false;
   var _shiftToZoom = false;
   _chart.on = function (event, listener) {
     if (_events.indexOf(event) === -1) {
@@ -89128,7 +89763,8 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   };
   _chart.hidePopup = function hidePopup(animate) {
     var popupElem = _chart.select("." + _popupDivClassName);
-    if (!popupElem.empty()) {
+    // Don't close it if its loading, wait for the actual popup
+    if (!popupElem.empty() && popupElem.select(".".concat(_popupLoadingClassName)).empty()) {
       for (var i = 0; i < _layers.length; ++i) {
         var layerName = _layers[i];
         var _layer8 = _layerNames[layerName];
@@ -89146,6 +89782,12 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
         }
       }
     }
+  };
+  _chart.popupImageEnabled = function (enabled) {
+    if (enabled !== undefined) {
+      _popupImageEnabled = enabled;
+    }
+    return _popupImageEnabled;
   };
   var anchored = _chart.anchor(parent, chartGroup);
   var legend = anchored.root().append("div").attr("class", "legend");
@@ -89273,538 +89915,6 @@ function genLayeredVega(chart) {
   };
   chart._invokeVegaSpecListener(vegaSpec);
   return vegaSpec;
-}
-
-/***/ }),
-/* 320 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return LEGEND_POSITIONS; });
-/* harmony export (immutable) */ __webpack_exports__["b"] = getLegendStateFromChart;
-/* harmony export (immutable) */ __webpack_exports__["g"] = handleLegendToggle;
-/* harmony export (immutable) */ __webpack_exports__["c"] = handleLegendDoneRender;
-/* harmony export (immutable) */ __webpack_exports__["f"] = handleLegendOpen;
-/* harmony export (immutable) */ __webpack_exports__["e"] = handleLegendLock;
-/* harmony export (immutable) */ __webpack_exports__["d"] = handleLegendInput;
-/* unused harmony export toLegendState */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash__ = __webpack_require__(31);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_lodash__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__ = __webpack_require__(14);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_assert__ = __webpack_require__(5);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_assert__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3_format__ = __webpack_require__(222);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_logger__ = __webpack_require__(41);
-function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
-function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
-function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
-function _iterableToArrayLimit(arr, i) { var _i = null == arr ? null : "undefined" != typeof Symbol && arr[Symbol.iterator] || arr["@@iterator"]; if (null != _i) { var _s, _e, _x, _r, _arr = [], _n = !0, _d = !1; try { if (_x = (_i = _i.call(arr)).next, 0 === i) { if (Object(_i) !== _i) return; _n = !1; } else for (; !(_n = (_s = _x.call(_i)).done) && (_arr.push(_s.value), _arr.length !== i); _n = !0) { ; } } catch (err) { _d = !0, _e = err; } finally { try { if (!_n && null != _i["return"] && (_r = _i["return"](), Object(_r) !== _r)) return; } finally { if (_d) throw _e; } } return _arr; } }
-function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
-function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
-
-
-
-
-
-var LEGEND_POSITIONS = {
-  TOP_RIGHT: "top-right",
-  BOTTOM_LEFT: "bottom-left"
-};
-var hasLegendOpenProp = function hasLegendOpenProp(color) {
-  return _typeof(color.legend) === "object" && color.legend.hasOwnProperty("open");
-};
-var hasLegendLockedProp = function hasLegendLockedProp(color) {
-  return _typeof(color.legend) === "object" && color.legend.hasOwnProperty("locked");
-};
-var hasLegendTitleProp = function hasLegendTitleProp(color) {
-  return _typeof(color.legend) === "object" && color.legend.hasOwnProperty("title");
-};
-var handleColorLegendOpenUndefined = function handleColorLegendOpenUndefined(color) {
-  return typeof color.legend.open === "undefined" ? true : color.legend.open;
-};
-var handleNonStackedOpenState = function handleNonStackedOpenState(state) {
-  return state.type === "gradient" ? Object.assign({}, state, {
-    open: true
-  }) : state;
-};
-var handleNonStackedNullLegend = function handleNonStackedNullLegend(state // used for ["NULL", "NULL"} quantitative legend domain
-) {
-  return Object.assign({}, state, {
-    type: "nominal",
-    range: state.range,
-    domain: state.domain.slice(1),
-    open: true
-  });
-};
-var TOP_PADDING = 56;
-var LASSO_TOOL_VERTICAL_SPACE = 120;
-function setLegendState(setter) {
-  return function setState(state) {
-    return _objectSpread(_objectSpread({}, state), {}, {
-      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
-        color: _objectSpread(_objectSpread({}, state.encoding.color), {}, {
-          legend: _objectSpread(_objectSpread({}, state.encoding.color.legend), setter(state.encoding.color))
-        })
-      })
-    });
-  };
-}
-function setColorState(setter) {
-  return function setState(state) {
-    return _objectSpread(_objectSpread({}, state), {}, {
-      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
-        color: _objectSpread(_objectSpread({}, state.encoding.color), setter(state.encoding.color))
-      })
-    });
-  };
-}
-function setColorScaleDomain_v2(domain) {
-  return function setState(state) {
-    return _objectSpread(_objectSpread({}, state), {}, {
-      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
-        color: _objectSpread(_objectSpread({}, state.encoding.color), {}, {
-          scale: _objectSpread(_objectSpread({}, state.encoding.color.scale), {}, {
-            domain: domain
-          })
-        })
-      })
-    });
-  };
-}
-function setColorScaleDomain_v1(domain) {
-  return function setState(state) {
-    return _objectSpread(_objectSpread({}, state), {}, {
-      encoding: _objectSpread(_objectSpread({}, state.encoding), {}, {
-        color: _objectSpread(_objectSpread({}, state.encoding.color), {}, {
-          domain: domain
-        })
-      })
-    });
-  };
-}
-function getLegendStateFromChart(chart, useMap, selectedLayer) {
-  // the getLegendStateFromChart in _doRender gets called from few different options
-  // and some of them are calling with all layers in chart.
-  // As a result, a legend for each layer is rendered.
-  // Thus, we need to remove extra legends here
-  var legends = chart.root().selectAll(".legend");
-  var layers = chart.getLayerNames();
-  if (legends.size() > layers.length && selectedLayer && selectedLayer.currentLayer !== "master") {
-    chart.root().selectAll(".legend").filter(function (d, i) {
-      return i !== selectedLayer.currentLayer;
-    }).remove();
-  }
-  return toLegendState(Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["f" /* getRealLayers */])(chart.getLayerNames()).map(function (layer_name) {
-    var layer = chart.getLayer(layer_name);
-    if (typeof layer.getPrimaryColorScaleAndLegend === "function") {
-      var vega = chart.getMaterializedVegaSpec();
-      var _layer$getPrimaryColo = layer.getPrimaryColorScaleAndLegend(),
-        _layer$getPrimaryColo2 = _slicedToArray(_layer$getPrimaryColo, 3),
-        color_scale = _layer$getPrimaryColo2[0],
-        color_legend = _layer$getPrimaryColo2[1],
-        legend_position = _layer$getPrimaryColo2[2];
-      if (color_scale === null) {
-        return {};
-      }
-      var color_scale_name = color_scale.name || "";
-      var materialized_color_scale = vega.scales.find(function (scale) {
-        return scale.name === color_scale_name;
-      });
-      if (!materialized_color_scale) {
-        return {};
-      }
-      return _objectSpread(_objectSpread({}, materialized_color_scale), {}, {
-        legend: color_legend,
-        legend_position: legend_position,
-        version: 2.0
-      });
-    } else {
-      // TODO(croot): this can be removed once all raster layer types are
-      // transitioned to the getPrimaryColorScaleName/getLegendDefinitionForProperty
-      // form above
-      var layerState = layer.getState();
-      var color = layer.getState().encoding.color;
-      var color_legend_descriptor = null;
-      if ((layers.length > 1 || __WEBPACK_IMPORTED_MODULE_0_lodash__["isEqual"](selectedLayer, layerState)) && typeof color !== "undefined") {
-        if (_typeof(color.scale) === "object" && color.scale.domain === "auto") {
-          color_legend_descriptor = _objectSpread(_objectSpread({}, color), {}, {
-            scale: _objectSpread(_objectSpread({}, color.scale), {}, {
-              domain: layer.colorDomain()
-            })
-          });
-        } else if (typeof color.scale === "undefined" && color.domain === "auto") {
-          color_legend_descriptor = _objectSpread(_objectSpread({}, color), {}, {
-            domain: layer.colorDomain()
-          });
-        } else {
-          color_legend_descriptor = _objectSpread({}, color);
-        }
-      } else {
-        color_legend_descriptor = _objectSpread({}, color);
-      }
-      return _objectSpread(_objectSpread({}, color_legend_descriptor), {}, {
-        version: 1.0
-      });
-    }
-  }), chart, useMap);
-}
-function handleLegendToggle() {
-  var _this = this;
-  // when chart legend is collapsed, also collapse layer legends
-  this.getLayers().forEach(function (l) {
-    return l.setState(setLegendState(function (color) {
-      return {
-        open: !_this.legend().state.open
-      };
-    }));
-  });
-  this.legend().setState(_objectSpread(_objectSpread({}, this.legend().state), {}, {
-    open: !this.legend().state.open
-  }));
-}
-function handleLegendDoneRender() {
-  var _this2 = this;
-  this.root().classed("horizontal-lasso-tools", function () {
-    var legendNode = _this2.root().select(".legendables").node();
-    var isHorizontal = legendNode && legendNode.clientHeight > _this2.height() - LASSO_TOOL_VERTICAL_SPACE;
-    _this2.root().select(".heavyai-draw-button-control-group").style("width", isHorizontal ? legendNode.clientWidth + 2 + "px" : "auto");
-    return isHorizontal;
-  });
-}
-function handleLegendOpen() {
-  var index = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 0;
-  this.getLayers()[index].setState(setLegendState(function (color) {
-    return {
-      open: hasLegendOpenProp(color) ? !handleColorLegendOpenUndefined(color) : false
-    };
-  }));
-  this.legend().setState(getLegendStateFromChart(this));
-}
-function handleLegendLock(_ref) {
-  var locked = _ref.locked,
-    _ref$index = _ref.index,
-    index = _ref$index === void 0 ? 0 : _ref$index;
-  var layer = this.getLayers()[index];
-  layer.setState(setLegendState(function (color) {
-    return {
-      locked: typeof locked === "undefined" ? true : !locked
-    };
-  }));
-  var _layer$getState = layer.getState(),
-    color = _layer$getState.encoding.color;
-  var redraw = false;
-  if (_typeof(color.scale) === "object") {
-    // this if or raster-layer-heatmap-mixin.js
-    if (color.legend.locked) {
-      var colorDomain = color.scale.domain || layer.colorDomain();
-      layer.setState(setColorScaleDomain_v2(colorDomain));
-    } else {
-      layer.setState(setColorScaleDomain_v2("auto"));
-      redraw = true;
-    }
-  } else if (typeof color.scale === "undefined" && typeof color.domain !== "undefined") {
-    if (color.legend.locked && color.domain === "auto") {
-      layer.setState(setColorScaleDomain_v1(layer.colorDomain()));
-    } else if (!color.legend.locked) {
-      layer.setState(setColorScaleDomain_v1("auto"));
-      redraw = true;
-    }
-  }
-  if (redraw) {
-    this.renderAsync(); // not setting the state for the legend here because it'll happen on the redraw
-  } else {
-    this.legend().setState(getLegendStateFromChart(this));
-  }
-}
-function handleLegendInput(_ref2) {
-  var domain = _ref2.domain,
-    _ref2$index = _ref2.index,
-    index = _ref2$index === void 0 ? 0 : _ref2$index;
-  var layer = this.getLayers()[index];
-  var scale = layer.getState().encoding.color.scale;
-  var legendDomain = this.legend().state.domain || this.legend().state.list[index].domain;
-  if (__WEBPACK_IMPORTED_MODULE_0_lodash__["difference"](domain, legendDomain).length > 0) {
-    // automatically lock color legend when min/max input changes
-    layer.setState(setLegendState(function (color) {
-      return {
-        locked: true
-      };
-    }));
-  }
-  if (_typeof(scale) === "object") {
-    layer.setState(setColorScaleDomain_v2(domain));
-  } else {
-    layer.setState(setColorState(function () {
-      return {
-        domain: domain
-      };
-    }));
-  }
-  this.legend().setState(getLegendStateFromChart(this));
-  this.renderAsync();
-}
-function isQuantitativeType(type_string) {
-  return type_string === "quantitative" || type_string === "linear" || type_string === "pow" || type_string === "sqrt" || type_string === "log" || type_string === "quantize";
-}
-
-// Taken from: https://github.com/mrblueblue/legendables/blob/master/src/legend.ts#L47
-var commafy = function commafy(d) {
-  return Object(__WEBPACK_IMPORTED_MODULE_3_d3_format__["format"])(",")(parseFloat(d.toFixed(2)));
-};
-var formatNumber = function formatNumber(d) {
-  return String(d).length > 4 ? Object(__WEBPACK_IMPORTED_MODULE_3_d3_format__["format"])(".2s")(d) : commafy(d);
-};
-var color_literal_alpha_regex = /^\s*[a-z,A-Z]{3}[aA]\s*\([\d.]+,[\d.]+,[\d.]+,([\d.]+)\)$/i;
-
-// eslint-disable-next-line complexity
-function legendState_v1(state, useMap) {
-  var position = useMap ? LEGEND_POSITIONS.BOTTOM_LEFT : LEGEND_POSITIONS.TOP_RIGHT;
-  if (state.type === "ordinal") {
-    return {
-      type: "nominal",
-      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
-      open: hasLegendOpenProp(state) ? state.legend.open : true,
-      // When there is Other category (categories besides topN), we show it in the Color Palette in chart editor.
-      // We also need to include the Other category in legend. Thus, when there is Other category exist in result
-      // where hideOther is false we include Other in domain.
-      // For it's color swatch, we have two options:
-      // 1. When the Other toggle is enabled, we show color swatch (color defined from color palette in chart editor) for the Other category range,
-      // 2. If the Other toggle is disabled, we don't include color swatch for the Other domain
-      range: !state.hideOther && state.hasOwnProperty("showOther") && state.showOther === true ? state.range.concat([state.defaultOtherRange]) // When Other is toggled OFF, don't show color swatch in legend
-      : state.range,
-      domain: state.hideOther ? state.domain : state.domain.concat(["Other"]),
-      position: position
-    };
-  } else if (state.type === "quantitative" && state.domain && isNullLegend(state.domain)) {
-    // handles quantitative legend for all null color measure column, ["NULL", "NULL"] domain
-    return {
-      type: "nominal",
-      // show nominal legend with one "NULL" value when all null quantitavie color measure is selected
-      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
-      open: hasLegendOpenProp(state) ? state.legend.open : true,
-      range: state.range,
-      domain: state.domain.slice(1),
-      position: position
-    };
-  } else if (state.type === "quantitative") {
-    return {
-      type: "gradient",
-      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
-      locked: hasLegendLockedProp(state) ? state.legend.locked : false,
-      open: hasLegendOpenProp(state) ? state.legend.open : true,
-      range: state.range,
-      domain: state.domain,
-      position: LEGEND_POSITIONS.BOTTOM_LEFT
-    };
-  } else if (state.type === "quantize") {
-    var scale = state.scale;
-    return {
-      type: "gradient",
-      title: hasLegendTitleProp(state) ? state.legend.title : "Legend",
-      locked: hasLegendLockedProp(state) ? state.legend.locked : false,
-      open: hasLegendOpenProp(state) ? state.legend.open : true,
-      range: scale.range,
-      domain: scale.domain,
-      position: LEGEND_POSITIONS.BOTTOM_LEFT
-    };
-  } else {
-    return {};
-  }
-}
-
-// eslint-disable-next-line complexity
-function legendState_v2(state, useMap) {
-  var state_type = typeof state.type === "string" ? state.type.toLowerCase() : "";
-  var _state$legend = state.legend,
-    legend = _state$legend === void 0 ? {} : _state$legend;
-  __WEBPACK_IMPORTED_MODULE_2_assert___default()(_typeof(legend) === "object");
-  var _legend$title = legend.title,
-    title = _legend$title === void 0 ? "Legend" : _legend$title,
-    _legend$open = legend.open,
-    open = _legend$open === void 0 ? true : _legend$open,
-    _legend$locked = legend.locked,
-    locked = _legend$locked === void 0 ? false : _legend$locked;
-
-  // Try to default legend position, but take explicit legend_position if it exists
-  var position = useMap ? LEGEND_POSITIONS.BOTTOM_LEFT : LEGEND_POSITIONS.TOP_RIGHT;
-  if (state.legend_position) {
-    position = state.legend_position;
-  }
-  if (state_type === "ordinal") {
-    var extra_domain = [];
-    var extra_range = [];
-    if (!state.hideOther && state.hasOwnProperty("showOther") && state.showOther) {
-      // When there is Other category (categories besides topN), we show it in the Color Palette in chart editor.
-      // We also need to include the Other category in legend. Thus, when there is Other category exist in result
-      // where hideOther is false we include Other in domain.
-      // For it's color swatch, we have two options:
-      // 1. When the Other toggle is enabled, we show color swatch (color defined from color palette in chart editor) for the Other category range,
-      // 2. If the Other toggle is disabled, we don't include color swatch for the Other domain
-      extra_domain.push("Other");
-      extra_range.push(state.defaultOtherRange);
-    } else if (state.hasOwnProperty("default")) {
-      var alpha_val = 1;
-      var match = state["default"].match(color_literal_alpha_regex);
-      if (match) {
-        alpha_val = Number(match[1]);
-      }
-      if (alpha_val > 0) {
-        extra_domain.push("Other");
-        extra_range.push(state["default"]);
-      }
-    }
-    return {
-      type: "nominal",
-      title: title,
-      open: open,
-      position: position,
-      domain: [].concat(_toConsumableArray(state.domain), extra_domain),
-      range: [].concat(_toConsumableArray(state.range), extra_range)
-    };
-  } else if (state_type === "threshold") {
-    var domain_labels = state.domain ? state.domain.map(function (item, index, range_array) {
-      if (index === 0) {
-        return "< ".concat(formatNumber(item));
-      } else {
-        return "[".concat(formatNumber(range_array[index - 1]), ", ").concat(formatNumber(item), ")");
-      }
-    }) : [];
-    if (state.domain && state.domain.length) {
-      domain_labels.push(">= ".concat(formatNumber(state.domain[state.domain.length - 1])));
-    }
-    return {
-      type: "nominal",
-      title: title,
-      open: open,
-      position: position,
-      domain: domain_labels,
-      range: state.range
-    };
-  }
-  var is_quantitative_type = isQuantitativeType(state_type);
-  if (is_quantitative_type && state.domain && isNullLegend(state.domain)) {
-    // handles quantitative legend for all null color measure column, ["NULL", "NULL"] domain
-    return {
-      type: "nominal",
-      // show nominal legend with one "NULL" value when all null quantitavie color measure is selected
-      title: title,
-      open: open,
-      position: position,
-      domain: state.domain.slice(1),
-      range: state.range
-    };
-  } else if (state_type === "quantize") {
-    var errors = validateQuantizeDomain(state);
-    // Failing domain validation, warn about problems and don't crash
-    if (errors.length > 0) {
-      errors.forEach(__WEBPACK_IMPORTED_MODULE_4__utils_logger__["a" /* logger */].warn);
-      return {};
-    }
-    return {
-      type: "gradient",
-      title: title,
-      locked: locked,
-      open: open,
-      position: position,
-      domain: state.domain,
-      range: state.range
-    };
-  } else if (is_quantitative_type) {
-    var _state$scale = state.scale,
-      scale = _state$scale === void 0 ? {} : _state$scale;
-    var domain = scale.domain || state.domain;
-    var range = scale.range || state.range;
-    // Safety valve
-    if (!Array.isArray(domain)) {
-      return {};
-    }
-    var min_size = Math.min(domain.length, range.length);
-    // TODO(croot): may want to consider filling out the auto-gradient here
-    // using a max-number of stops. The best way to do this will most likely
-    // be to create a d3 scale of similar type, and generate new ranges from
-    // it at auto-gradient stops. Unforunately the legendables library will only
-    // auto fill the domain as long as the domain is only of size 2 and the range
-    // has more than 2 values. Instead, we need to handle the case where there's
-    // an implied gradient between multiple values in domain/range where there is
-    // an equal number of domains as ranges. So if we have a domain of [0,100] and
-    // a range of ["blue", "red"], a domain value of 50 would produce purple.
-    // This is currently not accounted for in ledgendables gradient, and therefore
-    // can result in a loss of legend color mapping. So, we would need to auto fill
-    // in some more domain/range stops so the legendables library has data to
-    // display. Because of the varied nature of the quantitative code (linear, pow, log, etc),
-    // it would be best to generate a d3 scale to generate values at linear stops.
-    return {
-      type: "gradient",
-      title: title,
-      locked: locked,
-      open: open,
-      position: position,
-      range: range.slice(0, min_size),
-      domain: domain.slice(0, min_size).map(formatNumber)
-    };
-  } else {
-    return {};
-  }
-}
-function validateQuantizeDomain(state) {
-  var errors = [];
-  if (!Array.isArray(state.range)) {
-    errors.push("Range must be an array, but was ".concat(JSON.stringify(state.range)));
-  }
-  if (!Array.isArray(state.domain)) {
-    errors.push("Domain must be an Array, but was ".concat(JSON.stringify(state.domain)));
-  }
-  if (state.domain.length !== 2) {
-    errors.push("Domain must have length of exactly 2, but was ".concat(state.domain.length));
-  }
-  if (typeof state.domain[0] !== "number") {
-    errors.push("Domain must be array of numbers but was ".concat(JSON.stringify(state.domain)));
-  }
-  return errors;
-}
-function legendState(state) {
-  var useMap = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
-  var _state$version = state.version,
-    version = _state$version === void 0 ? 1.0 : _state$version;
-  return version >= 2.0 ? legendState_v2(state, useMap) : legendState_v1(state, useMap);
-}
-function toLegendState() {
-  var states = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
-  var chart = arguments.length > 1 ? arguments[1] : undefined;
-  var useMap = arguments.length > 2 ? arguments[2] : undefined;
-  if (states.length === 1 && states[0].domain && isNullLegend(states[0].domain)) {
-    // handles legend for all null color measure column, ["NULL", "NULL"] domain
-    return handleNonStackedNullLegend(states[0], useMap);
-  } else if (states.length === 1) {
-    return handleNonStackedOpenState(legendState(states[0], useMap));
-  } else if (states.length) {
-    return {
-      type: "stacked",
-      list: states.map(legendState),
-      open: typeof chart.legendOpen() === "undefined" ? true : chart.legendOpen(),
-      maxHeight: chart.height() - TOP_PADDING
-    };
-  } else {
-    return {};
-  }
-}
-function isNullLegend() {
-  var _domain$filter;
-  var domain = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
-  // only return true if there is more than one "NULL" value
-  return Array.isArray(domain) && (domain === null || domain === void 0 ? void 0 : (_domain$filter = domain.filter(function (d) {
-    return d === "NULL";
-  })) === null || _domain$filter === void 0 ? void 0 : _domain$filter.length) > 1;
 }
 
 /***/ }),
@@ -90091,7 +90201,7 @@ function stringify (gj) {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return format; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return formatPrefix; });
 /* harmony export (immutable) */ __webpack_exports__["a"] = defaultLocale;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__locale_js__ = __webpack_require__(223);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__locale_js__ = __webpack_require__(225);
 
 
 var locale;
@@ -90177,7 +90287,7 @@ function defaultLocale(definition) {
 
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__formatDecimal_js__ = __webpack_require__(44);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatPrefixAuto_js__ = __webpack_require__(225);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__formatPrefixAuto_js__ = __webpack_require__(227);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__formatRounded_js__ = __webpack_require__(327);
 
 
@@ -91410,10 +91520,10 @@ module.exports = __webpack_require__(336);
 
 
 var utils = __webpack_require__(11);
-var bind = __webpack_require__(227);
+var bind = __webpack_require__(229);
 var Axios = __webpack_require__(337);
-var mergeConfig = __webpack_require__(233);
-var defaults = __webpack_require__(230);
+var mergeConfig = __webpack_require__(235);
+var defaults = __webpack_require__(232);
 
 /**
  * Create an instance of Axios
@@ -91446,9 +91556,9 @@ axios.create = function create(instanceConfig) {
 };
 
 // Expose Cancel & CancelToken
-axios.Cancel = __webpack_require__(234);
+axios.Cancel = __webpack_require__(236);
 axios.CancelToken = __webpack_require__(350);
-axios.isCancel = __webpack_require__(229);
+axios.isCancel = __webpack_require__(231);
 
 // Expose all/spread
 axios.all = function all(promises) {
@@ -91470,10 +91580,10 @@ module.exports.default = axios;
 
 
 var utils = __webpack_require__(11);
-var buildURL = __webpack_require__(228);
+var buildURL = __webpack_require__(230);
 var InterceptorManager = __webpack_require__(338);
 var dispatchRequest = __webpack_require__(339);
-var mergeConfig = __webpack_require__(233);
+var mergeConfig = __webpack_require__(235);
 
 /**
  * Create a new instance of Axios
@@ -91631,8 +91741,8 @@ module.exports = InterceptorManager;
 
 var utils = __webpack_require__(11);
 var transformData = __webpack_require__(340);
-var isCancel = __webpack_require__(229);
-var defaults = __webpack_require__(230);
+var isCancel = __webpack_require__(231);
+var defaults = __webpack_require__(232);
 
 /**
  * Throws a `Cancel` if cancellation has been requested.
@@ -91761,7 +91871,7 @@ module.exports = function normalizeHeaderName(headers, normalizedName) {
 "use strict";
 
 
-var createError = __webpack_require__(232);
+var createError = __webpack_require__(234);
 
 /**
  * Resolve or reject a Promise based on response status.
@@ -92106,7 +92216,7 @@ module.exports = (
 "use strict";
 
 
-var Cancel = __webpack_require__(234);
+var Cancel = __webpack_require__(236);
 
 /**
  * A `CancelToken` is an object that can be used to request cancellation of an operation.
@@ -92226,7 +92336,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 var h_1 = __webpack_require__(354);
 var vdom_1 = __webpack_require__(357);
 var d3_dispatch_1 = __webpack_require__(366);
-var d3_format_1 = __webpack_require__(222);
+var d3_format_1 = __webpack_require__(224);
 var commafy = function (d) { return typeof d === "number" ? d3_format_1.format(",")(parseFloat(d.toFixed(2))) : d; };
 var formatNumber = function (d) {
     if (String(d).length <= 4) {
@@ -92541,10 +92651,10 @@ exports.patch = snabbdom_1.init([
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony export (immutable) */ __webpack_exports__["init"] = init;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(236);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(237);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__vnode__ = __webpack_require__(238);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__is__ = __webpack_require__(239);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__htmldomapi__ = __webpack_require__(359);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__h__ = __webpack_require__(238);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__h__ = __webpack_require__(240);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "h", function() { return __WEBPACK_IMPORTED_MODULE_3__h__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__thunk__ = __webpack_require__(360);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "thunk", function() { return __WEBPACK_IMPORTED_MODULE_4__thunk__["a"]; });
@@ -92930,7 +93040,7 @@ var htmlDomApi = {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return thunk; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__h__ = __webpack_require__(238);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__h__ = __webpack_require__(240);
 
 function copyToThunk(vnode, thunk) {
     thunk.elm = vnode.elm;
@@ -95554,10 +95664,10 @@ var PropertyDefinition = /*#__PURE__*/function () {
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return ConfigDefinitionObject; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__PropertiesDefinitionInterface__ = __webpack_require__(9);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__Mark_MarkConfigDefinitionObject__ = __webpack_require__(244);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__Mark_WindBarbConfigDefinitionObject__ = __webpack_require__(243);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__Mark_Mesh2dConfigDefinitionObject__ = __webpack_require__(245);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__Mark_CrossSectionTerrainConfigDefinitionObject__ = __webpack_require__(246);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__Mark_MarkConfigDefinitionObject__ = __webpack_require__(246);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__Mark_WindBarbConfigDefinitionObject__ = __webpack_require__(245);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__Mark_Mesh2dConfigDefinitionObject__ = __webpack_require__(247);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__Mark_CrossSectionTerrainConfigDefinitionObject__ = __webpack_require__(248);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5_assert__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_5_assert__);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
@@ -97312,7 +97422,7 @@ var LogScale = /*#__PURE__*/function (_ContinuousScale) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return OrdinalScale; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__DiscreteScale__ = __webpack_require__(247);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__DiscreteScale__ = __webpack_require__(249);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__Enums_ScaleType__ = __webpack_require__(12);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
@@ -97652,9 +97762,9 @@ var ValueDefinitionObject = /*#__PURE__*/function (_PropertiesDefinition) {
 /* unused harmony export buildBetweenProdsFollowPrefix */
 /* unused harmony export buildInProdFollowPrefix */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__rest__ = __webpack_require__(65);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__first__ = __webpack_require__(255);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__first__ = __webpack_require__(257);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(256);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__constants__ = __webpack_require__(258);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast_gast_public__ = __webpack_require__(7);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
@@ -97732,7 +97842,7 @@ function buildInProdFollowPrefix(terminal) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_regexp_to_ast___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_regexp_to_ast__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__reg_exp_parser__ = __webpack_require__(67);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lexer__ = __webpack_require__(253);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__lexer__ = __webpack_require__(255);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -98492,7 +98602,7 @@ var TreeBuilder = /** @class */ (function () {
 /* unused harmony export validateMissingCstMethods */
 /* unused harmony export validateRedundantMethods */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lang_lang_extensions__ = __webpack_require__(259);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__lang_lang_extensions__ = __webpack_require__(261);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_checks__ = __webpack_require__(49);
 
 
@@ -99064,10 +99174,10 @@ var RecognizerApi = /** @class */ (function () {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_lookahead__ = __webpack_require__(50);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__grammar_interpreter__ = __webpack_require__(51);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__parser__ = __webpack_require__(13);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__recoverable__ = __webpack_require__(258);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__recoverable__ = __webpack_require__(260);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__scan_tokens_public__ = __webpack_require__(25);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__scan_tokens__ = __webpack_require__(36);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__lang_lang_extensions__ = __webpack_require__(259);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__lang_lang_extensions__ = __webpack_require__(261);
 
 
 
@@ -100235,7 +100345,7 @@ var PerformanceTracer = /** @class */ (function () {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = createSyntaxDiagramsCode;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(252);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__version__ = __webpack_require__(254);
 
 function createSyntaxDiagramsCode(grammar, _a) {
     var _b = _a === void 0 ? {} : _a, _c = _b.resourceBase, resourceBase = _c === void 0 ? "https://unpkg.com/chevrotain@" + __WEBPACK_IMPORTED_MODULE_0__version__["a" /* VERSION */] + "/diagrams/" : _c, _d = _b.css, css = _d === void 0 ? "https://unpkg.com/chevrotain@" + __WEBPACK_IMPORTED_MODULE_0__version__["a" /* VERSION */] + "/diagrams/diagrams.css" : _d;
@@ -100267,7 +100377,7 @@ function generateParserFactory(options) {
     return function (config) {
         return constructorWrapper(options.tokenVocabulary, config, 
         // TODO: check how the require is transpiled/webpacked
-        __webpack_require__(251));
+        __webpack_require__(253));
     };
 }
 function generateParserModule(options) {
@@ -100431,18 +100541,24 @@ function indent(howMuch, text) {
 /* harmony export (immutable) */ __webpack_exports__["a"] = rasterLayer;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__cap_mixin__ = __webpack_require__(21);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__raster_layer_point_mixin__ = __webpack_require__(32);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__raster_layer_poly_mixin__ = __webpack_require__(249);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__raster_layer_heatmap_mixin__ = __webpack_require__(239);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__raster_layer_poly_mixin__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__raster_layer_heatmap_mixin__ = __webpack_require__(241);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__raster_layer_line_mixin__ = __webpack_require__(419);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__raster_layer_windbarb_mixin__ = __webpack_require__(240);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__raster_layer_mesh2d_mixin__ = __webpack_require__(248);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__raster_layer_windbarb_mixin__ = __webpack_require__(242);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__raster_layer_mesh2d_mixin__ = __webpack_require__(250);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__raster_layer_cross_section_terrain_mixin__ = __webpack_require__(420);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__ = __webpack_require__(14);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__ = __webpack_require__(10);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10_moment__ = __webpack_require__(0);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10_moment___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_10_moment__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__constants_dc_constants__ = __webpack_require__(214);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__utils_utils__ = __webpack_require__(4);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__constants_file_types__ = __webpack_require__(422);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return exports; }; var exports = {}, Op = Object.prototype, hasOwn = Op.hasOwnProperty, defineProperty = Object.defineProperty || function (obj, key, desc) { obj[key] = desc.value; }, $Symbol = "function" == typeof Symbol ? Symbol : {}, iteratorSymbol = $Symbol.iterator || "@@iterator", asyncIteratorSymbol = $Symbol.asyncIterator || "@@asyncIterator", toStringTagSymbol = $Symbol.toStringTag || "@@toStringTag"; function define(obj, key, value) { return Object.defineProperty(obj, key, { value: value, enumerable: !0, configurable: !0, writable: !0 }), obj[key]; } try { define({}, ""); } catch (err) { define = function define(obj, key, value) { return obj[key] = value; }; } function wrap(innerFn, outerFn, self, tryLocsList) { var protoGenerator = outerFn && outerFn.prototype instanceof Generator ? outerFn : Generator, generator = Object.create(protoGenerator.prototype), context = new Context(tryLocsList || []); return defineProperty(generator, "_invoke", { value: makeInvokeMethod(innerFn, self, context) }), generator; } function tryCatch(fn, obj, arg) { try { return { type: "normal", arg: fn.call(obj, arg) }; } catch (err) { return { type: "throw", arg: err }; } } exports.wrap = wrap; var ContinueSentinel = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var IteratorPrototype = {}; define(IteratorPrototype, iteratorSymbol, function () { return this; }); var getProto = Object.getPrototypeOf, NativeIteratorPrototype = getProto && getProto(getProto(values([]))); NativeIteratorPrototype && NativeIteratorPrototype !== Op && hasOwn.call(NativeIteratorPrototype, iteratorSymbol) && (IteratorPrototype = NativeIteratorPrototype); var Gp = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(IteratorPrototype); function defineIteratorMethods(prototype) { ["next", "throw", "return"].forEach(function (method) { define(prototype, method, function (arg) { return this._invoke(method, arg); }); }); } function AsyncIterator(generator, PromiseImpl) { function invoke(method, arg, resolve, reject) { var record = tryCatch(generator[method], generator, arg); if ("throw" !== record.type) { var result = record.arg, value = result.value; return value && "object" == _typeof(value) && hasOwn.call(value, "__await") ? PromiseImpl.resolve(value.__await).then(function (value) { invoke("next", value, resolve, reject); }, function (err) { invoke("throw", err, resolve, reject); }) : PromiseImpl.resolve(value).then(function (unwrapped) { result.value = unwrapped, resolve(result); }, function (error) { return invoke("throw", error, resolve, reject); }); } reject(record.arg); } var previousPromise; defineProperty(this, "_invoke", { value: function value(method, arg) { function callInvokeWithMethodAndArg() { return new PromiseImpl(function (resolve, reject) { invoke(method, arg, resolve, reject); }); } return previousPromise = previousPromise ? previousPromise.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(innerFn, self, context) { var state = "suspendedStart"; return function (method, arg) { if ("executing" === state) throw new Error("Generator is already running"); if ("completed" === state) { if ("throw" === method) throw arg; return doneResult(); } for (context.method = method, context.arg = arg;;) { var delegate = context.delegate; if (delegate) { var delegateResult = maybeInvokeDelegate(delegate, context); if (delegateResult) { if (delegateResult === ContinueSentinel) continue; return delegateResult; } } if ("next" === context.method) context.sent = context._sent = context.arg;else if ("throw" === context.method) { if ("suspendedStart" === state) throw state = "completed", context.arg; context.dispatchException(context.arg); } else "return" === context.method && context.abrupt("return", context.arg); state = "executing"; var record = tryCatch(innerFn, self, context); if ("normal" === record.type) { if (state = context.done ? "completed" : "suspendedYield", record.arg === ContinueSentinel) continue; return { value: record.arg, done: context.done }; } "throw" === record.type && (state = "completed", context.method = "throw", context.arg = record.arg); } }; } function maybeInvokeDelegate(delegate, context) { var methodName = context.method, method = delegate.iterator[methodName]; if (undefined === method) return context.delegate = null, "throw" === methodName && delegate.iterator["return"] && (context.method = "return", context.arg = undefined, maybeInvokeDelegate(delegate, context), "throw" === context.method) || "return" !== methodName && (context.method = "throw", context.arg = new TypeError("The iterator does not provide a '" + methodName + "' method")), ContinueSentinel; var record = tryCatch(method, delegate.iterator, context.arg); if ("throw" === record.type) return context.method = "throw", context.arg = record.arg, context.delegate = null, ContinueSentinel; var info = record.arg; return info ? info.done ? (context[delegate.resultName] = info.value, context.next = delegate.nextLoc, "return" !== context.method && (context.method = "next", context.arg = undefined), context.delegate = null, ContinueSentinel) : info : (context.method = "throw", context.arg = new TypeError("iterator result is not an object"), context.delegate = null, ContinueSentinel); } function pushTryEntry(locs) { var entry = { tryLoc: locs[0] }; 1 in locs && (entry.catchLoc = locs[1]), 2 in locs && (entry.finallyLoc = locs[2], entry.afterLoc = locs[3]), this.tryEntries.push(entry); } function resetTryEntry(entry) { var record = entry.completion || {}; record.type = "normal", delete record.arg, entry.completion = record; } function Context(tryLocsList) { this.tryEntries = [{ tryLoc: "root" }], tryLocsList.forEach(pushTryEntry, this), this.reset(!0); } function values(iterable) { if (iterable) { var iteratorMethod = iterable[iteratorSymbol]; if (iteratorMethod) return iteratorMethod.call(iterable); if ("function" == typeof iterable.next) return iterable; if (!isNaN(iterable.length)) { var i = -1, next = function next() { for (; ++i < iterable.length;) { if (hasOwn.call(iterable, i)) return next.value = iterable[i], next.done = !1, next; } return next.value = undefined, next.done = !0, next; }; return next.next = next; } } return { next: doneResult }; } function doneResult() { return { value: undefined, done: !0 }; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, defineProperty(Gp, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), defineProperty(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, toStringTagSymbol, "GeneratorFunction"), exports.isGeneratorFunction = function (genFun) { var ctor = "function" == typeof genFun && genFun.constructor; return !!ctor && (ctor === GeneratorFunction || "GeneratorFunction" === (ctor.displayName || ctor.name)); }, exports.mark = function (genFun) { return Object.setPrototypeOf ? Object.setPrototypeOf(genFun, GeneratorFunctionPrototype) : (genFun.__proto__ = GeneratorFunctionPrototype, define(genFun, toStringTagSymbol, "GeneratorFunction")), genFun.prototype = Object.create(Gp), genFun; }, exports.awrap = function (arg) { return { __await: arg }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, asyncIteratorSymbol, function () { return this; }), exports.AsyncIterator = AsyncIterator, exports.async = function (innerFn, outerFn, self, tryLocsList, PromiseImpl) { void 0 === PromiseImpl && (PromiseImpl = Promise); var iter = new AsyncIterator(wrap(innerFn, outerFn, self, tryLocsList), PromiseImpl); return exports.isGeneratorFunction(outerFn) ? iter : iter.next().then(function (result) { return result.done ? result.value : iter.next(); }); }, defineIteratorMethods(Gp), define(Gp, toStringTagSymbol, "Generator"), define(Gp, iteratorSymbol, function () { return this; }), define(Gp, "toString", function () { return "[object Generator]"; }), exports.keys = function (val) { var object = Object(val), keys = []; for (var key in object) { keys.push(key); } return keys.reverse(), function next() { for (; keys.length;) { var key = keys.pop(); if (key in object) return next.value = key, next.done = !1, next; } return next.done = !0, next; }; }, exports.values = values, Context.prototype = { constructor: Context, reset: function reset(skipTempReset) { if (this.prev = 0, this.next = 0, this.sent = this._sent = undefined, this.done = !1, this.delegate = null, this.method = "next", this.arg = undefined, this.tryEntries.forEach(resetTryEntry), !skipTempReset) for (var name in this) { "t" === name.charAt(0) && hasOwn.call(this, name) && !isNaN(+name.slice(1)) && (this[name] = undefined); } }, stop: function stop() { this.done = !0; var rootRecord = this.tryEntries[0].completion; if ("throw" === rootRecord.type) throw rootRecord.arg; return this.rval; }, dispatchException: function dispatchException(exception) { if (this.done) throw exception; var context = this; function handle(loc, caught) { return record.type = "throw", record.arg = exception, context.next = loc, caught && (context.method = "next", context.arg = undefined), !!caught; } for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i], record = entry.completion; if ("root" === entry.tryLoc) return handle("end"); if (entry.tryLoc <= this.prev) { var hasCatch = hasOwn.call(entry, "catchLoc"), hasFinally = hasOwn.call(entry, "finallyLoc"); if (hasCatch && hasFinally) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } else if (hasCatch) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); } else { if (!hasFinally) throw new Error("try statement without catch or finally"); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } } } }, abrupt: function abrupt(type, arg) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc <= this.prev && hasOwn.call(entry, "finallyLoc") && this.prev < entry.finallyLoc) { var finallyEntry = entry; break; } } finallyEntry && ("break" === type || "continue" === type) && finallyEntry.tryLoc <= arg && arg <= finallyEntry.finallyLoc && (finallyEntry = null); var record = finallyEntry ? finallyEntry.completion : {}; return record.type = type, record.arg = arg, finallyEntry ? (this.method = "next", this.next = finallyEntry.finallyLoc, ContinueSentinel) : this.complete(record); }, complete: function complete(record, afterLoc) { if ("throw" === record.type) throw record.arg; return "break" === record.type || "continue" === record.type ? this.next = record.arg : "return" === record.type ? (this.rval = this.arg = record.arg, this.method = "return", this.next = "end") : "normal" === record.type && afterLoc && (this.next = afterLoc), ContinueSentinel; }, finish: function finish(finallyLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.finallyLoc === finallyLoc) return this.complete(entry.completion, entry.afterLoc), resetTryEntry(entry), ContinueSentinel; } }, "catch": function _catch(tryLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc === tryLoc) { var record = entry.completion; if ("throw" === record.type) { var thrown = record.arg; resetTryEntry(entry); } return thrown; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(iterable, resultName, nextLoc) { return this.delegate = { iterator: values(iterable), resultName: resultName, nextLoc: nextLoc }, "next" === this.method && (this.arg = undefined), ContinueSentinel; } }, exports; }
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
@@ -100459,7 +100575,13 @@ function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input ==
 
 
 
+
+
+
 var validLayerTypes = ["points", "polys", "heat", "lines", "windbarbs", "mesh2d", "crossSectionTerrain"];
+var getImageSize = __WEBPACK_IMPORTED_MODULE_12__utils_utils__["l" /* utils */].getImageSize,
+  replaceAsync = __WEBPACK_IMPORTED_MODULE_12__utils_utils__["l" /* utils */].replaceAsync,
+  parseUrlParts = __WEBPACK_IMPORTED_MODULE_12__utils_utils__["l" /* utils */].parseUrlParts;
 function rasterLayer(layerType) {
   var _layerType = layerType;
   var _dimension = null;
@@ -100530,9 +100652,11 @@ function rasterLayer(layerType) {
   var _popup_box_class = "map-popup-box-new";
   var _popup_item_copy_class = "popup-item-copy";
   var _popup_box_item_wrap_class = "map-popup-item-wrap";
+  var _popup_box_image_class = "map-popup-image";
   var _popup_box_item_class = "map-popup-item";
   var _popup_item_key_class = "popup-item-key";
   var _popup_item_val_class = "popup-item-val";
+  var _popup_content_attr = "data-copycontent";
   var _layerPopups = {};
   _layer.layerType = function () {
     return _layerType;
@@ -100764,34 +100888,182 @@ function rasterLayer(layerType) {
     }
     return _layer._areResultsValidForPopup(results[0]);
   };
-  function replaceURL(colVal) {
-    if (typeof colVal === "string") {
-      var urlRegExpr = /(((https?:\/\/)|(www\.))[^\s^<>'"”`]+)/g;
-      return colVal.replace(urlRegExpr, function (url) {
-        var hyperlink = url;
-        if (!hyperlink.match("^https?://")) {
-          hyperlink = "http://" + hyperlink;
+  function filenameHasExtension() {
+    var url = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : "";
+    var extensions = arguments.length > 1 ? arguments[1] : undefined;
+    var urlParts = parseUrlParts(url);
+    var hostAndPath = urlParts === null || urlParts === void 0 ? void 0 : urlParts[5];
+    return extensions.some(function (ext) {
+      var _hostAndPath$toLowerC;
+      return hostAndPath === null || hostAndPath === void 0 ? void 0 : (_hostAndPath$toLowerC = hostAndPath.toLowerCase()) === null || _hostAndPath$toLowerC === void 0 ? void 0 : _hostAndPath$toLowerC.endsWith(ext);
+    });
+  }
+  var LinkElement = function LinkElement(href, content) {
+    return "<a href=\"".concat(href, "\" target=\"_blank\" rel=\"noopener noreferrer\">\n    ").concat(content, "\n    </a>");
+  };
+  function renderImageOrLink(_x, _x2, _x3, _x4) {
+    return _renderImageOrLink.apply(this, arguments);
+  }
+  function _renderImageOrLink() {
+    _renderImageOrLink = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(chart, url, hyperlink, colVal) {
+      var sizeBytes, urlContent;
+      return _regeneratorRuntime().wrap(function _callee2$(_context2) {
+        while (1) {
+          switch (_context2.prev = _context2.next) {
+            case 0:
+              _context2.prev = 0;
+              _context2.next = 3;
+              return getImageSize(hyperlink);
+            case 3:
+              sizeBytes = _context2.sent;
+              urlContent = url;
+              if (sizeBytes > __WEBPACK_IMPORTED_MODULE_11__constants_dc_constants__["a" /* IMAGE_SIZE_LIMIT */]) {
+                // eslint-disable-next-line no-console
+                console.info("Image too large to preview, falling back to hyperlink", hyperlink);
+              } else if (!chart.popupImageEnabled || !chart.popupImageEnabled()) {
+                // eslint-disable-next-line no-console
+                console.info("Images preview for popups is disabled");
+              } else {
+                urlContent = "<img class=\"".concat(_popup_box_image_class, "\" data-copycontent=\"").concat(hyperlink, "\" src=\"").concat(hyperlink, "\" alt=\"Image Preview\">");
+              }
+              return _context2.abrupt("return", Promise.resolve(LinkElement(hyperlink, urlContent), true));
+            case 9:
+              _context2.prev = 9;
+              _context2.t0 = _context2["catch"](0);
+              // eslint-disable-next-line no-console
+              console.warn("Error creating image preview from column:", colVal, "Error:", _context2.t0);
+              return _context2.abrupt("return", Promise.resolve(LinkElement(hyperlink, colVal), true));
+            case 13:
+            case "end":
+              return _context2.stop();
+          }
         }
-        return '<a href="' + hyperlink + '" target="_blank" rel="noopener noreferrer">' + url + "</a>";
-      });
+      }, _callee2, null, [[0, 9]]);
+    }));
+    return _renderImageOrLink.apply(this, arguments);
+  }
+  function replaceURL(chart, columnValue) {
+    var urlRegExpr = /(((https?:\/\/)|(www\.))[^\s^<>'"”`]+)/g;
+    var urlMatch = typeof columnValue === "string" && columnValue.match(urlRegExpr);
+    if (urlMatch) {
+      return replaceAsync(columnValue, urlRegExpr, /*#__PURE__*/function () {
+        var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(url) {
+          var hyperlink;
+          return _regeneratorRuntime().wrap(function _callee$(_context) {
+            while (1) {
+              switch (_context.prev = _context.next) {
+                case 0:
+                  hyperlink = url;
+                  if (!hyperlink.match("^https?://")) {
+                    hyperlink = "http://" + hyperlink;
+                  }
+                  if (!filenameHasExtension(hyperlink, Object.values(__WEBPACK_IMPORTED_MODULE_13__constants_file_types__["a" /* IMAGE_EXTENSIONS */]))) {
+                    _context.next = 6;
+                    break;
+                  }
+                  return _context.abrupt("return", renderImageOrLink(chart, hyperlink, url, columnValue));
+                case 6:
+                  return _context.abrupt("return", Promise.resolve(columnValue.replace(urlRegExpr, function (url) {
+                    return LinkElement(hyperlink, url);
+                  }), true));
+                case 7:
+                case "end":
+                  return _context.stop();
+              }
+            }
+          }, _callee);
+        }));
+        return function (_x5) {
+          return _ref.apply(this, arguments);
+        };
+      }());
     } else {
-      return colVal;
+      // Return raw column value, no transformation
+      return Promise.resolve(columnValue);
     }
   }
-  function renderPopupHTML(data, columnOrder, columnMap, formatMeasureValue) {
-    var html = '<div class="' + _popup_item_copy_class + '">' + '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">' + '<path d="M10.6668 0.666748H2.66683C1.9335 0.666748 1.3335 1.26675 1.3335 2.00008V11.3334H2.66683V2.00008H10.6668V0.666748ZM10.0002 3.33341L14.0002 7.33341V14.0001C14.0002 14.7334 13.4002 15.3334 12.6668 15.3334H5.32683C4.5935 15.3334 4.00016 14.7334 4.00016 14.0001L4.00683 4.66675C4.00683 3.93341 4.60016 3.33341 5.3335 3.33341H10.0002ZM9.3335 8.00008H13.0002L9.3335 4.33341V8.00008Z"/>' + "</svg>" + "</div>";
-    html += '<div class="' + _popup_box_item_wrap_class + '">';
-    columnOrder.forEach(function (key) {
-      if (typeof data[key] === "undefined") {
-        return;
-      }
-      var columnKey = columnMap && columnMap[key] ? columnMap[key] : key;
-      var columnKeyTrimmed = columnKey.replace(/.*\((.*)\).*/, "$1");
-      html = html + ('<div class="' + _popup_box_item_class + '"><span class="' + _popup_item_key_class + '">' + columnKey + ':</span><span class="' + _popup_item_val_class + '"> ' + replaceURL(formatMeasureValue(data[key], columnKeyTrimmed)) + "</span></div>");
-    });
-    html += "</div>";
-    return html;
+  function renderPopupHTML(_x6, _x7, _x8, _x9, _x10) {
+    return _renderPopupHTML.apply(this, arguments);
   }
+  function _renderPopupHTML() {
+    _renderPopupHTML = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3(chart, data, columnOrder, columnMap, formatMeasureValue) {
+      var formattedColumnPromises;
+      return _regeneratorRuntime().wrap(function _callee3$(_context3) {
+        while (1) {
+          switch (_context3.prev = _context3.next) {
+            case 0:
+              formattedColumnPromises = columnOrder.map(function (key) {
+                if (typeof data[key] === "undefined") {
+                  return "";
+                }
+                var columnKey = columnMap && columnMap[key] ? columnMap[key] : key;
+                var columnKeyTrimmed = columnKey.replace(/.*\((.*)\).*/, "$1");
+                var columnValue = formatMeasureValue(data[key], columnKeyTrimmed);
+                return replaceURL(chart, columnValue).then(function (formattedColumn, isLink) {
+                  var columnHtml = "<div class=\"".concat(_popup_box_item_class, "\">\n            <span class=\"").concat(_popup_item_key_class, "\">\n              ").concat(columnKey, ":\n            </span>\n            <span class=\"").concat(_popup_item_val_class, "\">\n              ").concat(formattedColumn, "\n            </span>\n          </div>\n        ");
+                  return columnHtml;
+                });
+              });
+              return _context3.abrupt("return", Promise.all(formattedColumnPromises).then(function (formattedColumns) {
+                var html = "\n        <div class=\"".concat(_popup_item_copy_class, "\" title=\"Copy popup contents\">\n          <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\">\n            <path d=\"M10.6668 0.666748H2.66683C1.9335 0.666748 1.3335 1.26675 1.3335 2.00008V11.3334H2.66683V2.00008H10.6668V0.666748ZM10.0002 3.33341L14.0002 7.33341V14.0001C14.0002 14.7334 13.4002 15.3334 12.6668 15.3334H5.32683C4.5935 15.3334 4.00016 14.7334 4.00016 14.0001L4.00683 4.66675C4.00683 3.93341 4.60016 3.33341 5.3335 3.33341H10.0002ZM9.3335 8.00008H13.0002L9.3335 4.33341V8.00008Z\"/>\n          </svg>\n        </div>\n        <div class=\"").concat(_popup_box_item_wrap_class, "\">\n          ").concat(formattedColumns.join("\n"), "\n        </div>\n      ");
+                return html;
+              }));
+            case 2:
+            case "end":
+              return _context3.stop();
+          }
+        }
+      }, _callee3);
+    }));
+    return _renderPopupHTML.apply(this, arguments);
+  }
+  var getPopupContentForNode = function getPopupContentForNode(node) {
+    var _node$getElementsByTa;
+    var imageElement = node.nodeType !== 3 /* just text */ && ((_node$getElementsByTa = node.getElementsByTagName("img")) === null || _node$getElementsByTa === void 0 ? void 0 : _node$getElementsByTa[0]);
+    if (imageElement) {
+      var _node$getElementsByCl;
+      // Copy the key and value, but use the data-popupcontent attribute for the image
+      var wrapperElement = document.createElement("div");
+      var valElement = document.createElement("span");
+      valElement.setHTML(imageElement.getAttribute(_popup_content_attr));
+      var keyElement = (_node$getElementsByCl = node.getElementsByClassName(_popup_item_key_class)) === null || _node$getElementsByCl === void 0 ? void 0 : _node$getElementsByCl[0];
+      if (keyElement) {
+        wrapperElement.appendChild(keyElement.cloneNode(true));
+      }
+      wrapperElement.appendChild(valElement);
+      return wrapperElement;
+    } else {
+      var textNode = document.createElement("span");
+      textNode.appendChild(node.cloneNode(true));
+      return textNode;
+    }
+  };
+  // Copy from popup content
+  var copyPopupContent = function copyPopupContent() {
+    var _document$getElements;
+    var copyRange = document.createRange();
+    var nodesToCopy = (_document$getElements = document.getElementsByClassName(_popup_box_item_wrap_class)[0]) === null || _document$getElements === void 0 ? void 0 : _document$getElements.childNodes;
+    if (!nodesToCopy || !nodesToCopy.length) {
+      return;
+    }
+
+    // Copies elements from popup to a new element, where it can grab specific
+    // attributes or other content from the nodes
+    var copyDummy = document.createElement("div");
+    copyDummy.style.position = "fixed";
+    // Copy the things
+    nodesToCopy.forEach(function (node) {
+      copyDummy.appendChild(getPopupContentForNode(node));
+    });
+    document.body.appendChild(copyDummy);
+    copyRange.setStartBefore(copyDummy.childNodes[0]);
+    copyRange.setEndAfter(copyDummy.childNodes[copyDummy.childNodes.length - 1]);
+    window.getSelection().removeAllRanges();
+    window.getSelection().addRange(copyRange);
+    document.execCommand("copy");
+    document.body.removeChild(copyDummy);
+    window.getSelection().removeAllRanges();
+  };
   _layer.displayPopup = function (chart, parentElem, result, minPopupArea, animate) {
     // hit testing response includes color or size measure's result as "color" or "size"
     var data = result.row_set[0];
@@ -100843,129 +101115,155 @@ function rasterLayer(layerType) {
     var overlapCtr = __WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].getCenter(__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["Point2d"].create(), overlapBounds);
     var padding = 6; // in pixels TODO(croot): expose in css?
     var topOffset = 0;
-    var popupDiv = parentElem.append("div").attr("class", _popup_wrap_class).style({
+    var popupDiv = parentElem.append("div").style({
       left: boundsCtr[0] + "px",
       top: boundsCtr[1] + "px"
     });
-    var popupBox = popupDiv.append("div").attr("class", _popup_box_class).html(_layer.popupFunction() ? _layer.popupFunction(filteredData, popupColumns, mappedColumns) : renderPopupHTML(filteredData, popupColumns, mappedColumns, chart.measureValue)).style("left", function () {
-      var rect = d3.select(this).node().getBoundingClientRect();
-      var boxWidth = rect.width;
-      var halfBoxWidth = boxWidth / 2;
-      var boxHeight = rect.height;
-      var halfBoxHeight = boxHeight / 2;
+    popupDiv.classed(_popup_wrap_class, true);
 
-      // check top first
-      var left = 0;
-      var hDiff = 0,
-        wDiff = 0;
-      if (overlapSz[0] >= boxWidth || boundsCtr[0] + halfBoxWidth < width && boundsCtr[0] - halfBoxWidth >= 0) {
-        left = boundsCtr[0] - overlapCtr[0];
-        hDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] - boxHeight;
-        if (hDiff >= 0) {
-          // can fit on top of shape and in the center of the shape horizontally
-          topOffset = -(boundsCtr[1] - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] + Math.min(padding, hDiff) + halfBoxHeight);
-          return left + "px";
-        }
-        hDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY] + boxHeight;
-        if (hDiff < height) {
-          // can fit on bottom and in the center of the shape horizontally
-          topOffset = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY] - boundsCtr[1] + Math.min(padding, hDiff) + halfBoxHeight;
-          return left + "px";
-        }
+    // Puts it on a bit of a delay to avoid showing
+    // it below a certain threshold. This flag determines if
+    // popup promises have completed before this timeout block runs
+    var alreadyLoaded = false;
+    setTimeout(function () {
+      if (!alreadyLoaded) {
+        // Add loader while we async determine the popup html
+        popupDiv.classed("popup-loading", true);
+        popupDiv.append("div").attr("class", _popup_box_class).style({
+          "min-width": "48px",
+          "min-height": "48px"
+        }).append("div").classed("main-loading-icon", true).style({
+          height: "32px",
+          width: "32px"
+        });
       }
-      if (overlapSz[1] >= boxHeight || boundsCtr[1] + halfBoxHeight < height && boundsCtr[1] - halfBoxHeight >= 0) {
-        topOffset = overlapCtr[1] - boundsCtr[1];
-        wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] - boxWidth;
-        if (wDiff >= 0) {
-          // can fit on the left in the center of the shape vertically
-          left = -(boundsCtr[0] - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] + Math.min(padding, wDiff) + halfBoxWidth);
-          return left + "px";
-        }
-        wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] + boxWidth;
-        if (wDiff < width) {
-          // can fit on right in the center of the shape vertically
-          left = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] - boundsCtr[0] + Math.min(padding, wDiff) + halfBoxWidth;
-          return left + "px";
-        }
-      }
-      if (width - overlapSz[0] >= boxWidth && height - overlapSz[1] >= boxHeight) {
-        // we can fit the popup box in the remaining negative space.
-        // Let's figure out where exactly
-        if (Math.abs(boxHeight - overlapSz[1]) < Math.abs(boxWidth - overlapSz[0])) {
-          hDiff = height - overlapSz[1] - boxHeight;
-          if (overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] < height - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY]) {
-            topOffset = Math.min(padding, hDiff) + halfBoxHeight - boundsCtr[1];
-          } else {
-            topOffset = height - Math.min(padding, hDiff) - halfBoxHeight - boundsCtr[1];
-          }
-          wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] - boxWidth;
-          if (wDiff >= 0) {
-            // can fit on the left of the bounds
-            left = -(boundsCtr[0] - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] + Math.min(padding, wDiff) + halfBoxWidth);
-          } else {
-            wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] + boxWidth;
-            // can fit on right right of the bounds
-            left = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] - boundsCtr[0] + Math.min(padding, wDiff) + halfBoxWidth;
-          }
-          return left + "px";
-        } else {
-          wDiff = width - overlapSz[0] - boxWidth;
-          if (overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] < width - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX]) {
-            left = Math.min(padding, wDiff) + halfBoxWidth - boundsCtr[0];
-          } else {
-            left = width - Math.min(padding, wDiff) - halfBoxWidth - boundsCtr[0];
-          }
+    }, 300);
+    _layerPopups[chart] = popupDiv;
+    if (animate) {
+      popupDiv.classed("showPopup", true);
+    }
+    var popupData = _layer.popupFunction() ? _layer.popupFunction(filteredData, popupColumns, mappedColumns) : renderPopupHTML(chart, filteredData, popupColumns, mappedColumns, chart.measureValue);
+    Promise.resolve(popupData).then(function (popupHtml) {
+      alreadyLoaded = true;
+      var popupContent = parentElem.select(".".concat(_popup_wrap_class));
+      popupContent.classed("popup-loading", false);
+      popupContent.selectAll("*").remove();
+      var popupBox = popupContent.append("div").attr("class", _popup_box_class).html(popupHtml).style("left", function () {
+        var rect = d3.select(this).node().getBoundingClientRect();
+        var boxWidth = rect.width;
+        var halfBoxWidth = boxWidth / 2;
+        var boxHeight = rect.height;
+        var halfBoxHeight = boxHeight / 2;
+
+        // check top first
+        var left = 0;
+        var hDiff = 0,
+          wDiff = 0;
+        if (overlapSz[0] >= boxWidth || boundsCtr[0] + halfBoxWidth < width && boundsCtr[0] - halfBoxWidth >= 0) {
+          left = boundsCtr[0] - overlapCtr[0];
           hDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] - boxHeight;
           if (hDiff >= 0) {
             // can fit on top of shape and in the center of the shape horizontally
             topOffset = -(boundsCtr[1] - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] + Math.min(padding, hDiff) + halfBoxHeight);
-          } else {
-            hDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY] + boxHeight;
+            return left + "px";
+          }
+          hDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY] + boxHeight;
+          if (hDiff < height) {
             // can fit on bottom and in the center of the shape horizontally
             topOffset = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY] - boundsCtr[1] + Math.min(padding, hDiff) + halfBoxHeight;
+            return left + "px";
           }
-          return left + "px";
         }
-      }
-      if (boxWidth * boxHeight < overlapSz[0] * overlapSz[1]) {
-        // use the center of the overlapping bounds in the case where the box
-        // can't fit anwhere on the outside
-        topOffset = overlapCtr[1] - boundsCtr[1];
-        left = overlapCtr[0] - boundsCtr[0];
-      } else {
-        // use the center of the screen
-        topOffset = height / 2 - boundsCtr[1];
-        left = width / 2 - boundsCtr[0];
-      }
-      return left + "px";
-    }).style("top", function () {
-      return topOffset + "px";
-    });
+        if (overlapSz[1] >= boxHeight || boundsCtr[1] + halfBoxHeight < height && boundsCtr[1] - halfBoxHeight >= 0) {
+          topOffset = overlapCtr[1] - boundsCtr[1];
+          wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] - boxWidth;
+          if (wDiff >= 0) {
+            // can fit on the left in the center of the shape vertically
+            left = -(boundsCtr[0] - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] + Math.min(padding, wDiff) + halfBoxWidth);
+            return left + "px";
+          }
+          wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] + boxWidth;
+          if (wDiff < width) {
+            // can fit on right in the center of the shape vertically
+            left = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] - boundsCtr[0] + Math.min(padding, wDiff) + halfBoxWidth;
+            return left + "px";
+          }
+        }
+        if (width - overlapSz[0] >= boxWidth && height - overlapSz[1] >= boxHeight) {
+          // we can fit the popup box in the remaining negative space.
+          // Let's figure out where exactly
+          if (Math.abs(boxHeight - overlapSz[1]) < Math.abs(boxWidth - overlapSz[0])) {
+            hDiff = height - overlapSz[1] - boxHeight;
+            if (overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] < height - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY]) {
+              topOffset = Math.min(padding, hDiff) + halfBoxHeight - boundsCtr[1];
+            } else {
+              topOffset = height - Math.min(padding, hDiff) - halfBoxHeight - boundsCtr[1];
+            }
+            wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] - boxWidth;
+            if (wDiff >= 0) {
+              // can fit on the left of the bounds
+              left = -(boundsCtr[0] - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] + Math.min(padding, wDiff) + halfBoxWidth);
+            } else {
+              wDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] + boxWidth;
+              // can fit on right right of the bounds
+              left = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX] - boundsCtr[0] + Math.min(padding, wDiff) + halfBoxWidth;
+            }
+            return left + "px";
+          } else {
+            wDiff = width - overlapSz[0] - boxWidth;
+            if (overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINX] < width - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXX]) {
+              left = Math.min(padding, wDiff) + halfBoxWidth - boundsCtr[0];
+            } else {
+              left = width - Math.min(padding, wDiff) - halfBoxWidth - boundsCtr[0];
+            }
+            hDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] - boxHeight;
+            if (hDiff >= 0) {
+              // can fit on top of shape and in the center of the shape horizontally
+              topOffset = -(boundsCtr[1] - overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MINY] + Math.min(padding, hDiff) + halfBoxHeight);
+            } else {
+              hDiff = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY] + boxHeight;
+              // can fit on bottom and in the center of the shape horizontally
+              topOffset = overlapBounds[__WEBPACK_IMPORTED_MODULE_9__heavyai_draw_dist_draw__["AABox2d"].MAXY] - boundsCtr[1] + Math.min(padding, hDiff) + halfBoxHeight;
+            }
+            return left + "px";
+          }
+        }
+        if (boxWidth * boxHeight < overlapSz[0] * overlapSz[1]) {
+          // use the center of the overlapping bounds in the case where the box
+          // can't fit anwhere on the outside
+          topOffset = overlapCtr[1] - boundsCtr[1];
+          left = overlapCtr[0] - boundsCtr[0];
+        } else {
+          // use the center of the screen
+          topOffset = height / 2 - boundsCtr[1];
+          left = width / 2 - boundsCtr[0];
+        }
+        return left + "px";
+      }).style("top", function () {
+        return topOffset + "px";
+      });
+      var popupCopyIcon = document.getElementsByClassName(_popup_item_copy_class).item(0);
 
-    // Copy from popup content
-    var copyPopupContent = function copyPopupContent() {
-      var copyRange = document.createRange();
-      copyRange.selectNodeContents(document.getElementsByClassName(_popup_box_item_wrap_class).item(0));
-      window.getSelection().removeAllRanges();
-      window.getSelection().addRange(copyRange);
-      document.execCommand("copy");
-      window.getSelection().removeAllRanges();
-    };
-    var popupCopyIcon = document.getElementsByClassName(_popup_item_copy_class).item(0);
-    popupCopyIcon.addEventListener("click", function () {
-      copyPopupContent();
+      // eslint-disable-next-line no-unused-expressions
+      popupCopyIcon === null || popupCopyIcon === void 0 ? void 0 : popupCopyIcon.addEventListener("click", function () {
+        copyPopupContent();
+      });
+      _layerPopups[chart] = popupBox;
+      if (animate) {
+        popupDiv.classed("showPopup", true);
+      }
+    })["catch"](function (e) {
+      alreadyLoaded = true;
+      // eslint-disable-next-line no-console
+      console.warn("Error generating popup data", e);
     });
-    _layerPopups[chart] = popupBox;
-    if (animate) {
-      popupDiv.classed("showPopup", true);
-    }
   };
   _layer.isPopupDisplayed = function (chart) {
     return _layerPopups[chart] !== undefined;
   };
   _layer.hidePopup = function (chart, hideCallback) {
     if (_layerPopups[chart]) {
-      var popup = chart.select("." + _popup_wrap_class);
+      var popup = chart.select(".".concat(_popup_wrap_class, ":not(.popup-loading)"));
       if (popup) {
         popup.classed("removePopup", true).on("animationend", function () {
           delete _layerPopups[chart];
@@ -101005,7 +101303,7 @@ function rasterLayer(layerType) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_utils__ = __webpack_require__(4);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3_d3__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__ = __webpack_require__(260);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__ = __webpack_require__(262);
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
@@ -101480,7 +101778,7 @@ function rasterLayerLineMixin(_layer) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_PropDescriptor_BaseTypes_StringPropDescriptor__ = __webpack_require__(421);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_PropDescriptor_BaseTypes_NumericPropDescriptor__ = __webpack_require__(45);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_PropDescriptor_BaseTypes_NumericPropValidators__ = __webpack_require__(46);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__render_vega_lite_Definitions_Mark_CrossSectionTerrainConfigDefinitionObject__ = __webpack_require__(246);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__render_vega_lite_Definitions_Mark_CrossSectionTerrainConfigDefinitionObject__ = __webpack_require__(248);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__render_vega_lite_RenderVegaLite__ = __webpack_require__(62);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__render_vega_lite_VegaPropertyOutputState__ = __webpack_require__(23);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
@@ -101787,6 +102085,30 @@ var StringPropDescriptor = /*#__PURE__*/function (_PropDescriptor) {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return IMAGE_EXTENSIONS; });
+var IMAGE_EXTENSIONS = {
+  JP2: ".jp2",
+  TIF: ".tif",
+  TIFF: ".tiff",
+  APNG: ".apng",
+  PNG: ".png",
+  GIF: ".gif",
+  JPEG: ".jpeg",
+  JPG: ".jpg",
+  WEBP: ".webp",
+  AVIF: ".avif",
+  JFIF: ".jfif",
+  PJPEG: ".pjpeg",
+  PJP: ".pjp",
+  SVG: ".svg",
+  BMP: ".bmp"
+};
+
+/***/ }),
+/* 423 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = rasterMixin;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__core_core_async__ = __webpack_require__(6);
@@ -102065,19 +102387,24 @@ function rasterMixin(_chart) {
         left: xPixel + "px",
         top: yPixel + "px"
       }).append("div").attr("class", "map-point-gfx").style("background", colorPopupBackground(result.row_set[0]));
-      mapPopup.append("div").attr("class", "map-popup-wrap").style({
-        left: xPixel + "px",
-        top: yPixel + "px"
-      }).append("div").attr("class", "map-popup-box").html(_chart.popupFunction() ? _popupFunction(mappedData) : renderPopupHTML(mappedData)).style("left", function () {
-        var boxWidth = __WEBPACK_IMPORTED_MODULE_3_d3___default.a.select(this).node().getBoundingClientRect().width;
-        var overflow = _chart.width() - (xPixel + boxWidth / 2) < 0 ? _chart.width() - (xPixel + boxWidth / 2) - 6 : xPixel - boxWidth / 2 < 0 ? -(xPixel - boxWidth / 2) + 6 : 0;
-        offsetBridge = boxWidth / 2 - overflow;
-        return overflow + "px";
-      }).classed("pop-down", function () {
-        var boxHeight = __WEBPACK_IMPORTED_MODULE_3_d3___default.a.select(this).node().getBoundingClientRect().height;
-        return yPixel - (boxHeight + 12) < 8;
-      }).append("div").attr("class", "map-popup-bridge").style("left", function () {
-        return offsetBridge + "px";
+
+      // Plop a loader in there (on a small delay in case its synchronous)
+      var popupPromise = Promise.resolve(_chart.popupFunction() ? _popupFunction(mappedData) : renderPopupHTML(mappedData));
+      popupPromise.then(function (popupHtml) {
+        mapPopup.append("div").attr("class", "map-popup-wrap").style({
+          left: xPixel + "px",
+          top: yPixel + "px"
+        }).append("div").attr("class", "map-popup-box").html(popupHtml).style("left", function () {
+          var boxWidth = __WEBPACK_IMPORTED_MODULE_3_d3___default.a.select(this).node().getBoundingClientRect().width;
+          var overflow = _chart.width() - (xPixel + boxWidth / 2) < 0 ? _chart.width() - (xPixel + boxWidth / 2) - 6 : xPixel - boxWidth / 2 < 0 ? -(xPixel - boxWidth / 2) + 6 : 0;
+          offsetBridge = boxWidth / 2 - overflow;
+          return overflow + "px";
+        }).classed("pop-down", function () {
+          var boxHeight = __WEBPACK_IMPORTED_MODULE_3_d3___default.a.select(this).node().getBoundingClientRect().height;
+          return yPixel - (boxHeight + 12) < 8;
+        }).append("div").attr("class", "map-popup-bridge").style("left", function () {
+          return offsetBridge + "px";
+        });
       });
     }
   };
@@ -102138,7 +102465,7 @@ function rasterMixin(_chart) {
 }
 
 /***/ }),
-/* 423 */
+/* 424 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -102296,7 +102623,7 @@ function legendContinuous() {
 }
 
 /***/ }),
-/* 424 */
+/* 425 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -102304,7 +102631,7 @@ function legendContinuous() {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(4);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_dc_legend_mixin__ = __webpack_require__(425);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_dc_legend_mixin__ = __webpack_require__(426);
 
 
 
@@ -102546,7 +102873,7 @@ function legend() {
 }
 
 /***/ }),
-/* 425 */
+/* 426 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -102622,7 +102949,7 @@ function legendMixin(legend) {
 }
 
 /***/ }),
-/* 426 */
+/* 427 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";

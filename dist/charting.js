@@ -32976,7 +32976,7 @@ function rasterLayerPointMixin(_layer) {
     }
     _vega = _layer.__genVega({
       layerName: layerName,
-      table: _layer.crossfilter().getTable()[0],
+      table: _layer.crossfilter().getDataSource(),
       filter: _layer.crossfilter().getFilterString(realLayerName),
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
       lastFilteredSize: Object(__WEBPACK_IMPORTED_MODULE_0__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()),
@@ -38777,7 +38777,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
       var sw = data.bounds.sw;
       var ne = data.bounds.ne;
       /* eslint-disable operator-linebreak */
-      return !isNaN(sw[0]) && !isNaN(ne[0]) && !isNaN(sw[1]) && !isNaN(ne[1]) && sw[0] <= ne[0] && sw[1] < ne[1] && sw[0] >= LONMIN && sw[0] <= LONMAX && sw[1] >= LATMIN && sw[1] <= LATMAX && ne[0] >= LONMIN && ne[0] <= LONMAX && ne[1] >= LATMIN && ne[1] <= LATMAX;
+      return !isNaN(sw[0]) && !isNaN(ne[0]) && !isNaN(sw[1]) && !isNaN(ne[1]) && sw[0] <= ne[0] && sw[1] <= ne[1] && sw[0] >= LONMIN && sw[0] <= LONMAX && sw[1] >= LATMIN && sw[1] <= LATMAX && ne[0] >= LONMIN && ne[0] <= LONMAX && ne[1] >= LATMIN && ne[1] <= LATMAX;
       /* eslint-enable operator-linebreak */
     }
 
@@ -38787,9 +38787,12 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
       }
       if (data.bounds && data.zoom === undefined) {
         if (validateBounds(data)) {
+          var _data$maxZoom, _data$padding;
           _map.fitBounds([data.bounds.sw, data.bounds.ne], {
             linear: true,
-            duration: EASE_DURATION_MS
+            duration: EASE_DURATION_MS,
+            maxZoom: (_data$maxZoom = data === null || data === void 0 ? void 0 : data.maxZoom) !== null && _data$maxZoom !== void 0 ? _data$maxZoom : 22,
+            padding: (_data$padding = data === null || data === void 0 ? void 0 : data.padding) !== null && _data$padding !== void 0 ? _data$padding : 0
           });
         }
       } else {
@@ -64210,7 +64213,7 @@ function rasterLayerWindBarbMixin(_layer) {
     _vega = _layer.__genVega({
       chart: chart,
       layerName: layerName,
-      table: _layer.crossfilter().getTable()[0],
+      table: _layer.crossfilter().getDataSource(),
       filter: _layer.crossfilter().getFilterString(realLayerName),
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
       lastFilteredSize: Object(__WEBPACK_IMPORTED_MODULE_0__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()),
@@ -65135,7 +65138,7 @@ function rasterLayerMesh2dMixin(_layer) {
     _vega = _layer.__genVega({
       chart: chart,
       layerName: layerName,
-      table: _layer.crossfilter().getTable()[0],
+      table: _layer.crossfilter().getDataSource(),
       filter: _layer.crossfilter().getFilterString(realLayerName),
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
       lastFilteredSize: Object(__WEBPACK_IMPORTED_MODULE_3__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()),
@@ -94847,7 +94850,7 @@ function heavyaiTable(parent, chartGroup) {
   function filterCol(expr, val) {
     var type = _retrieveFilterColType({
       expr: expr,
-      table: _crossfilter.getTable()[0],
+      table: _crossfilter.getDataSource(),
       columns: _crossfilter.getColumns()
     });
 
@@ -100731,7 +100734,7 @@ function rasterLayer(layerType) {
   };
   function genHeatConfigFromChart(chart, layerName) {
     return {
-      table: _layer.crossfilter().getTable()[0],
+      table: _layer.crossfilter().getDataSource(),
       width: Math.round(chart.width() * chart._getPixelRatio()),
       height: Math.round(chart.height() * chart._getPixelRatio()),
       min: chart.conv4326To900913(chart._minCoord),
@@ -101696,7 +101699,7 @@ function rasterLayerLineMixin(_layer) {
     _vega = _layer.__genVega({
       chart: chart,
       layerName: layerName,
-      table: _layer.crossfilter().getTable()[0],
+      table: _layer.crossfilter().getDataSource(),
       filter: _layer.crossfilter().getFilterString(layerName),
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
       lastFilteredSize: Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()),
@@ -101969,7 +101972,7 @@ function rasterLayerCrossSectionTerrainMixin(_layer) {
     _vega = _layer.__genVega({
       chart: chart,
       layerName: layerName,
-      table: _layer.crossfilter().getTable()[0],
+      table: _layer.crossfilter().getDataSource(),
       filter: _layer.crossfilter().getFilterString(realLayerName),
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
       lastFilteredSize: Object(__WEBPACK_IMPORTED_MODULE_3__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()),

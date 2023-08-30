@@ -38670,6 +38670,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
         });
         _map.on("styledata", function () {
           // reapplying the previous style's render layer to the new style layer when basemap gets changed
+          var firstSymbolLayerId = getFirstSymbolLayerId();
           if (savedLayers.length) {
             Object.entries(savedSources).forEach(function (_ref4) {
               var _ref5 = _slicedToArray(_ref4, 2),
@@ -38678,7 +38679,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
               if (!_map.getSource(source)) {
                 _map.addSource(id, source);
                 savedLayers.forEach(function (layer) {
-                  _map.addLayer(layer);
+                  _map.addLayer(layer, firstSymbolLayerId);
                 });
                 savedLayers = [];
                 savedSources = {};

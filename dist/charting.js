@@ -38023,6 +38023,8 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
     var _minMaxCache = {};
     var _interactionsEnabled = true;
     var _shouldRedrawAll = false;
+    var _forceResize = false;
+    var _overlayDrawerOpen = false;
     _chart.useLonLat = function (useLonLat) {
       if (!arguments.length) {
         return _useLonLat;
@@ -38075,6 +38077,18 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
     };
     _chart.setShouldRedrawAll = function (newShouldRedrawAll) {
       _shouldRedrawAll = newShouldRedrawAll;
+    };
+    _chart.forceResize = function (forceResize) {
+      if (forceResize !== undefined) {
+        _forceResize = forceResize;
+      }
+      return _forceResize;
+    };
+    _chart.overlayDrawerOpen = function (overlayDrawerOpen) {
+      if (overlayDrawerOpen !== undefined) {
+        _overlayDrawerOpen = overlayDrawerOpen;
+      }
+      return _overlayDrawerOpen;
     };
     function makeBoundsArrSafe(_ref) {
       var _ref2 = _slicedToArray(_ref, 2),
@@ -38577,11 +38591,27 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
     _chart.on("preRender", function (chart) {
       var width = chart.width();
       var height = chart.height();
-      if (width !== _lastWidth || height !== _lastHeight) {
+      if (width !== _lastWidth || height !== _lastHeight || _forceResize) {
         _chart.root().select("#" + _mapId + " canvas").attr("width", width).attr("height", height);
         _lastWidth = width;
         _lastHeight = height;
-        _map.resize();
+
+        // this is a dumb hack, but it works and there doesn't seem to be another sensible way.
+        // problem is, mapbox looks to the size of "mapboxgl-canvas-container" to determine the
+        // render size of the canvas, regardless of what we feed it above. if there is an overlay
+        // drawer open, even if it sits at a higher z-index, the canvas size will be calculated
+        // according to the container's visible width. thus, force the canvas container to be the
+        // size of the chart (which ignores the overlay), and reset it once mapbox is done resizing
+        if (_overlayDrawerOpen) {
+          _chart.root().select("#".concat(_mapId, " .mapboxgl-canvas-container")).style("width", "".concat(width, "px"));
+          _map.resize();
+          _chart.root().select("#".concat(_mapId, " .mapboxgl-canvas-container")).style("width", "auto");
+        } else {
+          _map.resize();
+        }
+        if (_forceResize) {
+          _forceResize = false;
+        }
       }
     });
     function getFirstSymbolLayerId() {
@@ -38676,7 +38706,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
               var _ref5 = _slicedToArray(_ref4, 2),
                 id = _ref5[0],
                 source = _ref5[1];
-              if (!_map.getSource(source)) {
+              if (!_map.getSource(source) && !_map.getSource(id)) {
                 _map.addSource(id, source);
                 savedLayers.forEach(function (layer) {
                   _map.addLayer(layer, firstSymbolLayerId);
@@ -65225,10 +65255,10 @@ function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableTo
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
 function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
-function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
 function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
 function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
+function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 
 
 
@@ -65334,6 +65364,7 @@ function rasterLayerPolyMixin(_layer) {
     return state.data.length > 1;
   }
   _layer.getTransforms = function (_ref) {
+    var _layer$dimension, _layer$dimension$cros, _layer$dimension$cros2;
     var bboxFilter = _ref.bboxFilter,
       filter = _ref.filter,
       globalFilter = _ref.globalFilter,
@@ -65343,19 +65374,44 @@ function rasterLayerPolyMixin(_layer) {
       lastFilteredSize = _ref.lastFilteredSize,
       isDataExport = _ref.isDataExport;
     /* eslint complexity: ["error", 50] */ // this function is too complex. Sorry.
+
+    // If crossfilter has > 1 table it is a join data source
+    // If this is true, we add an automatic group by for geometry rowid, and use
+    // ANY_VALUE to project unique geometries
+    var isJoin = (_layer === null || _layer === void 0 ? void 0 : (_layer$dimension = _layer.dimension()) === null || _layer$dimension === void 0 ? void 0 : (_layer$dimension$cros = _layer$dimension.crossfilter) === null || _layer$dimension$cros === void 0 ? void 0 : (_layer$dimension$cros2 = _layer$dimension$cros.getTables()) === null || _layer$dimension$cros2 === void 0 ? void 0 : _layer$dimension$cros2.length) > 1;
     var _state$encoding = state.encoding,
       color = _state$encoding.color,
       geocol = _state$encoding.geocol,
       geoTable = _state$encoding.geoTable;
     var transforms = [];
+    if (isJoin) {
+      // Group by geometry by assuming all rows are a unique
+      // geometry, and grouping by rowid
+      transforms.push({
+        type: "aggregate",
+        fields: [],
+        ops: [null],
+        as: [],
+        groupby: "".concat(geoTable, ".rowid")
+      });
 
-    // Adds *+ cpu_mode */ in data export query since we are limiting to some number of rows.
-    transforms.push({
-      type: "project",
-      expr: "".concat(isDataExport && !doJoin() ? "/*+ cpu_mode */ " : "").concat(geoTable, ".").concat(geocol),
-      as: geocol
-    });
+      // Select any_value, as the original col name
+      transforms.push({
+        type: "project",
+        expr: "ANY_VALUE(".concat(geoTable, ".").concat(geocol, ")"),
+        as: geocol
+      });
+    } else {
+      // Adds *+ cpu_mode */ in data export query since we are limiting to some number of rows.
+      transforms.push({
+        type: "project",
+        expr: "".concat(isDataExport && !doJoin() ? "/*+ cpu_mode */ " : "").concat(geoTable, ".").concat(geocol),
+        as: geocol
+      });
+    }
     if (doJoin()) {
+      var joinDimension = state.data[0];
+      var geoJoin = state.data[1];
       var colorProjection = [color.type === "quantitative" ? __WEBPACK_IMPORTED_MODULE_3__utils_utils__["i" /* parser */].parseExpression(color.aggregate) : "SAMPLE(".concat(color.field, ")")];
       var colorProjectionAs = ["color"];
       var colorField = "".concat(withAlias, ".color");
@@ -65366,7 +65422,7 @@ function rasterLayerPolyMixin(_layer) {
         // parent SELECT.
         // eslint-disable-next-line no-extra-semi
         ;
-        var _parseFactsFromCustom = Object(__WEBPACK_IMPORTED_MODULE_5__utils_custom_sql_parser__["a" /* default */])(state.data[0].table, withAlias, _customFetchColorAggregate(color.aggregate));
+        var _parseFactsFromCustom = Object(__WEBPACK_IMPORTED_MODULE_5__utils_custom_sql_parser__["a" /* default */])(joinDimension.table, withAlias, _customFetchColorAggregate(color.aggregate));
         colorProjection = _parseFactsFromCustom.factProjections;
         colorProjectionAs = _parseFactsFromCustom.factAliases;
         colorField = _parseFactsFromCustom.expression;
@@ -65385,12 +65441,12 @@ function rasterLayerPolyMixin(_layer) {
       var withClauseTransforms = [];
       var groupby = {
         type: "project",
-        expr: "".concat(state.data[0].table, ".").concat(state.data[0].attr),
+        expr: "".concat(joinDimension.table, ".").concat(joinDimension.attr),
         as: "key0"
       };
       transforms.push({
         type: "filter",
-        expr: "".concat(state.data[1].table, ".").concat(state.data[1].attr, " = ").concat(withAlias, ".key0")
+        expr: "".concat(geoJoin.table, ".").concat(geoJoin.attr, " = ").concat(withAlias, ".key0")
       }, {
         type: "project",
         expr: "".concat(withAlias, ".key0"),
@@ -65468,13 +65524,20 @@ function rasterLayerPolyMixin(_layer) {
         type: "with",
         expr: "".concat(withAlias),
         fields: {
-          source: "".concat(state.data[0].table),
+          source: "".concat(joinDimension.table),
           type: "root",
           transform: withClauseTransforms
         }
       });
     } else {
-      var _colorField = color.type === "quantitative" && typeof color.aggregate === "string" ? color.aggregate : color.field;
+      var _colorField = null;
+      if (color.type === "quantitative" && typeof color.aggregate === "string") {
+        _colorField = color.aggregate;
+      } else if (_typeof(color.aggregate) === "object") {
+        _colorField = __WEBPACK_IMPORTED_MODULE_3__utils_utils__["i" /* parser */].parseExpression(color.aggregate);
+      } else {
+        _colorField = color.field;
+      }
       if (color.type !== "solid" && !layerFilter.length) {
         transforms.push({
           type: "project",
@@ -65489,7 +65552,7 @@ function rasterLayerPolyMixin(_layer) {
             type: "case",
             cond: [[{
               type: filtersInverse ? "not in" : "in",
-              expr: "rowid",
+              expr: "".concat(state.encoding.geoTable, ".rowid"),
               set: layerFilter
             },
             // Note: When not performing a join, there is no dimension,
@@ -65507,7 +65570,7 @@ function rasterLayerPolyMixin(_layer) {
           type: "filter",
           expr: __WEBPACK_IMPORTED_MODULE_3__utils_utils__["i" /* parser */].parseExpression({
             type: filtersInverse ? "not in" : "in",
-            expr: "rowid",
+            expr: "".concat(state.encoding.geoTable, ".rowid"),
             set: layerFilter
           })
         });
@@ -65869,6 +65932,7 @@ function rasterLayerPolyMixin(_layer) {
     return _vega;
   };
   _layer._addRenderAttrsToPopupColumnSet = function (chart, popupColsSet) {
+    var _vega2, _vega3, _vega3$marks;
     // add the poly geometry to the query
 
     if (chart.useGeoTypes()) {
@@ -65879,7 +65943,7 @@ function rasterLayerPolyMixin(_layer) {
       popupColsSet.add(polyTableGeomColumns.verts_LEGACY);
       popupColsSet.add(polyTableGeomColumns.linedrawinfo_LEGACY);
     }
-    if (_vega && Array.isArray(_vega.marks) && _vega.marks.length > 0 && _vega.marks[0].properties) {
+    if (Array.isArray((_vega2 = _vega) === null || _vega2 === void 0 ? void 0 : _vega2.marks) && ((_vega3 = _vega) === null || _vega3 === void 0 ? void 0 : (_vega3$marks = _vega3.marks) === null || _vega3$marks === void 0 ? void 0 : _vega3$marks.length) > 0 && _vega.marks[0].properties) {
       __WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["i" /* renderAttributes */].forEach(function (rndrProp) {
         if (rndrProp !== "x" && rndrProp !== "y") {
           _layer._addQueryDrivenRenderPropToSet(popupColsSet, _vega.marks[0].properties, rndrProp);
@@ -65935,10 +65999,11 @@ function rasterLayerPolyMixin(_layer) {
     var geoTable = _layer.getState().encoding.geoTable;
     var geoCol = _layer.getState().encoding.geocol;
     if (geoTable && geoCol) {
+      var _layer$getState$data$, _layer$getState, _layer$getState$data;
       var geoTableCol = "".concat(geoTable, ".").concat(geoCol);
       // when poly selection filter cleared, we reapply the bbox filter for the NON geo joined poly
       // For geo joined poly, we don't run crossfilter
-      if (_layer && _layer.getState().data && _layer.getState().data.length < 2) {
+      if ((_layer$getState$data$ = _layer === null || _layer === void 0 ? void 0 : (_layer$getState = _layer.getState()) === null || _layer$getState === void 0 ? void 0 : (_layer$getState$data = _layer$getState.data) === null || _layer$getState$data === void 0 ? void 0 : _layer$getState$data.length) !== null && _layer$getState$data$ !== void 0 ? _layer$getState$data$ : 0 < 2) {
         var viewboxdim = _layer.dimension().set(function () {
           return [geoTableCol];
         });
@@ -101321,6 +101386,7 @@ function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol 
 function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
 function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
+/* eslint-disable complexity */
 
 
 
@@ -101384,6 +101450,9 @@ function rasterLayerLineMixin(_layer) {
   _layer.getState = function () {
     return state;
   };
+  function doJoin() {
+    return state.data.length > 1;
+  }
   _layer.getTransforms = function (table, filter, globalFilter, state, lastFilteredSize, isDataExport) {
     var transforms = [];
     var transform = state.transform;
@@ -101396,7 +101465,7 @@ function rasterLayerLineMixin(_layer) {
     var fields = [];
     var alias = [];
     var ops = [];
-
+    var isJoin = _layer.crossfilter().getTables().length > 1;
     // Adds /*+ cpu_mode */ in data export query since we are limiting to some number of rows.
     var groupbyDim = state.transform.groupby ? state.transform.groupby.map(function (g, i) {
       return {
@@ -101411,9 +101480,6 @@ function rasterLayerLineMixin(_layer) {
       as: "key0"
     }] : groupbyDim;
     var colorProjection = groupby.length && color.type === "quantitative" ? __WEBPACK_IMPORTED_MODULE_2__utils_utils__["i" /* parser */].parseExpression(color.aggregate) : "SAMPLE(".concat(rowIdTable, ".").concat(color.field, ")");
-    function doJoin() {
-      return state.data.length > 1;
-    }
     if (groupby.length > 0) {
       transforms.push({
         type: "aggregate",
@@ -101431,6 +101497,23 @@ function rasterLayerLineMixin(_layer) {
         type: "project",
         expr: "SAMPLE(".concat(geoTable, ".").concat(geocol, ")"),
         as: "sampled_geo"
+      });
+    } else if (isJoin) {
+      // Group by geometry by assuming all rows are a unique
+      // geometry, and grouping by rowid
+      transforms.push({
+        type: "aggregate",
+        fields: [],
+        ops: [null],
+        as: [],
+        groupby: "".concat(geoTable, ".rowid")
+      });
+
+      // Select any_value, as the original col name
+      transforms.push({
+        type: "project",
+        expr: "ANY_VALUE(".concat(geoTable, ".").concat(geocol, ")"),
+        as: geocol
       });
     } else {
       transforms.push({
@@ -101601,11 +101684,12 @@ function rasterLayerLineMixin(_layer) {
         filterTransforms: filterTransforms
       });
     } else {
+      var source = doJoin() ? _toConsumableArray(new Set(state.data.map(function (source) {
+        return source.table;
+      }))).join(", ") : table;
       sql = __WEBPACK_IMPORTED_MODULE_2__utils_utils__["i" /* parser */].writeSQL({
         type: "root",
-        source: _toConsumableArray(new Set(state.data.map(function (source) {
-          return source.table;
-        }))).join(", "),
+        source: source,
         transform: _layer.getTransforms(table, filter, globalFilter, state, lastFilteredSize)
       });
     }

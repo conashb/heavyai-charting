@@ -69017,7 +69017,7 @@ var buildOptimizedContourSQL = function buildOptimizedContourSQL(_ref3) {
   // Transform params object into 'param_name' => 'param_value', ... for sql query
   var contourParamsSQL = buildParamsSQL(contourParams);
   var geometryColumn = isPolygons ? "contour_polygons" : "contour_lines";
-  var contourLineCase = "CASE mod(cast(contour_values as int), ".concat(majorInterval, ") WHEN 0 THEN 1 ELSE 0 END as ").concat(isMajorFieldName, " ");
+  var contourLineCase = "CASE MOD(CAST(contour_values AS BIGINT), CAST(".concat(majorInterval, " AS BIGINT)) WHEN 0 THEN 1 ELSE 0 END AS ").concat(isMajorFieldName, " ");
   var contourTableFunction = isPolygons ? "tf_raster_contour_polygons" : "tf_raster_contour_lines";
   var sql = "select \n    ".concat(geometryColumn, ", \n    contour_values").concat(isPolygons ? "" : ",", "\n    ").concat(isPolygons ? "" : contourLineCase, "\n  from table(\n    ").concat(contourTableFunction, "(\n      raster => cursor(").concat(rasterSelect, "), ").concat(contourParamsSQL, "\n    )\n  )");
   return sql;
@@ -69080,7 +69080,7 @@ var buildContourSQL = function buildContourSQL(_ref4) {
   // Transform params object into 'param_name' => 'param_value', ... for sql query
   var contourParamsSQL = buildParamsSQL(contourParams);
   var geometryColumn = isPolygons ? "contour_polygons" : "contour_lines";
-  var contourLineCase = "CASE mod(cast(contour_values as int), ".concat(majorInterval, ") WHEN 0 THEN 1 ELSE 0 END as ").concat(isMajorFieldName, " ");
+  var contourLineCase = "CASE MOD(CAST(contour_values AS BIGINT), CAST(".concat(majorInterval, " AS BIGINT)) WHEN 0 THEN 1 ELSE 0 END as ").concat(isMajorFieldName, " ");
   var contourTableFunction = isPolygons ? "tf_raster_contour_polygons" : "tf_raster_contour_lines";
   var sql = "select \n    ".concat(geometryColumn, ", \n    contour_values").concat(isPolygons ? "" : ",", "\n    ").concat(isPolygons ? "" : contourLineCase, "\n  from table(\n    ").concat(contourTableFunction, "(\n      raster => cursor(").concat(rasterSelect, "), ").concat(contourParamsSQL, "\n    )\n  )");
   return sql;

@@ -61031,7 +61031,8 @@ function legendState_v1(state, useMap) {
       domain: state.domain,
       position: LEGEND_POSITIONS.BOTTOM_LEFT
     };
-  } else if (state.type === "quantize") {
+  } else if (state.type === "quantize" && state.domain !== "auto-contour") {
+    // Legend not supported for contour
     var scale = state.scale;
     return {
       type: "gradient",
@@ -65620,6 +65621,10 @@ function rasterLayerPolyMixin(_layer) {
   function usesAutoColors() {
     return state.encoding.color && state.encoding.color.domain === "auto";
   }
+  function usesAutoContourColors() {
+    var _state$encoding2;
+    return ((_state$encoding2 = state.encoding) === null || _state$encoding2 === void 0 ? void 0 : _state$encoding2.color.domain) === "auto-contour";
+  }
   function getPolygonScale(_ref2) {
     var state = _ref2.state,
       layerFilter = _ref2.layerFilter,
@@ -65719,6 +65724,7 @@ function rasterLayerPolyMixin(_layer) {
       useProjection = _ref3.useProjection;
     var autocolors = usesAutoColors();
     var state = _layer.getState();
+    var contourAutocolors = Object(__WEBPACK_IMPORTED_MODULE_6__utils_utils_contour__["e" /* isContourType */])(state) && usesAutoContourColors();
     var data;
     if (Object(__WEBPACK_IMPORTED_MODULE_6__utils_utils_contour__["e" /* isContourType */])(state)) {
       var filterTransforms = _layer.getTransforms({
@@ -65784,13 +65790,30 @@ function rasterLayerPolyMixin(_layer) {
         }]
       });
     }
+
+    // Contour polys may be colored by contour value rather than a color column
+    if (contourAutocolors) {
+      data.push({
+        name: getStatsLayerName(layerName),
+        source: layerName,
+        transform: [{
+          type: "aggregate",
+          fields: ["contour_values", "contour_values"],
+          ops: ["min", "max"],
+          as: ["mincol", "maxcol"]
+        }]
+      });
+    }
     var scales = [];
     var fillColor = "#AAAAAA";
     if (Object(__WEBPACK_IMPORTED_MODULE_6__utils_utils_contour__["e" /* isContourType */])(state)) {
       scales.push({
         name: "".concat(layerName, "_contour_fill"),
         type: state.encoding.color.type,
-        domain: state.encoding.color.domain,
+        domain: contourAutocolors ? {
+          data: getStatsLayerName(layerName),
+          fields: ["mincol", "maxcol"]
+        } : state.encoding.color.domain,
         range: state.encoding.color.range.map(function (c) {
           return Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["b" /* adjustOpacity */])(c, state.encoding.color.opacity);
         }),

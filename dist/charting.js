@@ -32651,21 +32651,6 @@ function rasterLayerPointMixin(_layer) {
           as: "y"
         });
       }
-      if (typeof transform.limit === "number") {
-        transforms.push({
-          type: "limit",
-          row: transform.limit
-        });
-        if (transform.sample) {
-          transforms.push({
-            type: "sample",
-            method: "multiplicative",
-            size: lastFilteredSize || transform.tableSize,
-            limit: transform.limit,
-            sampleTable: table
-          });
-        }
-      }
       if (_typeof(size) === "object" && size.type === "quantitative") {
         transforms.push({
           type: "project",
@@ -32712,6 +32697,21 @@ function rasterLayerPointMixin(_layer) {
         type: "filter",
         expr: globalFilter
       });
+    }
+    if (typeof transform.limit === "number") {
+      transforms.push({
+        type: "limit",
+        row: transform.limit
+      });
+      if (transform.sample) {
+        transforms.push({
+          type: "sample",
+          method: "multiplicative",
+          size: lastFilteredSize || transform.tableSize,
+          limit: transform.limit,
+          sampleTable: table
+        });
+      }
     }
     return transforms;
   };
@@ -64110,21 +64110,6 @@ function rasterLayerWindBarbMixin(_layer) {
           as: "y"
         });
       }
-      if (typeof transform.limit === "number") {
-        transforms.push({
-          type: "limit",
-          row: transform.limit
-        });
-        if (transform.sample) {
-          transforms.push({
-            type: "sample",
-            method: "multiplicative",
-            size: lastFilteredSize || transform.tableSize,
-            limit: transform.limit,
-            sampleTable: table
-          });
-        }
-      }
       if (_typeof(size) === "object" && size.type === "quantitative") {
         transforms.push({
           type: "project",
@@ -64155,6 +64140,21 @@ function rasterLayerWindBarbMixin(_layer) {
         type: "filter",
         expr: globalFilter
       });
+    }
+    if (typeof transform.limit === "number") {
+      transforms.push({
+        type: "limit",
+        row: transform.limit
+      });
+      if (transform.sample) {
+        transforms.push({
+          type: "sample",
+          method: "multiplicative",
+          size: lastFilteredSize || transform.tableSize,
+          limit: transform.limit,
+          sampleTable: table
+        });
+      }
     }
     return transforms;
   };
@@ -68938,7 +68938,7 @@ var buildParamsSQL = function buildParamsSQL() {
     var stringParams = ["agg_type", "fill_agg_type"];
     var parsedVal = val;
     if (floatParams.includes(key)) {
-      parsedVal = Number.parseFloat(val).toFixed(1);
+      parsedVal = "cast(".concat(Number.parseFloat(val).toFixed(1), " as float)");
     } else if (stringParams.includes(key)) {
       parsedVal = "'".concat(val, "'");
     } else if (typeof val === "boolean") {
@@ -69000,7 +69000,8 @@ var buildOptimizedContourSQL = function buildOptimizedContourSQL(_ref3) {
     return ft.expr;
   }).join(" AND ")) : "";
   var BASE_MULTIPLIER = 100000.0;
-  var multiplier = Number.parseFloat(1 / Math.round(BASE_MULTIPLIER * 2.0 / bin_dim_meters)).toFixed(10);
+  var multiplierDenom = Math.round(BASE_MULTIPLIER * 2.0 / bin_dim_meters) || 1.0;
+  var multiplier = Number.parseFloat(1 / multiplierDenom).toFixed(10);
   var latFieldParsed = is_geo_point_type ? "ST_Y(".concat(lat_field, ")") : lat_field;
   var lonFieldParsed = is_geo_point_type ? "ST_X(".concat(lon_field, ")") : lon_field;
   var latFieldName = lat_field.replace(".", "_");
@@ -101577,6 +101578,18 @@ function rasterLayerLineMixin(_layer) {
         expr: "".concat(state.data[0].table, ".").concat(state.data[0].attr, " = ").concat(state.data[1].table, ".").concat(state.data[1].attr)
       });
     }
+    if (typeof filter === "string" && filter.length) {
+      transforms.push({
+        type: "filter",
+        expr: filter
+      });
+    }
+    if (typeof globalFilter === "string" && globalFilter.length) {
+      transforms.push({
+        type: "filter",
+        expr: globalFilter
+      });
+    }
     if (typeof transform.limit === "number") {
       if (transform.sample && !doJoin()) {
         // use Knuth's hash sampling on single data source chart
@@ -101594,18 +101607,6 @@ function rasterLayerLineMixin(_layer) {
           row: transform.limit
         });
       }
-    }
-    if (typeof filter === "string" && filter.length) {
-      transforms.push({
-        type: "filter",
-        expr: filter
-      });
-    }
-    if (typeof globalFilter === "string" && globalFilter.length) {
-      transforms.push({
-        type: "filter",
-        expr: globalFilter
-      });
     }
     return transforms;
   };

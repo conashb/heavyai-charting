@@ -101547,7 +101547,7 @@ function rasterLayerLineMixin(_layer) {
     }
     if (_typeof(size) === "object" && (size.type === "quantitative" || size.type === "custom")) {
       if (groupby.length > 0 && size.type === "quantitative") {
-        fields.push("".concat(state.data[0].table, ".").concat(size.field));
+        fields.push("".concat(size.table || state.data[0].table, ".").concat(size.field));
         alias.push("strokeWidth");
         ops.push(size.aggregate);
       } else {

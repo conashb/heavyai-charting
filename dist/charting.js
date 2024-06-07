@@ -95005,12 +95005,11 @@ function heavyaiTable(parent, chartGroup) {
     table.selectAll("th").each(function (d, i) {
       var headerItem = dockedHeader.append("div").attr("class", "table-header-item").classed("isFiltered", function () {
         return d.expression in _filteredColumns;
-      });
+      }).style("width", __WEBPACK_IMPORTED_MODULE_0_d3___default.a.select(this).node().getBoundingClientRect().width + "px");
       var sortLabel = headerItem.append("div").attr("class", "table-sort").classed("disabled", function () {
         var isString = data[0] ? typeof data[0]["col".concat(i)] === "string" : false;
         return !_isGroupedData && isString;
-      }).classed("active", _sortColumn ? _sortColumn.index === i : false).classed(_sortColumn ? _sortColumn.order : "", true).style("width", __WEBPACK_IMPORTED_MODULE_0_d3___default.a.select(this).node().getBoundingClientRect().width + "px");
-      var textSpan = sortLabel.append("span").text(d.label);
+      }).classed("active", _sortColumn ? _sortColumn.index === i : false).classed(_sortColumn ? _sortColumn.order : "", true);
       var sortButton = sortLabel.append("div").attr("class", "sort-btn").on("click", function () {
         _tableWrapper.selectAll(".table-sort").classed("active asc desc", false);
         if (_sortColumn && _sortColumn.index === i) {
@@ -95029,11 +95028,13 @@ function heavyaiTable(parent, chartGroup) {
         _chart._invokeSortListener(_sortColumn);
         _chart.redrawAsync();
       });
+      var textSpan = sortLabel.append("span").text(d.label);
       sortButton.append("svg").attr("class", "svg-icon").classed("icon-sort", true).attr("viewBox", "0 0 48 48").append("use").attr("xlink:href", "#icon-sort");
       sortButton.append("svg").attr("class", "svg-icon").classed("icon-sort-arrow", true).attr("viewBox", "0 0 48 48").append("use").attr("xlink:href", "#icon-arrow1");
+      var alignBtnContainer = headerItem.append("div").attr("class", "align-btn-container");
 
       // left align button
-      headerItem.append("div").attr("class", "left-align-btn").classed("active", function () {
+      alignBtnContainer.append("div").attr("class", "left-align-btn").classed("active", function () {
         return _chart.isColLeftAligned(i);
       }).on("click", function () {
         if (!_chart.isColLeftAligned(i)) {
@@ -95044,7 +95045,7 @@ function heavyaiTable(parent, chartGroup) {
       }).style("left", headerItem.node().getBoundingClientRect().width - 54 + "px").append("svg").attr("class", "svg-icon").classed("icon-caret-left", true).attr("viewBox", "0 0 16 16").append("use").attr("xlink:href", "#icon-caret-left");
 
       // center align button
-      headerItem.append("div").attr("class", "center-align-btn").classed("active", function () {
+      alignBtnContainer.append("div").attr("class", "center-align-btn").classed("active", function () {
         return _chart.isColCenterAligned(i);
       }).on("click", function () {
         if (!_chart.isColCenterAligned(i)) {
@@ -95055,7 +95056,7 @@ function heavyaiTable(parent, chartGroup) {
       }).style("left", headerItem.node().getBoundingClientRect().width - 36 + "px").append("svg").attr("class", "svg-icon").classed("icon-align-center", true).attr("viewBox", "0 0 16 16").append("use").attr("xlink:href", "#icon-align-center");
 
       // right align button
-      headerItem.append("div").attr("class", "right-align-btn").classed("active", function () {
+      alignBtnContainer.append("div").attr("class", "right-align-btn").classed("active", function () {
         return _chart.isColRightAligned(i);
       }).on("click", function () {
         if (!_chart.isColRightAligned(i)) {

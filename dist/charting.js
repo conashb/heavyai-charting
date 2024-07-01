@@ -8031,6 +8031,7 @@ function lastFilteredSize(crossfilterId) {
   return _lastFilteredSize[crossfilterId];
 }
 function setLastFilteredSize(crossfilterId, value) {
+  console.log("setLastFilteredSize", value);
   _lastFilteredSize[crossfilterId] = value;
 }
 function resetState() {
@@ -85839,7 +85840,7 @@ var buttonSvg = function buttonSvg(buttonType) {
   var svgContent;
   switch (buttonType) {
     case "circle":
-      svgContent = "<?xml version=\"1.0\" encoding=\"utf-8\"?><svg version=\"1.1\" id=\"Layer_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 48 48\" style=\"enable-background:new 0 0 48 48;\" xml:space=\"preserve\"><style type=\"text/css\">.st0{fill:none;stroke-width:4;stroke-miterlimit:10;stroke-dasharray:8,3;}</style><circle class=\"st0\" cx=\"24\" cy=\"24\" r=\"16\"/></svg>";
+      svgContent = "<?xml version=\"1.0\" encoding=\"utf-8\"?><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 48 48\" style=\"enable-background:new 0 0 48 48;\" xml:space=\"preserve\"><style type=\"text/css\">.st0{fill:none;stroke-width:4;stroke-miterlimit:10;stroke-dasharray:8,3;}</style><circle class=\"st0\" cx=\"24\" cy=\"24\" r=\"16\"/></svg>";
       break;
     case "polyline":
       svgContent = "\n        <svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n          <g>\n            <polygon points=\"13.9,39.8 8.6,38.6 8.2,33.1 12.2,32.8 12.4,35.3 14.9,35.9 \"/>\n            <rect x=\"7.6\" y=\"22.9\" transform=\"matrix(0.9966 -8.240987e-02 8.240987e-02 0.9966 -1.720478e+00 1.745164e+00)\" width=\"4\" height=\"7.3\"/>\n            <polygon points=\"7.1,20.4 6.7,14.9 11.7,12.8 13.2,16.5 10.9,17.5 11.1,20 \"/>\n            <rect x=\"14.7\" y=\"10.2\" transform=\"matrix(0.9224 -0.3862 0.3862 0.9224 -3.2874 8.0457)\" width=\"7.3\" height=\"4\"/>\n            <polygon points=\"29.1,12.5 27.4,10.6 25.1,11.6 23.5,7.9 28.5,5.8 32.1,9.9 \"/>\n            <rect x=\"32.8\" y=\"12.4\" transform=\"matrix(0.7578 -0.6525 0.6525 0.7578 -2.0663 26.5667)\" width=\"4\" height=\"7.3\"/>\n            <polygon points=\"41.2,28.4 37.8,26.3 39.1,24.1 37.4,22.2 40.4,19.6 44,23.7 \"/>\n            <rect x=\"32.5\" y=\"30.8\" transform=\"matrix(0.5192 -0.8547 0.8547 0.5192 -10.6842 46.6743)\" width=\"7.3\" height=\"4\"/>\n            <polygon points=\"31.7,44 26.4,42.7 27.3,38.9 29.8,39.4 31.1,37.3 34.5,39.3 \"/>\n            <rect x=\"18.6\" y=\"35.7\" transform=\"matrix(0.2297 -0.9733 0.9733 0.2297 -22.3962 50.3657)\" width=\"4\" height=\"7.3\"/>\n          </g>\n        </svg>";
@@ -85848,7 +85849,7 @@ var buttonSvg = function buttonSvg(buttonType) {
       svgContent = "\n        <svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n          <g>\n            <path d=\"M12,45.5l0-3c0.6,0,2.5-0.2,2.5-2.5c0-2.1-4.2-5.2-7.2-6.7c-0.1,0-0.2-0.1-0.3-0.2C5,31.5,3.6,29.3,3,27C0.8,18.8,8.3,9.6,19.7,6.5c11.4-3.1,22.5,1.1,24.7,9.3c2.2,8.2-5.3,17.4-16.7,20.4c-2.6,0.7-5.1,1-7.7,1l0-3c2.2,0,4.6-0.3,6.9-0.9c9.8-2.6,16.4-10.1,14.6-16.8c-1.8-6.6-11.2-9.8-21-7.2C10.6,12.1,4.1,19.6,5.9,26.2c0.5,1.7,1.5,3.3,3,4.6c1.8,0.9,8.7,4.8,8.7,9.3C17.5,44,14.2,45.5,12,45.5z\"/>\n            <path d=\"M11.9,39.5c-2.3,0-4.2-1.2-4.7-3.2c-0.7-2.4,1.2-5,4.1-5.8c3-0.8,5.8,0.5,6.5,2.9c0.3,1.2,0,2.6-0.9,3.7c-0.8,1-2,1.7-3.3,2.1C13.1,39.4,12.5,39.5,11.9,39.5z M13.1,33.4c-0.3,0-0.6,0-0.9,0.1c-1.4,0.4-2.2,1.4-2,2.1c0.2,0.7,1.4,1.2,2.8,0.8c0.7-0.2,1.3-0.6,1.7-1.1c0.2-0.2,0.4-0.6,0.3-1C14.8,33.8,14,33.4,13.1,33.4z\"/>\n          </g>\n        </svg>";
       break;
     case "CrossSection":
-      svgContent = "<svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_2329_4248)\">\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M15.1479 5.70378C16.7229 5.70378 17.9998 4.42695 17.9998 2.85189C17.9998 1.27683 16.7229 0 15.1479 0C13.5728 0 12.296 1.27683 12.296 2.85189C12.296 3.45057 12.4805 4.00616 12.7957 4.46493L12.2322 5.02842L12.9393 5.73552L13.4971 5.17772C13.963 5.50899 14.5327 5.70378 15.1479 5.70378ZM15.1836 4.40811C16.0237 4.40811 16.7046 3.72713 16.7046 2.8871C16.7046 2.04707 16.0237 1.36609 15.1836 1.36609C14.3436 1.36609 13.6626 2.04707 13.6626 2.8871C13.6626 3.72713 14.3436 4.40811 15.1836 4.40811ZM2.85189 17.9232C4.42695 17.9232 5.70378 16.6464 5.70378 15.0713C5.70378 14.4759 5.5213 13.9231 5.2092 13.4657L5.65169 13.0232L4.94458 12.3161L4.50999 12.7507C4.04276 12.4163 3.47031 12.2194 2.85189 12.2194C1.27683 12.2194 0 13.4963 0 15.0713C0 16.6464 1.27683 17.9232 2.85189 17.9232ZM2.85149 16.5944C3.69264 16.5944 4.37452 15.9125 4.37452 15.0713C4.37452 14.2302 3.69264 13.5483 2.85149 13.5483C2.01035 13.5483 1.32847 14.2302 1.32847 15.0713C1.32847 15.9125 2.01035 16.5944 2.85149 16.5944ZM10.753 7.92184L12.2105 6.4643L11.5034 5.75719L10.0459 7.21474L10.753 7.92184ZM8.56673 10.1082L10.0243 8.65061L9.31714 7.94351L7.85962 9.40105L8.56673 10.1082ZM6.38045 12.2945L7.83797 10.8369L7.13086 10.1298L5.67334 11.5874L6.38045 12.2945Z\"/>\n</g>\n<defs>\n<clipPath id=\"clip0_2329_4248\">\n<rect width=\"18\" height=\"18\" />\n</clipPath>\n</defs>\n</svg>\n";
+      svgContent = "\n    <svg\n      width=\"18\"\n      height=\"18\"\n      viewBox=\"0 0 18 18\"\n      fill=\"none\"\n      xmlns=\"http://www.w3.org/2000/svg\"\n    >\n      <g clip-path=\"url(#clip0_2329_4248)\">\n        <path\n          fill-rule=\"evenodd\"\n          clip-rule=\"evenodd\"\n          d=\"M15.1479 5.70378C16.7229 5.70378 17.9998 4.42695 17.9998 2.85189C17.9998 1.27683 16.7229 0 15.1479 0C13.5728 0 12.296 1.27683 12.296 2.85189C12.296 3.45057 12.4805 4.00616 12.7957 4.46493L12.2322 5.02842L12.9393 5.73552L13.4971 5.17772C13.963 5.50899 14.5327 5.70378 15.1479 5.70378ZM15.1836 4.40811C16.0237 4.40811 16.7046 3.72713 16.7046 2.8871C16.7046 2.04707 16.0237 1.36609 15.1836 1.36609C14.3436 1.36609 13.6626 2.04707 13.6626 2.8871C13.6626 3.72713 14.3436 4.40811 15.1836 4.40811ZM2.85189 17.9232C4.42695 17.9232 5.70378 16.6464 5.70378 15.0713C5.70378 14.4759 5.5213 13.9231 5.2092 13.4657L5.65169 13.0232L4.94458 12.3161L4.50999 12.7507C4.04276 12.4163 3.47031 12.2194 2.85189 12.2194C1.27683 12.2194 0 13.4963 0 15.0713C0 16.6464 1.27683 17.9232 2.85189 17.9232ZM2.85149 16.5944C3.69264 16.5944 4.37452 15.9125 4.37452 15.0713C4.37452 14.2302 3.69264 13.5483 2.85149 13.5483C2.01035 13.5483 1.32847 14.2302 1.32847 15.0713C1.32847 15.9125 2.01035 16.5944 2.85149 16.5944ZM10.753 7.92184L12.2105 6.4643L11.5034 5.75719L10.0459 7.21474L10.753 7.92184ZM8.56673 10.1082L10.0243 8.65061L9.31714 7.94351L7.85962 9.40105L8.56673 10.1082ZM6.38045 12.2945L7.83797 10.8369L7.13086 10.1298L5.67334 11.5874L6.38045 12.2945Z\"\n        />\n      </g>\n      <defs>\n        <clipPath id=\"clip0_2329_4248\">\n          <rect width=\"18\" height=\"18\" />\n        </clipPath>\n      </defs>\n    </svg>\n";
       break;
     default:
       svgContent = "";
@@ -89277,13 +89278,12 @@ function numberChart(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_map_mixin__ = __webpack_require__(57);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_base_mixin__ = __webpack_require__(8);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_scatter_mixin__ = __webpack_require__(237);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__core_core_async__ = __webpack_require__(6);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_legendables__ = __webpack_require__(353);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_legendables___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_7_legendables__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8_lodash__ = __webpack_require__(31);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_8_lodash__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__constants_paused__ = __webpack_require__(369);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__utils_utils_vega__ = __webpack_require__(14);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_legendables__ = __webpack_require__(353);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_legendables___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_6_legendables__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_lodash__ = __webpack_require__(31);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_7_lodash__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__constants_paused__ = __webpack_require__(369);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__utils_utils_vega__ = __webpack_require__(14);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -89292,12 +89292,14 @@ function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToAr
 function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
 function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
 function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
+function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return exports; }; var exports = {}, Op = Object.prototype, hasOwn = Op.hasOwnProperty, defineProperty = Object.defineProperty || function (obj, key, desc) { obj[key] = desc.value; }, $Symbol = "function" == typeof Symbol ? Symbol : {}, iteratorSymbol = $Symbol.iterator || "@@iterator", asyncIteratorSymbol = $Symbol.asyncIterator || "@@asyncIterator", toStringTagSymbol = $Symbol.toStringTag || "@@toStringTag"; function define(obj, key, value) { return Object.defineProperty(obj, key, { value: value, enumerable: !0, configurable: !0, writable: !0 }), obj[key]; } try { define({}, ""); } catch (err) { define = function define(obj, key, value) { return obj[key] = value; }; } function wrap(innerFn, outerFn, self, tryLocsList) { var protoGenerator = outerFn && outerFn.prototype instanceof Generator ? outerFn : Generator, generator = Object.create(protoGenerator.prototype), context = new Context(tryLocsList || []); return defineProperty(generator, "_invoke", { value: makeInvokeMethod(innerFn, self, context) }), generator; } function tryCatch(fn, obj, arg) { try { return { type: "normal", arg: fn.call(obj, arg) }; } catch (err) { return { type: "throw", arg: err }; } } exports.wrap = wrap; var ContinueSentinel = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var IteratorPrototype = {}; define(IteratorPrototype, iteratorSymbol, function () { return this; }); var getProto = Object.getPrototypeOf, NativeIteratorPrototype = getProto && getProto(getProto(values([]))); NativeIteratorPrototype && NativeIteratorPrototype !== Op && hasOwn.call(NativeIteratorPrototype, iteratorSymbol) && (IteratorPrototype = NativeIteratorPrototype); var Gp = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(IteratorPrototype); function defineIteratorMethods(prototype) { ["next", "throw", "return"].forEach(function (method) { define(prototype, method, function (arg) { return this._invoke(method, arg); }); }); } function AsyncIterator(generator, PromiseImpl) { function invoke(method, arg, resolve, reject) { var record = tryCatch(generator[method], generator, arg); if ("throw" !== record.type) { var result = record.arg, value = result.value; return value && "object" == _typeof(value) && hasOwn.call(value, "__await") ? PromiseImpl.resolve(value.__await).then(function (value) { invoke("next", value, resolve, reject); }, function (err) { invoke("throw", err, resolve, reject); }) : PromiseImpl.resolve(value).then(function (unwrapped) { result.value = unwrapped, resolve(result); }, function (error) { return invoke("throw", error, resolve, reject); }); } reject(record.arg); } var previousPromise; defineProperty(this, "_invoke", { value: function value(method, arg) { function callInvokeWithMethodAndArg() { return new PromiseImpl(function (resolve, reject) { invoke(method, arg, resolve, reject); }); } return previousPromise = previousPromise ? previousPromise.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(innerFn, self, context) { var state = "suspendedStart"; return function (method, arg) { if ("executing" === state) throw new Error("Generator is already running"); if ("completed" === state) { if ("throw" === method) throw arg; return doneResult(); } for (context.method = method, context.arg = arg;;) { var delegate = context.delegate; if (delegate) { var delegateResult = maybeInvokeDelegate(delegate, context); if (delegateResult) { if (delegateResult === ContinueSentinel) continue; return delegateResult; } } if ("next" === context.method) context.sent = context._sent = context.arg;else if ("throw" === context.method) { if ("suspendedStart" === state) throw state = "completed", context.arg; context.dispatchException(context.arg); } else "return" === context.method && context.abrupt("return", context.arg); state = "executing"; var record = tryCatch(innerFn, self, context); if ("normal" === record.type) { if (state = context.done ? "completed" : "suspendedYield", record.arg === ContinueSentinel) continue; return { value: record.arg, done: context.done }; } "throw" === record.type && (state = "completed", context.method = "throw", context.arg = record.arg); } }; } function maybeInvokeDelegate(delegate, context) { var methodName = context.method, method = delegate.iterator[methodName]; if (undefined === method) return context.delegate = null, "throw" === methodName && delegate.iterator["return"] && (context.method = "return", context.arg = undefined, maybeInvokeDelegate(delegate, context), "throw" === context.method) || "return" !== methodName && (context.method = "throw", context.arg = new TypeError("The iterator does not provide a '" + methodName + "' method")), ContinueSentinel; var record = tryCatch(method, delegate.iterator, context.arg); if ("throw" === record.type) return context.method = "throw", context.arg = record.arg, context.delegate = null, ContinueSentinel; var info = record.arg; return info ? info.done ? (context[delegate.resultName] = info.value, context.next = delegate.nextLoc, "return" !== context.method && (context.method = "next", context.arg = undefined), context.delegate = null, ContinueSentinel) : info : (context.method = "throw", context.arg = new TypeError("iterator result is not an object"), context.delegate = null, ContinueSentinel); } function pushTryEntry(locs) { var entry = { tryLoc: locs[0] }; 1 in locs && (entry.catchLoc = locs[1]), 2 in locs && (entry.finallyLoc = locs[2], entry.afterLoc = locs[3]), this.tryEntries.push(entry); } function resetTryEntry(entry) { var record = entry.completion || {}; record.type = "normal", delete record.arg, entry.completion = record; } function Context(tryLocsList) { this.tryEntries = [{ tryLoc: "root" }], tryLocsList.forEach(pushTryEntry, this), this.reset(!0); } function values(iterable) { if (iterable) { var iteratorMethod = iterable[iteratorSymbol]; if (iteratorMethod) return iteratorMethod.call(iterable); if ("function" == typeof iterable.next) return iterable; if (!isNaN(iterable.length)) { var i = -1, next = function next() { for (; ++i < iterable.length;) { if (hasOwn.call(iterable, i)) return next.value = iterable[i], next.done = !1, next; } return next.value = undefined, next.done = !0, next; }; return next.next = next; } } return { next: doneResult }; } function doneResult() { return { value: undefined, done: !0 }; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, defineProperty(Gp, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), defineProperty(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, toStringTagSymbol, "GeneratorFunction"), exports.isGeneratorFunction = function (genFun) { var ctor = "function" == typeof genFun && genFun.constructor; return !!ctor && (ctor === GeneratorFunction || "GeneratorFunction" === (ctor.displayName || ctor.name)); }, exports.mark = function (genFun) { return Object.setPrototypeOf ? Object.setPrototypeOf(genFun, GeneratorFunctionPrototype) : (genFun.__proto__ = GeneratorFunctionPrototype, define(genFun, toStringTagSymbol, "GeneratorFunction")), genFun.prototype = Object.create(Gp), genFun; }, exports.awrap = function (arg) { return { __await: arg }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, asyncIteratorSymbol, function () { return this; }), exports.AsyncIterator = AsyncIterator, exports.async = function (innerFn, outerFn, self, tryLocsList, PromiseImpl) { void 0 === PromiseImpl && (PromiseImpl = Promise); var iter = new AsyncIterator(wrap(innerFn, outerFn, self, tryLocsList), PromiseImpl); return exports.isGeneratorFunction(outerFn) ? iter : iter.next().then(function (result) { return result.done ? result.value : iter.next(); }); }, defineIteratorMethods(Gp), define(Gp, toStringTagSymbol, "Generator"), define(Gp, iteratorSymbol, function () { return this; }), define(Gp, "toString", function () { return "[object Generator]"; }), exports.keys = function (val) { var object = Object(val), keys = []; for (var key in object) { keys.push(key); } return keys.reverse(), function next() { for (; keys.length;) { var key = keys.pop(); if (key in object) return next.value = key, next.done = !1, next; } return next.done = !0, next; }; }, exports.values = values, Context.prototype = { constructor: Context, reset: function reset(skipTempReset) { if (this.prev = 0, this.next = 0, this.sent = this._sent = undefined, this.done = !1, this.delegate = null, this.method = "next", this.arg = undefined, this.tryEntries.forEach(resetTryEntry), !skipTempReset) for (var name in this) { "t" === name.charAt(0) && hasOwn.call(this, name) && !isNaN(+name.slice(1)) && (this[name] = undefined); } }, stop: function stop() { this.done = !0; var rootRecord = this.tryEntries[0].completion; if ("throw" === rootRecord.type) throw rootRecord.arg; return this.rval; }, dispatchException: function dispatchException(exception) { if (this.done) throw exception; var context = this; function handle(loc, caught) { return record.type = "throw", record.arg = exception, context.next = loc, caught && (context.method = "next", context.arg = undefined), !!caught; } for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i], record = entry.completion; if ("root" === entry.tryLoc) return handle("end"); if (entry.tryLoc <= this.prev) { var hasCatch = hasOwn.call(entry, "catchLoc"), hasFinally = hasOwn.call(entry, "finallyLoc"); if (hasCatch && hasFinally) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } else if (hasCatch) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); } else { if (!hasFinally) throw new Error("try statement without catch or finally"); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } } } }, abrupt: function abrupt(type, arg) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc <= this.prev && hasOwn.call(entry, "finallyLoc") && this.prev < entry.finallyLoc) { var finallyEntry = entry; break; } } finallyEntry && ("break" === type || "continue" === type) && finallyEntry.tryLoc <= arg && arg <= finallyEntry.finallyLoc && (finallyEntry = null); var record = finallyEntry ? finallyEntry.completion : {}; return record.type = type, record.arg = arg, finallyEntry ? (this.method = "next", this.next = finallyEntry.finallyLoc, ContinueSentinel) : this.complete(record); }, complete: function complete(record, afterLoc) { if ("throw" === record.type) throw record.arg; return "break" === record.type || "continue" === record.type ? this.next = record.arg : "return" === record.type ? (this.rval = this.arg = record.arg, this.method = "return", this.next = "end") : "normal" === record.type && afterLoc && (this.next = afterLoc), ContinueSentinel; }, finish: function finish(finallyLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.finallyLoc === finallyLoc) return this.complete(entry.completion, entry.afterLoc), resetTryEntry(entry), ContinueSentinel; } }, "catch": function _catch(tryLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc === tryLoc) { var record = entry.completion; if ("throw" === record.type) { var thrown = record.arg; resetTryEntry(entry); } return thrown; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(iterable, resultName, nextLoc) { return this.delegate = { iterator: values(iterable), resultName: resultName, nextLoc: nextLoc }, "next" === this.method && (this.arg = undefined), ContinueSentinel; } }, exports; }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
 function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
 function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
-
+function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
+function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
 
 
 
@@ -89621,7 +89623,10 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   _chart._getPixelRatio = function () {
     return _pixelRatio;
   };
+
+  // why is this different from the other setsample?
   _chart.setSample = function () {
+    console.log("raster-chart setSample");
     _layers.forEach(function (layerName) {
       var layer = _layerNames[layerName];
       if (layer && typeof layer.setSample === "function") {
@@ -89656,7 +89661,7 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
     _chart._updateXAndYScales(bounds);
     _vegaSpec = genLayeredVega(_chart);
     _chart.con().renderVegaAsync(_chart.__dcFlag__, JSON.stringify(_vegaSpec), {}).then(function (result) {
-      if (!__WEBPACK_IMPORTED_MODULE_9__constants_paused__["a" /* paused */]) {
+      if (!__WEBPACK_IMPORTED_MODULE_8__constants_paused__["a" /* paused */]) {
         _renderBoundsMap[result.nonce] = bounds;
       }
       callback(null, result);
@@ -89664,38 +89669,61 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
       callback(error);
     });
   }
-  _chart.setDataAsync(function (group, callback) {
-    var layers = _chart.getAllLayers();
-    var polyLayers = layers.length ? __WEBPACK_IMPORTED_MODULE_8_lodash__["filter"](layers, function (layer) {
-      return layer.getState().mark.type === "poly";
-    }) : null;
-    if (polyLayers && polyLayers.length) {
-      // add bboxCount to poly layers run sample
-
-      var countsPromise = polyLayers.map(function (currentLayer) {
-        return getCountFromBoundingBox(_chart, currentLayer);
-      });
-      Promise.all(countsPromise).then(function (resArr) {
-        resArr.forEach(function (res, index) {
-          var count = res && res[0] && res[0].n;
-          var currentLayer = polyLayers[index];
-          currentLayer.setState(_objectSpread(_objectSpread({}, currentLayer.getState()), {}, {
-            bboxCount: count
-          }));
-        });
-        handleRenderVega(callback);
-      });
-    } else {
-      handleRenderVega(callback);
-    }
-  });
+  _chart.setDataAsync( /*#__PURE__*/function () {
+    var _ref = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee(group, callback) {
+      var layers, polyLayers, setFilteredSizePromises, countsPromise;
+      return _regeneratorRuntime().wrap(function _callee$(_context) {
+        while (1) {
+          switch (_context.prev = _context.next) {
+            case 0:
+              layers = _chart.getAllLayers();
+              polyLayers = layers.length ? __WEBPACK_IMPORTED_MODULE_7_lodash__["filter"](layers, function (layer) {
+                return layer.getState().mark.type === "poly";
+              }) : null; // For charts with sampling, we need to get the filtered size for the layer, not the group, so that chart level filters are applied
+              setFilteredSizePromises = layers.map(function (l) {
+                return l.crossfilter().groupAll().valueAsync().then(function (value) {
+                  l.setLastFilteredSize(value);
+                });
+              });
+              _context.next = 5;
+              return Promise.all(setFilteredSizePromises);
+            case 5:
+              if (polyLayers && polyLayers.length) {
+                // add bboxCount to poly layers run sample
+                countsPromise = polyLayers.map(function (currentLayer) {
+                  return getCountFromBoundingBox(_chart, currentLayer);
+                });
+                Promise.all(countsPromise).then(function (resArr) {
+                  resArr.forEach(function (res, index) {
+                    var count = res && res[0] && res[0].n;
+                    var currentLayer = polyLayers[index];
+                    currentLayer.setState(_objectSpread(_objectSpread({}, currentLayer.getState()), {}, {
+                      bboxCount: count
+                    }));
+                  });
+                  handleRenderVega(callback);
+                });
+              } else {
+                handleRenderVega(callback);
+              }
+            case 6:
+            case "end":
+              return _context.stop();
+          }
+        }
+      }, _callee);
+    }));
+    return function (_x2, _x3) {
+      return _ref.apply(this, arguments);
+    };
+  }());
   _chart.data(function (group) {
     if (_chart.dataCache !== null) {
       return _chart.dataCache;
     }
     var bounds = _chart.getDataRenderBounds();
     _chart._updateXAndYScales(bounds);
-    _vegaSpec = genLayeredVega(_chart, group, Object(__WEBPACK_IMPORTED_MODULE_6__core_core_async__["g" /* lastFilteredSize */])(group.getCrossfilterId()));
+    _vegaSpec = genLayeredVega(_chart);
     var result = _chart.con().renderVega(_chart.__dcFlag__, JSON.stringify(_vegaSpec));
     _renderBoundsMap[result.nonce] = bounds;
     return result;
@@ -89908,7 +89936,7 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
       data = _chart.data();
     }
     var selectedLayer = null;
-    _materializedVegaSpec = Object(__WEBPACK_IMPORTED_MODULE_10__utils_utils_vega__["j" /* shallowCopyVega */])(_vegaSpec);
+    _materializedVegaSpec = Object(__WEBPACK_IMPORTED_MODULE_9__utils_utils_vega__["j" /* shallowCopyVega */])(_vegaSpec);
     if (data.vega_metadata) {
       var vega_metadata = JSON.parse(data.vega_metadata);
       for (var layerName in _layerNames) {
@@ -90064,7 +90092,7 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
   };
   var anchored = _chart.anchor(parent, chartGroup);
   var legend = anchored.root().append("div").attr("class", "legend");
-  _legend = new __WEBPACK_IMPORTED_MODULE_7_legendables__["Legend"](legend.node());
+  _legend = new __WEBPACK_IMPORTED_MODULE_6_legendables__["Legend"](legend.node());
   _legend.on("open", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["f" /* handleLegendOpen */].bind(_chart));
   _legend.on("lock", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["e" /* handleLegendLock */].bind(_chart));
   _legend.on("input", __WEBPACK_IMPORTED_MODULE_1__chart_addons_stacked_legend__["d" /* handleLegendInput */].bind(_chart));
@@ -100862,6 +100890,7 @@ function rasterLayer(layerType) {
   var _dimension = null;
   var _group = null;
   var _mandatoryAttributes2 = [];
+  var _lastFilteredSize = 0;
   var _layer = Object(__WEBPACK_IMPORTED_MODULE_0__cap_mixin__["a" /* default */])({
     setDataAsync: function setDataAsync(callback) {
       // noop.
@@ -101061,6 +101090,12 @@ function rasterLayer(layerType) {
       return measureBlock.label;
     }
     return measureBlock;
+  };
+  _layer.getLastFilteredSize = function () {
+    return _lastFilteredSize;
+  };
+  _layer.setLastFilteredSize = function (value) {
+    _lastFilteredSize = value;
   };
   function isMeasureCol(colAttr) {
     return colAttr === "x" || colAttr === "y" || colAttr === "color" || colAttr === "size" || colAttr === "strokeColor" || colAttr === "strokeWidth" || colAttr === "orientation";
@@ -101794,7 +101829,9 @@ function rasterLayerLineMixin(_layer) {
     return transforms;
   };
   _layer.getProjections = function () {
-    return _layer.getTransforms("", "", "", state, Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId())).filter(function (transform) {
+    return _layer.getTransforms("", "", "", state,
+    // Contour doesn't seem to go through any of the charting sampling logic, so using the group size should be fine, ostensibly
+    Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["e" /* isContourType */])(state) ? Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()) : _layer.lastFilteredSize()).filter(function (transform) {
       return transform.type === "project" && transform.hasOwnProperty("as");
     }).map(function (projection) {
       return __WEBPACK_IMPORTED_MODULE_2__utils_utils__["i" /* parser */].parseTransform({
@@ -101864,7 +101901,6 @@ function rasterLayerLineMixin(_layer) {
     var chart = _ref.chart,
       table = _ref.table,
       filter = _ref.filter,
-      lastFilteredSize = _ref.lastFilteredSize,
       globalFilter = _ref.globalFilter,
       pixelRatio = _ref.pixelRatio,
       layerName = _ref.layerName,
@@ -101874,11 +101910,11 @@ function rasterLayerLineMixin(_layer) {
       return layerName + "_stats";
     };
     var state = _layer.getState();
-    var size = getSizing(state.encoding.size, state.transform && state.transform.limit, lastFilteredSize, pixelRatio, layerName);
+    var size = getSizing(state.encoding.size, state.transform && state.transform.limit, _layer.getLastFilteredSize(), pixelRatio, layerName);
     var sql;
     if (Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["e" /* isContourType */])(state)) {
       Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["f" /* validateContourState */])(state);
-      var filterTransforms = _layer.getTransforms(table, filter, globalFilter, state, lastFilteredSize).filter(function (f) {
+      var filterTransforms = _layer.getTransforms(table, filter, globalFilter, state, _layer.getLastFilteredSize()).filter(function (f) {
         return f.type === "filter";
       });
       var bboxFilter = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["b" /* getContourBoundingBox */])(state.data[0], chart.map().getBounds());
@@ -101897,7 +101933,7 @@ function rasterLayerLineMixin(_layer) {
       sql = __WEBPACK_IMPORTED_MODULE_2__utils_utils__["i" /* parser */].writeSQL({
         type: "root",
         source: source,
-        transform: _layer.getTransforms(table, filter, globalFilter, state, lastFilteredSize)
+        transform: _layer.getTransforms(table, filter, globalFilter, state, _layer.getLastFilteredSize())
       });
     }
     var data = [{
@@ -101985,7 +102021,7 @@ function rasterLayerLineMixin(_layer) {
     // needed to set LastFilteredSize when linemap map first initialized
     if (_layer.viewBoxDim()) {
       _layer.viewBoxDim().groupAll().valueAsync().then(function (value) {
-        Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["o" /* setLastFilteredSize */])(_layer.crossfilter().getId(), value);
+        _layer.setLastFilteredSize(_layer.crossfilter().getId(), value);
       });
     }
     _vega = _layer.__genVega({
@@ -101994,7 +102030,6 @@ function rasterLayerLineMixin(_layer) {
       table: _layer.crossfilter().getDataSource(),
       filter: _layer.crossfilter().getFilterString(layerName),
       globalFilter: _layer.crossfilter().getGlobalFilterString(),
-      lastFilteredSize: Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()),
       pixelRatio: chart._getPixelRatio(),
       useProjection: chart.useGeoTypes()
     });
@@ -102570,9 +102605,10 @@ function rasterMixin(_chart) {
     return _chart;
   };
   _chart.setSample = function () {
+    console.log("raster-mixin setSample");
     if (_sampling) {
       var id = _chart.dimension().getCrossfilterId();
-      var filterSize = Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(id);
+      var filterSize = Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(id); // TODO does this need to be replaced...
       if (filterSize == undefined) {
         _chart.dimension().samplingRatio(null);
       } else {

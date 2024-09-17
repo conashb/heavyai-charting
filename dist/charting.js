@@ -102066,7 +102066,7 @@ function rasterLayerLineMixin(_layer) {
   _layer.getProjections = function () {
     return _layer.getTransforms("", "", "", state,
     // Contour doesn't seem to go through any of the charting sampling logic, so using the group size should be fine, ostensibly
-    Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["e" /* isContourType */])(state) ? Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()) : _layer.lastFilteredSize()).filter(function (transform) {
+    Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["e" /* isContourType */])(state) ? Object(__WEBPACK_IMPORTED_MODULE_1__core_core_async__["g" /* lastFilteredSize */])(_layer.crossfilter().getId()) : _layer.getLastFilteredSize()).filter(function (transform) {
       return transform.type === "project" && transform.hasOwnProperty("as");
     }).map(function (projection) {
       return __WEBPACK_IMPORTED_MODULE_2__utils_utils__["i" /* parser */].parseTransform({

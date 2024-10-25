@@ -66233,7 +66233,9 @@ function rasterLayerPolyMixin(_layer) {
     }
     var allFilters = _layer.crossfilter().getFilter(layerName);
     var otherChartFilters = allFilters.filter(function (f, i) {
-      return !_layer.dimension() || i !== _layer.dimension().getDimensionIndex() && f !== "" && f !== null;
+      return !_layer.dimension() || i !== _layer.dimension().getDimensionIndex() && f !== "" && f !== null &&
+      // Kinda hacky, we don't want to include rowId filter in vega query, but we want everything else
+      !f.includes("rowid");
     });
     var firstElem = true;
     otherChartFilters.forEach(function (value) {

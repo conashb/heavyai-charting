@@ -88336,8 +88336,8 @@ function pieChart(parent, chartGroup) {
     } else if (domain.length > 0) {
       Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["d" /* maybeUpdateDomainRange */])(_chart, pieData, function (d) {
         return d.data.key0;
-      }, domain, range);
-      Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["c" /* maybeUpdateAllOthers */])(_chart, pieData, domain, range);
+      }, domain, range, true);
+      Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["c" /* maybeUpdateAllOthers */])(_chart, pieData, _chart.customDomain(), _chart.customRange());
     }
     updateSlicePaths(pieData, arc);
     updateLabels(pieData, arc);

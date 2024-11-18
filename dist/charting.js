@@ -12042,7 +12042,7 @@ function colorMixin(_chart) {
    * @return {String}
    */
   _chart.getColor = function (data, index) {
-    var _customColor;
+    var _chart$customRange, _customColor;
     if (typeof data === "undefined") {
       var GREY = "#e2e2e2";
       return GREY;
@@ -12052,7 +12052,7 @@ function colorMixin(_chart) {
     var value = _colorAccessor.call(this, data, index);
     var color = typeof value === "string" ? _chart.determineColorByValue(value, range) : _colors(_colorAccessor.call(this, data, index)) || middleColor;
     var customColor = null;
-    if (_chart.customRange().length > 0) {
+    if (((_chart$customRange = _chart.customRange()) === null || _chart$customRange === void 0 ? void 0 : _chart$customRange.length) > 0) {
       var customDomain = _chart.customDomain();
       var customRange = _chart.customRange();
       if (Array.isArray(value)) {
@@ -81965,6 +81965,7 @@ function bubbleChart(parent, chartGroup) {
     return _chart;
   };
   _chart.plotData = function () {
+    var _chart$customDomain, _chart$customRange;
     if (_elasticRadius) {
       _chart.r().domain([_chart.rMin(), _chart.rMax()]);
     }
@@ -81993,8 +81994,8 @@ function bubbleChart(parent, chartGroup) {
         return __WEBPACK_IMPORTED_MODULE_0_d3___default.a.descending(radiusAccessor(a), radiusAccessor(b));
       });
     }
-    var domain = _chart.customDomain();
-    var range = _chart.customRange();
+    var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
+    var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
     if (domain.length === 0 && range.length === 0) {
       var newDomain = data.map(function (d) {
         return d.key0;
@@ -88316,8 +88317,9 @@ function pieChart(parent, chartGroup) {
     });
   }
   function updateElements(pieData, arc) {
-    var domain = _chart.customDomain();
-    var range = _chart.customRange();
+    var _chart$customDomain, _chart$customRange;
+    var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
+    var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
 
     // if custom domain is empty, generate it from the pieData
     if (domain.length === 0 && range.length === 0) {

@@ -88334,7 +88334,11 @@ function pieChart(parent, chartGroup) {
     } else if (domain.length > 0 && range.length === 0) {
       // if we have a domain but no range, palette was changed
       var _newRange = pieData.map(function (d, i) {
-        return _chart.getColor(d.data, i);
+        if ([__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["b" /* ALL_OTHERS_LABEL */]].includes(d.data.key0)) {
+          return __WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["a" /* ALL_OTHERS_COLOR */];
+        } else {
+          return _chart.getColor(d.data, i);
+        }
       });
       _chart.customRange(_newRange);
     } else if (domain.length > 0) {

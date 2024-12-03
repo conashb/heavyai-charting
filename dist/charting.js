@@ -11905,6 +11905,8 @@ function colorMixin(_chart) {
   var _defaultAccessor = true;
   var _customDomain = [];
   var _customRange = [];
+  var _colorMappingDomain = [];
+  var _colorMappingRange = [];
   var _colorAccessor = function _colorAccessor(d) {
     return _chart.keyAccessor()(d);
   };
@@ -12077,6 +12079,20 @@ function colorMixin(_chart) {
       return _customRange;
     }
     _customRange = range;
+    return _chart;
+  };
+  _chart.colorMappingDomain = function (domain) {
+    if (!arguments.length) {
+      return _colorMappingDomain;
+    }
+    _colorMappingDomain = domain;
+    return _chart;
+  };
+  _chart.colorMappingRange = function (range) {
+    if (!arguments.length) {
+      return _colorMappingRange;
+    }
+    _colorMappingRange = range;
     return _chart;
   };
 
@@ -81996,6 +82012,10 @@ function bubbleChart(parent, chartGroup) {
     }
     var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
     var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
+    if (_chart.colorMappingDomain.length > 0 && _chart.colorMappingRange.length > 0) {
+      domain = _chart.colorMappingDomain();
+      range = _chart.colorMappingRange();
+    }
     if (domain.length === 0 && range.length === 0) {
       var newDomain = data.map(function (d) {
         return d.key0;
@@ -88320,6 +88340,10 @@ function pieChart(parent, chartGroup) {
     var _chart$customDomain, _chart$customRange;
     var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
     var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
+    if (_chart.colorMappingDomain().length > 0 && _chart.colorMappingRange().length > 0) {
+      domain = _chart.colorMappingDomain();
+      range = _chart.colorMappingRange();
+    }
 
     // if custom domain is empty, generate it from the pieData
     if (domain.length === 0 && range.length === 0) {

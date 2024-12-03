@@ -88375,6 +88375,8 @@ function pieChart(parent, chartGroup) {
         });
         _chart.customRange(_newRange);
       } else if (domain.length > 0) {
+        _chart.customDomain(domain);
+        _chart.customRange(range);
         Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["d" /* maybeUpdateDomainRange */])(_chart, pieData, function (d) {
           return d.data.key0;
         }, domain, range, true);

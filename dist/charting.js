@@ -10049,6 +10049,10 @@ function baseMixin(_chart) {
     var measure = _chart.group().reduce();
     return measure && measure[0] ? measure[0].measureName : null;
   };
+  _chart.getDimensionLength = function () {
+    var _chart$dimension$valu;
+    return (_chart$dimension$valu = _chart.dimension().value().length) !== null && _chart$dimension$valu !== void 0 ? _chart$dimension$valu : 0;
+  };
   _chart = Object(__WEBPACK_IMPORTED_MODULE_4__mixins_legend_mixin__["a" /* default */])(Object(__WEBPACK_IMPORTED_MODULE_8__mixins_filter_mixin__["a" /* default */])(Object(__WEBPACK_IMPORTED_MODULE_9__mixins_label_mixin__["a" /* default */])(Object(__WEBPACK_IMPORTED_MODULE_12__mixins_multiple_key_label_mixin__["a" /* default */])(Object(__WEBPACK_IMPORTED_MODULE_13__mixins_spinner_mixin__["a" /* default */])(Object(__WEBPACK_IMPORTED_MODULE_3__mixins_async_mixin__["a" /* default */])(_chart))))));
   return _chart;
 }
@@ -12052,7 +12056,7 @@ function colorMixin(_chart) {
     var range = _chart.colors().range() || _customRange;
     var middleColor = range[Math.floor(range.length / 2)];
     var value = _colorAccessor.call(this, data, index);
-    var color = typeof value === "string" ? _chart.determineColorByValue(value, range) : _colors(_colorAccessor.call(this, data, index)) || middleColor;
+    var color = typeof value === "string" && _chart.getDimensionLength() === 1 ? _chart.determineColorByValue(value, range) : _colors(_colorAccessor.call(this, data, index)) || middleColor;
     var customColor = null;
     if (((_chart$customRange = _chart.customRange()) === null || _chart$customRange === void 0 ? void 0 : _chart$customRange.length) > 0) {
       var customDomain = _chart.customDomain();
@@ -81716,6 +81720,7 @@ function binningMixin(chart) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_utils__ = __webpack_require__(4);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__utils_color_helpers__ = __webpack_require__(218);
+function _readOnlyError(name) { throw new TypeError("\"" + name + "\" is read-only"); }
 
 
 
@@ -81981,7 +81986,6 @@ function bubbleChart(parent, chartGroup) {
     return _chart;
   };
   _chart.plotData = function () {
-    var _chart$customDomain, _chart$customRange;
     if (_elasticRadius) {
       _chart.r().domain([_chart.rMin(), _chart.rMax()]);
     }
@@ -82010,31 +82014,34 @@ function bubbleChart(parent, chartGroup) {
         return __WEBPACK_IMPORTED_MODULE_0_d3___default.a.descending(radiusAccessor(a), radiusAccessor(b));
       });
     }
-    var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
-    var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
-    if (_chart.colorMappingDomain.length > 0 && _chart.colorMappingRange.length > 0) {
-      domain = _chart.colorMappingDomain();
-      range = _chart.colorMappingRange();
-    }
-    if (domain.length === 0 && range.length === 0) {
-      var newDomain = data.map(function (d) {
-        return d.key0;
-      });
-      var newRange = data.map(function (d, i) {
-        return _chart.getColor(d, i);
-      });
-      _chart.customDomain(newDomain);
-      _chart.customRange(newRange);
-    } else if (domain.length > 0 && range.length === 0) {
-      // if we have a domain but no range, palette was changed
-      var _newRange = data.map(function (d, i) {
-        return _chart.getColor(d, i);
-      });
-      _chart.customRange(_newRange);
-    } else if (domain.length > 0) {
-      Object(__WEBPACK_IMPORTED_MODULE_6__utils_color_helpers__["d" /* maybeUpdateDomainRange */])(_chart, data, function (d) {
-        return d.key0;
-      }, domain, range, true);
+    if (_chart.getDimensionLength() === 1) {
+      var _chart$customDomain, _chart$customRange;
+      var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
+      var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
+      if (_chart.colorMappingDomain().length > 0 && _chart.colorMappingRange().length > 0) {
+        _chart.colorMappingDomain(), _readOnlyError("domain");
+        _chart.colorMappingRange(), _readOnlyError("range");
+      }
+      if (domain.length === 0 && range.length === 0) {
+        var newDomain = data.map(function (d) {
+          return d.key0;
+        });
+        var newRange = data.map(function (d, i) {
+          return _chart.getColor(d, i);
+        });
+        _chart.customDomain(newDomain);
+        _chart.customRange(newRange);
+      } else if (domain.length > 0 && range.length === 0) {
+        // if we have a domain but no range, palette was changed
+        var _newRange = data.map(function (d, i) {
+          return _chart.getColor(d, i);
+        });
+        _chart.customRange(_newRange);
+      } else if (domain.length > 0) {
+        Object(__WEBPACK_IMPORTED_MODULE_6__utils_color_helpers__["d" /* maybeUpdateDomainRange */])(_chart, data, function (d) {
+          return d.key0;
+        }, domain, range, true);
+      }
     }
     var bubbleG = _chart.chartBodyG().selectAll("g." + _chart.BUBBLE_NODE_CLASS)
 
@@ -88337,39 +88344,41 @@ function pieChart(parent, chartGroup) {
     });
   }
   function updateElements(pieData, arc) {
-    var _chart$customDomain, _chart$customRange;
-    var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
-    var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
-    if (_chart.colorMappingDomain().length > 0 && _chart.colorMappingRange().length > 0) {
-      domain = _chart.colorMappingDomain();
-      range = _chart.colorMappingRange();
-    }
+    if (_chart.getDimensionLength() === 1) {
+      var _chart$customDomain, _chart$customRange;
+      var domain = (_chart$customDomain = _chart.customDomain()) !== null && _chart$customDomain !== void 0 ? _chart$customDomain : [];
+      var range = (_chart$customRange = _chart.customRange()) !== null && _chart$customRange !== void 0 ? _chart$customRange : [];
+      if (_chart.colorMappingDomain().length > 0 && _chart.colorMappingRange().length > 0) {
+        domain = _chart.colorMappingDomain();
+        range = _chart.colorMappingRange();
+      }
 
-    // if custom domain is empty, generate it from the pieData
-    if (domain.length === 0 && range.length === 0) {
-      var newDomain = pieData.map(function (d) {
-        return d.data.key0;
-      });
-      var newRange = pieData.map(function (d, i) {
-        return d.data.key0 === __WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["b" /* ALL_OTHERS_LABEL */] ? __WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["a" /* ALL_OTHERS_COLOR */] : _chart.getColor(d.data, i);
-      });
-      _chart.customDomain(newDomain);
-      _chart.customRange(newRange);
-    } else if (domain.length > 0 && range.length === 0) {
-      // if we have a domain but no range, palette was changed
-      var _newRange = pieData.map(function (d, i) {
-        if ([__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["b" /* ALL_OTHERS_LABEL */]].includes(d.data.key0)) {
-          return __WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["a" /* ALL_OTHERS_COLOR */];
-        } else {
-          return _chart.getColor(d.data, i);
-        }
-      });
-      _chart.customRange(_newRange);
-    } else if (domain.length > 0) {
-      Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["d" /* maybeUpdateDomainRange */])(_chart, pieData, function (d) {
-        return d.data.key0;
-      }, domain, range, true);
-      Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["c" /* maybeUpdateAllOthers */])(_chart, pieData, _chart.customDomain(), _chart.customRange());
+      // if custom domain is empty, generate it from the pieData
+      if (domain.length === 0 && range.length === 0) {
+        var newDomain = pieData.map(function (d) {
+          return d.data.key0;
+        });
+        var newRange = pieData.map(function (d, i) {
+          return d.data.key0 === __WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["b" /* ALL_OTHERS_LABEL */] ? __WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["a" /* ALL_OTHERS_COLOR */] : _chart.getColor(d.data, i);
+        });
+        _chart.customDomain(newDomain);
+        _chart.customRange(newRange);
+      } else if (domain.length > 0 && range.length === 0) {
+        // if we have a domain but no range, palette was changed
+        var _newRange = pieData.map(function (d, i) {
+          if ([__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["b" /* ALL_OTHERS_LABEL */]].includes(d.data.key0)) {
+            return __WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["a" /* ALL_OTHERS_COLOR */];
+          } else {
+            return _chart.getColor(d.data, i);
+          }
+        });
+        _chart.customRange(_newRange);
+      } else if (domain.length > 0) {
+        Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["d" /* maybeUpdateDomainRange */])(_chart, pieData, function (d) {
+          return d.data.key0;
+        }, domain, range, true);
+        Object(__WEBPACK_IMPORTED_MODULE_9__utils_color_helpers__["c" /* maybeUpdateAllOthers */])(_chart, pieData, _chart.customDomain(), _chart.customRange());
+      }
     }
     updateSlicePaths(pieData, arc);
     updateLabels(pieData, arc);

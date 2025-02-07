@@ -32728,6 +32728,7 @@ function rasterLayerPointMixin(_layer) {
       color = _ref$encoding.color,
       orientation = _ref$encoding.orientation,
       postFilters = _ref.postFilters;
+    var isGeo = arguments.length > 6 && arguments[6] !== undefined ? arguments[6] : true;
     var transforms = [];
     if (_typeof(transform) === "object" && _typeof(transform.groupby) === "object" && transform.groupby.length) {
       var fields = isDataExport ? [] : [x.field, y.field];
@@ -32770,51 +32771,54 @@ function rasterLayerPointMixin(_layer) {
       if (isDataExport) {
         transforms.push({
           type: "project",
-          expr: "ST_SetSRID(ST_Point(".concat(AGGREGATES[x.aggregate], "(").concat(x.field, "), ").concat(AGGREGATES[y.aggregate], "(").concat(y.field, ")), 4326) AS location")
+          expr: "ST_SetSRID(ST_Point(".concat(AGGREGATES[x.aggregate], "(").concat(x.field, "), ").concat(AGGREGATES[y.aggregate], "(").concat(y.field, ")), 4326) AS 'location(").concat(x.field, ",").concat(y.field, ")'")
         });
       }
     } else {
-      if (isDataExport) {
+      if (isDataExport && isGeo) {
         transforms.push({
           type: "project",
-          expr: "/*+ cpu_mode */ ST_SetSRID(ST_Point(".concat(x.field, ", ").concat(y.field, "), 4326)")
+          expr: "/*+ cpu_mode */ ST_SetSRID(ST_Point(".concat(x.field, ", ").concat(y.field, "), 4326)"),
+          as: "'location(".concat(x.field, ", ").concat(y.field, ")'")
         });
       } else {
         transforms.push({
           type: "project",
           expr: x.field,
-          as: "x"
+          as: isDataExport ? "'".concat(x.field, "'") : "x"
         });
         transforms.push({
           type: "project",
           expr: y.field,
-          as: "y"
+          as: isDataExport ? "'".concat(y.field, "'") : "y"
         });
       }
       if (_typeof(size) === "object" && size.type === "quantitative") {
         transforms.push({
           type: "project",
           expr: size.field,
-          as: "size"
+          as: isDataExport ? "'".concat(size.field, "'") : "size"
         });
       }
       if (_typeof(color) === "object" && (color.type === "quantitative" || color.type === "ordinal")) {
         transforms.push({
           type: "project",
           expr: color.type === "ordinal" && color.fullColorHashing ? Object(__WEBPACK_IMPORTED_MODULE_5__utils_color_helpers__["c" /* buildHashedColor */])(color.field, color.range, color.palette.val.length, color.customColors) : color.field,
-          as: "color"
+          as: isDataExport ? "'".concat(color.field, "'") : "color"
         });
-        transforms.push({
-          type: "project",
-          expr: color.field,
-          as: "color_attr"
-        });
+        if (!isDataExport) {
+          transforms.push({
+            type: "project",
+            expr: color.field,
+            as: "color_attr"
+          });
+        }
       }
       if (orientation) {
         transforms.push({
           type: "project",
           expr: orientation.field,
-          as: "orientation"
+          as: isDataExport ? "'".concat(orientation.field, "'") : "orientation"
         });
       }
     }

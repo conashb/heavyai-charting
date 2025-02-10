@@ -8328,7 +8328,7 @@ function serializeProduction(node) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_core_async__ = __webpack_require__(6);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_async_mixin__ = __webpack_require__(211);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_legend_mixin__ = __webpack_require__(297);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_binning_helpers__ = __webpack_require__(30);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_binning_helpers__ = __webpack_require__(31);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_6_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__core_errors__ = __webpack_require__(54);
@@ -12153,9 +12153,9 @@ function colorMixin(_chart) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_4_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__core_events__ = __webpack_require__(20);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__core_filters__ = __webpack_require__(29);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__core_filters__ = __webpack_require__(30);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__lock_axis_mixin__ = __webpack_require__(57);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__margin_mixin__ = __webpack_require__(26);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__margin_mixin__ = __webpack_require__(27);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__utils_utils__ = __webpack_require__(4);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__core_core_async__ = __webpack_require__(6);
 
@@ -13697,7 +13697,7 @@ function coordinateGridMixin(_chart) {
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return PropDescriptor; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__Enums_PropLocation__ = __webpack_require__(248);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__Enums_MeasurementType__ = __webpack_require__(34);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__RasterLayerContext__ = __webpack_require__(27);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__RasterLayerContext__ = __webpack_require__(28);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return __WEBPACK_IMPORTED_MODULE_0__Enums_PropLocation__["a"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return __WEBPACK_IMPORTED_MODULE_1__Enums_MeasurementType__["a"]; });
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
@@ -14769,505 +14769,6 @@ function tokenMatcher(token, tokType) {
 
 /***/ }),
 /* 26 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (immutable) */ __webpack_exports__["a"] = marginMixin;
-/**
- * Margin is a mixin that provides margin utility functions for both the Row Chart and Coordinate Grid
- * Charts.
- * @name marginMixin
- * @memberof dc
- * @mixin
- * @param {Object} _chart
- * @return {dc.marginMixin}
- */
-function marginMixin(_chart) {
-  /* OVERRIDE ---------------------------------------------------------------- */
-  var _margin = {
-    top: 10,
-    right: 50,
-    bottom: 48,
-    left: 60
-  };
-  /* ------------------------------------------------------------------------- */
-
-  /**
-   * Get or set the margins for a particular coordinate grid chart instance. The margins is stored as
-   * an associative Javascript array.
-   * @name margins
-   * @memberof dc.marginMixin
-   * @instance
-   * @example
-   * var leftMargin = chart.margins().left; // 30 by default
-   * chart.margins().left = 50;
-   * leftMargin = chart.margins().left; // now 50
-   * @param {{top: Number, right: Number, left: Number, bottom: Number}} [margins={top: 10, right: 50, bottom: 30, left: 30}]
-   * @return {{top: Number, right: Number, left: Number, bottom: Number}}
-   * @return {dc.marginMixin}
-   */
-  _chart.margins = function (margins) {
-    if (!arguments.length) {
-      return _margin;
-    }
-    _margin = margins;
-    return _chart;
-  };
-  _chart.effectiveWidth = function () {
-    return _chart.width() - _chart.margins().left - _chart.margins().right;
-  };
-  _chart.effectiveHeight = function () {
-    return _chart.height() - _chart.margins().top - _chart.margins().bottom;
-  };
-  return _chart;
-}
-
-/***/ }),
-/* 27 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return RasterLayerContext; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_assert__ = __webpack_require__(5);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_assert__);
-function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
-function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
-
-var RasterLayerContext = /*#__PURE__*/function () {
-  /**
-   * @param {Object} chart
-   * @param {string} table_name
-   * @param {string} layer_type
-   * @param {Object} layer
-   * @param {string} layer_name
-   * @param {(number|null)} [last_filtered_size=null]
-   */
-  function RasterLayerContext(chart, table_name, layer_type, layer, layer_name) {
-    var last_filtered_size = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : null;
-    _classCallCheck(this, RasterLayerContext);
-    __WEBPACK_IMPORTED_MODULE_0_assert___default()(Boolean(chart));
-    __WEBPACK_IMPORTED_MODULE_0_assert___default()(_typeof(chart) === "object");
-
-    /**
-     * @type {Object}
-     */
-    this.chart_ = chart;
-    __WEBPACK_IMPORTED_MODULE_0_assert___default()(typeof table_name === "string");
-    /**
-     * @type {string}
-     */
-    this.table_name_ = table_name;
-    __WEBPACK_IMPORTED_MODULE_0_assert___default()(typeof layer_type === "string");
-    /**
-     * @type {string}
-     */
-    this.layer_type_ = layer_type;
-    __WEBPACK_IMPORTED_MODULE_0_assert___default()(Boolean(layer));
-    __WEBPACK_IMPORTED_MODULE_0_assert___default()(_typeof(layer) === "object");
-    /**
-     * @type {Object}
-     */
-    this.layer_ = layer;
-    __WEBPACK_IMPORTED_MODULE_0_assert___default()(typeof layer_name === "string");
-    /**
-     * @type {string}
-     */
-    this.layer_name_ = layer_name;
-    this.last_filtered_size_ = last_filtered_size;
-  }
-
-  /**
-   * @type {Object}
-   */
-  _createClass(RasterLayerContext, [{
-    key: "chart",
-    get: function get() {
-      return this.chart_;
-    }
-
-    /**
-     * @type {string}
-     */
-  }, {
-    key: "table_name",
-    get: function get() {
-      return this.table_name_;
-    }
-
-    /**
-     * @type {string}
-     */
-  }, {
-    key: "layer_type",
-    get: function get() {
-      return this.layer_type_;
-    }
-
-    /**
-     * @type {Object}
-     */
-  }, {
-    key: "layer",
-    get: function get() {
-      return this.layer_;
-    }
-
-    /**
-     * @type {string}
-     */
-  }, {
-    key: "layer_name",
-    get: function get() {
-      return this.layer_name_;
-    }
-
-    /**
-     * @type {(number|null)}
-     */
-  }, {
-    key: "last_filtered_size",
-    get: function get() {
-      return this.last_filtered_size_;
-    }
-  }]);
-  return RasterLayerContext;
-}();
-
-
-/***/ }),
-/* 28 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return GAstVisitor; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__gast_public__ = __webpack_require__(7);
-
-var GAstVisitor = /** @class */ (function () {
-    function GAstVisitor() {
-    }
-    GAstVisitor.prototype.visit = function (node) {
-        var nodeAny = node;
-        switch (nodeAny.constructor) {
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["d" /* NonTerminal */]:
-                return this.visitNonTerminal(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["c" /* Flat */]:
-                return this.visitFlat(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["e" /* Option */]:
-                return this.visitOption(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["g" /* RepetitionMandatory */]:
-                return this.visitRepetitionMandatory(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["h" /* RepetitionMandatoryWithSeparator */]:
-                return this.visitRepetitionMandatoryWithSeparator(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["i" /* RepetitionWithSeparator */]:
-                return this.visitRepetitionWithSeparator(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["f" /* Repetition */]:
-                return this.visitRepetition(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["b" /* Alternation */]:
-                return this.visitAlternation(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["k" /* Terminal */]:
-                return this.visitTerminal(nodeAny);
-            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["j" /* Rule */]:
-                return this.visitRule(nodeAny);
-            /* istanbul ignore next */
-            default:
-                throw Error("non exhaustive match");
-        }
-    };
-    GAstVisitor.prototype.visitNonTerminal = function (node) { };
-    GAstVisitor.prototype.visitFlat = function (node) { };
-    GAstVisitor.prototype.visitOption = function (node) { };
-    GAstVisitor.prototype.visitRepetition = function (node) { };
-    GAstVisitor.prototype.visitRepetitionMandatory = function (node) { };
-    GAstVisitor.prototype.visitRepetitionMandatoryWithSeparator = function (node) { };
-    GAstVisitor.prototype.visitRepetitionWithSeparator = function (node) { };
-    GAstVisitor.prototype.visitAlternation = function (node) { };
-    GAstVisitor.prototype.visitTerminal = function (node) { };
-    GAstVisitor.prototype.visitRule = function (node) { };
-    return GAstVisitor;
-}());
-
-//# sourceMappingURL=gast_visitor_public.js.map
-
-/***/ }),
-/* 29 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return filters; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_formatting_helpers__ = __webpack_require__(15);
-
-
-/**
- * The dc.js filters are functions which are passed into crossfilter to chose which records will be
- * accumulated to produce values for the charts.  In the crossfilter model, any filters applied on one
- * dimension will affect all the other dimensions but not that one.  dc always applies a filter
- * function to the dimension; the function combines multiple filters and if any of them accept a
- * record, it is filtered in.
- *
- * These filter constructors are used as appropriate by the various charts to implement brushing.  We
- * mention below which chart uses which filter.  In some cases, many instances of a filter will be added.
- *
- * Each of the dc.js filters is an object with the following properties:
- * * `isFiltered` - a function that returns true if a value is within the filter
- * * `filterType` - a string identifying the filter, here the name of the constructor
- *
- * Currently these filter objects are also arrays, but this is not a requirement. Custom filters
- * can be used as long as they have the properties above.
- * @name filters
- * @memberof dc
- * @type {{}}
- */
-var filters = {};
-
-/**
- * RangedFilter is a filter which accepts keys between `low` and `high`.  It is used to implement X
- * axis brushing for the {@link #dc.coordinateGridMixin coordinate grid charts}.
- *
- * Its `filterType` is 'RangedFilter'
- * @name RangedFilter
- * @memberof dc.filters
- * @param {Number} low
- * @param {Number} high
- * @return {Array<Number>}
- * @constructor
- */
-filters.RangedFilter = function (low, high) {
-  var range = new Array(low, high);
-  range.isFiltered = function (value) {
-    return value >= this[0] && value <= this[1];
-  };
-  range.filterType = "RangedFilter";
-  return range;
-};
-
-/**
- * TwoDimensionalFilter is a filter which accepts a single two-dimensional value.  It is used by the
- * {@link #dc.heatMap heat map chart} to include particular cells as they are clicked.  (Rows and columns are
- * filtered by filtering all the cells in the row or column.)
- *
- * Its `filterType` is 'TwoDimensionalFilter'
- * @name TwoDimensionalFilter
- * @memberof filters
- * @param {Array<Number>} filter
- * @return {Array<Number>}
- * @constructor
- */
-filters.TwoDimensionalFilter = function () {
-  var filter = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
-  if (filter === null) {
-    return null;
-  }
-  if (filter === Symbol["for"]("clear")) {
-    return filter;
-  }
-  var f = Object(__WEBPACK_IMPORTED_MODULE_0__utils_formatting_helpers__["g" /* normalizeFiltersArray */])(filter);
-  f.isFiltered = function (value) {
-    return value.length && value.length === f.length && value[0] === f[0] && value[1] === f[1];
-  };
-  f.filterType = "TwoDimensionalFilter";
-  return f;
-};
-
-/**
- * The RangedTwoDimensionalFilter allows filtering all values which fit within a rectangular
- * region. It is used by the {@link #dc.scatterPlot scatter plot} to implement rectangular brushing.
- *
- * It takes two two-dimensional points in the form `[[x1,y1],[x2,y2]]`, and normalizes them so that
- * `x1 <= x2` and `y1 <- y2`. It then returns a filter which accepts any points which are in the
- * rectangular range including the lower values but excluding the higher values.
- *
- * If an array of two values are given to the RangedTwoDimensionalFilter, it interprets the values as
- * two x coordinates `x1` and `x2` and returns a filter which accepts any points for which `x1 <= x <
- * x2`.
- *
- * Its `filterType` is 'RangedTwoDimensionalFilter'
- * @name RangedTwoDimensionalFilter
- * @memberof filters
- * @param {Array<Array<Number>>} filter
- * @return {Array<Array<Number>>}
- * @constructor
- */
-filters.RangedTwoDimensionalFilter = function (filter) {
-  if (filter === null) {
-    return null;
-  }
-  if (filter === Symbol["for"]("clear")) {
-    return filter;
-  }
-  var f = filter;
-  var fromBottomLeft;
-  if (f[0] instanceof Array) {
-    fromBottomLeft = [[Math.min(filter[0][0], filter[1][0]), Math.min(filter[0][1], filter[1][1])], [Math.max(filter[0][0], filter[1][0]), Math.max(filter[0][1], filter[1][1])]];
-  } else {
-    fromBottomLeft = [[filter[0], -Infinity], [filter[1], Infinity]];
-  }
-  f.isFiltered = function (value) {
-    var x, y;
-    if (value instanceof Array) {
-      if (value.length !== 2) {
-        return false;
-      }
-      x = value[0];
-      y = value[1];
-    } else {
-      x = value;
-      y = fromBottomLeft[0][1];
-    }
-    return x >= fromBottomLeft[0][0] && x < fromBottomLeft[1][0] && y >= fromBottomLeft[0][1] && y < fromBottomLeft[1][1];
-  };
-  f.filterType = "RangedTwoDimensionalFilter";
-  return f;
-};
-
-/***/ }),
-/* 30 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* unused harmony export DEFAULT_EXTRACT_INTERVAL */
-/* unused harmony export TIME_SPANS */
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return BIN_INPUT_OPTIONS; });
-/* harmony export (immutable) */ __webpack_exports__["b"] = autoBinParams;
-/* harmony export (immutable) */ __webpack_exports__["c"] = checkIfTimeBinInRange;
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "d", function() { return createBinParams; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "e", function() { return getFirstNonNullDatumForAxis; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__ = __webpack_require__(41);
-
-var DEFAULT_EXTRACT_INTERVAL = "isodow";
-var DEFAULT_NULL_TIME_RANGE = "day";
-var TIME_SPANS = __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["n" /* TIME_LABELS */].map(function (label) {
-  return {
-    label: label,
-    numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["o" /* TIME_LABEL_TO_SECONDS */][label]
-  };
-});
-var BIN_INPUT_OPTIONS = [{
-  val: "auto",
-  label: "auto",
-  numSeconds: null
-}, {
-  val: "century",
-  label: "1c",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["a" /* CENTURY_IN_SECONDS */]
-}, {
-  val: "decade",
-  label: "10y",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["d" /* DECADE_IN_SECONDS */]
-}, {
-  val: "year",
-  label: "1y",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["q" /* YEAR_IN_SECONDS */]
-}, {
-  val: "quarter",
-  label: "1q",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["l" /* QUARTER_IN_SECONDS */]
-}, {
-  val: "month",
-  label: "1mo",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["i" /* MONTH_IN_SECONDS */]
-}, {
-  val: "week",
-  label: "1w",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["p" /* WEEK_IN_SECONDS */]
-}, {
-  val: "day",
-  label: "1d",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["c" /* DAY_IN_SECONDS */]
-}, {
-  val: "hour",
-  label: "1h",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["f" /* HOUR_IN_SECONDS */]
-}, {
-  val: "minute",
-  label: "1m",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["g" /* MIN_IN_SECONDS */]
-}, {
-  val: "second",
-  label: "1s",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["m" /* SECOND */]
-}, {
-  val: "millisecond",
-  label: "1ms",
-  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["j" /* MS_IN_SECONDS */]
-}];
-function autoBinParams(timeBounds, maxNumBins, reverse) {
-  var epochTimeBounds = [timeBounds[0] * 0.001, timeBounds[1] * 0.001];
-  var timeRange = epochTimeBounds[1] - epochTimeBounds[0]; // in seconds
-  if (timeRange === 0) {
-    return DEFAULT_NULL_TIME_RANGE;
-  }
-  var timeSpans = reverse ? TIME_SPANS.slice().reverse() : TIME_SPANS;
-  for (var s = 0; s < timeSpans.length; s++) {
-    if (timeRange / timeSpans[s].numSeconds < maxNumBins) {
-      return timeSpans[s].label;
-    }
-  }
-  return "century"; // default
-}
-
-function checkIfTimeBinInRange(timeBounds, timeBin, maxNumBins) {
-  var epochTimeBounds = [timeBounds[0] * 0.001, timeBounds[1] * 0.001];
-  var timeRange = epochTimeBounds[1] - epochTimeBounds[0]; // in seconds
-  var timeLabelToSecs = __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["o" /* TIME_LABEL_TO_SECONDS */];
-  if (timeRange / timeLabelToSecs[timeBin] > maxNumBins) {
-    return autoBinParams(timeBounds, maxNumBins);
-  } else if (timeRange / timeLabelToSecs[timeBin] < 2) {
-    return autoBinParams(timeBounds, maxNumBins, true);
-  } else {
-    return timeBin;
-  }
-}
-var createBinParams = function createBinParams(chart, binParams) {
-  if (!chart.group() || !chart.group().binParams) {
-    return;
-  }
-  binParams = Array.isArray(binParams) ? binParams : [binParams];
-  var parsedBinParams = binParams.map(function (param) {
-    if (param) {
-      var _param$timeBin = param.timeBin,
-        timeBin = _param$timeBin === void 0 ? "auto" : _param$timeBin,
-        binBounds = param.binBounds,
-        numBins = param.numBins;
-      var extract = param.extract || false;
-      var isDate = binBounds[0] instanceof Date;
-      if (isDate && timeBin === "auto") {
-        var bounds = binBounds.map(function (date) {
-          return date.getTime();
-        });
-        return Object.assign({}, param, {
-          extract: extract,
-          timeBin: extract ? DEFAULT_EXTRACT_INTERVAL : autoBinParams(bounds, numBins),
-          binBounds: binBounds.slice(),
-          auto: true // hightlights the "auto" UI button
-        });
-      } else {
-        return Object.assign({}, param, {
-          extract: extract,
-          timeBin: timeBin,
-          binBounds: binBounds.slice()
-        });
-      }
-    }
-    return param;
-  });
-  chart.group().binParams(parsedBinParams);
-  return chart;
-};
-var getFirstNonNullDatumForAxis = function getFirstNonNullDatumForAxis(data, axisType) {
-  return data && Array.isArray(data) && data.find(function () {
-    var datum = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
-    var keyVal = datum["key".concat(axisType === "x" ? "0" : "1")];
-    var value = Array.isArray(keyVal) ? keyVal[0] : keyVal;
-    return value !== null;
-  });
-};
-
-/***/ }),
-/* 31 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(global, module) {var __WEBPACK_AMD_DEFINE_RESULT__;/**
@@ -32484,6 +31985,505 @@ var getFirstNonNullDatumForAxis = function getFirstNonNullDatumForAxis(data, axi
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(53), __webpack_require__(74)(module)))
 
 /***/ }),
+/* 27 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (immutable) */ __webpack_exports__["a"] = marginMixin;
+/**
+ * Margin is a mixin that provides margin utility functions for both the Row Chart and Coordinate Grid
+ * Charts.
+ * @name marginMixin
+ * @memberof dc
+ * @mixin
+ * @param {Object} _chart
+ * @return {dc.marginMixin}
+ */
+function marginMixin(_chart) {
+  /* OVERRIDE ---------------------------------------------------------------- */
+  var _margin = {
+    top: 10,
+    right: 50,
+    bottom: 48,
+    left: 60
+  };
+  /* ------------------------------------------------------------------------- */
+
+  /**
+   * Get or set the margins for a particular coordinate grid chart instance. The margins is stored as
+   * an associative Javascript array.
+   * @name margins
+   * @memberof dc.marginMixin
+   * @instance
+   * @example
+   * var leftMargin = chart.margins().left; // 30 by default
+   * chart.margins().left = 50;
+   * leftMargin = chart.margins().left; // now 50
+   * @param {{top: Number, right: Number, left: Number, bottom: Number}} [margins={top: 10, right: 50, bottom: 30, left: 30}]
+   * @return {{top: Number, right: Number, left: Number, bottom: Number}}
+   * @return {dc.marginMixin}
+   */
+  _chart.margins = function (margins) {
+    if (!arguments.length) {
+      return _margin;
+    }
+    _margin = margins;
+    return _chart;
+  };
+  _chart.effectiveWidth = function () {
+    return _chart.width() - _chart.margins().left - _chart.margins().right;
+  };
+  _chart.effectiveHeight = function () {
+    return _chart.height() - _chart.margins().top - _chart.margins().bottom;
+  };
+  return _chart;
+}
+
+/***/ }),
+/* 28 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return RasterLayerContext; });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_assert__ = __webpack_require__(5);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_assert__);
+function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
+function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
+function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
+
+var RasterLayerContext = /*#__PURE__*/function () {
+  /**
+   * @param {Object} chart
+   * @param {string} table_name
+   * @param {string} layer_type
+   * @param {Object} layer
+   * @param {string} layer_name
+   * @param {(number|null)} [last_filtered_size=null]
+   */
+  function RasterLayerContext(chart, table_name, layer_type, layer, layer_name) {
+    var last_filtered_size = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : null;
+    _classCallCheck(this, RasterLayerContext);
+    __WEBPACK_IMPORTED_MODULE_0_assert___default()(Boolean(chart));
+    __WEBPACK_IMPORTED_MODULE_0_assert___default()(_typeof(chart) === "object");
+
+    /**
+     * @type {Object}
+     */
+    this.chart_ = chart;
+    __WEBPACK_IMPORTED_MODULE_0_assert___default()(typeof table_name === "string");
+    /**
+     * @type {string}
+     */
+    this.table_name_ = table_name;
+    __WEBPACK_IMPORTED_MODULE_0_assert___default()(typeof layer_type === "string");
+    /**
+     * @type {string}
+     */
+    this.layer_type_ = layer_type;
+    __WEBPACK_IMPORTED_MODULE_0_assert___default()(Boolean(layer));
+    __WEBPACK_IMPORTED_MODULE_0_assert___default()(_typeof(layer) === "object");
+    /**
+     * @type {Object}
+     */
+    this.layer_ = layer;
+    __WEBPACK_IMPORTED_MODULE_0_assert___default()(typeof layer_name === "string");
+    /**
+     * @type {string}
+     */
+    this.layer_name_ = layer_name;
+    this.last_filtered_size_ = last_filtered_size;
+  }
+
+  /**
+   * @type {Object}
+   */
+  _createClass(RasterLayerContext, [{
+    key: "chart",
+    get: function get() {
+      return this.chart_;
+    }
+
+    /**
+     * @type {string}
+     */
+  }, {
+    key: "table_name",
+    get: function get() {
+      return this.table_name_;
+    }
+
+    /**
+     * @type {string}
+     */
+  }, {
+    key: "layer_type",
+    get: function get() {
+      return this.layer_type_;
+    }
+
+    /**
+     * @type {Object}
+     */
+  }, {
+    key: "layer",
+    get: function get() {
+      return this.layer_;
+    }
+
+    /**
+     * @type {string}
+     */
+  }, {
+    key: "layer_name",
+    get: function get() {
+      return this.layer_name_;
+    }
+
+    /**
+     * @type {(number|null)}
+     */
+  }, {
+    key: "last_filtered_size",
+    get: function get() {
+      return this.last_filtered_size_;
+    }
+  }]);
+  return RasterLayerContext;
+}();
+
+
+/***/ }),
+/* 29 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return GAstVisitor; });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__gast_public__ = __webpack_require__(7);
+
+var GAstVisitor = /** @class */ (function () {
+    function GAstVisitor() {
+    }
+    GAstVisitor.prototype.visit = function (node) {
+        var nodeAny = node;
+        switch (nodeAny.constructor) {
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["d" /* NonTerminal */]:
+                return this.visitNonTerminal(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["c" /* Flat */]:
+                return this.visitFlat(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["e" /* Option */]:
+                return this.visitOption(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["g" /* RepetitionMandatory */]:
+                return this.visitRepetitionMandatory(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["h" /* RepetitionMandatoryWithSeparator */]:
+                return this.visitRepetitionMandatoryWithSeparator(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["i" /* RepetitionWithSeparator */]:
+                return this.visitRepetitionWithSeparator(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["f" /* Repetition */]:
+                return this.visitRepetition(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["b" /* Alternation */]:
+                return this.visitAlternation(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["k" /* Terminal */]:
+                return this.visitTerminal(nodeAny);
+            case __WEBPACK_IMPORTED_MODULE_0__gast_public__["j" /* Rule */]:
+                return this.visitRule(nodeAny);
+            /* istanbul ignore next */
+            default:
+                throw Error("non exhaustive match");
+        }
+    };
+    GAstVisitor.prototype.visitNonTerminal = function (node) { };
+    GAstVisitor.prototype.visitFlat = function (node) { };
+    GAstVisitor.prototype.visitOption = function (node) { };
+    GAstVisitor.prototype.visitRepetition = function (node) { };
+    GAstVisitor.prototype.visitRepetitionMandatory = function (node) { };
+    GAstVisitor.prototype.visitRepetitionMandatoryWithSeparator = function (node) { };
+    GAstVisitor.prototype.visitRepetitionWithSeparator = function (node) { };
+    GAstVisitor.prototype.visitAlternation = function (node) { };
+    GAstVisitor.prototype.visitTerminal = function (node) { };
+    GAstVisitor.prototype.visitRule = function (node) { };
+    return GAstVisitor;
+}());
+
+//# sourceMappingURL=gast_visitor_public.js.map
+
+/***/ }),
+/* 30 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return filters; });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_formatting_helpers__ = __webpack_require__(15);
+
+
+/**
+ * The dc.js filters are functions which are passed into crossfilter to chose which records will be
+ * accumulated to produce values for the charts.  In the crossfilter model, any filters applied on one
+ * dimension will affect all the other dimensions but not that one.  dc always applies a filter
+ * function to the dimension; the function combines multiple filters and if any of them accept a
+ * record, it is filtered in.
+ *
+ * These filter constructors are used as appropriate by the various charts to implement brushing.  We
+ * mention below which chart uses which filter.  In some cases, many instances of a filter will be added.
+ *
+ * Each of the dc.js filters is an object with the following properties:
+ * * `isFiltered` - a function that returns true if a value is within the filter
+ * * `filterType` - a string identifying the filter, here the name of the constructor
+ *
+ * Currently these filter objects are also arrays, but this is not a requirement. Custom filters
+ * can be used as long as they have the properties above.
+ * @name filters
+ * @memberof dc
+ * @type {{}}
+ */
+var filters = {};
+
+/**
+ * RangedFilter is a filter which accepts keys between `low` and `high`.  It is used to implement X
+ * axis brushing for the {@link #dc.coordinateGridMixin coordinate grid charts}.
+ *
+ * Its `filterType` is 'RangedFilter'
+ * @name RangedFilter
+ * @memberof dc.filters
+ * @param {Number} low
+ * @param {Number} high
+ * @return {Array<Number>}
+ * @constructor
+ */
+filters.RangedFilter = function (low, high) {
+  var range = new Array(low, high);
+  range.isFiltered = function (value) {
+    return value >= this[0] && value <= this[1];
+  };
+  range.filterType = "RangedFilter";
+  return range;
+};
+
+/**
+ * TwoDimensionalFilter is a filter which accepts a single two-dimensional value.  It is used by the
+ * {@link #dc.heatMap heat map chart} to include particular cells as they are clicked.  (Rows and columns are
+ * filtered by filtering all the cells in the row or column.)
+ *
+ * Its `filterType` is 'TwoDimensionalFilter'
+ * @name TwoDimensionalFilter
+ * @memberof filters
+ * @param {Array<Number>} filter
+ * @return {Array<Number>}
+ * @constructor
+ */
+filters.TwoDimensionalFilter = function () {
+  var filter = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+  if (filter === null) {
+    return null;
+  }
+  if (filter === Symbol["for"]("clear")) {
+    return filter;
+  }
+  var f = Object(__WEBPACK_IMPORTED_MODULE_0__utils_formatting_helpers__["g" /* normalizeFiltersArray */])(filter);
+  f.isFiltered = function (value) {
+    return value.length && value.length === f.length && value[0] === f[0] && value[1] === f[1];
+  };
+  f.filterType = "TwoDimensionalFilter";
+  return f;
+};
+
+/**
+ * The RangedTwoDimensionalFilter allows filtering all values which fit within a rectangular
+ * region. It is used by the {@link #dc.scatterPlot scatter plot} to implement rectangular brushing.
+ *
+ * It takes two two-dimensional points in the form `[[x1,y1],[x2,y2]]`, and normalizes them so that
+ * `x1 <= x2` and `y1 <- y2`. It then returns a filter which accepts any points which are in the
+ * rectangular range including the lower values but excluding the higher values.
+ *
+ * If an array of two values are given to the RangedTwoDimensionalFilter, it interprets the values as
+ * two x coordinates `x1` and `x2` and returns a filter which accepts any points for which `x1 <= x <
+ * x2`.
+ *
+ * Its `filterType` is 'RangedTwoDimensionalFilter'
+ * @name RangedTwoDimensionalFilter
+ * @memberof filters
+ * @param {Array<Array<Number>>} filter
+ * @return {Array<Array<Number>>}
+ * @constructor
+ */
+filters.RangedTwoDimensionalFilter = function (filter) {
+  if (filter === null) {
+    return null;
+  }
+  if (filter === Symbol["for"]("clear")) {
+    return filter;
+  }
+  var f = filter;
+  var fromBottomLeft;
+  if (f[0] instanceof Array) {
+    fromBottomLeft = [[Math.min(filter[0][0], filter[1][0]), Math.min(filter[0][1], filter[1][1])], [Math.max(filter[0][0], filter[1][0]), Math.max(filter[0][1], filter[1][1])]];
+  } else {
+    fromBottomLeft = [[filter[0], -Infinity], [filter[1], Infinity]];
+  }
+  f.isFiltered = function (value) {
+    var x, y;
+    if (value instanceof Array) {
+      if (value.length !== 2) {
+        return false;
+      }
+      x = value[0];
+      y = value[1];
+    } else {
+      x = value;
+      y = fromBottomLeft[0][1];
+    }
+    return x >= fromBottomLeft[0][0] && x < fromBottomLeft[1][0] && y >= fromBottomLeft[0][1] && y < fromBottomLeft[1][1];
+  };
+  f.filterType = "RangedTwoDimensionalFilter";
+  return f;
+};
+
+/***/ }),
+/* 31 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* unused harmony export DEFAULT_EXTRACT_INTERVAL */
+/* unused harmony export TIME_SPANS */
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return BIN_INPUT_OPTIONS; });
+/* harmony export (immutable) */ __webpack_exports__["b"] = autoBinParams;
+/* harmony export (immutable) */ __webpack_exports__["c"] = checkIfTimeBinInRange;
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "d", function() { return createBinParams; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "e", function() { return getFirstNonNullDatumForAxis; });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__ = __webpack_require__(41);
+
+var DEFAULT_EXTRACT_INTERVAL = "isodow";
+var DEFAULT_NULL_TIME_RANGE = "day";
+var TIME_SPANS = __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["n" /* TIME_LABELS */].map(function (label) {
+  return {
+    label: label,
+    numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["o" /* TIME_LABEL_TO_SECONDS */][label]
+  };
+});
+var BIN_INPUT_OPTIONS = [{
+  val: "auto",
+  label: "auto",
+  numSeconds: null
+}, {
+  val: "century",
+  label: "1c",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["a" /* CENTURY_IN_SECONDS */]
+}, {
+  val: "decade",
+  label: "10y",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["d" /* DECADE_IN_SECONDS */]
+}, {
+  val: "year",
+  label: "1y",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["q" /* YEAR_IN_SECONDS */]
+}, {
+  val: "quarter",
+  label: "1q",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["l" /* QUARTER_IN_SECONDS */]
+}, {
+  val: "month",
+  label: "1mo",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["i" /* MONTH_IN_SECONDS */]
+}, {
+  val: "week",
+  label: "1w",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["p" /* WEEK_IN_SECONDS */]
+}, {
+  val: "day",
+  label: "1d",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["c" /* DAY_IN_SECONDS */]
+}, {
+  val: "hour",
+  label: "1h",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["f" /* HOUR_IN_SECONDS */]
+}, {
+  val: "minute",
+  label: "1m",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["g" /* MIN_IN_SECONDS */]
+}, {
+  val: "second",
+  label: "1s",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["m" /* SECOND */]
+}, {
+  val: "millisecond",
+  label: "1ms",
+  numSeconds: __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["j" /* MS_IN_SECONDS */]
+}];
+function autoBinParams(timeBounds, maxNumBins, reverse) {
+  var epochTimeBounds = [timeBounds[0] * 0.001, timeBounds[1] * 0.001];
+  var timeRange = epochTimeBounds[1] - epochTimeBounds[0]; // in seconds
+  if (timeRange === 0) {
+    return DEFAULT_NULL_TIME_RANGE;
+  }
+  var timeSpans = reverse ? TIME_SPANS.slice().reverse() : TIME_SPANS;
+  for (var s = 0; s < timeSpans.length; s++) {
+    if (timeRange / timeSpans[s].numSeconds < maxNumBins) {
+      return timeSpans[s].label;
+    }
+  }
+  return "century"; // default
+}
+
+function checkIfTimeBinInRange(timeBounds, timeBin, maxNumBins) {
+  var epochTimeBounds = [timeBounds[0] * 0.001, timeBounds[1] * 0.001];
+  var timeRange = epochTimeBounds[1] - epochTimeBounds[0]; // in seconds
+  var timeLabelToSecs = __WEBPACK_IMPORTED_MODULE_0__constants_dates_and_times__["o" /* TIME_LABEL_TO_SECONDS */];
+  if (timeRange / timeLabelToSecs[timeBin] > maxNumBins) {
+    return autoBinParams(timeBounds, maxNumBins);
+  } else if (timeRange / timeLabelToSecs[timeBin] < 2) {
+    return autoBinParams(timeBounds, maxNumBins, true);
+  } else {
+    return timeBin;
+  }
+}
+var createBinParams = function createBinParams(chart, binParams) {
+  if (!chart.group() || !chart.group().binParams) {
+    return;
+  }
+  binParams = Array.isArray(binParams) ? binParams : [binParams];
+  var parsedBinParams = binParams.map(function (param) {
+    if (param) {
+      var _param$timeBin = param.timeBin,
+        timeBin = _param$timeBin === void 0 ? "auto" : _param$timeBin,
+        binBounds = param.binBounds,
+        numBins = param.numBins;
+      var extract = param.extract || false;
+      var isDate = binBounds[0] instanceof Date;
+      if (isDate && timeBin === "auto") {
+        var bounds = binBounds.map(function (date) {
+          return date.getTime();
+        });
+        return Object.assign({}, param, {
+          extract: extract,
+          timeBin: extract ? DEFAULT_EXTRACT_INTERVAL : autoBinParams(bounds, numBins),
+          binBounds: binBounds.slice(),
+          auto: true // hightlights the "auto" UI button
+        });
+      } else {
+        return Object.assign({}, param, {
+          extract: extract,
+          timeBin: timeBin,
+          binBounds: binBounds.slice()
+        });
+      }
+    }
+    return param;
+  });
+  chart.group().binParams(parsedBinParams);
+  return chart;
+};
+var getFirstNonNullDatumForAxis = function getFirstNonNullDatumForAxis(data, axisType) {
+  return data && Array.isArray(data) && data.find(function () {
+    var datum = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+    var keyVal = datum["key".concat(axisType === "x" ? "0" : "1")];
+    var value = Array.isArray(keyVal) ? keyVal[0] : keyVal;
+    return value !== null;
+  });
+};
+
+/***/ }),
 /* 32 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -32564,6 +32564,8 @@ function buildHashedColor(field, range, paletteLength, customColors) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__heavyai_draw_dist_draw__ = __webpack_require__(10);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__heavyai_draw_dist_draw___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_4__heavyai_draw_dist_draw__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_color_helpers__ = __webpack_require__(32);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_lodash__ = __webpack_require__(26);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_6_lodash__);
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
@@ -32577,6 +32579,7 @@ function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symb
 function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
 function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
+
 
 
 
@@ -32771,7 +32774,8 @@ function rasterLayerPointMixin(_layer) {
       if (isDataExport) {
         transforms.push({
           type: "project",
-          expr: "ST_SetSRID(ST_Point(".concat(AGGREGATES[x.aggregate], "(").concat(x.field, "), ").concat(AGGREGATES[y.aggregate], "(").concat(y.field, ")), 4326) AS 'location(").concat(x.field, ",").concat(y.field, ")'")
+          expr: "ST_SetSRID(ST_Point(".concat(AGGREGATES[x.aggregate], "(").concat(x.field, "), ").concat(AGGREGATES[y.aggregate], "(").concat(y.field, ")), 4326)"),
+          as: "location_".concat(Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(x.field), "_").concat(Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(y.field))
         });
       }
     } else {
@@ -32779,32 +32783,32 @@ function rasterLayerPointMixin(_layer) {
         transforms.push({
           type: "project",
           expr: "/*+ cpu_mode */ ST_SetSRID(ST_Point(".concat(x.field, ", ").concat(y.field, "), 4326)"),
-          as: "'location(".concat(x.field, ", ").concat(y.field, ")'")
+          as: "location_".concat(Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(x.field), "_").concat(Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(y.field))
         });
       } else {
         transforms.push({
           type: "project",
           expr: x.field,
-          as: isDataExport ? "'".concat(x.field, "'") : "x"
+          as: isDataExport ? Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(x.field) : "x"
         });
         transforms.push({
           type: "project",
           expr: y.field,
-          as: isDataExport ? "'".concat(y.field, "'") : "y"
+          as: isDataExport ? Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(y.field) : "y"
         });
       }
       if (_typeof(size) === "object" && size.type === "quantitative") {
         transforms.push({
           type: "project",
           expr: size.field,
-          as: isDataExport ? "'".concat(size.field, "'") : "size"
+          as: isDataExport ? Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(size.field) : "size"
         });
       }
       if (_typeof(color) === "object" && (color.type === "quantitative" || color.type === "ordinal")) {
         transforms.push({
           type: "project",
           expr: color.type === "ordinal" && color.fullColorHashing ? Object(__WEBPACK_IMPORTED_MODULE_5__utils_color_helpers__["c" /* buildHashedColor */])(color.field, color.range, color.palette.val.length, color.customColors) : color.field,
-          as: isDataExport ? "'".concat(color.field, "'") : "color"
+          as: isDataExport ? Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(color.field) : "color"
         });
         if (!isDataExport) {
           transforms.push({
@@ -32818,7 +32822,7 @@ function rasterLayerPointMixin(_layer) {
         transforms.push({
           type: "project",
           expr: orientation.field,
-          as: isDataExport ? "'".concat(orientation.field, "'") : "orientation"
+          as: isDataExport ? Object(__WEBPACK_IMPORTED_MODULE_6_lodash__["snakeCase"])(orientation.field) : "orientation"
         });
       }
     }
@@ -33874,7 +33878,7 @@ function isTokenType(tokType) {
 /* harmony export (immutable) */ __webpack_exports__["b"] = collectMethods;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__gast_public__ = __webpack_require__(7);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_visitor_public__ = __webpack_require__(28);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_visitor_public__ = __webpack_require__(29);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -35425,7 +35429,7 @@ var defaultGrammarValidatorErrorProvider = {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__cst_cst__ = __webpack_require__(69);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__interpreter__ = __webpack_require__(52);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__gast_gast_public__ = __webpack_require__(7);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__gast_gast_visitor_public__ = __webpack_require__(28);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__gast_gast_visitor_public__ = __webpack_require__(29);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -36023,7 +36027,7 @@ function validateDuplicateNestedRules(topLevelRules, errMsgProvider) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__rest__ = __webpack_require__(66);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__scan_tokens__ = __webpack_require__(37);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__gast_gast_public__ = __webpack_require__(7);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__gast_gast_visitor_public__ = __webpack_require__(28);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__gast_gast_visitor_public__ = __webpack_require__(29);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -37457,7 +37461,7 @@ function bubbleMixin(_chart) {
 
 "use strict";
 /* harmony export (immutable) */ __webpack_exports__["a"] = stackMixin;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_binning_helpers__ = __webpack_require__(30);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_binning_helpers__ = __webpack_require__(31);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(4);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_d3__);
@@ -37839,7 +37843,7 @@ function stackMixin(_chart) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_moment___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_moment__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_utils__ = __webpack_require__(4);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__charts_heatmap__ = __webpack_require__(217);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_binning_helpers__ = __webpack_require__(30);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_binning_helpers__ = __webpack_require__(31);
 
 
 
@@ -38095,7 +38099,7 @@ function lockAxisMixin(chart) {
 /* harmony export (immutable) */ __webpack_exports__["a"] = mapMixin;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_d3__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash__ = __webpack_require__(31);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash__ = __webpack_require__(26);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_core_async__ = __webpack_require__(6);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_utils__ = __webpack_require__(4);
@@ -40341,7 +40345,7 @@ var ConfigDefinitionInterface = /*#__PURE__*/function (_PropertiesDefinition) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__Definitions_Encoding_EncodingDefinitionObject__ = __webpack_require__(398);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__PropDescriptor_Enums_PropLocation__ = __webpack_require__(248);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__PropDescriptor_PropDescriptor__ = __webpack_require__(19);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__RasterLayerContext__ = __webpack_require__(27);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__RasterLayerContext__ = __webpack_require__(28);
 function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
 function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
 function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
@@ -41923,7 +41927,7 @@ function clearRegExpParserCache() {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__grammar_keys__ = __webpack_require__(39);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__grammar_gast_gast_public__ = __webpack_require__(7);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_gast_gast_visitor_public__ = __webpack_require__(28);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__grammar_gast_gast_visitor_public__ = __webpack_require__(29);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -57999,13 +58003,13 @@ function elasticDimensionMixin(_chart) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_color_mixin__ = __webpack_require__(17);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_margin_mixin__ = __webpack_require__(26);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_margin_mixin__ = __webpack_require__(27);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_events__ = __webpack_require__(20);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__utils_utils__ = __webpack_require__(4);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__core_filters__ = __webpack_require__(29);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__core_filters__ = __webpack_require__(30);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__mixins_coordinate_grid_mixin__ = __webpack_require__(18);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__utils_binning_helpers__ = __webpack_require__(30);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__utils_binning_helpers__ = __webpack_require__(31);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
@@ -58944,7 +58948,7 @@ function multiSeriesMixin(chart) {
 /* harmony export (immutable) */ __webpack_exports__["a"] = rasterDrawMixin;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_utils_latlon__ = __webpack_require__(43);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__ui_lasso_tool_ui__ = __webpack_require__(309);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash__ = __webpack_require__(31);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash__ = __webpack_require__(26);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__heavyai_draw_dist_draw__ = __webpack_require__(10);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__heavyai_draw_dist_draw___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3__heavyai_draw_dist_draw__);
@@ -61321,7 +61325,7 @@ function validateId(id) {
 /* harmony export (immutable) */ __webpack_exports__["e"] = handleLegendLock;
 /* harmony export (immutable) */ __webpack_exports__["d"] = handleLegendInput;
 /* unused harmony export toLegendState */
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash__ = __webpack_require__(31);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash__ = __webpack_require__(26);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__ = __webpack_require__(14);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_assert__ = __webpack_require__(5);
@@ -62344,7 +62348,7 @@ var prefixExponent;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__color_mixin__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_4_d3__);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__margin_mixin__ = __webpack_require__(26);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__margin_mixin__ = __webpack_require__(27);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_axios__ = __webpack_require__(345);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_6_axios__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__lock_axis_mixin__ = __webpack_require__(57);
@@ -64798,7 +64802,7 @@ function rasterLayerHeatmapMixin(_layer) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__render_vega_lite_PropDescriptor_BaseTypes_BoolPropDescriptor__ = __webpack_require__(388);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__render_vega_lite_PropDescriptor_BaseTypes_NumericPropDescriptor__ = __webpack_require__(46);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_PropDescriptor_BaseTypes_NumericPropValidators__ = __webpack_require__(47);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_RasterLayerContext__ = __webpack_require__(27);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_RasterLayerContext__ = __webpack_require__(28);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__render_vega_lite_Definitions_Mark_WindBarbConfigDefinitionObject__ = __webpack_require__(249);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__render_vega_lite_RenderVegaLite__ = __webpack_require__(63);
 function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
@@ -65811,7 +65815,7 @@ var DiscreteScale = /*#__PURE__*/function (_ScaleDefinitionObjec) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__core_core_async__ = __webpack_require__(6);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__ = __webpack_require__(14);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__raster_layer_point_mixin__ = __webpack_require__(33);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__render_vega_lite_RasterLayerContext__ = __webpack_require__(27);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__render_vega_lite_RasterLayerContext__ = __webpack_require__(28);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__render_vega_lite_PropDescriptor_CommonChannelDescriptors__ = __webpack_require__(22);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_Definitions_Mark_Mesh2dConfigDefinitionObject__ = __webpack_require__(251);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_RenderVegaLite__ = __webpack_require__(63);
@@ -68251,7 +68255,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Terminal", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["k"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "serializeGrammar", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["l"]; });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "serializeProduction", function() { return __WEBPACK_IMPORTED_MODULE_7__parse_grammar_gast_gast_public__["m"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__ = __webpack_require__(28);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__ = __webpack_require__(29);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "GAstVisitor", function() { return __WEBPACK_IMPORTED_MODULE_8__parse_grammar_gast_gast_visitor_public__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__ = __webpack_require__(263);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "assignOccurrenceIndices", function() { return __WEBPACK_IMPORTED_MODULE_9__parse_grammar_gast_gast_resolver_public__["a"]; });
@@ -70066,7 +70070,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony namespace reexport (by provided) */ __webpack_require__.d(__webpack_exports__, "resetState", function() { return __WEBPACK_IMPORTED_MODULE_2__core_core_async__["n"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__core_events__ = __webpack_require__(20);
 /* harmony namespace reexport (by provided) */ __webpack_require__.d(__webpack_exports__, "events", function() { return __WEBPACK_IMPORTED_MODULE_3__core_events__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_filters__ = __webpack_require__(29);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_filters__ = __webpack_require__(30);
 /* harmony namespace reexport (by provided) */ __webpack_require__.d(__webpack_exports__, "filters", function() { return __WEBPACK_IMPORTED_MODULE_4__core_filters__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_utils__ = __webpack_require__(4);
 /* harmony namespace reexport (by provided) */ __webpack_require__.d(__webpack_exports__, "parser", function() { return __WEBPACK_IMPORTED_MODULE_5__utils_utils__["i"]; });
@@ -70139,7 +70143,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "coordinateGridRasterMixin", function() { return __WEBPACK_IMPORTED_MODULE_32__mixins_coordinate_grid_raster_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_33__mixins_stack_mixin__ = __webpack_require__(56);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "stackMixin", function() { return __WEBPACK_IMPORTED_MODULE_33__mixins_stack_mixin__["a"]; });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_34__mixins_margin_mixin__ = __webpack_require__(26);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_34__mixins_margin_mixin__ = __webpack_require__(27);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "marginMixin", function() { return __WEBPACK_IMPORTED_MODULE_34__mixins_margin_mixin__["a"]; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_35__mixins_map_mixin__ = __webpack_require__(58);
 /* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "mapMixin", function() { return __WEBPACK_IMPORTED_MODULE_35__mixins_map_mixin__["a"]; });
@@ -72473,7 +72477,7 @@ function legendMixin(chart) {
 /* unused harmony export hasFilterHandler */
 /* unused harmony export filterHandlerWithChartContext */
 /* harmony export (immutable) */ __webpack_exports__["a"] = filterMixin;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash__ = __webpack_require__(31);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash__ = __webpack_require__(26);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_formatting_helpers__ = __webpack_require__(15);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_events__ = __webpack_require__(20);
@@ -82059,11 +82063,11 @@ function barChart(parent, chartGroup) {
 "use strict";
 /* unused harmony export roundTimeBin */
 /* harmony export (immutable) */ __webpack_exports__["a"] = binningMixin;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_binning_helpers__ = __webpack_require__(30);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__utils_binning_helpers__ = __webpack_require__(31);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_events__ = __webpack_require__(20);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__core_filters__ = __webpack_require__(29);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__core_filters__ = __webpack_require__(30);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_core__ = __webpack_require__(3);
 
 
@@ -82646,7 +82650,7 @@ function bubbleChart(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_color_mixin__ = __webpack_require__(17);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_margin_mixin__ = __webpack_require__(26);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_margin_mixin__ = __webpack_require__(27);
 
 
 
@@ -90536,7 +90540,7 @@ function numberChart(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_base_mixin__ = __webpack_require__(8);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_scatter_mixin__ = __webpack_require__(241);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6_legendables__ = __webpack_require__(362);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_lodash__ = __webpack_require__(31);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_lodash__ = __webpack_require__(26);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7_lodash___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_7_lodash__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__constants_paused__ = __webpack_require__(378);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__utils_utils_vega__ = __webpack_require__(14);
@@ -95175,7 +95179,7 @@ function setPaused(status) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_lock_axis_mixin__ = __webpack_require__(57);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_margin_mixin__ = __webpack_require__(26);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_margin_mixin__ = __webpack_require__(27);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__core_core__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__utils_utils__ = __webpack_require__(4);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__utils_formatting_helpers__ = __webpack_require__(15);
@@ -95752,7 +95756,7 @@ function rowChart(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__core_events__ = __webpack_require__(20);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__core_filters__ = __webpack_require__(29);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__core_filters__ = __webpack_require__(30);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__core_core__ = __webpack_require__(3);
 
 
@@ -96909,7 +96913,7 @@ function countWidget(parent, chartGroup) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_assert__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_assert___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_assert__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__PropDescriptor__ = __webpack_require__(19);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__RasterLayerContext__ = __webpack_require__(27);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__RasterLayerContext__ = __webpack_require__(28);
 function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
@@ -99750,7 +99754,7 @@ function canMatchCharCode(charCodes, pattern) {
 /* unused harmony export GastRefResolverVisitor */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__parser_parser__ = __webpack_require__(13);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_utils__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_gast_visitor_public__ = __webpack_require__(28);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__gast_gast_visitor_public__ = __webpack_require__(29);
 var __extends = (this && this.__extends) || (function () {
     var extendStatics = function (d, b) {
         extendStatics = Object.setPrototypeOf ||
@@ -103456,7 +103460,7 @@ function rasterLayerLineMixin(_layer) {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__core_core_async__ = __webpack_require__(6);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__ = __webpack_require__(14);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__raster_layer_point_mixin__ = __webpack_require__(33);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__render_vega_lite_RasterLayerContext__ = __webpack_require__(27);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__render_vega_lite_RasterLayerContext__ = __webpack_require__(28);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__render_vega_lite_PropDescriptor_CommonChannelDescriptors__ = __webpack_require__(22);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__render_vega_lite_PropDescriptor_BaseTypes_StringPropDescriptor__ = __webpack_require__(431);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__render_vega_lite_PropDescriptor_BaseTypes_NumericPropDescriptor__ = __webpack_require__(46);

@@ -10891,19 +10891,20 @@ var EmbeddedActionsParser = /** @class */ (function (_super) {
 
 "use strict";
 /* unused harmony export notNull */
-/* harmony export (immutable) */ __webpack_exports__["j"] = shallowCopyVega;
+/* harmony export (immutable) */ __webpack_exports__["k"] = shallowCopyVega;
 /* harmony export (immutable) */ __webpack_exports__["b"] = adjustOpacity;
 /* unused harmony export adjustRGBAOpacity */
 /* unused harmony export parseColorRamps */
-/* harmony export (immutable) */ __webpack_exports__["d"] = createVegaAttrMixin;
-/* harmony export (immutable) */ __webpack_exports__["c"] = createRasterLayerGetterSetter;
+/* harmony export (immutable) */ __webpack_exports__["e"] = createVegaAttrMixin;
+/* harmony export (immutable) */ __webpack_exports__["d"] = createRasterLayerGetterSetter;
 /* unused harmony export GeoSvgFormatter */
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "i", function() { return renderAttributes; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "j", function() { return renderAttributes; });
 /* harmony export (immutable) */ __webpack_exports__["a"] = __displayPopup;
-/* harmony export (immutable) */ __webpack_exports__["h"] = getSizeScaleName;
-/* harmony export (immutable) */ __webpack_exports__["e"] = getColorScaleName;
-/* harmony export (immutable) */ __webpack_exports__["g"] = getScales;
-/* harmony export (immutable) */ __webpack_exports__["f"] = getRealLayers;
+/* harmony export (immutable) */ __webpack_exports__["i"] = getSizeScaleName;
+/* harmony export (immutable) */ __webpack_exports__["f"] = getColorScaleName;
+/* harmony export (immutable) */ __webpack_exports__["h"] = getScales;
+/* harmony export (immutable) */ __webpack_exports__["g"] = getRealLayers;
+/* harmony export (immutable) */ __webpack_exports__["c"] = calculateLogScaleMin;
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3__ = __webpack_require__(1);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_d3___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_d3__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_wellknown__ = __webpack_require__(331);
@@ -11586,6 +11587,11 @@ function getRealLayers(layers) {
     }
   });
   return filteredLayers;
+}
+function calculateLogScaleMin(dataMin, dataMax) {
+  var k = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 1;
+  var scaledMin = dataMax / Math.pow(10, k);
+  return dataMin <= 0 ? scaledMin : Math.max(dataMin, scaledMin);
 }
 
 /***/ }),
@@ -32639,7 +32645,7 @@ function getSizing(sizeAttr, cap) {
     return markType === "wedge" || markType === "arrow" ? sizeAttr * ANGLE_SHAPE_SIZE_MULTIPLIER : sizeAttr;
   } else if (_typeof(sizeAttr) === "object" && sizeAttr.type === "quantitative") {
     return {
-      scale: Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["h" /* getSizeScaleName */])(layerName),
+      scale: Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["i" /* getSizeScaleName */])(layerName),
       field: "size"
     };
   } else if (sizeAttr === "auto") {
@@ -32654,12 +32660,12 @@ function getSizing(sizeAttr, cap) {
 function getColor(color, layerName) {
   if (_typeof(color) === "object" && color.type === "density") {
     return {
-      scale: Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["e" /* getColorScaleName */])(layerName),
+      scale: Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["f" /* getColorScaleName */])(layerName),
       value: 0
     };
   } else if (_typeof(color) === "object" && (color.type === "ordinal" || color.type === "quantitative")) {
     return {
-      scale: Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["e" /* getColorScaleName */])(layerName),
+      scale: Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["f" /* getColorScaleName */])(layerName),
       field: "color"
     };
   } else if (_typeof(color) === "object") {
@@ -32706,8 +32712,8 @@ function isValidPostFilter(postFilter) {
 }
 function rasterLayerPointMixin(_layer) {
   var state = null;
-  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.sizeDomain = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.sizeDomain = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   _layer.setState = function (setter) {
     if (typeof setter === "function") {
       state = setter(state);
@@ -32939,8 +32945,8 @@ function rasterLayerPointMixin(_layer) {
     var autoColors = usesAutoColors();
     var autoSize = usesAutoSize();
     if ((autoColors || autoSize) && Array.isArray(metadata.scales)) {
-      var colorScaleName = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["e" /* getColorScaleName */])(layerName);
-      var sizeScaleName = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["h" /* getSizeScaleName */])(layerName);
+      var colorScaleName = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["f" /* getColorScaleName */])(layerName);
+      var sizeScaleName = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["i" /* getSizeScaleName */])(layerName);
       var _iterator = _createForOfIteratorHelper(metadata.scales),
         _step;
       try {
@@ -33034,7 +33040,7 @@ function rasterLayerPointMixin(_layer) {
         transform: transforms
       });
     }
-    var scales = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["g" /* getScales */])(state.encoding, layerName, scaledomainfields, getStatsLayerName());
+    var scales = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["h" /* getScales */])(state.encoding, layerName, scaledomainfields, getStatsLayerName());
     var marks = [{
       type: "symbol",
       from: {
@@ -33065,15 +33071,15 @@ function rasterLayerPointMixin(_layer) {
       marks: marks
     };
   };
-  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
 
   // NOTE: builds _layer.defaultSize(), _layer.nullSize(),
   //              _layer.sizeScale(), & _layer.sizeAttr()
-  Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "size", 3, 1, true);
-  _layer.dynamicSize = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.xAttr = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.yAttr = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["e" /* createVegaAttrMixin */])(_layer, "size", 3, 1, true);
+  _layer.dynamicSize = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.xAttr = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.yAttr = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   var _point_wrap_class = "map-point-wrap";
   var _point_class = "map-point-new";
   var _point_gfx_class = "map-point-gfx";
@@ -61516,7 +61522,7 @@ function _getLegendStateFromChart() {
             }
             _context3.t0 = toLegendState;
             _context3.next = 6;
-            return Promise.all(Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["f" /* getRealLayers */])(chart.getLayerNames()).map( /*#__PURE__*/function () {
+            return Promise.all(Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["g" /* getRealLayers */])(chart.getLayerNames()).map( /*#__PURE__*/function () {
               var _ref3 = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2(layer_name) {
                 var layer, vega, _layer$getPrimaryColo, _layer$getPrimaryColo2, color_scale, color_legend, legend_position, color_scale_name, materialized_color_scale, layerState, color, color_legend_descriptor, colValues, _ref4, newDomain, newRange;
                 return _regeneratorRuntime().wrap(function _callee2$(_context2) {
@@ -64564,12 +64570,12 @@ function getMarkType(type) {
 function rasterLayerHeatmapMixin(_layer) {
   var state = {};
   _layer.type = "heatmap";
-  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.dynamicSize = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.dynamicBinning = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.dynamicSize = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.dynamicBinning = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   _layer._mandatoryAttributes([]);
   _layer.setState = function (setterOrState) {
     if (typeof setterOrState === "function") {
@@ -65065,11 +65071,11 @@ function rasterLayerWindBarbMixin(_layer) {
       marks: marks
     };
   };
-  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   var _vega = null;
   var _cf = null;
-  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, _cf);
+  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_1__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, _cf);
   _layer._genVega = function (chart, layerName, group, query) {
     var realLayerName = layerName;
     _vega = _layer.__genVega({
@@ -65978,13 +65984,13 @@ function rasterLayerMesh2dMixin(_layer) {
       dispose: function dispose() {}
     };
   }
-  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
+  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
     if (isCrossFilterObject(new_val)) {
       return new_val;
     }
     return createCrossfilterDimensionProxy(new_val);
   });
-  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
+  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
     if (isCrossFilterObject(new_val)) {
       return new_val;
     }
@@ -65992,7 +65998,7 @@ function rasterLayerMesh2dMixin(_layer) {
   });
   var _vega = null;
   var _cf = null;
-  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, _cf);
+  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, _cf);
 
   // eslint-disable-next-line no-unused-vars
   _layer._genVega = function (chart, layerName, group, query) {
@@ -66132,16 +66138,16 @@ function validateMiterLimit(newMiterLimit) {
   }
 }
 function rasterLayerPolyMixin(_layer) {
-  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.filtersInverse = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, false);
-  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.filtersInverse = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, false);
+  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   var withAlias = "colors"; // aliasing WITH clause for geo joined Choropleth
 
-  Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "lineJoin", vegaLineJoinOptions[0], vegaLineJoinOptions[0], false, {
+  Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["e" /* createVegaAttrMixin */])(_layer, "lineJoin", vegaLineJoinOptions[0], vegaLineJoinOptions[0], false, {
     preDefault: validateLineJoin,
     preNull: validateLineJoin
   });
-  Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "miterLimit", 10, 10, false, {
+  Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["e" /* createVegaAttrMixin */])(_layer, "miterLimit", 10, 10, false, {
     preDefault: validateMiterLimit,
     preNull: validateMiterLimit
   });
@@ -66750,9 +66756,9 @@ function rasterLayerPolyMixin(_layer) {
   _layer.setOnClickFiltering = function (value) {
     _onClickFiltering = value;
   };
-  _layer.viewBoxDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.viewBoxDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   _layer._genVega = function (chart, layerName) {
     var polyFilterString = "";
     var bboxFilter = "";
@@ -66806,7 +66812,7 @@ function rasterLayerPolyMixin(_layer) {
       popupColsSet.add(polyTableGeomColumns.linedrawinfo_LEGACY);
     }
     if (Array.isArray((_vega2 = _vega) === null || _vega2 === void 0 ? void 0 : _vega2.marks) && ((_vega3 = _vega) === null || _vega3 === void 0 ? void 0 : (_vega3$marks = _vega3.marks) === null || _vega3$marks === void 0 ? void 0 : _vega3$marks.length) > 0 && _vega.marks[0].properties) {
-      __WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["i" /* renderAttributes */].forEach(function (rndrProp) {
+      __WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["j" /* renderAttributes */].forEach(function (rndrProp) {
         if (rndrProp !== "x" && rndrProp !== "y") {
           _layer._addQueryDrivenRenderPropToSet(popupColsSet, _vega.marks[0].properties, rndrProp);
         }
@@ -91001,7 +91007,10 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
     if (_x === null) {
       _x = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.linear();
     }
-    if (_y === null) {
+    if (_y === null ||
+    // differentiate scatter from pointmap; scatter is single point layer and does not have useLonLat function
+    // need to re-render scatter scale on every run in case user changed scale type
+    _chart.getAllLayerTypes().length === 1 && _chart.getAllLayerTypes()[0] === "points" && typeof _chart.useLonLat !== "function") {
       if (_yScaleType === "log") {
         _y = __WEBPACK_IMPORTED_MODULE_0_d3___default.a.scale.log();
       } else {
@@ -91193,7 +91202,7 @@ function rasterChart(parent, useMap, chartGroup, _mapboxgl) {
       data = _chart.data();
     }
     var selectedLayer = null;
-    _materializedVegaSpec = Object(__WEBPACK_IMPORTED_MODULE_9__utils_utils_vega__["j" /* shallowCopyVega */])(_vegaSpec);
+    _materializedVegaSpec = Object(__WEBPACK_IMPORTED_MODULE_9__utils_utils_vega__["k" /* shallowCopyVega */])(_vegaSpec);
     if (data.vega_metadata) {
       var vega_metadata = JSON.parse(data.vega_metadata);
       for (var layerName in _layerNames) {
@@ -91416,6 +91425,8 @@ function genLayeredVega(chart) {
   var width = (typeof chart.effectiveWidth === "function" ? chart.effectiveWidth() : chart.width()) * pixelRatio;
   var height = (typeof chart.effectiveHeight === "function" ? chart.effectiveHeight() : chart.height()) * pixelRatio;
   var data = [];
+  var yScale = chart._determineScaleType(chart.y());
+  var yDomain = chart.y().domain();
   var scales = [{
     name: chart._getXScaleName(),
     type: chart._determineScaleType(chart.x()),
@@ -91424,8 +91435,8 @@ function genLayeredVega(chart) {
     nullValue: -100
   }, {
     name: chart._getYScaleName(),
-    type: chart._determineScaleType(chart.y()),
-    domain: chart.y().domain(),
+    type: yScale,
+    domain: yScale === "log" ? [Object(__WEBPACK_IMPORTED_MODULE_9__utils_utils_vega__["c" /* calculateLogScaleMin */])(yDomain[0], yDomain[1]), yDomain[1]] : yDomain,
     range: "height",
     nullValue: -100
   }];
@@ -102277,20 +102288,20 @@ function rasterLayer(layerType) {
 
   // NOTE: builds _layer.defaultFillColor(), _layer.nullFillColor(),
   //              _layer.fillColorScale(), & _layer.fillColorAttr()
-  Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "fillColor", "#22A7F0", "#CACACA", true);
+  Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["e" /* createVegaAttrMixin */])(_layer, "fillColor", "#22A7F0", "#CACACA", true);
 
   // NOTE: builds _layer.defaultStrokeColor(), _layer.nullStrokeColor(),
   //              _layer.strokeColorScale(), & _layer.strokeColorAttr()
-  Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "strokeColor", "white", "white", true);
+  Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["e" /* createVegaAttrMixin */])(_layer, "strokeColor", "white", "white", true);
 
   // NOTE: builds _layer.defaultStrokeWidth(), _layer.nullStrokeWidth(),
   //              _layer.strokeWidthScale(), & _layer.strokeWidthAttr()
-  Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "strokeWidth", 0, 0, true);
-  _layer.popupColumns = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, []);
-  _layer.popupColumnsMapped = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, {});
-  _layer.popupFunction = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.popupStyle = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, {});
-  _layer.densityAccumulatorEnabled = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, false);
+  Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["e" /* createVegaAttrMixin */])(_layer, "strokeWidth", 0, 0, true);
+  _layer.popupColumns = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, []);
+  _layer.popupColumnsMapped = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, {});
+  _layer.popupFunction = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.popupStyle = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, {});
+  _layer.densityAccumulatorEnabled = Object(__WEBPACK_IMPORTED_MODULE_8__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, false);
   var _popup_wrap_class = "map-popup-wrap-new";
   var _popup_box_class = "map-popup-box-new";
   var _popup_item_copy_class = "popup-item-copy";
@@ -102987,7 +102998,7 @@ function getSizing(sizeAttr, cap) {
     return sizeAttr;
   } else if (_typeof(sizeAttr) === "object" && (sizeAttr.type === "quantitative" || sizeAttr.type === "custom")) {
     return {
-      scale: Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["h" /* getSizeScaleName */])(layerName),
+      scale: Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["i" /* getSizeScaleName */])(layerName),
       field: "strokeWidth"
     };
   } else if (sizeAttr === "auto") {
@@ -103001,12 +103012,12 @@ function getSizing(sizeAttr, cap) {
 function getColor(color, layerName) {
   if (_typeof(color) === "object" && color.type === "density") {
     return {
-      scale: Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["e" /* getColorScaleName */])(layerName),
+      scale: Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["f" /* getColorScaleName */])(layerName),
       value: 0
     };
   } else if (_typeof(color) === "object" && (color.type === "ordinal" || color.type === "quantitative")) {
     return {
-      scale: Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["e" /* getColorScaleName */])(layerName),
+      scale: Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["f" /* getColorScaleName */])(layerName),
       field: "strokeColor"
     };
   } else if (_typeof(color) === "object") {
@@ -103017,8 +103028,8 @@ function getColor(color, layerName) {
 }
 function rasterLayerLineMixin(_layer) {
   var state = null;
-  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-  _layer.sizeDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.colorDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.sizeDomain = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   _layer.setState = function (setter) {
     if (typeof setter === "function") {
       state = setter(state);
@@ -103237,7 +103248,7 @@ function rasterLayerLineMixin(_layer) {
   _layer._updateFromMetadata = function (metadata) {
     var layerName = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "";
     if (usesAutoColors() && Array.isArray(metadata.scales)) {
-      var colorScaleName = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["e" /* getColorScaleName */])(layerName);
+      var colorScaleName = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["f" /* getColorScaleName */])(layerName);
       var _iterator = _createForOfIteratorHelper(metadata.scales),
         _step;
       try {
@@ -103313,7 +103324,7 @@ function rasterLayerLineMixin(_layer) {
     if (Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["e" /* isContourType */])(state)) {
       scales = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["d" /* getContourScales */])(layerName, state.encoding);
     } else {
-      scales = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["g" /* getScales */])(state.encoding, layerName, scaledomainfields, getStatsLayerName());
+      scales = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["h" /* getScales */])(state.encoding, layerName, scaledomainfields, getStatsLayerName());
     }
     var marks;
     if (Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_contour__["e" /* isContourType */])(state)) {
@@ -103351,16 +103362,16 @@ function rasterLayerLineMixin(_layer) {
       marks: marks
     };
   };
-  _layer.viewBoxDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+  _layer.viewBoxDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
 
   // linemap bbox filter gets broken if these are set for its layer, but contour
   // needs them to be set for its bbox filter; therefore wrap in a method that
   // can be called from contour setup prior to setting vals
   _layer.initializeXYDims = function () {
-    _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
-    _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null);
+    _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
+    _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null);
   };
-  Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["d" /* createVegaAttrMixin */])(_layer, "size", 3, 1, true);
+  Object(__WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["e" /* createVegaAttrMixin */])(_layer, "size", 3, 1, true);
   var _vega = null;
   var _minMaxCache = {};
   var _cf = null;
@@ -103401,7 +103412,7 @@ function rasterLayerLineMixin(_layer) {
       }
     }
     if (_vega && Array.isArray(_vega.marks) && _vega.marks.length > 0 && _vega.marks[0].properties) {
-      __WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["i" /* renderAttributes */].forEach(function (rndrProp) {
+      __WEBPACK_IMPORTED_MODULE_0__utils_utils_vega__["j" /* renderAttributes */].forEach(function (rndrProp) {
         if (rndrProp !== "x" && rndrProp !== "y") {
           _layer._addQueryDrivenRenderPropToSet(popupColsSet, _vega.marks[0].properties, rndrProp);
         }
@@ -103636,13 +103647,13 @@ function rasterLayerCrossSectionTerrainMixin(_layer) {
       dispose: function dispose() {}
     };
   }
-  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
+  _layer.xDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
     if (isCrossFilterObject(new_val)) {
       return new_val;
     }
     return createCrossfilterDimensionProxy(new_val);
   });
-  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
+  _layer.yDim = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, null, function (new_val) {
     if (isCrossFilterObject(new_val)) {
       return new_val;
     }
@@ -103650,7 +103661,7 @@ function rasterLayerCrossSectionTerrainMixin(_layer) {
   });
   var _vega = null;
   var _cf = null;
-  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["c" /* createRasterLayerGetterSetter */])(_layer, _cf);
+  _layer.crossfilter = Object(__WEBPACK_IMPORTED_MODULE_4__utils_utils_vega__["d" /* createRasterLayerGetterSetter */])(_layer, _cf);
   _layer._genVega = function (chart, layerName) {
     var realLayerName = layerName;
     _vega = _layer.__genVega({

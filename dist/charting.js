@@ -38181,6 +38181,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
     var _llb = _mapboxgl.LngLatBounds.convert(_arr);
     var _initialBounds = _llb;
     var _geocoder = null;
+    var _mapUnits = "metric";
     var _minMaxCache = {};
     var _interactionsEnabled = true;
     var _shouldRedrawAll = false;
@@ -38691,6 +38692,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
       return _map._loaded && _map.style && _map.style._loaded;
     };
     function initMap() {
+      var _mapUnits2;
       if (_mapInitted) {
         return;
       }
@@ -38719,6 +38721,14 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
         linePaint: {
           "line-color": "#999",
           "line-width": 2
+        },
+        units: _mapUnits === "metric" ? "kilometers" : "miles",
+        labelFormat: function labelFormat(value) {
+          if (_mapUnits === "imperial") {
+            return value < 1 ? "".concat((value * 5280).toFixed(), " ft") : "".concat(value.toFixed(2), " mi");
+          } else {
+            return value < 1 ? "".concat((value * 1000).toFixed(), " m") : "".concat(value.toFixed(2), " km");
+          }
         }
       });
       _map.addControl(rulerControl, "bottom-right");
@@ -38733,7 +38743,7 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
       _map.addControl(new _mapboxgl.AttributionControl(), _attribLocation);
       _map.addControl(new _mapboxgl.ScaleControl({
         maxWidth: 80,
-        unit: "metric"
+        unit: (_mapUnits2 = _mapUnits) !== null && _mapUnits2 !== void 0 ? _mapUnits2 : "metric"
       }), "bottom-right");
       _chart.addMapListeners();
       _mapInitted = true;
@@ -38974,6 +38984,13 @@ function mapMixin(_chart, chartDivId, _mapboxgl) {
         }
       });
     }
+    _chart.mapUnits = function (units) {
+      if (!arguments.length) {
+        return _mapUnits;
+      }
+      _mapUnits = units;
+      return _mapUnits;
+    };
 
     // Mouse position (lat and lon) container
     function initMouseLatLonCoordinate() {
